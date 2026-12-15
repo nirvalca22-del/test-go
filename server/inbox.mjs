@@ -11,6 +11,7 @@ import {categories} from '../public/categories.js';
 
 const MEDIA=['.mp4','.mp3'],DOCS=['.pdf'],TRANSCRIPTS=['.md'];
 const QUESTIONNAIRE=/sin\s*marcar|cuestionario|preguntas|en blanco/i;
+const SLIDES=/ppt|diapositiva|presentaci|slides|power\s*point/i;
 export const INBOX_FOLDER='Bandeja';
 const DONE='Procesados',FAILED='Con errores';
 
@@ -30,7 +31,8 @@ function valid(year,month,day){
 }
 
 // Forma los pares de una carpeta. Devuelve {pairs:[{media,questionnaire,transcript,date}],waiting:[nombres]}.
-export function pairFiles(names){
+// Con unsorted, dos PDF sin nombre que los distinga se devuelven en «documents» para decidir por su contenido.
+export function pairFiles(names,{unsorted=false}={}){
   const kind=name=>{
     const ext=extname(name).toLowerCase();
     return MEDIA.includes(ext)?'media':DOCS.includes(ext)?'questionnaire':TRANSCRIPTS.includes(ext)?'transcript':null;
@@ -48,13 +50,22 @@ export function pairFiles(names){
     const byKind={media:[],questionnaire:[],transcript:[]};
     for(const name of list) byKind[kind(name)].push(name);
     // Dos PDF: el «sin marcar» / «cuestionario» / «preguntas» es el cuestionario y el otro, las diapositivas.
-    let presentation=null;
+    let presentation=null,documents=null,extraAudio=null;
     if(byKind.questionnaire.length===2){
       const blank=byKind.questionnaire.filter(name=>QUESTIONNAIRE.test(name));
+      const slides=byKind.questionnaire.filter(name=>SLIDES.test(name)&&!QUESTIONNAIRE.test(name));
       if(blank.length===1){presentation=byKind.questionnaire.find(name=>name!==blank[0]);byKind.questionnaire=blank;}
+      else if(slides.length===1){presentation=slides[0];byKind.questionnaire=byKind.questionnaire.filter(name=>name!==slides[0]);}
+      else if(unsorted){documents=byKind.questionnaire;byKind.questionnaire=[null];}
+    }
+    // Un MP4 y además un MP3 con la misma fecha: el video es la clase y el MP3, audio adicional.
+    if(byKind.media.length===2){
+      const video=byKind.media.filter(name=>extname(name).toLowerCase()==='.mp4');
+      if(video.length===1){extraAudio=byKind.media.find(name=>name!==video[0]);byKind.media=video;}
     }
     if(byKind.media.length===1&&byKind.questionnaire.length===1&&byKind.transcript.length<=1){
-      pairs.push({media:byKind.media[0],questionnaire:byKind.questionnaire[0],presentation,transcript:byKind.transcript[0]||null,date});
+      pairs.push({media:byKind.media[0],questionnaire:byKind.questionnaire[0],presentation,transcript:byKind.transcript[0]||null,date,
+        ...(extraAudio?{extraAudio}:{}),...(documents?{documents}:{})});
     }else waiting.push(...list);
   };
   for(const [date,list] of groups) build(list,date);
@@ -67,7 +78,7 @@ export function pairFiles(names){
 }
 
 // Título del simulacro: el nombre de las diapositivas o del cuestionario (si no es el «sin marcar»); si no, el del audio.
-export const pairTitle=pair=>titleFrom(pair.presentation||(QUESTIONNAIRE.test(pair.questionnaire)?pair.media:pair.questionnaire));
+export const pairTitle=pair=>titleFrom(pair.presentation||(pair.questionnaire&&!QUESTIONNAIRE.test(pair.questionnaire)?pair.questionnaire:pair.media));
 export function titleFrom(name){
   return basename(name,extname(name)).replace(/[_]+/g,' ').replace(/\s+/g,' ').trim().slice(0,180)||'Simulacro importado';
 }
@@ -117,7 +128,7 @@ export function createInbox({root,intake,interval=20000,settle=15000,enabled=tru
       const {pairs,waiting:loose}=pairFiles(names);
       pending.push(...loose.map(name=>(label?label+'/':'')+name));
       for(const pair of pairs){
-        const parts=[pair.media,pair.questionnaire,pair.presentation,pair.transcript].filter(Boolean);
+        const parts=[pair.media,pair.questionnaire,pair.presentation,pair.transcript,pair.extraAudio].filter(Boolean);
         const states=await Promise.all(parts.map(name=>ready(join(folder,name))));
         if(states.includes(false)){pending.push(...parts.map(name=>(label?label+'/':'')+name+' (copiándose)'));continue;}
         const title=pairTitle(pair);

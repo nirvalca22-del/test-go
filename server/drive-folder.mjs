@@ -1,0 +1,93 @@
+// Lectura de una carpeta de Google Drive desde la nube, sin la PC del creador.
+// Usa una cuenta de servicio de Google Cloud (archivo JSON) con permiso de solo lectura:
+// el creador comparte su carpeta «TEST-GO · PARA IMPORTAR» con el correo de esa cuenta y nada más.
+import {createSign} from 'node:crypto';
+import {createWriteStream} from 'node:fs';
+import {mkdir,rm} from 'node:fs/promises';
+import {dirname} from 'node:path';
+import {Readable} from 'node:stream';
+import {pipeline} from 'node:stream/promises';
+
+const FOLDER='application/vnd.google-apps.folder';
+const SCOPE='https://www.googleapis.com/auth/drive.readonly';
+const API='https://www.googleapis.com/drive/v3/files';
+const base64url=value=>Buffer.from(value).toString('base64url');
+
+// Acepta el ID o el enlace completo de la carpeta («…/folders/ID?usp=…»).
+export function folderId(value){
+  const text=String(value||'').trim();
+  const match=text.match(/folders\/([\w-]{10,})/)||text.match(/[?&]id=([\w-]{10,})/)||text.match(/^([\w-]{10,})$/);
+  return match?.[1]||null;
+}
+
+export function readServiceAccount(text){
+  let account;
+  try{account=JSON.parse(String(text||''));}catch{throw new Error('La clave de la cuenta de servicio no es un JSON válido.');}
+  if(account?.type!=='service_account'||!account.client_email||!account.private_key)
+    throw new Error('El JSON no es de una cuenta de servicio de Google Cloud (falta client_email o private_key).');
+  return account;
+}
+
+// Firma de la solicitud de acceso (JWT RS256), como pide Google para cuentas de servicio.
+export function signedAssertion(account,now=Date.now()){
+  const issued=Math.floor(now/1000);
+  const head=base64url(JSON.stringify({alg:'RS256',typ:'JWT'}));
+  const body=base64url(JSON.stringify({iss:account.client_email,scope:SCOPE,aud:account.token_uri||'https://oauth2.googleapis.com/token',
+    iat:issued,exp:issued+3600}));
+  const signer=createSign('RSA-SHA256');
+  signer.update(head+'.'+body);
+  return head+'.'+body+'.'+signer.sign(account.private_key).toString('base64url');
+}
+
+export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now()}){
+  const account=readServiceAccount(serviceAccount);
+  let token=null,expires=0;
+  async function accessToken(){
+    if(token&&now()<expires-60000) return token;
+    const response=await request(account.token_uri||'https://oauth2.googleapis.com/token',{method:'POST',
+      headers:{'content-type':'application/x-www-form-urlencoded'},
+      body:new URLSearchParams({grant_type:'urn:ietf:params:oauth:grant-type:jwt-bearer',assertion:signedAssertion(account,now())})});
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok||!data.access_token) throw new Error('Google rechazó la cuenta de servicio: '+(data.error_description||data.error||response.status));
+    token=data.access_token;
+    expires=now()+(Number(data.expires_in)||3600)*1000;
+    return token;
+  }
+  async function call(url){
+    const response=await request(url,{headers:{authorization:'Bearer '+await accessToken()}});
+    if(response.status===404) throw new Error('No se encontró la carpeta de Drive. ¿La compartiste con '+account.client_email+'?');
+    if(!response.ok) throw new Error('Drive respondió '+response.status+' al leer la carpeta.');
+    return response;
+  }
+  async function children(id){
+    const files=[];
+    let pageToken='';
+    do{
+      const params=new URLSearchParams({q:`'${id}' in parents and trashed=false`,pageSize:'1000',
+        fields:'nextPageToken,files(id,name,mimeType,modifiedTime,size)',supportsAllDrives:'true',includeItemsFromAllDrives:'true'});
+      if(pageToken) params.set('pageToken',pageToken);
+      const data=await (await call(API+'?'+params)).json();
+      files.push(...(data.files||[]));
+      pageToken=data.nextPageToken||'';
+    }while(pageToken);
+    return files;
+  }
+  // Archivos de la carpeta y de sus subcarpetas directas (cada subcarpeta = un tipo de simulacro).
+  async function list(id){
+    const files=[];
+    for(const item of await children(id)){
+      if(item.mimeType===FOLDER){
+        for(const inner of await children(item.id)) if(inner.mimeType!==FOLDER) files.push({...inner,folder:item.name});
+      }else files.push({...item,folder:null});
+    }
+    return files;
+  }
+  async function download(id,path,signal){
+    await mkdir(dirname(path),{recursive:true});
+    const response=await call(API+'/'+encodeURIComponent(id)+'?alt=media&supportsAllDrives=true');
+    try{await pipeline(Readable.fromWeb(response.body),createWriteStream(path),{signal});}
+    catch(error){await rm(path,{force:true});throw error;}
+    return path;
+  }
+  return {email:account.client_email,list,download};
+}

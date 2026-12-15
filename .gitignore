@@ -21,3 +21,9 @@ server/vendor/verified/
 server/perfiles.seed.json
 server/drive-client.seed.json
 client_secret*.json
+
+# Nube: caché de transcripción, Whisper compilado y modelo (se guardan con actions/cache, no en el repositorio)
+biblioteca/cache-transcripcion/
+biblioteca/modelos/
+.whisper-bin/
+.modelos/

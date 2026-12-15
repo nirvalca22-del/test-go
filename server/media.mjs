@@ -50,3 +50,12 @@ export async function transcriptionPart(source,target,start,end,signal){
   await tool('ffmpeg',['-hide_banner','-loglevel','error','-nostdin','-ss',String(start),'-i',source,
     '-map','0:a:0','-vn','-t',String(end-start),'-ac','1','-ar','16000',...(target.endsWith('.wav')?['-c:a','pcm_s16le']:['-c:a','libmp3lame','-b:a','48k']),'-y',target],signal);
 }
+
+// Une el audio de varias grabaciones (por ejemplo, el MP4 de la clase y un MP3 adicional) en un solo MP3.
+export async function joinAudio(sources,target,signal){
+  const inputs=sources.flatMap(source=>['-i',source]);
+  const streams=sources.map((_,index)=>'['+index+':a:0]').join('');
+  await tool('ffmpeg',['-hide_banner','-loglevel','error','-nostdin',...inputs,'-filter_complex',streams+'concat=n='+sources.length+':v=0:a=1[a]',
+    '-map','[a]','-ac','1','-ar','16000','-c:a','libmp3lame','-b:a','48k','-y',target],signal);
+  return target;
+}
