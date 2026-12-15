@@ -3,6 +3,7 @@ data/
 .env
 *.tmp
 server/media-tools/*.exe
+server/media-tools/*.dll
 server/media-tools/*.gz
 server/media-tools/*.xz
 dist/

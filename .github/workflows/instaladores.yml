@@ -29,8 +29,12 @@ jobs:
           mkdir -p dist /tmp/node
           curl -fsSL -o /tmp/node/node.exe "https://nodejs.org/dist/v$NODE_VERSION/win-x64/node.exe"
           curl -fsSL -o /tmp/node/LICENSE "https://raw.githubusercontent.com/nodejs/node/v$NODE_VERSION/LICENSE"
+          # Motor de audio (FFmpeg LGPL con LAME) para importar desde la PC.
+          ffmpeg=8.1.2-1.5.14
+          curl -fsSL -o /tmp/node/ffmpeg.jar "https://repo1.maven.org/maven2/org/bytedeco/ffmpeg/$ffmpeg/ffmpeg-$ffmpeg-windows-x86_64.jar"
           version=$(node -p "require('./package.json').version.replaceAll('.','-')")
           TESTGO_NODE_EXE=/tmp/node/node.exe TESTGO_NODE_LICENSE=/tmp/node/LICENSE \
+          TESTGO_FFMPEG_JAR=/tmp/node/ffmpeg.jar TESTGO_FFMPEG_JAR_SHA1=$(cat scripts/ffmpeg-windows.sha1) \
             bash scripts/build-windows.sh "dist/TEST-GO_${version}_Instalar_Windows_x64.exe"
 
       - name: APK de Android

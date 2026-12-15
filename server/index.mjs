@@ -13,6 +13,7 @@ import {processClass} from './pipeline.mjs';
 import {createRepository,validId,recordFiles,readJson,atomicJson,profiles,useProfiles,saveProfiles,newStudent} from './repository.mjs';
 import {qualityReport,mistakeDeck,topicStats,groupRanking} from './insights.mjs';
 import {createInbox} from './inbox.mjs';
+import {createVideoteca,saveEnvKeys} from './videoteca.mjs';
 import {createAccounts} from './accounts.mjs';
 import {createDrive,readInvitation} from './drive.mjs';
 import {categories} from '../public/categories.js';
@@ -225,6 +226,9 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     const people=profiles.filter(person=>person.login!=='invitado');
     return Promise.all(people.map(async person=>({profile:person,progress:await repository.progressMap(person,rows)})));
   }
+  // Importación de la videoteca de Drive desde la PC del creador (botón en la pantalla de inicio).
+  const videoteca=createVideoteca({env,drive,root:repository.root,repository,providers:()=>providers,processVideo,maxDuration,
+    label:env.TESTGO_NOMBRE_SIMULACRO??'Resolucion Simulacro Penal',onImported:()=>{live.change();drive.schedule?.();folder.schedule?.();}});
   const liveRows=async()=>(await repository.allExams()).filter(row=>!row.deleted);
   function advanceJobs(){
     const job=[...jobs.values()].find(item=>item.state==='queued');
@@ -420,6 +424,36 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     if(url.pathname==='/api/calidad'&&req.method==='GET'){
       authenticated(true);
       return json(res,200,qualityReport(await liveRows()));
+    }
+    if(url.pathname==='/api/videoteca'&&req.method==='GET'){
+      authenticated(true);
+      return json(res,200,await videoteca.status());
+    }
+    if(url.pathname==='/api/videoteca'&&req.method==='POST'){
+      authenticated(true);
+      return json(res,200,await videoteca.start());
+    }
+    if(url.pathname==='/api/videoteca/pausa'&&req.method==='POST'){
+      authenticated(true);
+      videoteca.pause();
+      return json(res,200,{ok:true});
+    }
+    // Claves de los proveedores, pegadas por el creador en pantalla: se guardan en el .env de esta PC y nunca salen de ella.
+    if(url.pathname==='/api/claves-ia'&&req.method==='POST'){
+      authenticated(true);
+      if(!env.TESTGO_ENV_FILE) throw new JobError('Las claves se guardan en el archivo .env del servidor.',409);
+      const body=await payload(req),values={};
+      const clean=value=>String(value||'').trim();
+      const groq=clean(body.groq),anthropic=clean(body.anthropic);
+      if(groq&&!/^gsk_[A-Za-z0-9]{20,200}$/.test(groq)) throw new JobError('La clave de Groq empieza con «gsk_». Cópiala completa desde console.groq.com.',422);
+      if(anthropic&&!/^sk-ant-[A-Za-z0-9_-]{20,300}$/.test(anthropic)) throw new JobError('La clave de Anthropic empieza con «sk-ant-». Cópiala completa desde console.anthropic.com.',422);
+      if(!groq&&!anthropic) throw new JobError('Pega al menos una clave.',422);
+      if(groq) values.GROQ_API_KEY=groq;
+      if(anthropic) values.ANTHROPIC_API_KEY=anthropic;
+      await saveEnvKeys(env.TESTGO_ENV_FILE,values);
+      Object.assign(env,values);
+      providers=createProviders(env);
+      return json(res,200,await videoteca.status());
     }
     if(url.pathname==='/api/bandeja'&&req.method==='GET'){
       authenticated(true);
@@ -654,13 +688,15 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     json(res,error.status||500,{error:error instanceof JobError?error.message:'No se pudo completar la solicitud.'});
   }));
   server.requestTimeout=20*60*1000;
-  server.on('listening',()=>{void resumeJobs();inbox.start();folder.start();});
+  server.on('listening',()=>{void resumeJobs();inbox.start();folder.start();setTimeout(()=>void videoteca.resume(),15000).unref?.();});
   server.inbox=inbox;
+  server.videoteca=videoteca;
   const close=server.close.bind(server);
   server.close=(callback)=>{live.close();return close(callback);};
   server.on('close',()=>{
     clearInterval(sweep);
     inbox.stop();
+    videoteca.close();
     live.close();
     drive.close();
     folder.stop();

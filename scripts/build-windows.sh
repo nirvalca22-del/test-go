@@ -26,6 +26,20 @@ if [[ -n "${TESTGO_MEDIA_BIN:-}" ]]; then
   cp "$TESTGO_MEDIA_SOURCES"/{ffmpeg-8.1.4.tar.xz,lame_3.100.orig.tar.gz} "$media/"
   cp "$project/scripts/build-media-tools.sh" "$project/server/vendor/FFmpeg.md" "$media/"
 fi
+if [[ -n "${TESTGO_FFMPEG_JAR:-}" ]]; then
+  # FFmpeg ya compilado para Windows (LGPL 3, con LAME) del paquete org.bytedeco:ffmpeg de Maven Central.
+  : "${TESTGO_FFMPEG_JAR_SHA1:?Indica la suma SHA-1 publicada en Maven Central para el .jar}"
+  printf '%s  %s\n' "$TESTGO_FFMPEG_JAR_SHA1" "$TESTGO_FFMPEG_JAR" | sha1sum -c
+  media="$staging/payload/server/media-tools"
+  unpack=$(mktemp -d)
+  unzip -qq "$TESTGO_FFMPEG_JAR" 'org/bytedeco/ffmpeg/windows-x86_64/*' -d "$unpack"
+  mkdir -p "$media"
+  for file in "$unpack"/org/bytedeco/ffmpeg/windows-x86_64/*; do
+    case "$(basename "$file")" in jni*) ;; *) cp "$file" "$media/" ;; esac
+  done
+  rm -rf "$unpack"
+  cp "$project/server/vendor/FFmpeg-Windows.md" "$media/"
+fi
 if [[ -n "${TESTGO_WHISPER_BIN:-}" ]]; then
   : "${TESTGO_WHISPER_LICENSE:?Indica la licencia de whisper.cpp}"
   media="$staging/payload/server/media-tools"

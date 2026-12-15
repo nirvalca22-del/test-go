@@ -11,13 +11,19 @@ export function configuration(env=process.env){
   // Sin elección expresa se usa el primer proveedor que tenga clave (Groq es el más rápido y barato).
   const keyed=(map,order)=>order.find(name=>env[map[name]]?.trim());
   const speech=env.TRANSCRIPTION_PROVIDER||keyed(providers.transcription,['groq','deepgram','openai'])||'openai';
-  const analysis=env.ANALYSIS_PROVIDER||keyed(providers.analysis,['anthropic','openai'])||'openai';
+  const analysis=env.ANALYSIS_PROVIDER||keyed(providers.analysis,['anthropic','openai'])||'anthropic';
   const settings=[[providers.transcription,speech],[providers.analysis,analysis]];
   if(settings.some(([map,provider])=>!Object.hasOwn(map,provider))){
     return {ready:false,reason:'Selecciona proveedores válidos en el archivo .env.'};
   }
   const missing=[...new Set(settings.map(([map,provider])=>map[provider]).filter(key=>!env[key]?.trim()))];
-  return {speech,analysis,ready:!missing.length,reason:missing.length?'Configura '+missing.join(' y ')+' en el archivo .env.':''};
+  // Sin ninguna clave, lo normal en TEST-GO es importar en la nube desde la carpeta de Drive.
+  const anyKey=[...Object.values(providers.transcription),...Object.values(providers.analysis)].some(key=>env[key]?.trim());
+  const onlyAnalysis=missing.length===1&&missing[0]===providers.analysis[analysis]&&!env.ANALYSIS_PROVIDER;
+  const reason=!missing.length?'':onlyAnalysis?'Lista para importar con las preguntas del PDF. Para el análisis con IA (opcional), pega también la clave de Anthropic en «Claves para importar en esta PC».':
+    anyKey||env.TRANSCRIPTION_PROVIDER||env.ANALYSIS_PROVIDER?'Configura '+missing.join(' y ')+' en el archivo .env.':
+    'Para importar desde esta PC hace falta la clave de Groq: pégala en «Claves para importar en esta PC», en la sección «Importar desde la videoteca de Drive».';
+  return {speech,analysis,ready:!missing.length,reason};
 }
 
 async function send(provider,url,options,signal,fetcher=fetch){

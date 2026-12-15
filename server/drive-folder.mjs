@@ -3,8 +3,8 @@
 // el creador comparte su carpeta «VIDEOTECA PARA TEST-GO» con el correo de esa cuenta y nada más.
 import {createSign} from 'node:crypto';
 import {createWriteStream} from 'node:fs';
-import {mkdir,rm} from 'node:fs/promises';
-import {dirname} from 'node:path';
+import {mkdir,rename,rm,stat} from 'node:fs/promises';
+import {dirname,join} from 'node:path';
 import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
 
@@ -41,10 +41,13 @@ export function signedAssertion(account,now=Date.now()){
   return head+'.'+body+'.'+signer.sign(account.private_key).toString('base64url');
 }
 
-export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now()}){
-  const account=readServiceAccount(serviceAccount);
+// token: en la PC del creador se usa el permiso de Google que ya dio al vincular Drive (en vez de una cuenta de servicio).
+// partials: carpeta donde quedan las descargas a medias, para seguir desde donde se cortaron.
+export function createDriveFolder({serviceAccount,token:userToken,email:userEmail='',partials=null,request=fetch,now=()=>Date.now()}){
+  const account=userToken?{client_email:userEmail}:readServiceAccount(serviceAccount);
   let token=null,expires=0;
   async function accessToken(){
+    if(userToken) return userToken();
     if(token&&now()<expires-60000) return token;
     const response=await request(account.token_uri||'https://oauth2.googleapis.com/token',{method:'POST',
       headers:{'content-type':'application/x-www-form-urlencoded'},
@@ -55,9 +58,10 @@ export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now
     expires=now()+(Number(data.expires_in)||3600)*1000;
     return token;
   }
-  async function call(url){
-    const response=await request(url,{headers:{authorization:'Bearer '+await accessToken()}});
-    if(response.status===404) throw new Error('No se encontró la carpeta de Drive. ¿La compartiste con '+account.client_email+'?');
+  async function call(url,headers={}){
+    const response=await request(url,{headers:{...headers,authorization:'Bearer '+await accessToken()}});
+    if(response.status===404) throw new Error(userToken?'No se encontró la carpeta de Drive con la cuenta vinculada ('+account.client_email+').':
+      'No se encontró la carpeta de Drive. ¿La compartiste con '+account.client_email+'?');
     if(!response.ok) throw new Error('Drive respondió '+response.status+' al leer la carpeta.');
     return response;
   }
@@ -93,11 +97,29 @@ export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now
     return files;
   }
   async function download(id,path,signal){
+    if(partials) return resumable(id,signal);
     await mkdir(dirname(path),{recursive:true});
     const response=await call(API+'/'+encodeURIComponent(id)+'?alt=media&supportsAllDrives=true');
     try{await pipeline(Readable.fromWeb(response.body),createWriteStream(path),{signal});}
     catch(error){await rm(path,{force:true});throw error;}
     return path;
+  }
+  // Descarga que sigue donde se cortó: lo bajado queda en partials/<id>.part y, al completarse, en partials/<id>.
+  async function resumable(id,signal){
+    await mkdir(partials,{recursive:true});
+    const done=join(partials,id),part=done+'.part';
+    const info=await (await call(API+'/'+encodeURIComponent(id)+'?fields=size&supportsAllDrives=true')).json();
+    const total=Number(info.size);
+    const have=async file=>(await stat(file).catch(()=>null))?.size??-1;
+    if(total>0&&await have(done)===total) return done;
+    let start=Math.max(0,await have(part));
+    if(total>0&&start>=total){await rename(part,done);return done;}
+    const response=await call(API+'/'+encodeURIComponent(id)+'?alt=media&supportsAllDrives=true',start?{range:'bytes='+start+'-'}:{});
+    if(start&&response.status!==206) start=0;
+    await pipeline(Readable.fromWeb(response.body),createWriteStream(part,{flags:start?'a':'w'}),{signal});
+    if(total>0&&await have(part)!==total) throw new Error('La descarga se cortó; vuelve a pulsar Importar para seguir donde quedó.');
+    await rename(part,done);
+    return done;
   }
   return {email:account.client_email,folder,list,download};
 }

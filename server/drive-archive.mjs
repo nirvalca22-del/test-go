@@ -6,18 +6,24 @@ import {readdir} from 'node:fs/promises';
 import {basename,extname,join} from 'node:path';
 import {promisify} from 'node:util';
 import {dateKey} from './inbox.mjs';
+import {extractZip} from './zip.mjs';
 
 const run=promisify(execFile);
 const KINDS={'.mp4':'video','.mp3':'audio','.pdf':'pdf','.md':'transcript'};
 const PREG=/preg|cuestionario|sin\s*marcar|en blanco|examen/i;
 const PPT=/ppt|diapositiva|presentaci|slides|power\s*point/i;
 
-export async function extractArchive(file,dir,{runner=run}={}){
+// En Windows (y si faltan unzip y Python) se usa el descompresor propio en Node, que solo saca
+// lo que sirve para un simulacro (MP4, MP3, PDF y Markdown) para no gastar disco.
+export async function extractArchive(file,dir,{runner=run,platform=process.platform,signal}={}){
+  const own=()=>extractZip(file,dir,{keep:name=>Boolean(KINDS[extname(name).toLowerCase()]),signal});
+  if(platform==='win32'){await own();return dir;}
   try{await runner('unzip',['-qq','-o',file,'-d',dir],{maxBuffer:8*1024*1024});}
   catch(error){
     if(error.code!=='ENOENT'&&error.code!==1) throw error;
     // unzip no está o avisó de algo menor: Python sabe abrir ZIP grandes (ZIP64).
-    await runner('python3',['-m','zipfile','-e',file,dir],{maxBuffer:8*1024*1024});
+    try{await runner('python3',['-m','zipfile','-e',file,dir],{maxBuffer:8*1024*1024});}
+    catch(inner){if(inner.code!=='ENOENT') throw inner;await own();}
   }
   return dir;
 }

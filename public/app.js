@@ -140,6 +140,7 @@ function showHome(error=''){
     ${hostPC?'<details id="phone-link" class="surface phone-link"><summary>Conectar celular</summary><p id="phone-address" class="muted">Buscando la dirección de la PC…</p></details>':''}
     <p class="notice" role="alert" data-notice hidden></p>
     <section id="import-progress" class="import-jobs" aria-label="Importaciones en segundo plano" hidden></section>
+    ${profile.admin&&hostPC?videotecaSection():''}
     <div class="catalogue-filters" id="filters"></div>
     <section id="catalogue" class="catalogue" aria-live="polite" aria-label="Simulacros disponibles"></section>
     ${profile.admin?`<div class="workspace workspace-admin">
@@ -205,6 +206,7 @@ function showHome(error=''){
   }
   if(!portable) bindTools(app);
   setupDrive();
+  setupVideoteca();
   if(!portable){
     watchCatalogue();
     if(hostPC) void showPhoneAddress();
@@ -270,6 +272,86 @@ if(!portable){
       if(hostPC) void showPhoneAddress();
     }
   });
+}
+
+// Importación de la carpeta «VIDEOTECA PARA TEST-GO» desde esta PC (solo el creador).
+function videotecaSection(){
+  return `<section class="surface flow videoteca" id="videoteca-panel" aria-labelledby="videoteca-title">
+    <h2 id="videoteca-title">Importar desde la videoteca de Drive</h2>
+    <p class="muted">Lee tu carpeta «VIDEOTECA PARA TEST-GO», descomprime los ZIP, ordena los simulacros del más antiguo al más reciente y los importa uno por uno. Puedes seguir usando TEST-GO mientras trabaja; si se corta, vuelve a pulsar el botón y sigue donde quedó.</p>
+    <ul id="videoteca-needs" class="videoteca-needs"></ul>
+    <form id="keys-form" class="fields keys-form" hidden>
+      <label>Clave de Groq (obligatoria, para transcribir las clases)<input name="groq" autocomplete="off" spellcheck="false" placeholder="gsk_…"></label>
+      <label>Clave de Anthropic (opcional, mejora el análisis)<input name="anthropic" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
+      <p class="muted">Se guardan solo en esta PC (archivo .env de TEST-GO). La de Groq se crea en console.groq.com → API Keys.</p>
+      <button type="submit" class="secondary">Guardar claves</button></form>
+    <div class="actions"><button type="button" id="videoteca-start">${icon('upload',17)} Importar desde la videoteca de Drive</button>
+      <button type="button" class="secondary" id="videoteca-pause" hidden>Pausar</button>
+      <button type="button" class="text-button" id="keys-toggle">Claves para importar en esta PC</button></div>
+    <p id="videoteca-stage" class="configuration" role="status"></p>
+    <details id="videoteca-details"><summary>Avance detallado</summary><pre id="videoteca-log" class="videoteca-log"></pre></details>
+  </section>`;
+}
+
+let videotecaTimer=null,videotecaCount=-1;
+function setupVideoteca(){
+  if(!$('#videoteca-panel')) return;
+  clearTimeout(videotecaTimer);
+  $('#keys-toggle').onclick=()=>{const form=$('#keys-form');form.hidden=!form.hidden;if(!form.hidden) form.elements.groq.focus();};
+  $('#keys-form').onsubmit=async event=>{
+    event.preventDefault();
+    const form=event.currentTarget;
+    try{
+      const state=await request('/api/claves-ia',{method:'POST',data:{groq:form.elements.groq.value,anthropic:form.elements.anthropic.value}});
+      form.reset();form.hidden=true;
+      notice('Claves guardadas en esta PC.');
+      renderVideoteca(state);
+    }catch(reason){notice(reason.message);}
+  };
+  $('#videoteca-start').onclick=async event=>{
+    event.currentTarget.disabled=true;
+    try{renderVideoteca(await request('/api/videoteca',{method:'POST'}));$('#videoteca-details').open=true;}
+    catch(reason){notice(reason.message);void updateVideoteca();}
+  };
+  $('#videoteca-pause').onclick=async()=>{
+    try{await request('/api/videoteca/pausa',{method:'POST'});}catch(reason){notice(reason.message);}
+    void updateVideoteca();
+  };
+  void updateVideoteca();
+}
+
+function renderVideoteca(state){
+  if(!$('#videoteca-panel')) return;
+  const needs=state.needs||{};
+  const rows=[
+    [needs.drive,needs.drive?'Google Drive vinculado ('+needs.driveEmail+').':'Falta vincular Google Drive con la cuenta del creador (sección Google Drive, más abajo).'],
+    [needs.audio,needs.audio?'Motor de audio listo.':'Falta el motor de audio (FFmpeg): instala la versión nueva de TEST-GO.'],
+    [needs.transcription,needs.transcription?'Transcripción lista (Groq).':'Falta la clave de Groq para transcribir las clases. Pulsa «Claves para importar en esta PC».'],
+    [needs.analysis,needs.analysis?'Análisis con IA listo (Anthropic).':'Sin clave de Anthropic: se importa igual con las preguntas del PDF; la clave es opcional.',true]
+  ];
+  $('#videoteca-needs').innerHTML=rows.map(([ok,text,optional])=>`<li class="${ok?'ok':optional?'optional':'missing'}">${ok?'✔':optional?'•':'✖'} ${escapeText(text)}</li>`).join('');
+  const ready=needs.drive&&needs.audio&&needs.transcription;
+  if(!needs.transcription&&needs.envFile) $('#keys-form').hidden=false;
+  $('#keys-toggle').hidden=!needs.envFile;
+  $('#videoteca-start').disabled=state.running||!ready;
+  $('#videoteca-pause').hidden=!state.running;
+  $('#videoteca-stage').textContent=state.running?(state.stage||'Importando…')+' Ya hay '+state.imported+' simulacro(s) de la videoteca.':
+    state.error?'Se detuvo: '+state.error:
+    state.imported?'Simulacros importados desde la videoteca: '+state.imported+'.'+(state.failed?.length?' No se pudieron importar: '+state.failed.map(row=>row.name).join(', ')+'.':''):
+    ready?'Todo listo. Pulsa el botón para empezar.':'Completa lo marcado con ✖ para poder importar.';
+  const log=$('#videoteca-log');
+  log.textContent=(state.lines||[]).join('\n')||'Aún no hay avance.';
+  log.scrollTop=log.scrollHeight;
+  if(videotecaCount>=0&&state.imported!==videotecaCount) void loadCatalogue();
+  videotecaCount=state.imported;
+  clearTimeout(videotecaTimer);
+  videotecaTimer=setTimeout(()=>void updateVideoteca(),state.running?4000:30000);
+}
+
+async function updateVideoteca(){
+  if(!$('#videoteca-panel')) return;
+  try{renderVideoteca(await request('/api/videoteca'));}
+  catch(reason){if($('#videoteca-stage')) $('#videoteca-stage').textContent=reason.message;}
 }
 
 function driveSection(){

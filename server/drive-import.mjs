@@ -118,7 +118,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
           await mkdir(dir,{recursive:true});
           log('Descargando el archivo comprimido «'+archive.name+'».');
           const zip=await drive.download(archive.id,join(work,archive.id+'.zip'),signal);
-          await (tools.extract||extractArchive)(zip,dir);
+          await (tools.extract||extractArchive)(zip,dir,{signal});
           await rm(zip,{force:true});
         }
         const {packages,skipped,loose}=await packagesIn(dir);

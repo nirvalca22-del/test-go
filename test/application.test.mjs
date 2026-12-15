@@ -58,7 +58,7 @@ test('modo de prueba y audio por rangos disponibles sin credenciales',async()=>{
   const url=await serve({env:{}});
   const config=await fetch(url+'/api/config').then(response=>response.json());
   assert.equal(config.ready,false);
-  assert.match(config.reason,/OPENAI_API_KEY/);
+  assert.match(config.reason,/clave de Groq/);
   const html=await fetch(url).then(response=>response.text());
   assert.match(html,/<title>TEST-GO<\/title>/);
   const ranged=await fetch(url+'/demo.mp3',{headers:{Range:'bytes=0-127'}});

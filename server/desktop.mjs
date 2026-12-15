@@ -21,7 +21,7 @@ if(!Number.isInteger(port)||port<1||port>65535){
   process.exit(1);
 }
 const network=desktopNetwork(process.env,port);
-const server=makeServer({env:{...process.env,DATA_DIR:dataDir,SAA_INSTANCE:instance},network});
+const server=makeServer({env:{...process.env,DATA_DIR:dataDir,SAA_INSTANCE:instance,TESTGO_ENV_FILE:join(root,'.env')},network});
 server.once('error',error=>{
   if(error.code==='EADDRINUSE'){
     console.error('El puerto '+port+' está ocupado. Si la versión anterior está abierta, ciérrala y vuelve a abrir TEST-GO.');
