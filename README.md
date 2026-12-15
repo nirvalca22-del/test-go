@@ -1,4 +1,18 @@
-# TEST-GO 2.12.0
+# TEST-GO 1.0.0
+
+Nace a partir de SIMULA-GO 2.12.0, con todo su código. Las secciones «Novedades» anteriores a 1.0.0 cuentan la historia de SIMULA-GO.
+
+## Novedades de 1.0.0 · Nuevo nombre, importación más rápida y sin preguntas pendientes
+
+- **Nuevo nombre.** SIMULA-GO pasa a llamarse TEST-GO (puerto 4174, para convivir con SIMULA-GO en la misma PC; datos en
+  `%LOCALAPPDATA%\TestGoAI`; variables de entorno `TESTGO_…`).
+- **Importación más rápida.** El audio se transcribe en tramos de 5 minutos procesados en paralelo (sin PC potente, con
+  `GROQ_API_KEY` la transcripción se hace en la nube en pocos minutos). Un tramo que falla se reintenta una vez en lugar de dejar
+  un hueco en la clase.
+- **Sin preguntas pendientes.** La revisión con el agente corre ya en la primera importación (por grupos de 4 preguntas, con
+  reintentos si el servicio está ocupado). Si la docente nunca dijo la clave, se propone una **clave sugerida por análisis
+  jurídico**, marcada como tal en *Revisar evidencia*. Los hallazgos del agente con confianza alta se confirman solos.
+  `TESTGO_AGENT_ON_IMPORT=off` y `TESTGO_CLAVE_SUGERIDA=off` apagan cada mejora.
 
 Aplicación web independiente. Importa una clase, reconstruye un cuestionario interactivo, conserva el avance por usuario y reproduce la voz original al revisar las respuestas.
 
