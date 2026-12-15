@@ -100,7 +100,10 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         log('«'+archive.name+'»: '+packages.length+' simulacro(s) reconocido(s) por su fecha.');
         for(const row of skipped){summary.skipped.push(row);log('  Sin importar (archivos de la fecha '+row.date+' no forman un simulacro claro): '+row.files.join(', '));}
         if(loose.length) log('  Sin fecha en el nombre, no se importan: '+loose.join(', '));
-        const pending=packages.filter(pack=>!state.done[archive.id+':'+pack.date]&&(state.failed[archive.id+':'+pack.date]?.attempts||0)<MAX_ATTEMPTS);
+        // Un ZIP subido de nuevo (o con simulacros ya importados de otro ZIP) no duplica: la fecha ya importada se salta.
+        const imported=new Set(Object.keys(state.done).filter(key=>key.includes(':')&&!key.startsWith(archive.id+':')).map(key=>key.split(':').pop()));
+        for(const pack of packages) if(imported.has(pack.date)) log('  Ya importado antes desde otro archivo, se salta: simulacro del '+pack.date+'.');
+        const pending=packages.filter(pack=>!imported.has(pack.date)&&!state.done[archive.id+':'+pack.date]&&(state.failed[archive.id+':'+pack.date]?.attempts||0)<MAX_ATTEMPTS);
         if(!pending.length){state.done[archive.id]={name:archive.name,at:now().toISOString()};continue;}
         for(const pack of pending){
           const {date,files:inside,documents,...paths}=pack;

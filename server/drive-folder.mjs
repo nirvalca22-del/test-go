@@ -1,6 +1,6 @@
 // Lectura de una carpeta de Google Drive desde la nube, sin la PC del creador.
 // Usa una cuenta de servicio de Google Cloud (archivo JSON) con permiso de solo lectura:
-// el creador comparte su carpeta «TEST-GO · PARA IMPORTAR» con el correo de esa cuenta y nada más.
+// el creador comparte su carpeta «VIDEOTECA PARA TEST-GO» con el correo de esa cuenta y nada más.
 import {createSign} from 'node:crypto';
 import {createWriteStream} from 'node:fs';
 import {mkdir,rm} from 'node:fs/promises';
@@ -23,6 +23,8 @@ export function folderId(value){
 export function readServiceAccount(text){
   let account;
   try{account=JSON.parse(String(text||''));}catch{throw new Error('La clave de la cuenta de servicio no es un JSON válido.');}
+  if(account?.installed||account?.web)
+    throw new Error('Ese JSON es de un «ID de cliente OAuth», no de una cuenta de servicio. En Google Cloud ve a IAM y administración → Cuentas de servicio → Claves → Agregar clave → JSON.');
   if(account?.type!=='service_account'||!account.client_email||!account.private_key)
     throw new Error('El JSON no es de una cuenta de servicio de Google Cloud (falta client_email o private_key).');
   return account;
@@ -73,7 +75,15 @@ export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now
     return files;
   }
   // Archivos de la carpeta y de sus subcarpetas directas (cada subcarpeta = un tipo de simulacro).
+  // Con una carpeta no compartida, Drive no da error al listar: devuelve una lista vacía. Por eso se lee primero la carpeta.
+  async function folder(id){
+    const params=new URLSearchParams({fields:'id,name,mimeType',supportsAllDrives:'true'});
+    const data=await (await call(API+'/'+encodeURIComponent(id)+'?'+params)).json();
+    if(data.mimeType!==FOLDER) throw new Error('El enlace de TESTGO_DRIVE_CARPETA no es de una carpeta de Drive («'+(data.name||id)+'»).');
+    return data;
+  }
   async function list(id){
+    await folder(id);
     const files=[];
     for(const item of await children(id)){
       if(item.mimeType===FOLDER){
@@ -89,5 +99,5 @@ export function createDriveFolder({serviceAccount,request=fetch,now=()=>Date.now
     catch(error){await rm(path,{force:true});throw error;}
     return path;
   }
-  return {email:account.client_email,list,download};
+  return {email:account.client_email,folder,list,download};
 }

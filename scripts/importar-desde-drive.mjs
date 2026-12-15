@@ -18,14 +18,22 @@ const folder=folderId(env.TESTGO_DRIVE_CARPETA);
 if(!folder) fail('Falta TESTGO_DRIVE_CARPETA: el enlace de la carpeta de Drive para importar.');
 if(!env.GOOGLE_SERVICE_ACCOUNT) fail('Falta GOOGLE_SERVICE_ACCOUNT: el JSON de la cuenta de servicio de Google Cloud.');
 const root=resolve(env.DATA_DIR||'biblioteca');
+const providers=createProviders(env);
+// Sin motor de transcripción, los simulacros entrarían sin claves ni audio vinculado y no se volverían a intentar.
+if(!(providers.transcriptionReady??providers.ready)&&env.TESTGO_SIN_TRANSCRIPCION!=='1')
+  fail('No hay motor de transcripción: falta Whisper (WHISPER_CLI y WHISPER_MODEL) o una clave GROQ_API_KEY. No se importa nada para no dejar simulacros sin claves.');
 const started=Date.now();
 const minutes=Math.max(10,Math.min(330,Number(env.TESTGO_MINUTOS_POR_PASADA)||300));
-const drive=createDriveFolder({serviceAccount:env.GOOGLE_SERVICE_ACCOUNT});
+let drive;
+try{drive=createDriveFolder({serviceAccount:env.GOOGLE_SERVICE_ACCOUNT});}catch(error){fail(error.message);}
 console.log('Leyendo la carpeta de Drive como '+drive.email+'.');
-const summary=await importFromDrive({drive,folder,root,repository:createRepository(root),providers:createProviders(env),
+let summary;
+try{
+  summary=await importFromDrive({drive,folder,root,repository:createRepository(root),providers,
   processVideo:processClass,limit:Math.max(1,Math.min(20,Number(env.TESTGO_DRIVE_POR_PASADA)||4)),
   maxDuration:Math.max(60,Math.min(180,Number(env.MAX_VIDEO_MINUTES)||150))*60,log:text=>console.log(text),
   label:env.TESTGO_NOMBRE_SIMULACRO??'Resolucion Simulacro Penal',deadline:started+minutes*60000});
+}catch(error){fail(error.message);}
 console.log('Importadas: '+summary.imported.length+' · con errores: '+summary.failed.length+' · pendientes al empezar: '+summary.found+'.');
 if(env.GITHUB_STEP_SUMMARY){
   const {appendFile}=await import('node:fs/promises');

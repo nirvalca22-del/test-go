@@ -22,8 +22,16 @@ export function dateKey(name){
   if(match) return valid(match[1],match[2],match[3]);
   match=text.match(/(?:^|\D)(\d{1,2})\s*[._\-/]\s*(\d{1,2})\s*[._\-/]\s*(\d{4}|\d{2})(?:\D|$)/);
   if(match) return valid(match[3].length===2?'20'+match[3]:match[3],match[2],match[1]);
+  // «29 de mayo de 2025», «29-may-25», «29 setiembre 2025».
+  match=text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .match(/(?:^|[^\d])(\d{1,2})\s*(?:de\s+|[._\-/]\s*)?(ene|feb|mar|abr|may|jun|jul|ago|set|sep|oct|nov|dic)[a-z]*\.?\s*(?:de(?:l)?\s+|[._\-/]\s*)?(\d{4}|\d{2})(?:\D|$)/);
+  if(match) return valid(match[3].length===2?'20'+match[3]:match[3],MONTHS.indexOf(match[2]==='sep'?'set':match[2])+1,match[1]);
+  // «20250529» (fecha compacta).
+  match=text.match(/(?:^|\D)(20\d{2})(\d{2})(\d{2})(?:\D|$)/);
+  if(match) return valid(match[1],match[2],match[3]);
   return null;
 }
+const MONTHS=['ene','feb','mar','abr','may','jun','jul','ago','set','oct','nov','dic'];
 function valid(year,month,day){
   const y=Number(year),m=Number(month),d=Number(day);
   if(m<1||m>12||d<1||d>31) return null;

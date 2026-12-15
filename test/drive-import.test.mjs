@@ -36,6 +36,8 @@ test('lista la carpeta y sus subcarpetas y descarga un archivo',async()=>{
     assert.equal(options.headers.authorization,'Bearer tok');
     if(url.includes('alt=media')) return new Response('contenido');
     const q=new URL(url).searchParams.get('q');
+    if(!q) return url.includes('/files/raiz?')?Response.json({id:'raiz',name:'VIDEOTECA PARA TEST-GO',mimeType:'application/vnd.google-apps.folder'}):
+      new Response('{}',{status:404});
     if(q.includes("'raiz'")) return Response.json({files:[
       {id:'a',name:'Clase 10.12.2026.mp4',mimeType:'video/mp4'},
       {id:'sub',name:'Simulacro dominical',mimeType:'application/vnd.google-apps.folder'}]});
@@ -48,6 +50,7 @@ test('lista la carpeta y sus subcarpetas y descarga un archivo',async()=>{
   await drive.download('a',join(dir,'x.mp4'));
   assert.equal(await readFile(join(dir,'x.mp4'),'utf8'),'contenido');
   assert.equal(calls.filter(url=>url.includes('oauth2')).length,1,'el permiso se reutiliza');
+  await assert.rejects(drive.list('ajena'),/compartiste/,'una carpeta no compartida avisa en vez de quedar vacía');
 });
 
 test('forma las clases nuevas por fecha y tipo, y salta lo ya importado',()=>{
@@ -171,4 +174,7 @@ test('descomprime la videoteca, ordena por fecha, numera y nombra cada simulacro
   assert.equal(exam.exam.titulo_simulacro,'1) Resolucion Simulacro Penal (29-5-25)');
   const again=await importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,tools});
   assert.equal(again.found,0,'el ZIP ya terminado no se vuelve a descargar');
+  files.push({id:'zip2',name:'OneDrive_1_14-12-2026 (1).zip',folder:null});
+  const copy=await importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,tools});
+  assert.equal(copy.found,0,'el mismo ZIP subido otra vez no duplica simulacros');
 });

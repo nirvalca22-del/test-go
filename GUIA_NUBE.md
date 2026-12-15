@@ -23,6 +23,7 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
 
 - Cada simulacro es un paquete con **la misma fecha** en todos sus nombres: el MP4 de la clase, uno o dos PDF (preguntas y PPT)
   y, a veces, un MP3 adicional. Ejemplo: `Clase 14.12.2026.mp4`, `Penal 14.12.2026.pdf`, `PPT 14.12.2026.pdf`, `Audio 14.12.2026.mp3`.
+  La fecha también puede ir escrita con el mes en letras (`29 de mayo de 2025`, `29-may-25`) o pegada, como en los videos de WhatsApp (`VID-20250529-WA0001`).
 - Con dos PDF, el que dice «cuestionario», «preguntas» o «sin marcar» es el cuestionario y el que dice «PPT», «diapositivas» o
   «presentación» son las diapositivas. Si los nombres no lo dicen, TEST-GO lee los dos y toma como cuestionario el que trae las preguntas.
 - El MP3 adicional: si dura casi lo mismo que el video, es la misma grabación y se usa el video; si no, se une al final del audio de la clase.
@@ -44,7 +45,7 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
    1. Entra a console.cloud.google.com con tu cuenta de Google y crea un proyecto llamado `TEST-GO`.
    2. En *APIs y servicios → Biblioteca*, activa **Google Drive API**.
    3. En *IAM y administración → Cuentas de servicio*, crea una cuenta llamada `testgo-importador` (sin roles).
-   4. Dentro de esa cuenta, en *Claves → Agregar clave → JSON*, descarga el archivo. Guárdalo bien: es una llave.
+   4. Dentro de esa cuenta, en *Claves → Agregar clave → JSON*, descarga el archivo. Guárdalo bien: es una llave. (No sirve el JSON de un «ID de cliente de OAuth»: debe ser la clave de la cuenta de servicio.)
 3. **Carpeta de Drive.** En la cuenta nirvalca22, abre la carpeta `VIDEOTECA PARA TEST-GO` y compártela, como **Lector**, con el correo de la cuenta de
    servicio (termina en `iam.gserviceaccount.com` y está dentro del JSON, en `client_email`). Solo esa carpeta queda visible para ella.
 4. **GitHub.** En el repositorio: *Settings → Secrets and variables → Actions*:
