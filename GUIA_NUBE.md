@@ -1,9 +1,25 @@
 # TEST-GO en la nube: importación automática desde Google Drive
 
-Subes a una carpeta de Drive el video de la clase y el PDF del cuestionario, y TEST-GO los importa solo,
+Subes a la carpeta de Drive **VIDEOTECA PARA TEST-GO** los simulacros (sueltos o en un ZIP) y TEST-GO los importa solo,
 en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta cada hora.
 
-## Cómo nombrar los archivos
+## Cómo ordena la videoteca
+
+1. Si en la carpeta hay un **ZIP** (por ejemplo el `OneDrive_1_14-12-2026.zip` que bajaste de OneDrive), TEST-GO lo descarga
+   y lo descomprime en el servidor de GitHub.
+2. Junta en un mismo simulacro los archivos que tienen **la misma fecha** en el nombre (o en el nombre de su carpeta).
+3. Los ordena del más antiguo al más reciente y los numera 1, 2, 3…: `1) Resolucion Simulacro Penal (29-5-25)`,
+   `2) Resolucion Simulacro Penal (12-6-25)`, etc. Ese es el título del simulacro en TEST-GO.
+4. Dentro de cada simulacro los archivos llevan ese mismo nombre: el video `… (29-5-25).mp4`, el MP3 `… (29-5-25).mp3`,
+   y los PDF `… (29-5-25) PREG.pdf` (preguntas) y `… (29-5-25) PPT.pdf` (diapositivas). Todo el paquete se importa junto.
+5. La lista ordenada (número, nombre, fecha, nombre original → nombre nuevo de cada archivo) queda en
+   `biblioteca/videoteca.json`. Un simulacro que se agregue después recibe el número siguiente.
+
+Tus archivos en Drive **no se tocan**: el ZIP original queda igual. TEST-GO solo tiene permiso de lectura sobre la carpeta,
+así que el orden y los nombres nuevos viven en TEST-GO, no en Drive. Si quieres otro nombre base (por ejemplo para otra
+materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
+
+## Cómo reconoce cada simulacro
 
 - Cada simulacro es un paquete con **la misma fecha** en todos sus nombres: el MP4 de la clase, uno o dos PDF (preguntas y PPT)
   y, a veces, un MP3 adicional. Ejemplo: `Clase 14.12.2026.mp4`, `Penal 14.12.2026.pdf`, `PPT 14.12.2026.pdf`, `Audio 14.12.2026.mp3`.
@@ -16,12 +32,12 @@ en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta ca
 
 ## Configuración (una sola vez, unos 15 minutos)
 
-1. **Repositorio.** En la cuenta de GitHub de SIMULA-GO crea un repositorio nuevo llamado `test-go` (público, para que GitHub
-   Actions sea gratis; vacío, sin README). SIMULA-GO queda intacto. Para subir el código, en una PC con Git:
+1. **Repositorio.** En la cuenta de GitHub de SIMULA-GO (`nirvalca22-del`) crea un repositorio nuevo llamado `test-go`
+   (público, para que GitHub Actions sea gratis; vacío, sin README). SIMULA-GO queda intacto. Para subir el código, en una PC con Git:
    ```
    git clone TEST-GO_historial.bundle test-go
    cd test-go
-   git remote set-url origin https://github.com/TU-USUARIO/test-go.git
+   git remote set-url origin https://github.com/nirvalca22-del/test-go.git
    git push -u origin main
    ```
 2. **Cuenta de servicio de Google** (gratis, sin tarjeta para este uso):
@@ -29,7 +45,7 @@ en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta ca
    2. En *APIs y servicios → Biblioteca*, activa **Google Drive API**.
    3. En *IAM y administración → Cuentas de servicio*, crea una cuenta llamada `testgo-importador` (sin roles).
    4. Dentro de esa cuenta, en *Claves → Agregar clave → JSON*, descarga el archivo. Guárdalo bien: es una llave.
-3. **Carpeta de Drive.** Crea la carpeta `TEST-GO · PARA IMPORTAR` y compártela, como **Lector**, con el correo de la cuenta de
+3. **Carpeta de Drive.** En la cuenta nirvalca22, abre la carpeta `VIDEOTECA PARA TEST-GO` y compártela, como **Lector**, con el correo de la cuenta de
    servicio (termina en `iam.gserviceaccount.com` y está dentro del JSON, en `client_email`). Solo esa carpeta queda visible para ella.
 4. **GitHub.** En el repositorio: *Settings → Secrets and variables → Actions*:
    - *Secrets → New repository secret*: nombre `GOOGLE_SERVICE_ACCOUNT`, valor: todo el contenido del JSON.
@@ -42,5 +58,10 @@ en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta ca
 ## Límites
 
 - Todo lo del repositorio público es visible para cualquiera: preguntas, audios y diapositivas.
-- Cada ejecución puede durar hasta 6 horas; por pasada se importan hasta 4 clases (`TESTGO_DRIVE_POR_PASADA`).
+- Cada ejecución puede durar hasta 6 horas; por pasada se importan hasta 4 simulacros (`TESTGO_DRIVE_POR_PASADA`) y se corta a
+  las 5 horas (`TESTGO_MINUTOS_POR_PASADA`). Con un ZIP grande, cada pasada lo vuelve a descargar hasta terminar todos sus
+  simulacros; con 4 por hora, una videoteca de 40 simulacros queda lista en unas 10 horas.
+- Lo que no forma un simulacro claro (por ejemplo, tres PDF con la misma fecha, o un archivo sin fecha en el nombre) no se
+  importa y aparece en el resumen de la ejecución para que lo corrijas.
 - GitHub no acepta archivos de más de 100 MB; el audio se guarda comprimido (48 kbps, unos 22 MB por hora de clase).
+  GitHub recomienda que un repositorio no pase de unos pocos GB: alcanza para varias decenas de simulacros.

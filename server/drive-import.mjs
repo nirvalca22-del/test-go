@@ -12,6 +12,7 @@ import {readJson,atomicJson} from './repository.mjs';
 import {normalizeMeta} from './review.mjs';
 import {probe,joinAudio} from './media.mjs';
 import {readPdf,questionsFromPdf} from './documents.mjs';
+import {extractArchive,packagesIn,simulacroName,orderedNames} from './drive-archive.mjs';
 
 export const STATE_FILE='drive-importacion.json';
 const ROLES=['media','questionnaire','presentation','transcript','extraAudio'];
@@ -71,56 +72,122 @@ export async function mainAudio(paths,dir,{duration=probe,join:joinFiles=joinAud
   return joinFiles([paths.media,paths.extraAudio],join(dir,'clase-completa.mp3'),signal);
 }
 
-// Una pasada: descarga y procesa hasta «limit» clases nuevas y las publica en la biblioteca.
+// Una pasada: descarga y procesa las clases nuevas (sueltas o dentro de un ZIP) y las publica en la biblioteca.
+// Cada simulacro recibe su número (1 = el más antiguo) y su nombre: «1) Resolucion Simulacro Penal (29-5-25)».
 export async function importFromDrive({drive,folder,root,repository,providers,processVideo,maxDuration=150*60,limit=4,
-  log=()=>{},signal,now=()=>new Date(),tools={}}){
-  const stateFile=join(root,STATE_FILE);
+  log=()=>{},signal,now=()=>new Date(),tools={},label='Resolucion Simulacro Penal',deadline=Infinity}){
+  const stateFile=join(root,STATE_FILE),indexFile=join(root,'videoteca.json');
   const state=await readJson(stateFile,{done:{},failed:{}});
-  state.done||={};state.failed||={};
+  state.done||={};state.failed||={};state.numbers||={};state.lastNumber||=0;
+  const save=()=>atomicJson(stateFile,state);
   const files=await drive.list(folder);
-  const pairs=pendingPairs(files,state);
-  const summary={found:pairs.length,imported:[],failed:[]};
-  if(!pairs.length){log('No hay clases nuevas en la carpeta de Drive.');return summary;}
-  log(pairs.length+' clase(s) nueva(s) en Drive; se importan hasta '+limit+' en esta pasada.');
-  for(const pair of pairs.slice(0,limit)){
-    signal?.throwIfAborted();
-    const staging=await mkdtemp(join(tmpdir(),'testgo-drive-'));
-    try{
-      let paths={};
-      for(const file of pair.files){
-        log('Descargando «'+file.name+'».');
-        paths[file.role]=await drive.download(file.id,join(staging,file.role+extname(file.name).toLowerCase()),signal);
+  const archives=files.filter(file=>extname(file.name).toLowerCase()==='.zip'&&!state.done[file.id]);
+  const summary={found:0,imported:[],failed:[],skipped:[]};
+  const work=await mkdtemp(join(tmpdir(),'testgo-drive-'));
+  try{
+    // 1 · Unidades: paquetes de cada ZIP pendiente y clases sueltas.
+    const units=[];
+    for(const archive of archives){
+      const attempts=state.failed[archive.id]?.attempts||0;
+      if(attempts>=MAX_ATTEMPTS) continue;
+      try{
+        log('Descargando el archivo comprimido «'+archive.name+'».');
+        const zip=await drive.download(archive.id,join(work,archive.id+'.zip'),signal);
+        const dir=join(work,archive.id);
+        await (tools.extract||extractArchive)(zip,dir);
+        await rm(zip,{force:true});
+        const {packages,skipped,loose}=await packagesIn(dir);
+        log('«'+archive.name+'»: '+packages.length+' simulacro(s) reconocido(s) por su fecha.');
+        for(const row of skipped){summary.skipped.push(row);log('  Sin importar (archivos de la fecha '+row.date+' no forman un simulacro claro): '+row.files.join(', '));}
+        if(loose.length) log('  Sin fecha en el nombre, no se importan: '+loose.join(', '));
+        const pending=packages.filter(pack=>!state.done[archive.id+':'+pack.date]&&(state.failed[archive.id+':'+pack.date]?.attempts||0)<MAX_ATTEMPTS);
+        if(!pending.length){state.done[archive.id]={name:archive.name,at:now().toISOString()};continue;}
+        for(const pack of pending){
+          const {date,files:inside,documents,...paths}=pack;
+          (documents||[]).forEach((path,index)=>{paths['document'+index]=path;});
+          units.push({key:archive.id+':'+date,date,group:'diario',origin:archive.name,local:paths,
+            originals:inside.map(file=>file.name),archive:archive.id});
+        }
+      }catch(error){
+        if(signal?.aborted) throw error;
+        state.failed[archive.id]={name:archive.name,attempts:attempts+1,error:String(error?.message||error).slice(0,300),at:now().toISOString()};
+        summary.failed.push({title:archive.name,error:String(error?.message||error)});
+        log('No se pudo abrir «'+archive.name+'»: '+(error?.message||error));
       }
-      paths=await sortDocuments(paths,tools);
-      const source=await mainAudio(paths,staging,{...tools,signal});
-      if(source!==paths.media) log('  Se unió el MP3 adicional al audio de la clase.');
-      else if(paths.extraAudio) log('  El MP3 adicional es la misma grabación que el video; se usa el video.');
-      const {extraAudio,...kept}=paths;
-      paths=kept;
-      const job={id:randomUUID(),dir:staging,group:pair.group,title:pair.title,paths,
-        meta:normalizeMeta({fecha:pair.date||''},true)};
-      let last='';
-      const report=(stage,percent,detail)=>{if(detail&&detail!==last){last=detail;log('  '+detail);}};
-      const result=await processVideo({dir:staging,source,questionnaire:paths.questionnaire,
-        presentation:paths.presentation,transcriptFile:paths.transcript,title:pair.title,providers,maxDuration,report,signal,
-        cacheDir:join(root,'cache-transcripcion')});
-      await repository.publish(job,result);
-      const at=now().toISOString();
-      for(const file of pair.files){state.done[file.id]={name:file.name,at,exam:job.id};delete state.failed[file.id];}
-      summary.imported.push({title:pair.title,id:job.id,questions:result.exam?.preguntas?.length||0});
-      log('Listo: «'+pair.title+'» ('+(result.exam?.preguntas?.length||0)+' preguntas).');
-    }catch(error){
-      if(signal?.aborted) throw error;
-      for(const file of pair.files){
-        const row=state.failed[file.id]||{attempts:0};
-        state.failed[file.id]={name:file.name,attempts:row.attempts+1,error:String(error?.message||error).slice(0,300),at:now().toISOString()};
-      }
-      summary.failed.push({title:pair.title,error:String(error?.message||error)});
-      log('No se pudo importar «'+pair.title+'»: '+(error?.message||error));
-    }finally{
-      await rm(staging,{recursive:true,force:true}).catch(()=>{});
-      await atomicJson(stateFile,state);
     }
+    for(const pair of pendingPairs(files.filter(file=>extname(file.name).toLowerCase()!=='.zip'),state))
+      units.push({key:pair.files.find(file=>file.role==='media').id,date:pair.date,group:pair.group,origin:'Drive',remote:pair.files,
+        originals:pair.files.map(file=>file.name),fallbackTitle:pair.title});
+    // 2 · Números en orden de fecha, del más antiguo al más reciente; los ya asignados se conservan.
+    units.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')||a.key.localeCompare(b.key));
+    for(const unit of units) state.numbers[unit.key]||=++state.lastNumber;
+    await save();
+    summary.found=units.length;
+    if(!units.length){log('No hay clases nuevas en la carpeta de Drive.');return summary;}
+    log(units.length+' simulacro(s) nuevo(s); se importan hasta '+limit+' en esta pasada.');
+    const index=await readJson(indexFile,[]);
+    // 3 · Importación de cada simulacro, con todos sus archivos juntos.
+    for(const unit of units.slice(0,limit)){
+      signal?.throwIfAborted();
+      if(now().getTime()>deadline){log('Se acabó el tiempo de esta pasada; lo demás sigue en la próxima.');break;}
+      const title=label?simulacroName(state.numbers[unit.key],unit.date,label):unit.fallbackTitle;
+      const staging=await mkdtemp(join(work,'clase-'));
+      try{
+        let paths={...unit.local};
+        for(const file of unit.remote||[]){
+          log('Descargando «'+file.name+'».');
+          paths[file.role]=await drive.download(file.id,join(staging,file.role+extname(file.name).toLowerCase()),signal);
+        }
+        paths=await sortDocuments(paths,tools);
+        const source=await mainAudio(paths,staging,{...tools,signal});
+        if(source!==paths.media) log('  Se unió el MP3 adicional al audio de la clase.');
+        else if(paths.extraAudio) log('  El MP3 adicional es la misma grabación que el video; se usa el video.');
+        const {extraAudio,...kept}=paths;
+        const names=orderedNames(title,{...kept,extraAudio});
+        paths=kept;
+        log('Importando «'+title+'».');
+        const job={id:randomUUID(),dir:staging,group:unit.group,title,paths,meta:normalizeMeta({fecha:unit.date||''},true)};
+        let last='';
+        const report=(stage,percent,detail)=>{if(detail&&detail!==last){last=detail;log('  '+detail);}};
+        const result=await processVideo({dir:staging,source,questionnaire:paths.questionnaire,
+          presentation:paths.presentation,transcriptFile:paths.transcript,title,providers,maxDuration,report,signal,
+          cacheDir:join(root,'cache-transcripcion')});
+        if(result?.exam) result.exam.titulo_simulacro=title;
+        await repository.publish(job,result);
+        const at=now().toISOString();
+        state.done[unit.key]={name:title,at,exam:job.id};
+        for(const file of unit.remote||[]){state.done[file.id]={name:file.name,at,exam:job.id};delete state.failed[file.id];}
+        delete state.failed[unit.key];
+        index.push({numero:state.numbers[unit.key],nombre:title,fecha:unit.date,origen:unit.origin,simulacro:job.id,
+          archivos:Object.fromEntries(unit.originals.map(name=>[name,names[name]||null]).filter(([,value])=>value)),
+          preguntas:result.exam?.preguntas?.length||0});
+        index.sort((a,b)=>a.numero-b.numero);
+        await atomicJson(indexFile,index);
+        summary.imported.push({title,id:job.id,questions:result.exam?.preguntas?.length||0});
+        log('Listo: «'+title+'» ('+(result.exam?.preguntas?.length||0)+' preguntas).');
+      }catch(error){
+        if(signal?.aborted) throw error;
+        const keys=new Set([unit.key,...(unit.remote||[]).map(file=>file.id)]);
+        for(const key of keys){
+          const row=state.failed[key]||{attempts:0};
+          state.failed[key]={name:title,attempts:row.attempts+1,error:String(error?.message||error).slice(0,300),at:now().toISOString()};
+        }
+        summary.failed.push({title,error:String(error?.message||error)});
+        log('No se pudo importar «'+title+'»: '+(error?.message||error));
+      }finally{
+        await rm(staging,{recursive:true,force:true}).catch(()=>{});
+        await save();
+      }
+    }
+    // Un ZIP queda terminado cuando ya no le quedan simulacros por intentar.
+    for(const archive of archives){
+      if(state.done[archive.id]) continue;
+      const left=units.some(unit=>unit.archive===archive.id&&!state.done[unit.key]&&(state.failed[unit.key]?.attempts||0)<MAX_ATTEMPTS);
+      if(!left&&units.some(unit=>unit.archive===archive.id)) state.done[archive.id]={name:archive.name,at:now().toISOString()};
+    }
+    await save();
+    return summary;
+  }finally{
+    await rm(work,{recursive:true,force:true}).catch(()=>{});
   }
-  return summary;
 }

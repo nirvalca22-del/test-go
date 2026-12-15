@@ -70,7 +70,8 @@ test('importa desde Drive a la biblioteca una sola vez y anota los fallos',async
   const drive={list:async()=>files,download:async(id,path)=>{await writeFile(path,id);return path;}};
   const processVideo=async({title,source,questionnaire})=>{
     assert.ok(source.endsWith('media.mp4')&&questionnaire.endsWith('questionnaire.pdf'));
-    if(title.startsWith('Civil')) throw new Error('audio ilegible');
+    if(await readFile(questionnaire,'utf8')==='q2') throw new Error('audio ilegible');
+    assert.match(title,/^\d\) Resolucion Simulacro Penal \(10-12-26\)$/);
     return {exam:{titulo_simulacro:title,preguntas:[]},duration:60};
   };
   const options={drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,log:text=>{if(process.env.VER) console.log(text);}};
@@ -132,4 +133,42 @@ test('importa desde Drive el paquete completo con dos PDF y MP3 adicional',async
   assert.ok(seen.source.endsWith('clase-completa.mp3'));
   const state=JSON.parse(await readFile(join(root,'drive-importacion.json'),'utf8'));
   assert.deepEqual(Object.keys(state.done).sort(),['d','p','v','x']);
+});
+
+test('descomprime la videoteca, ordena por fecha, numera y nombra cada simulacro',async()=>{
+  const {execFileSync}=await import('node:child_process');
+  const {mkdir}=await import('node:fs/promises');
+  const src=await mkdtemp(join(tmpdir(),'tg-zip-src-'));
+  const put=async(path,text)=>{await mkdir(join(src,path,'..'),{recursive:true});await writeFile(join(src,path),text);};
+  await put('OneDrive/Simulacro 29-5-25/clase.mp4','v1');
+  await put('OneDrive/Simulacro 29-5-25/preguntas.pdf','q1');
+  await put('OneDrive/Simulacro 29-5-25/ppt.pdf','s1');
+  await put('OneDrive/Resolucion 12.06.2025.mp4','v2');
+  await put('OneDrive/Resolucion 12.06.2025.mp3','a2');
+  await put('OneDrive/Resolucion 12.06.2025 A.pdf','s2');
+  await put('OneDrive/Resolucion 12.06.2025 B.pdf','q2');
+  await put('OneDrive/notas.txt','x');
+  await put('OneDrive/sin fecha.mp4','x');
+  const zip=join(tmpdir(),'videoteca-'+Date.now()+'.zip');
+  execFileSync('python3',['-c','import shutil,sys;shutil.make_archive(sys.argv[1][:-4],"zip",sys.argv[2])',zip,src]);
+  const root=await mkdtemp(join(tmpdir(),'tg-zip-'));
+  const files=[{id:'zip1',name:'OneDrive_1_14-12-2026.zip',folder:null}];
+  const drive={list:async()=>files,download:async(id,path)=>{const {copyFile}=await import('node:fs/promises');await copyFile(zip,path);return path;}};
+  const seen=[];
+  const processVideo=async args=>{seen.push({title:args.title,q:await readFile(args.questionnaire,'utf8'),s:await readFile(args.presentation,'utf8'),
+    source:args.source});return {exam:{titulo_simulacro:'otro',preguntas:[]},duration:60};};
+  const tools={count:async file=>(await readFile(file,'utf8')).startsWith('q')?20:0,duration:async file=>file.endsWith('.mp4')?3600:3590,join:async()=>{throw new Error('no');}};
+  const result=await importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,tools});
+  assert.equal(result.imported.length,2);
+  assert.deepEqual(seen.map(row=>[row.title,row.q,row.s]),[
+    ['1) Resolucion Simulacro Penal (29-5-25)','q1','s1'],['2) Resolucion Simulacro Penal (12-6-25)','q2','s2']]);
+  assert.ok(seen[1].source.endsWith('.mp4'),'el MP3 de igual duración no se suma');
+  const index=JSON.parse(await readFile(join(root,'videoteca.json'),'utf8'));
+  assert.deepEqual(index.map(row=>row.numero),[1,2]);
+  assert.equal(index[1].archivos['Resolucion 12.06.2025 B.pdf'],'2) Resolucion Simulacro Penal (12-6-25) PREG.pdf');
+  assert.equal(index[1].archivos['Resolucion 12.06.2025.mp3'],'2) Resolucion Simulacro Penal (12-6-25).mp3');
+  const exam=JSON.parse(await readFile(join(root,'Simulacros',index[0].simulacro,'simulacro.json'),'utf8'));
+  assert.equal(exam.exam.titulo_simulacro,'1) Resolucion Simulacro Penal (29-5-25)');
+  const again=await importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,tools});
+  assert.equal(again.found,0,'el ZIP ya terminado no se vuelve a descargar');
 });
