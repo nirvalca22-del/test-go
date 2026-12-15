@@ -106,9 +106,19 @@ export function createVideoteca({env,drive,root,repository,providers,processVide
         for(let round=0;round<200;round++){
           controller.signal.throwIfAborted();
           stage='Importando…';
-          const summary=await importFromDrive({drive:{...reader,list:async()=>files},folder,root,repository,providers:providers(),processVideo,
+          const summary=await importFromDrive({drive:{...reader,list:async()=>files},folder,root,repository,providers:{...providers(),failOnLimit:true},processVideo,
             maxDuration,limit:1,log,signal:controller.signal,now,label,keep:join(root,'videoteca-cache'),tools});
           total+=summary.imported.length;
+          const limited=summary.failed.find(row=>/l[ií]mite de uso/.test(row.error));
+          if(limited){
+            // No cuenta como intento fallido: se sigue igual al volver a pulsar Importar.
+            const stateFile=join(root,'drive-importacion.json');
+            const state=await readJson(stateFile,{done:{},failed:{}});
+            for(const [key,row] of Object.entries(state.failed||{})) if(/l[ií]mite de uso/.test(row.error||'')) delete state.failed[key];
+            await atomicJson(stateFile,state);
+            if(summary.imported.length) onImported();
+            throw new JobError('Groq llegó al límite de su plan por ahora. Lo ya transcrito quedó guardado: vuelve a pulsar «Importar» más tarde y sigue desde ahí.',503);
+          }
           if(summary.imported.length) onImported();
           if(!summary.found){
             // Nada por importar, pero un ZIP no se pudo bajar o abrir: se muestra el motivo.

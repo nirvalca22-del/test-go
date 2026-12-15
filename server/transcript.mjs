@@ -162,6 +162,9 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
   try{
     await Promise.all(Array.from({length:Math.min(workers,windows.length)},(_,n)=>worker(n)));
   }finally{await Promise.all([...parts].map(part=>rm(part,{force:true})));}
+  // Importación de la videoteca: si el proveedor llegó a su límite no se guarda un simulacro a medias;
+  // lo ya transcrito queda en la caché y la próxima vez se sigue desde ahí.
+  if(stop&&providers.failOnLimit&&/l[ií]mite de uso/.test(warning)) throw new JobError(warning,503);
   const combined=merge(segments);
   return {segments:combined,words:merge(words),gaps:gapsIn(combined,0,duration),warning,stats};
 }

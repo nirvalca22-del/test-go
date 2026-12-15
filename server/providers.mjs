@@ -26,7 +26,13 @@ export function configuration(env=process.env){
   return {speech,analysis,ready:!missing.length,reason};
 }
 
-async function send(provider,url,options,signal,fetcher=fetch){
+const pause=(ms,signal)=>new Promise((done,fail)=>{
+  const timer=setTimeout(done,ms);
+  signal?.addEventListener('abort',()=>{clearTimeout(timer);fail(signal.reason);},{once:true});
+});
+// patience: cuánto se puede esperar en total cuando el proveedor pide calma (límite por minuto u hora del plan gratuito).
+async function send(provider,url,options,signal,fetcher=fetch,patience=0){
+  let waited=0;
   for(let attempt=0;attempt<2;attempt++){
     let response;
     try{
@@ -42,7 +48,12 @@ async function send(provider,url,options,signal,fetcher=fetch){
     }
     await response.body?.cancel().catch(()=>{});
     if(response.status===401||response.status===403) throw new JobError('El servidor de '+provider+' rechazó la credencial configurada.',502);
-    if(response.status===429) throw new JobError(provider+' alcanzó su límite de uso o de facturación. Intenta más tarde.',503);
+    if(response.status===429){
+      const after=Number(response.headers.get('retry-after'));
+      const wait=Math.max(1000,Math.min(20*60000,Number.isFinite(after)&&after>0?after*1000:60000));
+      if(waited+wait<=patience){waited+=wait;await pause(wait,signal);attempt--;continue;}
+      throw new JobError(provider+' alcanzó su límite de uso o de facturación. Intenta más tarde.',503);
+    }
     if(response.status>=500&&attempt===0) continue;
     throw new JobError(provider+' no pudo procesar la solicitud. Comprueba la disponibilidad del modelo configurado.',502);
   }
@@ -74,6 +85,7 @@ function compactWords(words){
 
 export function createProviders(env=process.env,fetcher=fetch){
   const config=configuration(env);
+  const patience=Math.max(0,Math.min(180,Number(env.TESTGO_ESPERA_LIMITE_MINUTOS??60)||0))*60000;
   const speechKey=providers.transcription[config.speech];
   const analysisKey=providers.analysis[config.analysis];
   const remoteSpeech=Boolean(speechKey&&env[speechKey]?.trim());
@@ -88,7 +100,7 @@ export function createProviders(env=process.env,fetcher=fetch){
       url.search=new URLSearchParams({model:env.DEEPGRAM_MODEL||'nova-3',language,smart_format:'true'});
       const result=await send('Deepgram',url,{
         method:'POST',headers:{Authorization:'Token '+env.DEEPGRAM_API_KEY,'Content-Type':'audio/mpeg'},body:data
-      },signal,fetcher);
+      },signal,fetcher,patience);
       const part=result.results?.channels?.[0]?.alternatives?.[0];
       if(!part) throw new JobError('Deepgram no entregó una transcripción utilizable.',502);
       return {segments:compactWords(timeRows(part.words)),words:timeRows(part.words)};
@@ -103,9 +115,9 @@ export function createProviders(env=process.env,fetcher=fetch){
     form.append('timestamp_granularities[]','word');
     const result=groq?await send('Groq','https://api.groq.com/openai/v1/audio/transcriptions',{
       method:'POST',headers:{Authorization:'Bearer '+env.GROQ_API_KEY},body:form
-    },signal,fetcher):await send('OpenAI','https://api.openai.com/v1/audio/transcriptions',{
+    },signal,fetcher,patience):await send('OpenAI','https://api.openai.com/v1/audio/transcriptions',{
       method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY},body:form
-    },signal,fetcher);
+    },signal,fetcher,patience);
     if(!Array.isArray(result.segments)){
       throw new JobError('El modelo de transcripción configurado no devolvió marcas por segmento.',502);
     }
@@ -123,7 +135,7 @@ export function createProviders(env=process.env,fetcher=fetch){
           fallbacks:'default',output_config:{format:{type:'json_schema',schema}},
           messages:[{role:'user',content:user}]
         })
-      },signal,fetcher);
+      },signal,fetcher,patience);
       if(result.stop_reason==='refusal') throw new JobError('El modelo de análisis declinó procesar este simulacro. Revísalo manualmente.',502);
       if(result.stop_reason==='end_turn') content=result.content?.find(block=>block.type==='text')?.text;
     }else{
@@ -134,7 +146,7 @@ export function createProviders(env=process.env,fetcher=fetch){
           messages:[{role:'system',content:system},{role:'user',content:user}],
           response_format:{type:'json_schema',json_schema:{name,strict:true,schema}}
         })
-      },signal,fetcher);
+      },signal,fetcher,patience);
       if(result.choices?.[0]?.finish_reason==='stop') content=result.choices[0].message?.content;
     }
     if(!content) throw new JobError('El análisis no terminó. Prueba con una clase más corta.',502);
@@ -148,7 +160,7 @@ export function createProviders(env=process.env,fetcher=fetch){
       method:'POST',headers:{'x-api-key':env.ANTHROPIC_API_KEY,'anthropic-version':'2026-10-21','Content-Type':'application/json'},
       body:JSON.stringify({model:env.ANTHROPIC_REVIEW_MODEL||'claude-opus-5-5',max_tokens:16000,
         thinking:{type:'adaptive'},system,tools,messages})
-    },signal,fetcher);
+    },signal,fetcher,patience);
     if(result.stop_reason==='refusal') throw new JobError('El agente de revisión declinó continuar con este simulacro.',502);
     if(!Array.isArray(result.content)) throw new JobError('El agente de revisión devolvió una respuesta ilegible.',502);
     return result;
