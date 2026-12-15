@@ -178,3 +178,51 @@ test('descomprime la videoteca, ordena por fecha, numera y nombra cada simulacro
   const copy=await importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,tools});
   assert.equal(copy.found,0,'el mismo ZIP subido otra vez no duplica simulacros');
 });
+
+test('dos ZIP con el mismo nombre: se distinguen por su ID, no duplican fechas y no se vuelven a bajar entre pasadas',async()=>{
+  const {execFileSync}=await import('node:child_process');
+  const {mkdir,copyFile,stat}=await import('node:fs/promises');
+  const makeZip=async(entries)=>{
+    const src=await mkdtemp(join(tmpdir(),'tg-zip2-src-'));
+    for(const [path,text] of Object.entries(entries)){await mkdir(join(src,path,'..'),{recursive:true});await writeFile(join(src,path),text);}
+    const zip=join(tmpdir(),'v2-'+Math.random().toString(36).slice(2)+'.zip');
+    execFileSync('python3',['-c','import shutil,sys;shutil.make_archive(sys.argv[1][:-4],"zip",sys.argv[2])',zip,src]);
+    return zip;
+  };
+  const zips={
+    chico:await makeZip({'A/Clase 29-5-25.mp4':'v1','A/PREG 29-5-25.pdf':'q1','A/Clase 12-6-25.mp4':'v2','A/PREG 12-6-25.pdf':'q2'}),
+    grande:await makeZip({'B/Clase 12-6-25.mp4':'v2','B/PREG 12-6-25.pdf':'q2','B/Clase 3-7-25.mp4':'v3','B/PREG 3-7-25.pdf':'q3','B/extra.bin':'x'.repeat(1000)})};
+  const files=[{id:'grande',name:'OneDrive_1_14-12-2026.zip',folder:null},{id:'chico',name:'OneDrive_1_14-12-2026.zip',folder:null}];
+  const downloads=[];
+  const drive={list:async()=>files,download:async(id,path)=>{downloads.push(id);await copyFile(zips[id],path);return path;}};
+  const root=await mkdtemp(join(tmpdir(),'tg-zip2-')),keep=await mkdtemp(join(tmpdir(),'tg-keep-'));
+  const titles=[];
+  const processVideo=async args=>{titles.push([args.title,await readFile(args.questionnaire,'utf8')]);return {exam:{preguntas:[]},duration:60};};
+  const pass=()=>importFromDrive({drive,folder:'raiz',root,repository:createRepository(root),providers:{},processVideo,limit:1,keep,tools:{}});
+  await pass();
+  assert.deepEqual(downloads.sort(),['chico','grande'],'cada ZIP se baja una vez aunque se llamen igual');
+  await pass();await pass();
+  const last=await pass();
+  assert.equal(last.found,0);
+  assert.deepEqual(downloads.length,2,'lo extraído se reutiliza en las pasadas siguientes');
+  assert.deepEqual(titles,[['1) Resolucion Simulacro Penal (29-5-25)','q1'],['2) Resolucion Simulacro Penal (12-6-25)','q2'],
+    ['3) Resolucion Simulacro Penal (3-7-25)','q3']],'tres simulacros, sin repetir el 12-6-25 que está en los dos ZIP');
+  assert.deepEqual(await readdir(keep),[],'al terminar no queda nada guardado');
+  await assert.rejects(stat(join(keep,'grande')));
+});
+
+test('lee una carpeta compartida con enlace público sin cuenta de servicio',async()=>{
+  const {createPublicDriveFolder}=await import('../server/drive-publica.mjs');
+  const calls=[];
+  const run=async(python,args)=>{calls.push(args);
+    if(args[0]==='listar') return JSON.stringify([{id:'z',name:'OneDrive_1_14-12-2026.zip',folder:null,depth:0},
+      {id:'m',name:'Clase 1-6-25.mp4',folder:'Simulacro dominical',depth:1},{id:'h',name:'x.mp4',folder:'a',depth:2}]);
+    await writeFile(args[2],'zip');return '';};
+  const drive=createPublicDriveFolder({run});
+  assert.deepEqual(await drive.list('raiz'),[{id:'z',name:'OneDrive_1_14-12-2026.zip',folder:null},{id:'m',name:'Clase 1-6-25.mp4',folder:'Simulacro dominical'}]);
+  const out=join(await mkdtemp(join(tmpdir(),'tg-pub-')),'a','z.zip');
+  assert.equal(await drive.download('z',out),out);
+  assert.equal(await readFile(out,'utf8'),'zip');
+  const failing=createPublicDriveFolder({run:async()=>{throw new Error('compártelo como «Cualquier persona con el enlace»');}});
+  await assert.rejects(failing.list('raiz'),/Cualquier persona con el enlace/);
+});

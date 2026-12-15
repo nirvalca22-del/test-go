@@ -130,7 +130,7 @@ Probado con el caso real del 20/02/2024 (MP4 de 1 h 48 min + PDF de 20 preguntas
 
 ## Instalar y conectar
 
-1. **Windows de 64 bits.** Abre `TEST-GO_2-9-0_Instalar_Windows_x64.exe`. Crea el acceso directo **TEST-GO** con el cuervo verde y abre la aplicación en tu navegador. La edición distribuida lleva el motor Node.js incluido. La instalación es por usuario.
+1. **Windows de 64 bits.** Abre `TEST-GO_1-0-0_Instalar_Windows_x64.exe`. Crea el acceso directo **TEST-GO** con el loro rojo y abre la aplicación en tu navegador. La edición distribuida lleva el motor Node.js incluido. La instalación es por usuario.
 2. **Android.** Instala `TEST-GO_Android.apk`. Si Android pide autorización para instalar el archivo desde tu navegador o gestor de archivos, concédela para esta instalación. Acepta la solicitud de añadir el icono a la pantalla de inicio o usa **Añadir a pantalla de inicio** dentro de la aplicación.
 3. **Conectar el celular.** En la PC inicia sesión y abre **Conectar celular**. Escribe en Android la dirección que muestra, por ejemplo `http://192.168.1.30:4174`. Cuando cambie la red o la dirección de la PC, usa **Cambiar PC**. Si Windows solicita acceso de red para el servidor, permite las redes privadas.
 4. **iPhone.** Abre esa misma dirección en Safari. En **Compartir**, selecciona **Añadir a pantalla de inicio** y activa **Abrir como app web** si aparece. El icono se añade con el nombre **TEST-GO**. [Guía de Apple](https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios)

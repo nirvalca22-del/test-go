@@ -1,6 +1,8 @@
 # Importa solo las clases que subes a tu carpeta de Google Drive, sin tu PC.
 # Corre cada hora en los servidores de GitHub (gratis en repositorios públicos) y guarda los
 # simulacros nuevos en la carpeta «biblioteca». También se puede lanzar a mano desde la pestaña Actions.
+# Basta con que la carpeta «VIDEOTECA PARA TEST-GO» esté compartida como «Cualquier persona con el enlace» (Lector).
+# Para otra carpeta, define la variable TESTGO_DRIVE_CARPETA con su enlace. La cuenta de servicio es opcional.
 name: Importar desde Drive
 
 on:
@@ -21,7 +23,8 @@ jobs:
     timeout-minutes: 350
     env:
       GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
-      TESTGO_DRIVE_CARPETA: ${{ vars.TESTGO_DRIVE_CARPETA }}
+      TESTGO_DRIVE_CARPETA: ${{ vars.TESTGO_DRIVE_CARPETA || 'https://drive.google.com/drive/folders/1ggCVhjfAXqET55W7vUTJA05Hs6WGlhpv' }}
+      TESTGO_DRIVE_CACHE: ${{ github.workspace }}/.drive-cache
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       DATA_DIR: biblioteca
@@ -31,8 +34,8 @@ jobs:
       - name: Revisar la configuración
         id: config
         run: |
-          if [ -z "$GOOGLE_SERVICE_ACCOUNT" ] || [ -z "$TESTGO_DRIVE_CARPETA" ]; then
-            echo "Falta el secreto GOOGLE_SERVICE_ACCOUNT o la variable TESTGO_DRIVE_CARPETA. Ver GUIA_NUBE.md." >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$TESTGO_DRIVE_CARPETA" ]; then
+            echo "Falta la variable TESTGO_DRIVE_CARPETA con el enlace de la carpeta de Drive. Ver GUIA_NUBE.md." >> "$GITHUB_STEP_SUMMARY"
             echo "listo=no" >> "$GITHUB_OUTPUT"
           else
             echo "listo=si" >> "$GITHUB_OUTPUT"
@@ -45,6 +48,29 @@ jobs:
         if: steps.config.outputs.listo == 'si'
         with:
           node-version: 22
+
+      - uses: actions/setup-python@v5
+        if: steps.config.outputs.listo == 'si'
+        with:
+          python-version: '3.12'
+
+      - name: Instalar el lector de carpetas públicas de Drive
+        if: steps.config.outputs.listo == 'si'
+        run: python -m pip install -q gdown==6.5.2
+
+      - name: Liberar disco para ZIP grandes
+        if: steps.config.outputs.listo == 'si'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h / | tail -1
+
+      - name: Recuperar lo ya extraído de Drive
+        if: steps.config.outputs.listo == 'si'
+        uses: actions/cache/restore@v4
+        with:
+          path: .drive-cache
+          key: drive-${{ github.run_id }}
+          restore-keys: drive-
 
       - name: Instalar ffmpeg
         if: steps.config.outputs.listo == 'si'
@@ -75,7 +101,15 @@ jobs:
         if: steps.config.outputs.listo == 'si'
         env:
           WHISPER_CLI: ${{ github.workspace }}/.whisper-bin/whisper-cli
-        run: node scripts/importar-desde-drive.mjs
+          PYTHON: python
+        run: mkdir -p .drive-cache && node scripts/importar-desde-drive.mjs
+
+      - name: Conservar lo extraído que falta importar
+        if: always() && steps.config.outputs.listo == 'si'
+        uses: actions/cache/save@v4
+        with:
+          path: .drive-cache
+          key: drive-${{ github.run_id }}
 
       - name: Guardar los simulacros nuevos
         if: always() && steps.config.outputs.listo == 'si'

@@ -1,0 +1,68 @@
+# Compila los instaladores de TEST-GO en los servidores de GitHub y los deja en la página de versiones
+# (pestaña «Releases», versión «instaladores»): el de Windows (con Node.js incluido) y el APK de Android.
+# Se lanza a mano: Actions → Compilar instaladores → Run workflow.
+# Firma del APK: si existen los secretos ANDROID_FIRMA (archivo .jks en base64) y ANDROID_FIRMA_CLAVE, se usan siempre
+# los mismos y el celular acepta las actualizaciones. Sin ellos se firma con una clave nueva en cada compilación y, para
+# actualizar, hay que desinstalar la versión anterior del celular.
+name: Compilar instaladores
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    env:
+      NODE_VERSION: 22.23.5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Instalador de Windows
+        run: |
+          mkdir -p dist /tmp/node
+          curl -fsSL -o /tmp/node/node.exe "https://nodejs.org/dist/v$NODE_VERSION/win-x64/node.exe"
+          curl -fsSL -o /tmp/node/LICENSE "https://raw.githubusercontent.com/nodejs/node/v$NODE_VERSION/LICENSE"
+          version=$(node -p "require('./package.json').version.replaceAll('.','-')")
+          TESTGO_NODE_EXE=/tmp/node/node.exe TESTGO_NODE_LICENSE=/tmp/node/LICENSE \
+            bash scripts/build-windows.sh "dist/TEST-GO_${version}_Instalar_Windows_x64.exe"
+
+      - name: APK de Android
+        env:
+          ANDROID_FIRMA: ${{ secrets.ANDROID_FIRMA }}
+          ANDROID_FIRMA_CLAVE: ${{ secrets.ANDROID_FIRMA_CLAVE }}
+        run: |
+          sdk="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          tools="$sdk/build-tools/$(ls "$sdk/build-tools" | sort -V | tail -1)"
+          platform="$sdk/platforms/$(ls "$sdk/platforms" | sort -V | tail -1)/android.jar"
+          curl -fsSL -o /tmp/ecj.jar https://repo1.maven.org/maven2/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar
+          mkdir -p /tmp/firma && chmod 700 /tmp/firma
+          if [ -n "$ANDROID_FIRMA" ] && [ -n "$ANDROID_FIRMA_CLAVE" ]; then
+            echo "$ANDROID_FIRMA" | base64 -d > /tmp/firma/testgo.jks
+            printf '%s' "$ANDROID_FIRMA_CLAVE" > /tmp/firma/clave.txt
+          else
+            echo "Sin los secretos ANDROID_FIRMA: el APK se firma con una clave nueva (para actualizar, desinstala la versión anterior)." >> "$GITHUB_STEP_SUMMARY"
+            clave=$(openssl rand -hex 16)
+            printf '%s' "$clave" > /tmp/firma/clave.txt
+            keytool -genkeypair -keystore /tmp/firma/testgo.jks -storepass "$clave" -keypass "$clave" -alias testgo \
+              -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=TEST-GO" -noprompt
+          fi
+          ANDROID_TOOLS="$tools" ANDROID_JAR="$platform" ECJ_JAR=/tmp/ecj.jar \
+            TESTGO_KEYSTORE=/tmp/firma/testgo.jks TESTGO_STOREPASS_FILE=/tmp/firma/clave.txt \
+            bash scripts/build-android.sh dist/TEST-GO_Android.apk
+          rm -rf /tmp/firma
+
+      - name: Publicar en «Releases»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete instaladores --yes --cleanup-tag 2>/dev/null || true
+          gh release create instaladores dist/* --title "Instaladores de TEST-GO" \
+            --notes "Windows: abre el .exe. Android: instala el .apk (permite la instalación desde tu navegador o gestor de archivos)."
+          ls -la dist >> "$GITHUB_STEP_SUMMARY"

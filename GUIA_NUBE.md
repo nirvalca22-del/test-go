@@ -15,7 +15,7 @@ en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta ca
 5. La lista ordenada (número, nombre, fecha, nombre original → nombre nuevo de cada archivo) queda en
    `biblioteca/videoteca.json`. Un simulacro que se agregue después recibe el número siguiente.
 
-Tus archivos en Drive **no se tocan**: el ZIP original queda igual. TEST-GO solo tiene permiso de lectura sobre la carpeta,
+Tus archivos en Drive **no se tocan**: el ZIP original queda igual. TEST-GO solo lee la carpeta,
 así que el orden y los nombres nuevos viven en TEST-GO, no en Drive. Si quieres otro nombre base (por ejemplo para otra
 materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
 
@@ -31,7 +31,7 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
   *Intensivo*, *Simulacro real JNJ* o *Examen real del JNJ* clasifica lo que pongas dentro.
 - Lo ya importado no se repite. Si una clase falla 3 veces, se deja de intentar y aparece en el resumen de la ejecución.
 
-## Configuración (una sola vez, unos 15 minutos)
+## Configuración (una sola vez, unos 10 minutos)
 
 1. **Repositorio.** En la cuenta de GitHub de SIMULA-GO (`nirvalca22-del`) crea un repositorio nuevo llamado `test-go`
    (público, para que GitHub Actions sea gratis; vacío, sin README). SIMULA-GO queda intacto. Para subir el código, en una PC con Git:
@@ -41,18 +41,18 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
    git remote set-url origin https://github.com/nirvalca22-del/test-go.git
    git push -u origin main
    ```
-2. **Cuenta de servicio de Google** (gratis, sin tarjeta para este uso):
-   1. Entra a console.cloud.google.com con tu cuenta de Google y crea un proyecto llamado `TEST-GO`.
-   2. En *APIs y servicios → Biblioteca*, activa **Google Drive API**.
-   3. En *IAM y administración → Cuentas de servicio*, crea una cuenta llamada `testgo-importador` (sin roles).
-   4. Dentro de esa cuenta, en *Claves → Agregar clave → JSON*, descarga el archivo. Guárdalo bien: es una llave. (No sirve el JSON de un «ID de cliente de OAuth»: debe ser la clave de la cuenta de servicio.)
-3. **Carpeta de Drive.** En la cuenta nirvalca22, abre la carpeta `VIDEOTECA PARA TEST-GO` y compártela, como **Lector**, con el correo de la cuenta de
-   servicio (termina en `iam.gserviceaccount.com` y está dentro del JSON, en `client_email`). Solo esa carpeta queda visible para ella.
-4. **GitHub.** En el repositorio: *Settings → Secrets and variables → Actions*:
-   - *Secrets → New repository secret*: nombre `GOOGLE_SERVICE_ACCOUNT`, valor: todo el contenido del JSON.
-   - *Variables → New repository variable*: nombre `TESTGO_DRIVE_CARPETA`, valor: el enlace de la carpeta de Drive.
+2. **Carpeta de Drive (tu único paso con Google).** En la cuenta nirvalca22, clic derecho en la carpeta
+   `VIDEOTECA PARA TEST-GO` → *Compartir* → *Acceso general* → **Cualquier persona con el enlace**, rol **Lector**. Listo:
+   TEST-GO ya conoce esa carpeta y no hace falta ninguna clave ni cuenta de Google Cloud.
+   - Para usar otra carpeta, en GitHub *Settings → Secrets and variables → Actions → Variables* crea `TESTGO_DRIVE_CARPETA`
+     con su enlace.
    - Opcional: `ANTHROPIC_API_KEY` o `GROQ_API_KEY` como secretos, si algún día quieres revisión con IA o transcripción más rápida
      (tienen costo o límites). Sin ellas todo funciona gratis con Whisper en el servidor de GitHub.
+3. **Página de práctica:** *Settings → Pages → Source: GitHub Actions* (ver más abajo).
+4. *(Solo si algún día quieres la carpeta privada.)* Deja de compartirla con el enlace y usa una cuenta de servicio de
+   Google Cloud: crea un proyecto, activa **Google Drive API**, crea la cuenta `testgo-importador` y en *Claves → Agregar
+   clave → JSON* baja su clave (no sirve el JSON de un «ID de cliente de OAuth»). Comparte la carpeta como Lector con el correo
+   `client_email` de ese JSON y guárdalo entero en GitHub como secreto `GOOGLE_SERVICE_ACCOUNT`.
 5. **Probar.** Pestaña *Actions → Importar desde Drive → Run workflow*. La primera vez tarda más (prepara Whisper). Al terminar,
    el resumen dice qué clases entraron y los simulacros quedan en la carpeta `biblioteca/` del repositorio.
 
@@ -68,10 +68,18 @@ página es 1 GB), los audios que no caben se reproducen directamente desde el re
 
 ## Límites
 
-- Todo lo del repositorio público es visible para cualquiera: preguntas, audios y diapositivas.
+- Todo lo del repositorio público es visible para cualquiera: preguntas, audios y diapositivas. Con el enlace público,
+  cualquiera que tenga el enlace de la carpeta también puede ver y bajar lo que hay en ella.
+- Google limita las descargas de archivos públicos muy bajados («se excedió la cuota de descarga»). Si pasa, la pasada se
+  corta con ese aviso y la siguiente lo vuelve a intentar. Para no pedir el mismo ZIP muchas veces, lo que se extrae y aún
+  falta importar se guarda entre pasadas en la caché de GitHub (hasta 10 GB por repositorio); lo demás del ZIP y lo ya
+  importado se borra. Un ZIP grande (por ejemplo de 7,5 GB) se descarga y se descomprime en el servidor de GitHub, al que
+  antes se le libera espacio (queda con unos 30 GB libres).
+- Dos ZIP con el mismo nombre se tratan como archivos distintos. Si un simulacro (misma fecha) está en los dos, se importa
+  una sola vez.
 - Cada ejecución puede durar hasta 6 horas; por pasada se importan hasta 4 simulacros (`TESTGO_DRIVE_POR_PASADA`) y se corta a
-  las 5 horas (`TESTGO_MINUTOS_POR_PASADA`). Con un ZIP grande, cada pasada lo vuelve a descargar hasta terminar todos sus
-  simulacros; con 4 por hora, una videoteca de 40 simulacros queda lista en unas 10 horas.
+  las 5 horas (`TESTGO_MINUTOS_POR_PASADA`). Con 4 por hora, una videoteca de 40 simulacros queda lista en
+  unas 10 horas (más si cada clase tarda en transcribirse).
 - Lo que no forma un simulacro claro (por ejemplo, tres PDF con la misma fecha, o un archivo sin fecha en el nombre) no se
   importa y aparece en el resumen de la ejecución para que lo corrijas.
 - GitHub no acepta archivos de más de 100 MB; el audio se guarda comprimido (48 kbps, unos 22 MB por hora de clase).

@@ -28,3 +28,4 @@ biblioteca/modelos/
 .whisper-bin/
 .modelos/
 sitio/
+.drive-cache/

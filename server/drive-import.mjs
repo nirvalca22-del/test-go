@@ -2,7 +2,7 @@
 // El creador sube a «TEST-GO · PARA IMPORTAR» el video (MP4/MP3) y el PDF del cuestionario con la misma
 // fecha en el nombre (y, si quiere, el PDF de las diapositivas). Cada subcarpeta con el nombre de un tipo
 // de simulacro lo clasifica; lo suelto va a «Simulacro del día». Lo ya importado no se vuelve a descargar.
-import {mkdtemp,rm} from 'node:fs/promises';
+import {mkdir,mkdtemp,readdir,rm,stat,writeFile} from 'node:fs/promises';
 import {randomUUID} from 'node:crypto';
 import {tmpdir} from 'node:os';
 import {extname,join} from 'node:path';
@@ -17,6 +17,16 @@ import {extractArchive,packagesIn,simulacroName,orderedNames} from './drive-arch
 export const STATE_FILE='drive-importacion.json';
 const ROLES=['media','questionnaire','presentation','transcript','extraAudio'];
 const MAX_ATTEMPTS=3;
+const exists=path=>stat(path).then(()=>true,()=>false);
+
+// Deja en la carpeta solo los archivos que se van a importar: lo demás del ZIP ocupa disco sin servir.
+async function keepOnly(dir,paths){
+  for(const entry of await readdir(dir,{recursive:true,withFileTypes:true})){
+    if(!entry.isFile()) continue;
+    const path=join(entry.parentPath??entry.path,entry.name);
+    if(!paths.has(path)) await rm(path,{force:true});
+  }
+}
 const fold=text=>String(text||'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().trim();
 
 // Subcarpeta de Drive → tipo de simulacro (por su nombre visible o su clave). Sin subcarpeta: del día.
@@ -74,8 +84,10 @@ export async function mainAudio(paths,dir,{duration=probe,join:joinFiles=joinAud
 
 // Una pasada: descarga y procesa las clases nuevas (sueltas o dentro de un ZIP) y las publica en la biblioteca.
 // Cada simulacro recibe su número (1 = el más antiguo) y su nombre: «1) Resolucion Simulacro Penal (29-5-25)».
+// keep: carpeta que se conserva entre pasadas (la acción de GitHub la guarda) con lo ya extraído y aún sin importar,
+// para no volver a bajar un ZIP grande en cada pasada. Lo importado se borra de ahí enseguida.
 export async function importFromDrive({drive,folder,root,repository,providers,processVideo,maxDuration=150*60,limit=4,
-  log=()=>{},signal,now=()=>new Date(),tools={},label='Resolucion Simulacro Penal',deadline=Infinity}){
+  log=()=>{},signal,now=()=>new Date(),tools={},label='Resolucion Simulacro Penal',deadline=Infinity,keep=null}){
   const stateFile=join(root,STATE_FILE),indexFile=join(root,'videoteca.json');
   const state=await readJson(stateFile,{done:{},failed:{}});
   state.done||={};state.failed||={};state.numbers||={};state.lastNumber||=0;
@@ -87,29 +99,53 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
   try{
     // 1 · Unidades: paquetes de cada ZIP pendiente y clases sueltas.
     const units=[];
+    // Fechas ya tomadas (importadas o en cola) por cada ZIP: el mismo simulacro en dos ZIP se importa una sola vez,
+    // aunque los dos ZIP se llamen igual (cada uno se reconoce por su ID de Drive, no por su nombre).
+    const claimed=new Map();
+    for(const key of new Set([...Object.keys(state.done),...Object.keys(state.numbers)])){
+      const cut=key.lastIndexOf(':');
+      if(cut>0&&!claimed.has(key.slice(cut+1))) claimed.set(key.slice(cut+1),key.slice(0,cut));
+    }
     for(const archive of archives){
       const attempts=state.failed[archive.id]?.attempts||0;
       if(attempts>=MAX_ATTEMPTS) continue;
       try{
-        log('Descargando el archivo comprimido «'+archive.name+'».');
-        const zip=await drive.download(archive.id,join(work,archive.id+'.zip'),signal);
-        const dir=join(work,archive.id);
-        await (tools.extract||extractArchive)(zip,dir);
-        await rm(zip,{force:true});
+        const dir=keep?join(keep,archive.id):join(work,archive.id);
+        const marker=keep?join(keep,archive.id+'.extraido'):null;
+        if(marker&&await exists(marker)) log('Se usa lo ya extraído de «'+archive.name+'» en una pasada anterior.');
+        else{
+          await rm(dir,{recursive:true,force:true});
+          await mkdir(dir,{recursive:true});
+          log('Descargando el archivo comprimido «'+archive.name+'».');
+          const zip=await drive.download(archive.id,join(work,archive.id+'.zip'),signal);
+          await (tools.extract||extractArchive)(zip,dir);
+          await rm(zip,{force:true});
+        }
         const {packages,skipped,loose}=await packagesIn(dir);
         log('«'+archive.name+'»: '+packages.length+' simulacro(s) reconocido(s) por su fecha.');
         for(const row of skipped){summary.skipped.push(row);log('  Sin importar (archivos de la fecha '+row.date+' no forman un simulacro claro): '+row.files.join(', '));}
         if(loose.length) log('  Sin fecha en el nombre, no se importan: '+loose.join(', '));
-        // Un ZIP subido de nuevo (o con simulacros ya importados de otro ZIP) no duplica: la fecha ya importada se salta.
-        const imported=new Set(Object.keys(state.done).filter(key=>key.includes(':')&&!key.startsWith(archive.id+':')).map(key=>key.split(':').pop()));
-        for(const pack of packages) if(imported.has(pack.date)) log('  Ya importado antes desde otro archivo, se salta: simulacro del '+pack.date+'.');
-        const pending=packages.filter(pack=>!imported.has(pack.date)&&!state.done[archive.id+':'+pack.date]&&(state.failed[archive.id+':'+pack.date]?.attempts||0)<MAX_ATTEMPTS);
-        if(!pending.length){state.done[archive.id]={name:archive.name,at:now().toISOString()};continue;}
+        for(const pack of packages){
+          const owner=claimed.get(pack.date);
+          if(owner&&owner!==archive.id) log('  Ya está en otro archivo, se salta: simulacro del '+pack.date+'.');
+        }
+        const pending=packages.filter(pack=>(claimed.get(pack.date)??archive.id)===archive.id&&!state.done[archive.id+':'+pack.date]
+          &&(state.failed[archive.id+':'+pack.date]?.attempts||0)<MAX_ATTEMPTS);
+        for(const pack of pending) claimed.set(pack.date,archive.id);
+        if(keep){
+          await keepOnly(dir,new Set(pending.flatMap(pack=>pack.files.map(file=>file.path))));
+          if(pending.length) await writeFile(marker,archive.name);
+        }
+        if(!pending.length){
+          state.done[archive.id]={name:archive.name,at:now().toISOString()};
+          if(keep){await rm(dir,{recursive:true,force:true});await rm(marker,{force:true});}
+          continue;
+        }
         for(const pack of pending){
           const {date,files:inside,documents,...paths}=pack;
           (documents||[]).forEach((path,index)=>{paths['document'+index]=path;});
           units.push({key:archive.id+':'+date,date,group:'diario',origin:archive.name,local:paths,
-            originals:inside.map(file=>file.name),archive:archive.id});
+            originals:inside.map(file=>file.name),archive:archive.id,localFiles:inside.map(file=>file.path)});
         }
       }catch(error){
         if(signal?.aborted) throw error;
@@ -167,6 +203,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         index.sort((a,b)=>a.numero-b.numero);
         await atomicJson(indexFile,index);
         summary.imported.push({title,id:job.id,questions:result.exam?.preguntas?.length||0});
+        if(keep) for(const path of unit.localFiles||[]) await rm(path,{force:true});
         log('Listo: «'+title+'» ('+(result.exam?.preguntas?.length||0)+' preguntas).');
       }catch(error){
         if(signal?.aborted) throw error;
@@ -186,7 +223,10 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
     for(const archive of archives){
       if(state.done[archive.id]) continue;
       const left=units.some(unit=>unit.archive===archive.id&&!state.done[unit.key]&&(state.failed[unit.key]?.attempts||0)<MAX_ATTEMPTS);
-      if(!left&&units.some(unit=>unit.archive===archive.id)) state.done[archive.id]={name:archive.name,at:now().toISOString()};
+      if(!left&&units.some(unit=>unit.archive===archive.id)){
+        state.done[archive.id]={name:archive.name,at:now().toISOString()};
+        if(keep){await rm(join(keep,archive.id),{recursive:true,force:true});await rm(join(keep,archive.id+'.extraido'),{force:true});}
+      }
     }
     await save();
     return summary;
