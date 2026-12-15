@@ -1,4 +1,4 @@
-import {writeFile,mkdir,copyFile,access} from 'node:fs/promises';
+import {writeFile} from 'node:fs/promises';
 import {join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -7,17 +7,12 @@ if(!root||!statePath||!/^[a-f0-9]{32}$/.test(instance||'')){
   console.error('El lanzador no pudo identificar la instalación.');
   process.exit(1);
 }
-// Los perfiles se leen de <instalación>/data/perfiles.json. Si falta y el instalador
-// trae un archivo semilla privado (perfiles.seed.json), se copia solo la primera vez.
+// Los perfiles se leen de <instalación>/data/perfiles.json. Si falta, o solo tiene los correos de
+// ejemplo, y el instalador trae un archivo semilla privado (perfiles.seed.json), se copia la semilla.
 const dataDir=process.env.DATA_DIR||join(root,'data');
 process.env.DATA_DIR=dataDir;
-const profilesFile=join(dataDir,'perfiles.json');
-const seedFile=join(dirname(fileURLToPath(import.meta.url)),'perfiles.seed.json');
-try{await access(profilesFile);}
-catch{
-  try{await access(seedFile);await mkdir(dataDir,{recursive:true});await copyFile(seedFile,profilesFile);}
-  catch{/* sin semilla: se usan los perfiles de ejemplo */}
-}
+const {applySeed}=await import('./semilla.mjs');
+await applySeed(join(dataDir,'perfiles.json'),join(dirname(fileURLToPath(import.meta.url)),'perfiles.seed.json')).catch(()=>{});
 const {makeServer}=await import('./index.mjs');
 const {desktopNetwork}=await import('./network.mjs');
 const port=Number(process.env.PORT||4174);

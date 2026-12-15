@@ -127,7 +127,12 @@ function showHome(error=''){
     <h1>Repositorio de simulacros</h1>
     ${portable?'':'<p id="live-status" class="live-status muted">Conectando actualizaciones…</p>'}</div>${portable?`<label class="demo-profile">${library?'Perfil':'Perfil de prueba'}
       <select id="demo-profile">${pickerProfiles.map(row=>`<option value="${row.id}" ${row.id===profile.id?'selected':''}>${row.name}</option>`).join('')}</select></label>`:
-      '<div class="heading-actions">'+'<button class="secondary" id="logout">Cerrar sesión</button></div>'}</div>
+      '<div class="heading-actions">'+(profile.login!=='invitado'?'<button class="secondary" id="password-toggle" aria-expanded="false">Cambiar contraseña</button>':'')+'<button class="secondary" id="logout">Cerrar sesión</button></div>'}</div>
+    ${!portable&&profile.login!=='invitado'?`<form id="password-form" class="surface password-form" hidden>
+      <label>Contraseña actual<input type="password" name="current" autocomplete="current-password" required maxlength="100"></label>
+      <label>Nueva contraseña<input type="password" name="next" autocomplete="new-password" required minlength="4" maxlength="100"></label>
+      <label>Repite la nueva<input type="password" name="again" autocomplete="new-password" required minlength="4" maxlength="100"></label>
+      <button type="submit">Guardar contraseña</button><p class="muted" id="password-status" role="status"></p></form>`:''}
     <nav class="categories" aria-label="Tipos de simulacro">${Object.entries(categories).map(([key,label])=>
       `<button class="secondary" type="button" data-category="${key}" aria-pressed="${category===key}">${label}</button>`).join('')}</nav>
     ${portable?'':toolsNav(profile)}
@@ -167,7 +172,20 @@ function showHome(error=''){
       showHome();
     }catch(reason){notice(reason.message);}
   };
-  else $('#logout').onclick=async()=>{
+  if($('#password-toggle')){
+    const form=$('#password-form'),toggle=$('#password-toggle');
+    toggle.onclick=()=>{form.hidden=!form.hidden;toggle.setAttribute('aria-expanded',String(!form.hidden));if(!form.hidden) form.elements.current.focus();};
+    form.onsubmit=async event=>{
+      event.preventDefault();
+      const {current,next,again}=form.elements,status=$('#password-status');
+      if(next.value!==again.value){status.textContent='Las dos contraseñas nuevas no coinciden.';return;}
+      try{
+        await request('/api/clave',{method:'POST',data:{current:current.value,next:next.value}});
+        form.reset();status.textContent='Contraseña cambiada. Úsala la próxima vez que ingreses.';
+      }catch(reason){status.textContent=reason.message;}
+    };
+  }
+  if(!portable) $('#logout').onclick=async()=>{
     try{await progressQueue;await request('/api/logout',{method:'POST'});liveFeed?.close();liveFeed=null;profile=null;resetAnnouncements();showLogin();}
     catch(reason){notice(reason.message);}
   };

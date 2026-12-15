@@ -289,3 +289,5 @@ details.rank summary{cursor:pointer}
 .drive-tools #sync.spinning svg{animation:sg-spin 1s linear infinite}
 @keyframes sg-spin{to{transform:rotate(360deg)}}
 .drive-steps{margin:.4rem 0 .6rem 1.2rem;padding:0;line-height:1.55}
+.password-form{display:grid;gap:.6rem;max-width:26rem;margin:.75rem 0}
+.password-form label{display:grid;gap:.25rem}

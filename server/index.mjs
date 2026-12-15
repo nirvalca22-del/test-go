@@ -112,7 +112,7 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
         return {extension,size:description.size};
   }
   useProfiles(repository.root);
-  const accounts=createAccounts(env.APP_PASSWORD||'1234');
+  const accounts=createAccounts(env.APP_PASSWORD||'1234',{file:join(repository.root,'claves.json')});
   const live=createLive();
   drive.onSynced?.(()=>live.change());
   folder.onPulled?.(()=>live.change());
@@ -310,6 +310,11 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     }
     if(url.pathname==='/api/login'&&req.method==='POST'){
       return json(res,200,{profile:accounts.verify(req,res,await payload(req),secure)});
+    }
+    if(url.pathname==='/api/clave'&&req.method==='POST'){
+      const body=await payload(req);
+      accounts.changePassword(authenticated(),{current:body.current,next:body.next});
+      return json(res,200,{ok:true});
     }
     if(url.pathname==='/api/logout'&&req.method==='POST'){
       accounts.logout(req,res,secure);
