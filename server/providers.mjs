@@ -3,13 +3,15 @@ import {examSchema,JobError} from './schema.mjs';
 import {localTranscriber} from './local-speech.mjs';
 
 const providers={
-  transcription:{openai:'OPENAI_API_KEY',deepgram:'DEEPGRAM_API_KEY'},
+  transcription:{groq:'GROQ_API_KEY',openai:'OPENAI_API_KEY',deepgram:'DEEPGRAM_API_KEY'},
   analysis:{openai:'OPENAI_API_KEY',anthropic:'ANTHROPIC_API_KEY'}
 };
 
 export function configuration(env=process.env){
-  const speech=env.TRANSCRIPTION_PROVIDER||'openai';
-  const analysis=env.ANALYSIS_PROVIDER||'openai';
+  // Sin elección expresa se usa el primer proveedor que tenga clave (Groq es el más rápido y barato).
+  const keyed=(map,order)=>order.find(name=>env[map[name]]?.trim());
+  const speech=env.TRANSCRIPTION_PROVIDER||keyed(providers.transcription,['groq','deepgram','openai'])||'openai';
+  const analysis=env.ANALYSIS_PROVIDER||keyed(providers.analysis,['anthropic','openai'])||'openai';
   const settings=[[providers.transcription,speech],[providers.analysis,analysis]];
   if(settings.some(([map,provider])=>!Object.hasOwn(map,provider))){
     return {ready:false,reason:'Selecciona proveedores válidos en el archivo .env.'};
@@ -85,14 +87,17 @@ export function createProviders(env=process.env,fetcher=fetch){
       if(!part) throw new JobError('Deepgram no entregó una transcripción utilizable.',502);
       return {segments:compactWords(timeRows(part.words)),words:timeRows(part.words)};
     }
+    const groq=config.speech==='groq';
     const form=new FormData();
     form.append('file',new Blob([data],{type:'audio/mpeg'}),'tramo.mp3');
-    form.append('model',env.OPENAI_TRANSCRIPTION_MODEL||'whisper-1');
+    form.append('model',groq?env.GROQ_TRANSCRIPTION_MODEL||'whisper-large-v3-turbo':env.OPENAI_TRANSCRIPTION_MODEL||'whisper-1');
     form.append('language',language);
     form.append('response_format','verbose_json');
     form.append('timestamp_granularities[]','segment');
     form.append('timestamp_granularities[]','word');
-    const result=await send('OpenAI','https://api.openai.com/v1/audio/transcriptions',{
+    const result=groq?await send('Groq','https://api.groq.com/openai/v1/audio/transcriptions',{
+      method:'POST',headers:{Authorization:'Bearer '+env.GROQ_API_KEY},body:form
+    },signal,fetcher):await send('OpenAI','https://api.openai.com/v1/audio/transcriptions',{
       method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY},body:form
     },signal,fetcher);
     if(!Array.isArray(result.segments)){
@@ -143,5 +148,7 @@ export function createProviders(env=process.env,fetcher=fetch){
     return result;
   }
   return {...config,ready:transcriptionReady&&analysisReady,transcriptionReady,analysisReady,agentReady,converse,
-    localAudio:Boolean(local),prepare:local?.prepare,speech:local?.speech||speech,structure};
+    localAudio:Boolean(local),prepare:local?.prepare,speech:local?.speech||speech,structure,
+    // Tramos simultáneos: en la nube varios a la vez; en la PC según los núcleos.
+    concurrency:local?local.concurrency:Math.max(1,Math.min(8,Number(env.TRANSCRIPTION_CONCURRENCY)||4))};
 }

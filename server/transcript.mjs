@@ -91,24 +91,29 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
     for await(const chunk of createReadStream(audio,{signal})) hash.update(chunk);
     cache=join(cacheDir,hash.digest('hex'));
   }
-  const span=providers.localAudio?85:150;
+  // TEST-GO: tramos alineados a las ventanas de 30 s de Whisper (el tramo más el solape suma 300 s y no se
+  // procesa relleno) y varios tramos a la vez. Con un proveedor remoto los tramos son de 10 min y van en paralelo.
+  const span=providers.windowSeconds||(providers.localAudio?300-2*overlap:600);
+  const workers=Math.max(1,Math.min(providers.concurrency||1,8));
   const windows=missing.flatMap(gap=>Array.from({length:Math.ceil((gap.end-gap.start)/span)},(_,i)=>{
     const start=gap.start+i*span;
     return {start,end:Math.min(start+span,gap.end)};
   }));
-  const part=join(dir,providers.localAudio?'tramo.wav':'tramo.mp3');
+  const extension=providers.localAudio?'.wav':'.mp3';
+  const parts=new Set();
   const segments=[...priority],words=[];
-  let prepared=false,warning='';
-  async function read(begin,end,retry){
+  let preparing=null,warning='',stop=false;
+  async function read(begin,end,retry,part){
     const start=Math.max(0,begin-overlap),stop=Math.min(duration,end+overlap);
     const key=cache&&join(cache,(providers.cacheKey||'voz-v224').replace(/[^a-z0-9_-]/gi,'_')+'-'+Math.round(begin*1000)+'-'+Math.round(end*1000)+'-'+Number(retry)+'.json');
     let result=key?await readJson(key,null).catch(()=>null):null;
     if(result) stats.reused++;
     if(!result){
       signal?.throwIfAborted();
-      if(!prepared){await providers.prepare?.(report,signal);prepared=true;}
+      preparing||=Promise.resolve(providers.prepare?.(report,signal));
+      await preparing;
       await transcriptionPart(audio,part,start,stop,signal);
-      result=await providers.speech(part,signal,{retry});
+      result=await providers.speech(part,signal,{retry,seconds:stop-start});
       stats.fresh++;
       if(key&&result.segments?.length) await atomicJson(key,result).catch(()=>{});
     }
@@ -116,9 +121,9 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
       .filter(row=>row.end>row.start&&midpoint(row)>=begin&&midpoint(row)<end);
     return {segments:convert(result.segments),words:convert(result.words)};
   }
-  async function consider(start,end,retry){
+  async function consider(start,end,retry,part){
     try{
-      const result=await read(start,end,!retry);
+      const result=await read(start,end,!retry,part);
       // Whisper a veces devuelve solo ruido («>>», «[Música]») para un tramo con voz:
       // ese ruido no cubre el tramo y debe reintentarse con búsqueda más amplia.
       const heard=result.segments.filter(row=>!isJunk(row));
@@ -126,23 +131,37 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
       words.push(...result.words.filter(row=>heard.some(segment=>row.start<segment.end&&row.end>segment.start)));
       if(retry){
         for(const gap of gapsIn(heard,start,end).filter(gap=>gap.end-gap.start>=25)){
-          await consider(gap.start,gap.end,false);
+          await consider(gap.start,gap.end,false,part);
         }
       }
     }catch(error){
       if(signal?.aborted||!(error instanceof JobError)) throw error;
+      // Un tramo fallido se reintenta una vez antes de darlo por perdido (antes quedaba un hueco y la
+      // pregunta de ese tramo terminaba «pendiente»).
+      if(retry!=='again'&&!/credencial|modelo|facturaci[oó]n|l[ií]mite de uso/.test(error.message)){
+        return consider(start,end,'again',part);
+      }
       stats.failed++;
       warning=error.message;
+      if(/credencial|modelo|facturaci[oó]n|l[ií]mite de uso/.test(warning)) stop=true;
     }
   }
   stats.windows=windows.length;
-  try{
-    for(const [i,{start,end}] of windows.entries()){
-      report('transcribe',35+Math.floor(i*44/windows.length),'Transcribiendo el audio pendiente · Tramo '+(i+1)+' de '+windows.length+'.');
-      await consider(start,end,true);
-      if(warning&&/credencial|modelo|facturaci[oó]n|l[ií]mite de uso/.test(warning)) break;
+  let next=0,finished=0;
+  report('transcribe',35,'Transcribiendo el audio · '+windows.length+' tramos'+(workers>1?', '+workers+' a la vez':'')+'.');
+  async function worker(n){
+    const part=join(dir,'tramo-'+n+extension);
+    parts.add(part);
+    while(!stop&&next<windows.length){
+      const {start,end}=windows[next++];
+      await consider(start,end,true,part);
+      finished++;
+      report('transcribe',35+Math.floor(finished*44/windows.length),'Transcribiendo el audio · '+finished+' de '+windows.length+' tramos listos.');
     }
-  }finally{await rm(part,{force:true});}
+  }
+  try{
+    await Promise.all(Array.from({length:Math.min(workers,windows.length)},(_,n)=>worker(n)));
+  }finally{await Promise.all([...parts].map(part=>rm(part,{force:true})));}
   const combined=merge(segments);
   return {segments:combined,words:merge(words),gaps:gapsIn(combined,0,duration),warning,stats};
 }

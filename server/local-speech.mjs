@@ -44,6 +44,10 @@ export function localTranscriber(env){
   const cli=env.WHISPER_CLI||(env.TESTGO_CPU_AVX2==='1'&&existsSync(optimized)?optimized:defaultCli);
   if(!existsSync(cli)) return null;
   const model=env.WHISPER_MODEL||join(env.DATA_DIR||fileURLToPath(new URL('../data',import.meta.url)),'modelos','ggml-small-q5_1.bin');
+  // Varios procesos de Whisper a la vez solo si hay núcleos de sobra; cada uno usa su parte de los núcleos.
+  const cores=Math.max(1,availableParallelism()-1);
+  const workers=Math.max(1,Math.min(4,Number(env.TESTGO_WHISPER_WORKERS)||(cores>=7?2:1)));
+  const threads=Math.max(1,Math.min(8,Math.floor(cores/workers)));
   let download;
   async function prepare(report,signal){
     signal?.throwIfAborted();
@@ -74,18 +78,18 @@ export function localTranscriber(env){
     await download;
     signal?.throwIfAborted();
   }
-  async function speech(path,signal,{retry=false}={}){
+  async function speech(path,signal,{retry=false,seconds=90}={}){
     const output=path+'.whisper';
     try{
       await run(cli,['-m',model,'-f',path,'-l',env.TRANSCRIPTION_LANGUAGE||'es','-t',
-        String(Math.min(6,Math.max(1,availableParallelism()-1))),'-ng','-np','-ojf','-ml','96','-sow',
+        String(threads),'-ng','-np','-ojf','-ml','96','-sow',
         ...(retry?['-bo','2','-bs','2']:['-bo','1','-bs','1','-nf']),'-of',output],
-        {signal,windowsHide:true,timeout:6*60*1000,maxBuffer:2*1024*1024});
+        {signal,windowsHide:true,timeout:Math.max(6*60,seconds*4)*1000,maxBuffer:8*1024*1024});
       return readWhisperJson(JSON.parse(await readFile(output+'.json','utf8')));
     }catch(error){
       if(signal?.aborted) throw signal.reason;
       throw new JobError('El motor local no pudo transcribir este tramo de la grabación.',502);
     }finally{await rm(output+'.json',{force:true});}
   }
-  return {prepare,speech};
+  return {prepare,speech,concurrency:workers};
 }
