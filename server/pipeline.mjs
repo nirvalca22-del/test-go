@@ -6,7 +6,7 @@ import {readPdf,readSlides,questionsFromPdf} from './documents.mjs';
 import {enrichPdf,questionBank,rankingFromClosing} from './enrichment.mjs';
 import {findRecap,findRanking} from './recap.mjs';
 import {fromMarkdown,unmarkedSections,transcribeAudio} from './transcript.mjs';
-import {secondReview} from './second-pass.mjs';
+import {secondReview,suggestKeys} from './second-pass.mjs';
 
 const windowAt=(rows,start,end)=>rows.filter(row=>row.start<end&&row.end>start);
 const seconds=time=>time.toFixed(2);
@@ -149,6 +149,9 @@ export async function processClass({dir,source,questionnaire,presentation,title,
       const second=await secondReview({questions,sources,transcript,slides,existing,recap,duration:audio?timeline:0,
         providers,signal,report,deep:Boolean(existing)});
       warnings.push(...second.notes);
+    }else{
+      const suggested=await suggestKeys({questions,sources,slides,providers,signal,report});
+      if(suggested.length) warnings.push('Claves sugeridas por análisis jurídico (sin grabación de la clase): '+suggested.join(', ')+'.');
     }
     exam={titulo_simulacro:title||'Simulacro importado',preguntas:questions};
   }else{

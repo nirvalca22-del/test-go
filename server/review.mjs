@@ -6,7 +6,8 @@ import {JobError} from './schema.mjs';
 const LETTERS=['A','B','C','D','E','F','G','H','I','J'];
 export const KEY_SOURCES=Object.freeze({
   repaso:'Repaso de claves de la docente',explicacion:'Explicación de la docente',pdf:'PDF marcado',
-  solucionario:'Solucionario',diapositiva:'Diapositiva',creador:'Criterio del creador'
+  solucionario:'Solucionario',diapositiva:'Diapositiva',creador:'Criterio del creador',
+  analisis:'Análisis jurídico (sugerida, no dicha en clase)'
 });
 export const TOPICS=Object.freeze(['Derecho Penal','Derecho Procesal Penal','Derecho Constitucional','Derecho Civil',
   'Derecho Procesal Civil','Derecho Administrativo','Derecho Laboral','Derecho Comercial','Derecho de Familia',

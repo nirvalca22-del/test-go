@@ -130,3 +130,55 @@ test('la verificación cruzada confirma lo que coincide y marca conflictos', ()=
   assert.equal(evidenceStatus(row,questions[2]).key,'automatico');
   assert.deepEqual(evidenceStatus(row,questions[2]).conflict.key,['A','D']);
 });
+
+// ── TEST-GO: que no queden preguntas pendientes ──────────────────────────────────────────────
+import {suggestKeys} from '../server/second-pass.mjs';
+import {JobError} from '../server/schema.mjs';
+
+test('el agente trabaja en la primera importación, por grupos, y reintenta un límite de uso pasajero', async()=>{
+  const many=Array.from({length:9},(_,i)=>question(i+1,'Pregunta sobre un tema distinto número '+(i+1),['uno','dos','tres','cuatro']));
+  const other=[{start:0,end:60,text:'Hoy hablaremos del calendario de clases y de la inscripción.'}];
+  const batches=[];let failed=false;
+  const providers={agentReady:true,retryDelay:1,async converse({messages}){
+    if(messages.length===1){
+      if(!failed){failed=true;throw new JobError('Anthropic alcanzó su límite de uso o de facturación. Intenta más tarde.',503);}
+      batches.push(messages[0].content.match(/Pregunta \d+/g));
+    }
+    return {stop_reason:'end_turn',content:[{type:'text',text:'Sin hallazgos.'}]};
+  }};
+  const {notes}=await secondReview({questions:many,sources:{},transcript:other,slides:[],existing:null,recap:null,duration:60,providers,deep:false});
+  assert.equal(batches.length,3,'9 preguntas en grupos de 4');
+  assert.deepEqual(batches.map(list=>list.length),[4,4,1]);
+  assert.ok(!notes.some(note=>/límite/.test(note)),'el límite pasajero no queda como error');
+});
+
+test('las claves que nadie dijo se resuelven por análisis jurídico y quedan marcadas', async()=>{
+  const questions=bank();
+  questions[0].respuesta_correcta='';
+  const sources={};
+  let asked='';
+  const providers={analysisReady:true,async structure(system,text,signal,{schema}){
+    asked=text;
+    assert.equal(schema.required[0],'claves');
+    return {claves:[{id:1,clave:'D',sustento:'Art. 2.24.d de la Constitución: ley cierta.',confianza:'alta'},
+      {id:2,clave:'D',sustento:'No es riesgo permitido.',confianza:'baja'},{id:9,clave:'A',sustento:'x',confianza:'alta'}]};
+  }};
+  const done=await suggestKeys({questions,sources,providers});
+  assert.deepEqual(done,[1]);
+  assert.match(asked,/Pregunta 1/);
+  assert.doesNotMatch(asked,/Pregunta 3/,'no pregunta lo que ya tiene clave');
+  assert.equal(questions[0].respuesta_correcta,'D');
+  assert.equal(sources[1].keySource,'analisis');
+  assert.deepEqual(sources[1].estimated,['key']);
+  assert.equal(questions[1].respuesta_correcta,'','la confianza baja no se usa');
+  assert.equal(evidenceStatus({sources,exam:{preguntas:questions}},questions[0]).key,'automatico');
+});
+
+test('un hallazgo del agente con confianza alta queda confirmado sin pedir validación', ()=>{
+  const questions=bank();
+  questions[1].respuesta_correcta='D';questions[1].audio_inicio_segundos=100;questions[1].audio_fin_segundos=262;
+  const sources={2:{transcript:'Texto que no repite palabras',audioRange:{start:100,end:262},keySource:'explicacion',agent:'alta',estimated:['text','audio','key']}};
+  crossCheck({questions,sources,transcript});
+  assert.equal(sources[2].estimated,undefined);
+  assert.equal(evidenceStatus({sources,exam:{preguntas:questions}},questions[1]).key,'verificado');
+});

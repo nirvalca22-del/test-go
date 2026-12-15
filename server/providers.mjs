@@ -150,5 +150,6 @@ export function createProviders(env=process.env,fetcher=fetch){
   return {...config,ready:transcriptionReady&&analysisReady,transcriptionReady,analysisReady,agentReady,converse,
     localAudio:Boolean(local),prepare:local?.prepare,speech:local?.speech||speech,structure,
     // Tramos simultáneos: en la nube varios a la vez; en la PC según los núcleos.
+    agentOnImport:env.TESTGO_AGENT_ON_IMPORT!=='off',suggestKeys:env.TESTGO_CLAVE_SUGERIDA!=='off',
     concurrency:local?local.concurrency:Math.max(1,Math.min(8,Number(env.TRANSCRIPTION_CONCURRENCY)||4))};
 }
