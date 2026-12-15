@@ -3,7 +3,7 @@
 // Se copia a <datos>/perfiles.json si falta, o si el que hay solo tiene los correos de ejemplo
 // (por ejemplo, porque se instaló antes una versión sin semilla).
 import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
-import {dirname} from 'node:path';
+import {dirname,join} from 'node:path';
 
 const placeholder=login=>login==='invitado'||/@example\.(com|test)$|^correo-.*@gmail\.com$|@demo\.local$/i.test(login);
 const onlyExamples=list=>Array.isArray(list)&&list.every(profile=>placeholder(String(profile?.login||'')));
@@ -19,5 +19,7 @@ export async function applySeed(profilesFile,seedFile){
   await mkdir(dirname(profilesFile),{recursive:true});
   await writeFile(profilesFile+'.tmp',JSON.stringify(seed,null,2));
   await rename(profilesFile+'.tmp',profilesFile);
+  // Marca la lista como la más reciente para que la sincronización con Drive no la cambie por una antigua.
+  await writeFile(join(dirname(profilesFile),'perfiles-version.json'),JSON.stringify({updated:new Date().toISOString()}));
   return current?'reemplazado':'copiado';
 }

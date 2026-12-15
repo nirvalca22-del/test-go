@@ -47,4 +47,7 @@ fi
 cp "$project/package.json" "$project/.env.example" "$staging/payload/"
 mkdir -p "$(dirname "$destination")"
 cd "$staging"
-GOOS=windows GOARCH=amd64 CGO_ENABLED=0 "$golang" build -trimpath -buildvcs=false -ldflags="-H=windowsgui -s -w" -o "$destination" .
+# Huella del contenido: cada instalador distinto usa su propia carpeta y reemplaza al anterior.
+build=$( (cd "$staging" && find payload assets -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) | sha256sum | cut -c1-12)
+GOOS=windows GOARCH=amd64 CGO_ENABLED=0 "$golang" build -trimpath -buildvcs=false -ldflags="-H=windowsgui -s -w -X main.build=$build" -o "$destination" .
+echo "Instalador $destination (contenido $build)"

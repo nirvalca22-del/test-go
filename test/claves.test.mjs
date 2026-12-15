@@ -37,6 +37,7 @@ test('la semilla del instalador se copia si faltan perfiles o solo hay de ejempl
   await writeFile(seed,JSON.stringify(real));
   assert.equal(await applySeed(file,seed),'copiado');
   assert.deepEqual(JSON.parse(await readFile(file,'utf8')),real);
+  assert.ok(JSON.parse(await readFile(join(dir,'datos','perfiles-version.json'),'utf8')).updated);
   await writeFile(file,JSON.stringify([{id:'creador',login:'creador@example.com',name:'Creador',admin:true},{id:'invitado',login:'invitado',name:'Invitado',admin:false}]));
   assert.equal(await applySeed(file,seed),'reemplazado');
   const mine=[...real,{id:'u4',login:'otra@gmail.com',name:'Otra',admin:false}];

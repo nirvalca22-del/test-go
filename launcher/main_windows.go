@@ -26,6 +26,20 @@ import (
 var assets embed.FS
 
 const release = "1.0.0"
+
+// build identifica el contenido exacto del instalador (lo fija build-windows.sh). Dos instaladores
+// con la misma versión pero distinto contenido (por ejemplo, otros perfiles) no comparten carpeta,
+// así que abrir uno nuevo siempre reemplaza al anterior aunque la versión no cambie.
+var build = "dev"
+
+func appTag() string {
+	if buildPattern.MatchString(build) {
+		return release + "-" + build
+	}
+	return release
+}
+
+var buildPattern = regexp.MustCompile(`^[0-9a-f]{12}$`)
 const title = "TEST-GO"
 const noWindow = 0x08000000
 
@@ -211,7 +225,7 @@ func resolveNode(ctx context.Context, appData, launcherDir string, status func(s
 	return target, nil
 }
 
-var numericVersion = regexp.MustCompile(`^[0-9]{1,3}(\.[0-9]{1,3}){2}$`)
+var numericVersion = regexp.MustCompile(`^[0-9]{1,3}(\.[0-9]{1,3}){2}(-[0-9a-f]{12})?$`)
 
 func stopPrevious(ctx context.Context, cache, stateFile string, previous readyState) error {
 	version := previous.Version
@@ -265,7 +279,7 @@ func installDesktop(ctx context.Context, self, cache, root string) error {
 	if err := os.MkdirAll(folder, 0700); err != nil {
 		return err
 	}
-	target := filepath.Join(folder, "TEST-GO-"+release+".exe")
+	target := filepath.Join(folder, "TEST-GO-"+appTag()+".exe")
 	if !strings.EqualFold(filepath.Clean(self), target) && !fileExists(target) {
 		original, err := os.Open(self)
 		if err != nil {
@@ -366,7 +380,7 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 	previous := readReady(readyFile, instance)
 	updateRunning := false
 	if address := readyURL(ctx, readyFile, instance); address != "" {
-		if previous.Version == release {
+		if previous.Version == appTag() {
 			return address, nil
 		}
 		updateRunning = true
@@ -379,7 +393,7 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 		return "", err
 	}
 	status("Iniciando el servidor local…")
-	target := filepath.Join(cache, "app-"+release)
+	target := filepath.Join(cache, "app-"+appTag())
 	payload, err := fs.Sub(assets, "payload")
 	if err != nil {
 		return "", err
@@ -412,7 +426,7 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 	if config := filepath.Join(root, ".env"); fileExists(config) {
 		args = append(args, "--env-file="+config)
 	}
-	args = append(args, mainFile, root, readyFile, instance, release)
+	args = append(args, mainFile, root, readyFile, instance, appTag())
 	cmd := exec.Command(node, args...)
 	// PF_AVX2_INSTRUCTIONS_AVAILABLE is documented as 40.
 	if supported, _, _ := kernel.NewProc("IsProcessorFeaturePresent").Call(40); supported != 0 {
