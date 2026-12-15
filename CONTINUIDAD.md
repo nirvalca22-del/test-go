@@ -1,10 +1,10 @@
-# Continuidad de SIMULA-GO 2.12.0
+# Continuidad de TEST-GO 2.12.0
 
 ## Cambios de 2.12.0
 
 - `server/folder-sync.mjs`: `findDriveFolder` (letras de unidad + `Mi unidad`/`My Drive`, `USERPROFILE`) y `createFolderSync`
   (simulacros por `updated`, archivos antes que el JSON; avance con `mergeProgress`; `Usuarios/perfiles.json`). Activa solo con
-  `SAA_INSTANCE` (app de escritorio) o `SIMULAGO_SYNC_DIR`. `GET /api/drive` devuelve `folder`; `POST /api/drive/sync` la usa.
+  `SAA_INSTANCE` (app de escritorio) o `TESTGO_SYNC_DIR`. `GET /api/drive` devuelve `folder`; `POST /api/drive/sync` la usa.
 - `drive.pauseCreator(check)`: la API no sincroniza como creador mientras la carpeta local está activa.
 - Prueba nueva: `test/folder-sync.test.mjs`.
 
@@ -18,22 +18,22 @@
   `auto` y `conflict`; `reviewSummary` incluye `conflicts`.
 - UI: recuadro Drive sin selector de archivos (solo código de invitación), botón `#sync` «Guardar y actualizar en Drive»;
   `review.js` con `#rv-deep` (usa `ctx.deepReview`).
-- `scripts/build-windows.sh`: `SIMULAGO_DRIVE_CLIENT_SEED` opcional.
+- `scripts/build-windows.sh`: `TESTGO_DRIVE_CLIENT_SEED` opcional.
 
 ## Cambios de 2.10.0
 
 - Se eliminaron `server/drive-import.mjs`, `test/drive-import.test.mjs`, `drive.importTree/importFiles/fetchFile`, el botón
-  `driveImportButton` y las variables `SIMULAGO_DRIVE_*`. `GET /api/importacion` solo devuelve `{jobs}` para el aviso flotante;
-  ya no existe `POST /api/importacion`. La app ya no crea `SIMULA-GO/PARA IMPORTAR`.
+  `driveImportButton` y las variables `TESTGO_DRIVE_*`. `GET /api/importacion` solo devuelve `{jobs}` para el aviso flotante;
+  ya no existe `POST /api/importacion`. La app ya no crea `TEST-GO/PARA IMPORTAR`.
 
 ## Cambios de 2.9.0
 
-- `drive.mjs`: sincroniza 4 s después de iniciar; `importTree` crea `SIMULA-GO/PARA IMPORTAR/<tipo>`; `importFiles` lee esa carpeta y
+- `drive.mjs`: sincroniza 4 s después de iniciar; `importTree` crea `TEST-GO/PARA IMPORTAR/<tipo>`; `importFiles` lee esa carpeta y
   cualquier otra «PARA IMPORTAR» del creador.
 - `drive-import.mjs`: ya no usa la Bandeja; descarga a `.drive-descargas/` y llama a `intake` (cola de trabajos). Estado con
   `activity` y `events`. Rutas `GET/POST /api/importacion` (POST responde 202 y trabaja en segundo plano).
 - `inbox.mjs`: dos PDF por fecha (cuestionario «sin marcar» + presentación), fechas con espacios, `pairTitle`. La Bandeja local
-  solo se activa con `SIMULAGO_INBOX=on`.
+  solo se activa con `TESTGO_INBOX=on`.
 - `public/insights.js`: `driveImportButton` y `setupBackgroundStatus` (aviso flotante). Se retiraron `inboxSection/setupInbox`.
 - `public/app.js`: se quitaron los campos de archivo individuales del formulario de importación.
 
@@ -46,8 +46,8 @@
   Claude vía `providers.converse`, verificación literal de citas y sin superposición de tramos) y `secondReview`.
   Lo completado queda en `sources[id].estimated` (y `agent` con la confianza). Se ejecuta en cada importación con
   transcripción; el agente solo al volver a analizar.
-- `server/drive-import.mjs` + `drive.importFiles/fetchFile`: carpeta «PARA IMPORTAR», ventana `SIMULAGO_DRIVE_WINDOW`
-  (2-8), cupo `SIMULAGO_DRIVE_PER_DAY` (4); estado en `DATA_DIR/drive-importacion.json`. Ruta `POST /api/bandeja/drive`.
+- `server/drive-import.mjs` + `drive.importFiles/fetchFile`: carpeta «PARA IMPORTAR», ventana `TESTGO_DRIVE_WINDOW`
+  (2-8), cupo `TESTGO_DRIVE_PER_DAY` (4); estado en `DATA_DIR/drive-importacion.json`. Ruta `POST /api/bandeja/drive`.
 - `public/app.js`: `keyControl`/`bindKeyControls` (PATCH a `/revision/:id` con `keySource:'creador'`).
 - Pruebas nuevas: `test/second-pass.test.mjs`, `test/drive-import.test.mjs` (72 en total).
 
@@ -62,8 +62,8 @@
 
 ## Cambios de 2.6.0
 
-- `server/inbox.mjs`: bandeja automática (`DATA_DIR/Bandeja`), activa en escritorio (`SAA_INSTANCE`) o con `SIMULAGO_INBOX=on`;
-  `SIMULAGO_INBOX_SECONDS` (intervalo) y `SIMULAGO_INBOX_SETTLE` (espera de estabilidad). Rutas `GET/POST /api/bandeja`.
+- `server/inbox.mjs`: bandeja automática (`DATA_DIR/Bandeja`), activa en escritorio (`SAA_INSTANCE`) o con `TESTGO_INBOX=on`;
+  `TESTGO_INBOX_SECONDS` (intervalo) y `TESTGO_INBOX_SETTLE` (espera de estabilidad). Rutas `GET/POST /api/bandeja`.
 - `server/insights.mjs`: `qualityReport`, `mistakeDeck`, `topicStats`, `groupRanking`. Rutas `/api/calidad` (creador),
   `/api/repaso` (+ `/reiniciar`), `/api/estadisticas`, `/api/ranking-grupo`, `/api/vistos`.
 - `repository.mjs`: datos personales no sincronizados en `Usuarios/<login>/_vistos.json` y `_repaso.json`; `catalogue` marca `nuevo`
@@ -72,7 +72,7 @@
 
 ## Cambios de 2.5.0
 
-- `server/drive.mjs` reescrito con dos modos. **creador** (`email === profiles[0].login`): publica `SIMULA-GO/Simulacros`, crea `Usuarios/<correo>`, marca las carpetas con `properties.simulago` y comparte por la API de permisos (lector en Simulacros, editor en la carpeta propia). **alumno**: encuentra las carpetas por `properties` y dueño, solo descarga simulacros y sube `<id>.propio.json`.
+- `server/drive.mjs` reescrito con dos modos. **creador** (`email === profiles[0].login`): publica `TEST-GO/Simulacros`, crea `Usuarios/<correo>`, marca las carpetas con `properties.testgo` y comparte por la API de permisos (lector en Simulacros, editor en la carpeta propia). **alumno**: encuentra las carpetas por `properties` y dueño, solo descarga simulacros y sube `<id>.propio.json`.
 - Alcances OAuth: `drive.file` + `drive.readonly`. El cliente es de escritorio y viene de `.env` o de `data/drive-config.json` (pantalla o código de invitación `SGO1-…`).
 - `server/index.mjs`: rutas `/api/drive/config` y `/api/drive/disconnect`. Las rutas de Drive están abiertas a cualquier perfil con correo. En una PC de alumno se rechazan las escrituras reservadas al creador (`studentPC`).
 - `public/app.js`: panel **Google Drive** para todos los perfiles con correo, con invitación y lista de carpetas compartidas.
@@ -102,7 +102,7 @@
 
 # Historial 2.2.5
 
-El paquete contiene el proyecto fuente, instalador Windows x64, APK firmado de Android, demostración y guía de uso. La base es SimulacroAudio AI 2.1.3.
+El paquete contiene el proyecto fuente, instalador Windows x64, APK firmado de Android, demostración y guía de uso. La base es TEST-GO 2.1.3.
 
 ## Vinculación de las fuentes en 2.2.5
 
@@ -139,7 +139,7 @@ El paquete contiene el proyecto fuente, instalador Windows x64, APK firmado de A
 
 ## Cambios de la versión 2.2.0
 
-- El lanzador Windows instala por usuario y crea el acceso directo SIMULA-GO en el Escritorio, incluido el cuervo sobre fondo verde. La edición entregada incluye el ejecutable oficial de Node.js y verifica su integridad al instalarlo.
+- El lanzador Windows instala por usuario y crea el acceso directo TEST-GO en el Escritorio, incluido el cuervo sobre fondo verde. La edición entregada incluye el ejecutable oficial de Node.js y verifica su integridad al instalarlo.
 - El APK Android se conecta al servidor de la PC mediante la dirección que muestra **Conectar celular**. Conserva esa dirección y permite elegir otra. El acceso de iPhone se añade con Safari.
 - El repositorio es único. Las importaciones publicadas, las ediciones y los borrados actualizan las sesiones conectadas por eventos del servidor. El avance se guarda por perfil y se puede reanudar en otro dispositivo conectado a la misma PC. El acceso local de PC y celular requiere la misma red privada y la PC encendida. El acceso desde otra red requiere alojamiento con HTTPS.
 - Se conservaron el MP3, los tiempos y el reproductor de la demostración. También se mantienen los perfiles, los permisos y la ubicación de los datos de la edición anterior.

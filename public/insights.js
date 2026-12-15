@@ -216,7 +216,7 @@ export function newBanner(rows){
   const ids=new Set(fresh.map(row=>row.id));
   if(announced&&'Notification' in window&&Notification.permission==='granted'){
     for(const row of fresh) if(!announced.has(row.id)){
-      try{new Notification('SIMULA-GO · simulacro nuevo',{body:row.title+' ('+categories[row.group]+')',icon:'/simula-go-192.png'});}catch{}
+      try{new Notification('TEST-GO · simulacro nuevo',{body:row.title+' ('+categories[row.group]+')',icon:'/test-go-192.png'});}catch{}
     }
   }
   announced=ids;
@@ -228,7 +228,7 @@ export function resetAnnouncements(){announced=null;}
 
 // 2 · Gestión de alumnos (creador) ------------------------------------------------------
 export async function showStudents(){
-  const body=open('alumnos','Alumnos','Agrega o quita alumnos. Cada uno recibe un código personal para activar SIMULA-GO en su PC.');
+  const body=open('alumnos','Alumnos','Agrega o quita alumnos. Cada uno recibe un código personal para activar TEST-GO en su PC.');
   let data;
   try{data=await ctx.request('/api/alumnos');}
   catch(error){body.innerHTML=`<p class="muted">${esc(error.message)}</p>`;return;}
@@ -244,10 +244,10 @@ export async function showStudents(){
         ${item.invitation?`<button data-code="${esc(item.id)}">Copiar código personal</button>`:''}
         <button class="secondary" data-rename="${esc(item.id)}">Cambiar nombre</button>
         <button class="secondary danger" data-remove="${esc(item.id)}">Quitar</button></div></article>`).join('')||'<p class="muted">Todavía no hay alumnos.</p>'}</div>
-    <details class="surface flow"><summary>Cómo activa SIMULA-GO un alumno nuevo</summary><ol>
-      <li>Instala SIMULA-GO en su PC.</li>
+    <details class="surface flow"><summary>Cómo activa TEST-GO un alumno nuevo</summary><ol>
+      <li>Instala TEST-GO en su PC.</li>
       <li>En la pantalla de ingreso abre «¿Alumno nuevo? Activa tu acceso» y pega su código personal.</li>
-      <li>Ingresa con su correo y la contraseña de SIMULA-GO, y pulsa «Conectar con Google» en el panel Drive.</li></ol></details>`;
+      <li>Ingresa con su correo y la contraseña de TEST-GO, y pulsa «Conectar con Google» en el panel Drive.</li></ol></details>`;
   const find=id=>data.items.find(item=>item.id===id);
   body.querySelector('#student-add').onsubmit=async event=>{
     event.preventDefault();

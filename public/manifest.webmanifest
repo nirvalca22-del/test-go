@@ -1,13 +1,13 @@
 {
-  "name": "SIMULA-GO",
-  "short_name": "SIMULA-GO",
+  "name": "TEST-GO",
+  "short_name": "TEST-GO",
   "id": "/",
   "start_url": "/",
   "display": "standalone",
   "theme_color": "#101418",
   "background_color": "#101418",
   "icons": [
-    { "src": "simula-go-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "simula-go-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "test-go-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "test-go-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }

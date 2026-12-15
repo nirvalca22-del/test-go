@@ -41,7 +41,7 @@ export function readWhisperJson(result){
 export function localTranscriber(env){
   const defaultCli=fileURLToPath(new URL('./media-tools/whisper-cli'+(process.platform==='win32'?'.exe':''),import.meta.url));
   const optimized=join(dirname(defaultCli),'whisper-cli-avx2.exe');
-  const cli=env.WHISPER_CLI||(env.SIMULAGO_CPU_AVX2==='1'&&existsSync(optimized)?optimized:defaultCli);
+  const cli=env.WHISPER_CLI||(env.TESTGO_CPU_AVX2==='1'&&existsSync(optimized)?optimized:defaultCli);
   if(!existsSync(cli)) return null;
   const model=env.WHISPER_MODEL||join(env.DATA_DIR||fileURLToPath(new URL('../data',import.meta.url)),'modelos','ggml-small-q5_1.bin');
   let download;

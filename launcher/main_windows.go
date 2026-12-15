@@ -25,8 +25,8 @@ import (
 //go:embed payload/* assets/*
 var assets embed.FS
 
-const release = "2.12.0"
-const title = "SIMULA-GO"
+const release = "1.0.0"
+const title = "TEST-GO"
 const noWindow = 0x08000000
 
 var kernel = syscall.NewLazyDLL("kernel32.dll")
@@ -37,7 +37,7 @@ var cancelStartup context.CancelFunc
 type runtimeError struct{ cause error }
 
 func (e runtimeError) Error() string {
-	return "Windows no pudo preparar Node.js para iniciar SIMULA-GO.\n\n" +
+	return "Windows no pudo preparar Node.js para iniciar TEST-GO.\n\n" +
 		e.cause.Error() + "\n\nComprueba tu conexión o abre la descarga oficial."
 }
 
@@ -94,7 +94,7 @@ func showStartup() (uintptr, uintptr) {
 		result, _, _ := user.NewProc("DefWindowProcW").Call(window, msg, wParam, lParam)
 		return result
 	})
-	className := utf("SimulacroAudioStartup")
+	className := utf("TestGoStartup")
 	cursor, _, _ := user.NewProc("LoadCursorW").Call(0, 32512)
 	class := windowClass{Style: 3, Procedure: procedure, Instance: instance, Cursor: cursor,
 		Background: 16, ClassName: className}
@@ -118,7 +118,7 @@ func showStartup() (uintptr, uintptr) {
 	if window == 0 {
 		return 0, 0
 	}
-	heading, _, _ := create.Call(0, uintptr(unsafe.Pointer(utf("STATIC"))), uintptr(unsafe.Pointer(utf("Abriendo SIMULA-GO"))),
+	heading, _, _ := create.Call(0, uintptr(unsafe.Pointer(utf("STATIC"))), uintptr(unsafe.Pointer(utf("Abriendo TEST-GO"))),
 		0x50000000, 24, 15, 470, 23, window, 0, instance, 0)
 	label, _, _ := create.Call(0, uintptr(unsafe.Pointer(utf("STATIC"))), uintptr(unsafe.Pointer(utf("Comprobando la aplicación…"))),
 		0x50000000, 24, 49, 470, 44, window, 0, instance, 0)
@@ -249,7 +249,7 @@ if (-not $found) { exit 1 }
 		"SAA_UPDATE_STATE="+stateFile, "SAA_UPDATE_INSTANCE="+previous.Instance, "SAA_UPDATE_VERSION="+version)
 	hideProcess(cmd)
 	if err := cmd.Run(); err != nil {
-		return errors.New("No se pudo cerrar el servidor anterior de SimulacroAudio AI. Reinicia Windows y abre este ejecutable nuevamente.")
+		return errors.New("No se pudo cerrar el servidor anterior de TEST-GO. Reinicia Windows y abre este ejecutable nuevamente.")
 	}
 	for limit.Err() == nil {
 		if readyURL(limit, stateFile, previous.Instance) == "" {
@@ -265,7 +265,7 @@ func installDesktop(ctx context.Context, self, cache, root string) error {
 	if err := os.MkdirAll(folder, 0700); err != nil {
 		return err
 	}
-	target := filepath.Join(folder, "SIMULA-GO-"+release+".exe")
+	target := filepath.Join(folder, "TEST-GO-"+release+".exe")
 	if !strings.EqualFold(filepath.Clean(self), target) && !fileExists(target) {
 		original, err := os.Open(self)
 		if err != nil {
@@ -286,8 +286,8 @@ func installDesktop(ctx context.Context, self, cache, root string) error {
 			return err
 		}
 	}
-	icon := filepath.Join(folder, "simula-go.ico")
-	data, err := assets.ReadFile("assets/simula-go.ico")
+	icon := filepath.Join(folder, "test-go.ico")
+	data, err := assets.ReadFile("assets/test-go.ico")
 	if err != nil {
 		return err
 	}
@@ -299,19 +299,19 @@ $ErrorActionPreference = 'Stop'
 $shell = New-Object -ComObject WScript.Shell
 $desktop = $shell.SpecialFolders.Item('Desktop')
 if (-not $desktop) { throw 'No se encontró el Escritorio de este usuario.' }
-$link = $shell.CreateShortcut((Join-Path $desktop 'SIMULA-GO.lnk'))
-$link.TargetPath = $env:SIMULAGO_INSTALL_EXE
-$link.Arguments = '--data-root "' + $env:SIMULAGO_INSTALL_DATA + '"'
-$link.WorkingDirectory = $env:SIMULAGO_INSTALL_DATA
-$link.IconLocation = $env:SIMULAGO_INSTALL_ICON + ',0'
-$link.Description = 'SIMULA-GO'
+$link = $shell.CreateShortcut((Join-Path $desktop 'TEST-GO.lnk'))
+$link.TargetPath = $env:TESTGO_INSTALL_EXE
+$link.Arguments = '--data-root "' + $env:TESTGO_INSTALL_DATA + '"'
+$link.WorkingDirectory = $env:TESTGO_INSTALL_DATA
+$link.IconLocation = $env:TESTGO_INSTALL_ICON + ',0'
+$link.Description = 'TEST-GO'
 $link.Save()
 `
 	powershell := filepath.Join(os.Getenv("SystemRoot"), "System32", "WindowsPowerShell", "v1.0", "powershell.exe")
 	limit, cancel := context.WithTimeout(ctx, 15*time.Second)
 	defer cancel()
 	cmd := exec.CommandContext(limit, powershell, "-NoProfile", "-NonInteractive", "-Command", script)
-	cmd.Env = append(os.Environ(), "SIMULAGO_INSTALL_EXE="+target, "SIMULAGO_INSTALL_DATA="+root, "SIMULAGO_INSTALL_ICON="+icon)
+	cmd.Env = append(os.Environ(), "TESTGO_INSTALL_EXE="+target, "TESTGO_INSTALL_DATA="+root, "TESTGO_INSTALL_ICON="+icon)
 	hideProcess(cmd)
 	if output, err := cmd.CombinedOutput(); err != nil {
 		if detail := strings.TrimSpace(string(output)); detail != "" {
@@ -332,7 +332,7 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 	if !filepath.IsAbs(localAppData) {
 		return "", errors.New("Windows no indicó una carpeta de datos para este usuario")
 	}
-	cache := filepath.Join(localAppData, "SimulacroAudioAI")
+	cache := filepath.Join(localAppData, "TestGoAI")
 	root := cache
 	if _, err := os.Stat(filepath.Join(launcherDir, "server", "index.mjs")); err == nil {
 		root = launcherDir
@@ -347,19 +347,19 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 	}
 	sum := sha256.Sum256([]byte(strings.ToLower(filepath.Clean(root))))
 	instance := fmt.Sprintf("%x", sum[:16])
-	mutex, _, mutexErr := kernel.NewProc("CreateMutexW").Call(0, 1, uintptr(unsafe.Pointer(utf("Local\\SimulacroAudioAI-"+instance))))
+	mutex, _, mutexErr := kernel.NewProc("CreateMutexW").Call(0, 1, uintptr(unsafe.Pointer(utf("Local\\TestGoAI-"+instance))))
 	if mutex == 0 {
 		return "", fmt.Errorf("no se pudo comprobar si la aplicación ya se está abriendo: %w", mutexErr)
 	}
 	defer kernel.NewProc("CloseHandle").Call(mutex)
 	if mutexErr == syscall.Errno(183) {
-		return "", errors.New("SIMULA-GO ya se está abriendo. Espera a que aparezca en el navegador")
+		return "", errors.New("TEST-GO ya se está abriendo. Espera a que aparezca en el navegador")
 	}
 	defer kernel.NewProc("ReleaseMutex").Call(mutex)
 
 	status("Preparando el acceso directo…")
 	if err := installDesktop(ctx, self, cache, root); err != nil {
-		return "", fmt.Errorf("no se pudo crear el acceso directo de SIMULA-GO: %w", err)
+		return "", fmt.Errorf("no se pudo crear el acceso directo de TEST-GO: %w", err)
 	}
 
 	readyFile := filepath.Join(cache, "inicio-"+instance+".json")
@@ -416,7 +416,7 @@ func boot(ctx context.Context, status func(string), confirmUpgrade func() bool) 
 	cmd := exec.Command(node, args...)
 	// PF_AVX2_INSTRUCTIONS_AVAILABLE is documented as 40.
 	if supported, _, _ := kernel.NewProc("IsProcessorFeaturePresent").Call(40); supported != 0 {
-		cmd.Env = append(os.Environ(), "SIMULAGO_CPU_AVX2=1")
+		cmd.Env = append(os.Environ(), "TESTGO_CPU_AVX2=1")
 	}
 	cmd.Dir = root
 	hideProcess(cmd)
@@ -480,7 +480,7 @@ func main() {
 	progress := make(chan string, 128)
 	go func() {
 		address, err := boot(ctx, func(text string) { progress <- text }, func() bool {
-			return dialog(window, "SimulacroAudio AI tiene una versión anterior abierta. Si hay una importación en curso, espera a que termine.\n\n¿Cerrar esa versión para abrir la actualización?", 0x30|0x04|0x100) == 6
+			return dialog(window, "TEST-GO tiene una versión anterior abierta. Si hay una importación en curso, espera a que termine.\n\n¿Cerrar esa versión para abrir la actualización?", 0x30|0x04|0x100) == 6
 		})
 		done <- result{address, err}
 	}()

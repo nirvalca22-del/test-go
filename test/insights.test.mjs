@@ -51,7 +51,7 @@ test('la bandeja importa sola el MP4 y el PDF y mueve los originales a Procesado
   const root=await mkdtemp(join(tmpdir(),'sgo-bandeja-'));
   let server;const calls=[];
   try{
-    server=makeServer({env:{DATA_DIR:root,SIMULAGO_INBOX:'on',SIMULAGO_INBOX_SECONDS:'3600',SIMULAGO_INBOX_SETTLE:'0'},providers:{ready:false},
+    server=makeServer({env:{DATA_DIR:root,TESTGO_INBOX:'on',TESTGO_INBOX_SECONDS:'3600',TESTGO_INBOX_SETTLE:'0'},providers:{ready:false},
       processVideo:async options=>{
         calls.push({title:options.title,media:options.source,questionnaire:options.questionnaire});
         return {exam:{titulo_simulacro:options.title,preguntas:[question(1,'A')]},sources:{},markdown:'',note:'',duration:0};

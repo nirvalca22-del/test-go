@@ -78,7 +78,7 @@ test('lee el texto original y aplica OCR a la página escaneada sin programas ex
 });
 
 test('distingue un PDF protegido de un archivo que ninguno de los lectores puede abrir',async()=>{
-  const folder=await mkdtemp(join(tmpdir(),'simula-go-pdf-err-'));
+  const folder=await mkdtemp(join(tmpdir(),'test-go-pdf-err-'));
   try{
     const passwordPdf=join(folder,'protegido.pdf');
     await copyFile(new URL('./fixtures/cuestionario-protegido.pdf',import.meta.url),passwordPdf);
@@ -111,7 +111,7 @@ test('el escaneo recupera marcadores confundidos con la numeración y las altern
 });
 
 test('una importación PDF, su edición y su borrado llegan en vivo a otro cliente y persisten al reiniciar',{timeout:8000},async()=>{
-  const folder=await mkdtemp(join(tmpdir(),'simula-go-live-'));
+  const folder=await mkdtemp(join(tmpdir(),'test-go-live-'));
   const reservation=createServer();
   await new Promise(resolve=>reservation.listen(0,'0.0.0.0',resolve));
   const {port}=reservation.address();
@@ -168,7 +168,7 @@ test('una importación PDF, su edición y su borrado llegan en vivo a otro clien
     await start();
     const user=await login(pc,'creador@example.com');
     const guest=await login(phone,'invitado');
-    assert.deepEqual(await call(phone,'/api/mobile').then(r=>r.json()),{app:'simula-go',protocol:1});
+    assert.deepEqual(await call(phone,'/api/mobile').then(r=>r.json()),{app:'test-go',protocol:1});
     assert.equal((await call(phone,'/api/events')).status,401);
     const {addresses}=await call(pc,'/api/connect',user).then(r=>r.json());
     if(privateAddress) assert.ok(addresses.includes(phone));
@@ -222,17 +222,17 @@ test('una importación PDF, su edición y su borrado llegan en vivo a otro clien
 });
 
 test('la red de escritorio admite la dirección LAN propia y rechaza orígenes ajenos',()=>{
-  const port=4173;
+  const port=4174;
   const lan='192.168.4.20';
   const request=(peer,host)=>({socket:{remoteAddress:peer},headers:{host}});
   const network=desktopNetwork({},port,()=>[lan]);
-  assert.deepEqual(network.addresses(),['http://'+lan+':4173']);
-  assert.equal(network.allows(request('192.168.4.30',lan+':4173')),true);
-  assert.equal(network.allows(request('::ffff:10.0.0.2',lan+':4173')),true);
-  assert.equal(network.allows(request('8.8.8.8',lan+':4173')),false);
-  assert.equal(network.allows(request('192.168.4.30','example.com:4173')),false);
-  const local=desktopNetwork({SIMULAGO_LAN:'false'},port,()=>[lan]);
+  assert.deepEqual(network.addresses(),['http://'+lan+':4174']);
+  assert.equal(network.allows(request('192.168.4.30',lan+':4174')),true);
+  assert.equal(network.allows(request('::ffff:10.0.0.2',lan+':4174')),true);
+  assert.equal(network.allows(request('8.8.8.8',lan+':4174')),false);
+  assert.equal(network.allows(request('192.168.4.30','example.com:4174')),false);
+  const local=desktopNetwork({TESTGO_LAN:'false'},port,()=>[lan]);
   assert.deepEqual(local.addresses(),[]);
-  assert.equal(local.allows(request('192.168.4.30',lan+':4173')),false);
-  assert.equal(local.allows(request('127.0.0.1','localhost:4173')),true);
+  assert.equal(local.allows(request('192.168.4.30',lan+':4174')),false);
+  assert.equal(local.allows(request('127.0.0.1','localhost:4174')),true);
 });

@@ -1,4 +1,4 @@
-# Motor de audio de SIMULA-GO
+# Motor de audio de TEST-GO
 
 FFmpeg y FFprobe 8.1.4 se ejecutan como programas separados y el codificador LAME 3.100 se incluye en esos binarios. Los avisos de licencia y las fuentes de ambos proyectos acompañan al instalador. Se compiló FFmpeg con su configuración LGPL, sin componentes GPL ni programas con acceso a la red.
 

@@ -20,7 +20,7 @@ catch{
 }
 const {makeServer}=await import('./index.mjs');
 const {desktopNetwork}=await import('./network.mjs');
-const port=Number(process.env.PORT||4173);
+const port=Number(process.env.PORT||4174);
 if(!Number.isInteger(port)||port<1||port>65535){
   console.error('El puerto configurado en .env no es válido.');
   process.exit(1);
@@ -29,7 +29,7 @@ const network=desktopNetwork(process.env,port);
 const server=makeServer({env:{...process.env,DATA_DIR:dataDir,SAA_INSTANCE:instance},network});
 server.once('error',error=>{
   if(error.code==='EADDRINUSE'){
-    console.error('El puerto '+port+' está ocupado. Si la versión anterior está abierta, ciérrala y vuelve a abrir SIMULA-GO.');
+    console.error('El puerto '+port+' está ocupado. Si la versión anterior está abierta, ciérrala y vuelve a abrir TEST-GO.');
   }else{
     console.error('Servidor local: '+(error.code||error.message));
   }

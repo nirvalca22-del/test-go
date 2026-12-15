@@ -1,8 +1,8 @@
-# Política de privacidad de SIMULA-GO
+# Política de privacidad de TEST-GO
 
 Última actualización: diciembre de 2026.
 
-SIMULA-GO es una aplicación para estudiar con simulacros de examen. Se ejecuta en la computadora de cada usuario y, si el creador lo decide, guarda copias en Google Drive.
+TEST-GO es una aplicación para estudiar con simulacros de examen. Se ejecuta en la computadora de cada usuario y, si el creador lo decide, guarda copias en Google Drive.
 
 ## Qué datos se guardan
 
@@ -15,8 +15,8 @@ SIMULA-GO es una aplicación para estudiar con simulacros de examen. Se ejecuta 
 Si un usuario conecta su cuenta de Google:
 
 - Solo se piden los permisos `drive.file` (archivos que crea la propia aplicación) y `drive.readonly` (lectura de las carpetas compartidas). La aplicación no accede a otros archivos de la cuenta.
-- El creador guarda los simulacros en la carpeta **SIMULA-GO/Simulacros**. Los demás usuarios solo pueden leerla.
-- Cada usuario guarda su avance en su propia subcarpeta de **SIMULA-GO/Usuarios**. Solo ese usuario y el creador pueden verla.
+- El creador guarda los simulacros en la carpeta **TEST-GO/Simulacros**. Los demás usuarios solo pueden leerla.
+- Cada usuario guarda su avance en su propia subcarpeta de **TEST-GO/Usuarios**. Solo ese usuario y el creador pueden verla.
 - Los datos no se venden ni se comparten con terceros, ni se usan para publicidad.
 
 Un usuario puede desvincular Drive en cualquier momento desde el panel **Google Drive** de la aplicación. Al desvincular, la aplicación deja de sincronizar y borra el token de acceso de esa computadora. Los archivos que ya están en Drive se conservan hasta que se eliminen desde Google Drive.

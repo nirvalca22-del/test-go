@@ -1,4 +1,4 @@
-// Calificación de SIMULA-GO.
+// Calificación de TEST-GO.
 // Escalas:
 //  - 'vigesimal': nota /20 sobre las preguntas con clave (prácticas diarias, dominicales, nocturnas, intensivo).
 //  - 'jnj': puntaje /100 sobre el total de preguntas (examen real y simulacro real JNJ). Con 50 preguntas cada acierto vale 2.

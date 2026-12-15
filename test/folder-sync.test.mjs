@@ -16,7 +16,7 @@ test('detecta la carpeta de Google Drive para escritorio',()=>{
   assert.equal(findDriveFolder({},{exists:path=>seen.has(path),platform:'win32'}),'G:\\Mi unidad');
   assert.equal(findDriveFolder({USERPROFILE:'C:\\Users\\x'},{exists:path=>path===join('C:\\Users\\x','My Drive'),platform:'win32'}),join('C:\\Users\\x','My Drive'));
   assert.equal(findDriveFolder({},{exists:()=>false,platform:'win32'}),'');
-  assert.equal(findDriveFolder({SIMULAGO_SYNC:'off'},{exists:()=>true,platform:'win32'}),'');
+  assert.equal(findDriveFolder({TESTGO_SYNC:'off'},{exists:()=>true,platform:'win32'}),'');
 });
 
 test('lo importado en una PC aparece en la otra, con avance combinado y alumnos',async()=>{
@@ -36,7 +36,7 @@ test('lo importado en una PC aparece en la otra, con avance combinado y alumnos'
     await repoA.saveProgress(student,examId,{attempt:attemptA,answers:{[demo.preguntas[0].id]:demo.preguntas[0].respuesta_correcta},done:true});
     await saveProfiles(repoA.root,[...profiles,newStudent(profiles,{name:'Alumna Nueva',login:'nueva@example.test'})]);
     assert.deepEqual(await pcA.sync(),{pulled:0,pushed:1});
-    assert.equal((await readFile(join(drive,'SIMULA-GO','Simulacros',examId,'clase.mp3'))).toString(),'audio-test');
+    assert.equal((await readFile(join(drive,'TEST-GO','Simulacros',examId,'clase.mp3'))).toString(),'audio-test');
 
     await saveProfiles(repoB.root,original,'');
     assert.deepEqual(await pcB.sync(),{pulled:1,pushed:0});

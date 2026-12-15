@@ -1,9 +1,11 @@
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
 const root=new URL('./vendor/verified/',import.meta.url);
-const verified=JSON.parse(readFileSync(new URL('catalogue.json',root),'utf8'));
+// El catálogo verificado es privado (no va al repositorio). Sin él, la app arranca igual.
+const catalogue=new URL('catalogue.json',root);
+const verified=existsSync(catalogue)?JSON.parse(readFileSync(catalogue,'utf8')):[];
 const normalize=text=>String(text||'').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 export function fingerprint(question){
   return createHash('sha256').update(JSON.stringify([

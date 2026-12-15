@@ -74,7 +74,7 @@ function notice(text){
 function showLogin(message=''){
   display('login');
   app.innerHTML=`<div class="workspace">
-    <section class="surface import-panel"><h1>Ingresa a SIMULA-GO</h1><p class="muted">Abre tu repositorio y retoma tus simulacros.</p>
+    <section class="surface import-panel"><h1>Ingresa a TEST-GO</h1><p class="muted">Abre tu repositorio y retoma tus simulacros.</p>
       <form id="login-form" class="fields">
         <label>Correo o Invitado<input name="login" autocomplete="username" placeholder="correo@example.com" required></label>
         <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
@@ -88,7 +88,7 @@ function showLogin(message=''){
   setupEnroll(app,(login,name)=>{
     $('#login-form').elements.login.value=login;
     $('#login-form').elements.password.focus();
-    notice('Listo, '+name+'. Ingresa con tu correo y la contraseña de SIMULA-GO que te dio el creador.');
+    notice('Listo, '+name+'. Ingresa con tu correo y la contraseña de TEST-GO que te dio el creador.');
   });
   $('#login-form').onsubmit=async event=>{
     event.preventDefault();
@@ -204,7 +204,7 @@ async function showPhoneAddress(){
     }
     output.replaceChildren();
     const guide=document.createElement('span');
-    guide.textContent='En Android abre SIMULA-GO y escribe esta dirección. En iPhone ábrela en Safari.';
+    guide.textContent='En Android abre TEST-GO y escribe esta dirección. En iPhone ábrela en Safari.';
     output.append(guide);
     for(const address of addresses){
       const line=document.createElement('span');
@@ -257,9 +257,9 @@ function driveSection(){
     <div id="drive-setup" hidden>
       ${profile.admin?`<ol class="drive-steps"><li>Instala <a href="https://www.google.com/drive/download/" target="_blank" rel="noopener">Google Drive para escritorio</a> en esta PC.</li>
         <li>Inicia sesión en Drive con la cuenta del creador.</li>
-        <li>Listo: SIMULA-GO detecta la unidad (por ejemplo <code>G:\\Mi unidad</code>) y sincroniza solo en <code>Mi unidad\\SIMULA-GO</code>. Repite en cada PC.</li></ol>
+        <li>Listo: TEST-GO detecta la unidad (por ejemplo <code>G:\\Mi unidad</code>) y sincroniza solo en <code>Mi unidad\\TEST-GO</code>. Repite en cada PC.</li></ol>
       <div class="actions"><button type="button" class="secondary" id="drive-find">Buscar de nuevo</button></div>
-      <details><summary>Otra opción (avanzada): cliente OAuth de Google Cloud</summary><p class="muted">Guarda el archivo <code>client_secret….json</code> en Descargas; SIMULA-GO lo detecta solo y aparece <strong>Conectar con Google</strong>. Es necesaria para que los alumnos sincronicen desde sus propias PC.</p></details>`:''}
+      <details><summary>Otra opción (avanzada): cliente OAuth de Google Cloud</summary><p class="muted">Guarda el archivo <code>client_secret….json</code> en Descargas; TEST-GO lo detecta solo y aparece <strong>Conectar con Google</strong>. Es necesaria para que los alumnos sincronicen desde sus propias PC.</p></details>`:''}
       <details ${profile.admin?'':'open'}><summary>${profile.admin?'¿Ya configuraste Drive en otra PC? Usa su código':'Código de invitación del creador'}</summary>
         <form id="drive-config" class="fields">
           <label>Código de invitación<input name="code" autocomplete="off" spellcheck="false" placeholder="SGO1-…"></label>
@@ -268,10 +268,10 @@ function driveSection(){
     </div>
     <div class="actions"><a class="button" id="drive-connect" href="/api/drive/connect" hidden>Conectar con Google</a>
       <button id="sync" hidden>${icon('refresh',17)} ${profile.admin?'Guardar y actualizar en Drive':'Actualizar desde Drive'}</button>
-      <a id="drive-link" target="_blank" rel="noopener" hidden>Abrir carpeta SIMULA-GO</a>
+      <a id="drive-link" target="_blank" rel="noopener" hidden>Abrir carpeta TEST-GO</a>
       <button class="text-button" id="drive-disconnect" hidden>Desvincular</button></div>
     <details id="drive-invite" hidden><summary>Invitar a los alumnos</summary>
-      <p class="muted">Cada alumno instala SIMULA-GO en su PC, ingresa con su correo, pega este código en <strong>Google Drive</strong> y pulsa <strong>Conectar con Google</strong> con su propia cuenta. Verá los simulacros y guardará su avance en su subcarpeta; no podrá modificar los simulacros. Este mismo código sirve para configurar otra PC tuya.</p>
+      <p class="muted">Cada alumno instala TEST-GO en su PC, ingresa con su correo, pega este código en <strong>Google Drive</strong> y pulsa <strong>Conectar con Google</strong> con su propia cuenta. Verá los simulacros y guardará su avance en su subcarpeta; no podrá modificar los simulacros. Este mismo código sirve para configurar otra PC tuya.</p>
       <textarea id="invite-code" rows="3" readonly></textarea>
       <div class="actions"><button type="button" class="secondary" id="copy-invite">Copiar código</button></div>
       <p class="muted" id="drive-shared"></p></details>
@@ -327,7 +327,7 @@ async function updateDrive(){
     const drive=await request('/api/drive');
     if(!panel.isConnected) return;
     const when=drive.last?' · Última sincronización '+new Date(drive.last).toLocaleString('es-PE'):' · Sincronización en curso.';
-    const role=drive.role==='creador'?'Conectado con '+drive.owner+'. Simulacros, avances, estadísticas y alumnos se guardan en la carpeta SIMULA-GO y se comparten con tus otras PC y el celular':
+    const role=drive.role==='creador'?'Conectado con '+drive.owner+'. Simulacros, avances, estadísticas y alumnos se guardan en la carpeta TEST-GO y se comparten con tus otras PC y el celular':
       'PC de alumno ('+drive.email+'): recibe los simulacros del Drive de '+drive.owner+' y guarda tu avance en tu subcarpeta';
     panel.textContent=drive.error||(drive.connected?role+when:
       drive.configured?(profile.admin?'Pulsa «Conectar con Google» e ingresa con '+drive.owner+' (solo la primera vez en esta PC).':
@@ -341,7 +341,7 @@ async function updateDrive(){
         (drive.folder.last?' · Última sincronización '+new Date(drive.folder.last).toLocaleString('es-PE'):' · Sincronizando…');
     }
     const canConnect=hostPC||location.protocol==='https:';
-    if(!local&&!canConnect&&!drive.connected) panel.textContent=drive.configured?'Vincula Google Drive desde SIMULA-GO en la PC.':'Guardado en la PC. Configura Google Drive desde SIMULA-GO en la PC.';
+    if(!local&&!canConnect&&!drive.connected) panel.textContent=drive.configured?'Vincula Google Drive desde TEST-GO en la PC.':'Guardado en la PC. Configura Google Drive desde TEST-GO en la PC.';
     $('#drive-setup').hidden=local||drive.configured||!canConnect;
     $('#drive-connect').hidden=local||!canConnect||!drive.configured||drive.connected&&!drive.error;
     $('#sync').hidden=!drive.connected&&!local;
@@ -999,7 +999,7 @@ function results(expired=false){
 setupInsights({app,request,icon,escapeText,notice,display,examDate,audioPanel,bindPlayers,
   showHome:()=>showHome(),openBank,openReview,refresh:()=>renderCatalogue()});
 {
-  app.innerHTML='<p class="muted">Abriendo SIMULA-GO…</p>';
+  app.innerHTML='<p class="muted">Abriendo TEST-GO…</p>';
   request('/api/config').then(data=>{
     config=data;profile=data.profile;
     const driveMessage=portable?null:new URLSearchParams(location.search).get('drive');

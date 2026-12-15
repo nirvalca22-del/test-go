@@ -24,7 +24,7 @@ export function localAddresses(){
 }
 
 export function desktopNetwork(env,port,enumerate=localAddresses){
-  const enabled=env.SIMULAGO_LAN!=='false';
+  const enabled=env.TESTGO_LAN!=='false';
   let current=[],cachedAt=0;
   function addresses(){
     if(Date.now()-cachedAt>2000){

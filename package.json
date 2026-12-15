@@ -1,6 +1,6 @@
 {
-  "name": "simulacroaudio-ai",
-  "version": "2.12.0",
+  "name": "test-go",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.13" },

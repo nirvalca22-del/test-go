@@ -1,4 +1,4 @@
-package pe.simulago.app;
+package pe.testgo.app;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
@@ -54,7 +54,7 @@ public final class MainActivity extends Activity {
         super.onCreate(state);
         getWindow().setStatusBarColor(GREEN);
         getWindow().setNavigationBarColor(GREEN);
-        preferences = getSharedPreferences("simulago", MODE_PRIVATE);
+        preferences = getSharedPreferences("testgo", MODE_PRIVATE);
         String saved = preferences.getString("server", "");
         showConnection(saved, null);
         if (!saved.isEmpty()) verifyConnection();
@@ -98,14 +98,14 @@ public final class MainActivity extends Activity {
         ImageView icon = new ImageView(this);
         icon.setImageResource(R.mipmap.ic_launcher);
         form.addView(icon, new LinearLayout.LayoutParams(dp(96), dp(96)));
-        TextView title = label("SIMULA-GO", 29);
+        TextView title = label("TEST-GO", 29);
         title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         title.setPadding(0, dp(12), 0, dp(16));
         form.addView(title);
-        TextView guide = label("En la PC, abre SIMULA-GO y pulsa «Conectar celular». Escribe la dirección que muestra y conecta ambos equipos a la misma red privada.", 16);
+        TextView guide = label("En la PC, abre TEST-GO y pulsa «Conectar celular». Escribe la dirección que muestra y conecta ambos equipos a la misma red privada.", 16);
         form.addView(guide);
         address = new EditText(this);
-        address.setHint("http://192.168.1.30:4173");
+        address.setHint("http://192.168.1.30:4174");
         address.setContentDescription("Dirección de la PC");
         address.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         address.setImeOptions(EditorInfo.IME_ACTION_GO);
@@ -142,8 +142,8 @@ public final class MainActivity extends Activity {
     private void pinToHome() {
         if (!canPin()) return;
         ShortcutManager manager = getSystemService(ShortcutManager.class);
-        ShortcutInfo shortcut = new ShortcutInfo.Builder(this, "simula-go")
-            .setShortLabel("SIMULA-GO").setIcon(Icon.createWithResource(this, R.mipmap.ic_launcher))
+        ShortcutInfo shortcut = new ShortcutInfo.Builder(this, "test-go")
+            .setShortLabel("TEST-GO").setIcon(Icon.createWithResource(this, R.mipmap.ic_launcher))
             .setIntent(new Intent(this, MainActivity.class).setAction(Intent.ACTION_VIEW)).build();
         if (manager.requestPinShortcut(shortcut, null)) {
             preferences.edit().putBoolean("askedToPin", true).apply();
@@ -184,12 +184,12 @@ public final class MainActivity extends Activity {
         try {
             candidate = serverAddress(address.getText().toString());
         } catch (Exception invalid) {
-            status.setText("Escribe la dirección de red que aparece en SIMULA-GO en la PC.");
+            status.setText("Escribe la dirección de red que aparece en TEST-GO en la PC.");
             return;
         }
         int attempt = ++connectionAttempt;
         connect.setEnabled(false);
-        status.setText("Conectando con SIMULA-GO…");
+        status.setText("Conectando con TEST-GO…");
         new Thread(() -> {
             boolean verified = false;
             HttpURLConnection connection = null;
@@ -210,7 +210,7 @@ public final class MainActivity extends Activity {
                     }
                     if (size < bytes.length) {
                         JSONObject json = new JSONObject(new String(bytes, 0, size, StandardCharsets.UTF_8));
-                        verified = "simula-go".equals(json.optString("app")) && json.optInt("protocol") == 1;
+                        verified = "test-go".equals(json.optString("app")) && json.optInt("protocol") == 1;
                     }
                 }
             } catch (Exception unavailable) {
@@ -226,10 +226,10 @@ public final class MainActivity extends Activity {
                     showApp(candidate);
                 } else {
                     connect.setEnabled(true);
-                    status.setText("No se pudo conectar. Comprueba la dirección, la red y que SIMULA-GO esté abierto en la PC.");
+                    status.setText("No se pudo conectar. Comprueba la dirección, la red y que TEST-GO esté abierto en la PC.");
                 }
             });
-        }, "simulago-pair").start();
+        }, "testgo-pair").start();
     }
 
     private int port(Uri uri) {

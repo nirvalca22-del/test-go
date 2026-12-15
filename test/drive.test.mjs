@@ -125,12 +125,12 @@ test('el creador publica en Drive, comparte carpetas y guarda el avance',async()
     await creator.repo.saveProgress(studentProfile,examId,{attempt:attemptA,answers:{[demo.preguntas[0].id]:demo.preguntas[0].respuesta_correcta},done:true});
     await creator.client.sync();
 
-    const root=store.byName('SIMULA-GO');
-    assert.deepEqual(root.properties,{simulago:'raiz'});
+    const root=store.byName('TEST-GO');
+    assert.deepEqual(root.properties,{testgo:'raiz'});
     assert.deepEqual(root.parents,['root']);
     const exams=store.byName('Simulacros',root.id), users=store.byName('Usuarios',root.id);
-    assert.equal(exams.properties.simulago,'simulacros');
-    assert.equal(users.properties.simulago,'usuarios');
+    assert.equal(exams.properties.testgo,'simulacros');
+    assert.equal(users.properties.testgo,'usuarios');
     const examFolder=store.byName(examId,exams.id);
     assert.ok(examFolder);
     for(const name of ['simulacro.json','clase.mp3','fuentes.md']){
@@ -140,7 +140,7 @@ test('el creador publica en Drive, comparte carpetas y guarda el avance',async()
     }
     for(const profile of profiles){
       const folder=store.byName(profile.login==='invitado'?'Invitado':profile.login,users.id);
-      assert.deepEqual(folder.properties,{simulago:'usuario',login:profile.login});
+      assert.deepEqual(folder.properties,{testgo:'usuario',login:profile.login});
     }
     const grants=store.posts().map(entry=>entry.name+'|'+entry.role+'|'+entry.emailAddress).sort();
     const expected=[

@@ -131,7 +131,7 @@ export function createProviders(env=process.env,fetcher=fetch){
     catch{throw new JobError('El proveedor devolvió un examen sin formato válido.',502);}
   }
   // Agente de la segunda revisión: un turno de conversación con herramientas (el bucle está en second-pass.mjs).
-  const agentReady=Boolean(env.ANTHROPIC_API_KEY?.trim())&&env.SIMULAGO_AGENT!=='off';
+  const agentReady=Boolean(env.ANTHROPIC_API_KEY?.trim())&&env.TESTGO_AGENT!=='off';
   async function converse({system,tools,messages},signal){
     const result=await send('Anthropic','https://api.anthropic.com/v1/messages',{
       method:'POST',headers:{'x-api-key':env.ANTHROPIC_API_KEY,'anthropic-version':'2026-10-21','Content-Type':'application/json'},

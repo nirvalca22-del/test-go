@@ -19,7 +19,7 @@ async function tool(name,args,signal){
     if(signal?.aborted) throw signal.reason;
     if(error.code==='ENOENT'){
       throw new JobError(process.platform==='win32'?
-        'No se encontró el motor de audio. Abre SIMULA-GO desde el acceso directo de la instalación actualizada.':
+        'No se encontró el motor de audio. Abre TEST-GO desde el acceso directo de la instalación actualizada.':
         'Instala FFmpeg y FFprobe en el servidor para importar MP4 o MP3.',503);
     }
     throw new JobError('No se pudo leer el archivo. Comprueba que el MP4 o MP3 se reproduzca.');

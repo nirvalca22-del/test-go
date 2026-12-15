@@ -3,7 +3,7 @@ export async function api(path,{method='GET',data,keepalive=false}={}){
   try{
     response=await fetch(path,{method,cache:'no-store',keepalive,signal:AbortSignal.timeout(45000),
       ...(data?{headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{})});
-  }catch{throw new Error('No se pudo conectar con el servidor de SIMULA-GO.');}
+  }catch{throw new Error('No se pudo conectar con el servidor de TEST-GO.');}
   let result;
   try{result=await response.json();}
   catch{throw new Error('El servidor devolvió una respuesta inesperada.');}

@@ -60,7 +60,7 @@ test('modo de prueba y audio por rangos disponibles sin credenciales',async()=>{
   assert.equal(config.ready,false);
   assert.match(config.reason,/OPENAI_API_KEY/);
   const html=await fetch(url).then(response=>response.text());
-  assert.match(html,/<title>SIMULA-GO<\/title>/);
+  assert.match(html,/<title>TEST-GO<\/title>/);
   const ranged=await fetch(url+'/demo.mp3',{headers:{Range:'bytes=0-127'}});
   assert.equal(ranged.status,206);
   assert.equal((await ranged.arrayBuffer()).byteLength,128);

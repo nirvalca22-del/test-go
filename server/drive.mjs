@@ -1,6 +1,6 @@
-// Google Drive como depósito central de SIMULA-GO.
+// Google Drive como depósito central de TEST-GO.
 //
-// Carpeta «SIMULA-GO» en el Drive del creador:
+// Carpeta «TEST-GO» en el Drive del creador:
 //   Simulacros/<id>/…        lo publica solo la PC del creador; los alumnos lo leen.
 //   Usuarios/<correo>/…      avance de cada alumno; solo ese alumno (y el creador) puede escribir.
 //
@@ -25,7 +25,7 @@ const folderMime='application/vnd.google-apps.folder';
 const tokenEndpoint='https://oauth2.googleapis.com/token';
 const base='https://www.googleapis.com/drive/v3';
 const uploads='https://www.googleapis.com/upload/drive/v3';
-const ROOT='SIMULA-GO';
+const ROOT='TEST-GO';
 const SCOPES='openid email https://www.googleapis.com/auth/drive.file https://www.googleapis.com/auth/drive.readonly';
 const quote=value=>"'"+String(value).replaceAll('\\','\\\\').replaceAll("'","\\'")+"'";
 const properties=entry=>entry?.appProperties||{};
@@ -80,7 +80,7 @@ export function clientFromJson(text){
 export function createDrive(env,repo,{request=fetch,interval=10*60*1000}={}){
   const file=join(repo.root,'drive-private.json');
   const configFile=join(repo.root,'drive-config.json');
-  const redirect=env.GOOGLE_REDIRECT_URI||'http://localhost:'+(Number(env.PORT)||4173)+'/api/drive/callback';
+  const redirect=env.GOOGLE_REDIRECT_URI||'http://localhost:'+(Number(env.PORT)||4174)+'/api/drive/callback';
   const states=new Map();
   let cachedToken,work,last='',error='',scheduled,folderId='',notify,timer,client;
   const stateTime=10*60*1000;
@@ -416,18 +416,18 @@ export function createDrive(env,repo,{request=fetch,interval=10*60*1000}={}){
   }
 
   async function creatorSync(linked){
-    const root=await ensureFolder('root',ROOT,await listing('root'),{simulago:'raiz'});
+    const root=await ensureFolder('root',ROOT,await listing('root'),{testgo:'raiz'});
     folderId=root;
     const rootChildren=await listing(root);
-    const exams=await ensureFolder(root,'Simulacros',rootChildren,{simulago:'simulacros'});
-    const users=await ensureFolder(root,'Usuarios',rootChildren,{simulago:'usuarios'});
+    const exams=await ensureFolder(root,'Simulacros',rootChildren,{testgo:'simulacros'});
+    const users=await ensureFolder(root,'Usuarios',rootChildren,{testgo:'usuarios'});
     await syncExams(exams,{publish:true});
     const subfolders=await listing(users);
     await syncProfiles(users,subfolders);
     const shared=new Set(linked.shared||[]);
     for(const profile of profiles){
       const folder=await ensureFolder(users,userFile(profile),subfolders,
-        {simulago:'usuario',login:profile.login});
+        {testgo:'usuario',login:profile.login});
       if(!profile.admin&&profile.login.includes('@')){
         const key=profile.login+':'+folder+':'+exams;
         if(!shared.has(key)){
@@ -444,10 +444,10 @@ export function createDrive(env,repo,{request=fetch,interval=10*60*1000}={}){
 
   async function studentSync(linked){
     const profile=profiles.find(item=>item.login===linked.email);
-    const marked=value=>`properties has { key='simulago' and value='${value}' } and trashed = false`;
+    const marked=value=>`properties has { key='testgo' and value='${value}' } and trashed = false`;
     const exams=(await search(marked('simulacros')+' and '+quote(account)+' in owners'))[0];
     const mine=(await search(marked('usuario')+` and properties has { key='login' and value=${quote(profile.login)} } and `+quote(account)+' in owners'))[0];
-    if(!exams||!mine) throw new JobError('El creador aún no compartió las carpetas. Pide que abra SIMULA-GO en su PC y pulse «Sincronizar ahora».',409);
+    if(!exams||!mine) throw new JobError('El creador aún no compartió las carpetas. Pide que abra TEST-GO en su PC y pulse «Sincronizar ahora».',409);
     folderId=exams.id;
     await syncExams(exams.id,{publish:false});
     await syncProgress(mine.id,profile,examId=>examId+OWN);
@@ -475,7 +475,7 @@ export function createDrive(env,repo,{request=fetch,interval=10*60*1000}={}){
     scheduled.unref?.();
   }
   // Sincronización periódica: los alumnos reciben los simulacros nuevos y el creador los avances.
-  // Al abrir SIMULA-GO se sincroniza enseguida (y crea la carpeta SIMULA-GO en el Drive del creador).
+  // Al abrir TEST-GO se sincroniza enseguida (y crea la carpeta TEST-GO en el Drive del creador).
   let first;
   if(interval>0){
     first=setTimeout(()=>void link().then(linked=>linked&&sync()).catch(()=>{}),4000);

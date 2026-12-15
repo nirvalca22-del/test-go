@@ -10,7 +10,7 @@ export const demoProfiles=Object.freeze([
   {id:'demo-usuario-03',login:'usuario03@demo.local',name:'Usuario 03',admin:false},
   {id:'demo-invitado',login:'invitado',name:'Invitado',admin:false}
 ]);
-const demoStorageKey='simulacroaudio-demo-v1';
+const demoStorageKey='testgo-demo-v1';
 const demoTime=()=>new Date().toISOString();
 const demoRecord=(id=demoExamId,title=demo.titulo_simulacro,group='diario')=>({id,title,group,updated:demoTime()});
 

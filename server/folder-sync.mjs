@@ -1,13 +1,13 @@
 // Sincronización sin configuración mediante Google Drive para escritorio.
 //
 // Si en la PC está instalado Google Drive para escritorio (unidad «G:\Mi unidad» o similar),
-// SIMULA-GO guarda y lee sus datos en «Mi unidad\SIMULA-GO» y Google se encarga de subirlos y
+// TEST-GO guarda y lee sus datos en «Mi unidad\TEST-GO» y Google se encarga de subirlos y
 // bajarlos. No hace falta cliente OAuth, archivo JSON ni código: basta con iniciar sesión en
 // Drive para escritorio con la cuenta del creador en cada PC.
 //
-//   SIMULA-GO/Simulacros/<id>/simulacro.json + archivos   (gana la versión con «updated» más reciente)
-//   SIMULA-GO/Usuarios/<correo>/<id>.json                 (avance: se combinan los intentos de todas las PC)
-//   SIMULA-GO/Usuarios/perfiles.json                      (alumnos: gana la versión más reciente)
+//   TEST-GO/Simulacros/<id>/simulacro.json + archivos   (gana la versión con «updated» más reciente)
+//   TEST-GO/Usuarios/<correo>/<id>.json                 (avance: se combinan los intentos de todas las PC)
+//   TEST-GO/Usuarios/perfiles.json                      (alumnos: gana la versión más reciente)
 import {existsSync} from 'node:fs';
 import {copyFile,mkdir,readdir,rename,rm,stat} from 'node:fs/promises';
 import {join} from 'node:path';
@@ -15,13 +15,13 @@ import {randomBytes} from 'node:crypto';
 import {profiles,validId,userFile,recordFiles,readJson,atomicJson,version,saveProfiles,profilesStamp,PROFILES_STAMP} from './repository.mjs';
 import {mergeProgress} from './drive.mjs';
 
-const ROOT='SIMULA-GO';
+const ROOT='TEST-GO';
 const NAMES=['Mi unidad','My Drive'];
 
-// Busca la carpeta raíz de Drive para escritorio. SIMULAGO_SYNC_DIR la fija a mano.
+// Busca la carpeta raíz de Drive para escritorio. TESTGO_SYNC_DIR la fija a mano.
 export function findDriveFolder(env=process.env,{exists=existsSync,platform=process.platform}={}){
-  if(env.SIMULAGO_SYNC_DIR) return exists(env.SIMULAGO_SYNC_DIR)?env.SIMULAGO_SYNC_DIR:'';
-  if(env.SIMULAGO_SYNC==='off') return '';
+  if(env.TESTGO_SYNC_DIR) return exists(env.TESTGO_SYNC_DIR)?env.TESTGO_SYNC_DIR:'';
+  if(env.TESTGO_SYNC==='off') return '';
   const candidates=[];
   if(platform==='win32') for(const letter of 'GDEFHIJKLMNOPQRSTUVWXYZ') for(const name of NAMES) candidates.push(letter+':\\'+name);
   const home=env.USERPROFILE||env.HOME||'';

@@ -1,6 +1,6 @@
 // 1 · Bandeja de importación automática.
 // El creador deja el MP4 (o MP3) de la clase y el PDF del cuestionario en la carpeta
-// «Bandeja» de los datos de SIMULA-GO. Cada carpeta interna corresponde a un tipo de
+// «Bandeja» de los datos de TEST-GO. Cada carpeta interna corresponde a un tipo de
 // simulacro; los archivos sueltos van a «Simulacro del día». Los pares se forman por la
 // fecha del nombre (20.02.24, 20-02-2024, 2024-02-20…) o, si en la carpeta hay solo un
 // audio y un PDF, entre ellos. Cuando un archivo deja de crecer, se importa y el original
@@ -90,7 +90,7 @@ export function createInbox({root,intake,interval=20000,settle=15000,enabled=tru
     await stat(guide).catch(()=>writeFile(guide,'Deja aquí el MP4 (o MP3) de la clase y el PDF del cuestionario.\r\n'+
       'Archivos sueltos: Simulacro del día. Para otro tipo, usa su carpeta.\r\n'+
       'Para emparejar varios a la vez, incluye la fecha en ambos nombres (por ejemplo 20.02.24).\r\n'+
-      'SIMULA-GO los importa solo y mueve los originales a "Procesados".\r\n'));
+      'TEST-GO los importa solo y mueve los originales a "Procesados".\r\n'));
   }
   // Un archivo está listo cuando su tamaño no cambió desde la revisión anterior y no se modificó hace poco.
   async function ready(path){

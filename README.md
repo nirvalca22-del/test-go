@@ -1,23 +1,23 @@
-# SIMULA-GO 2.12.0
+# TEST-GO 2.12.0
 
 Aplicación web independiente. Importa una clase, reconstruye un cuestionario interactivo, conserva el avance por usuario y reproduce la voz original al revisar las respuestas.
 
 ## Novedades de 2.12.0 · Sincronización sin configuración
 
-- **Google Drive para escritorio.** Si la PC tiene instalado Google Drive para escritorio con la cuenta del creador, SIMULA-GO lo
-  detecta solo (`G:\Mi unidad`, `Mi unidad` o `My Drive`) y sincroniza en `Mi unidad\SIMULA-GO`: simulacros con sus audios,
+- **Google Drive para escritorio.** Si la PC tiene instalado Google Drive para escritorio con la cuenta del creador, TEST-GO lo
+  detecta solo (`G:\Mi unidad`, `Mi unidad` o `My Drive`) y sincroniza en `Mi unidad\TEST-GO`: simulacros con sus audios,
   avances (se combinan los intentos de todas las PC), estadísticas y la lista de alumnos. Al abrir la app, tras cada cambio y cada
-  2 minutos. No hace falta cliente OAuth, archivo JSON ni código. `SIMULAGO_SYNC_DIR` fija otra carpeta; `SIMULAGO_SYNC=off` la apaga.
+  2 minutos. No hace falta cliente OAuth, archivo JSON ni código. `TESTGO_SYNC_DIR` fija otra carpeta; `TESTGO_SYNC=off` la apaga.
 - Con esa carpeta activa, la PC del creador no usa además la API de Drive. La API (cliente OAuth) sigue siendo necesaria solo
   para que los alumnos sincronicen desde sus propias PC.
 
 ## Novedades de 2.11.0 · Drive con un botón y verificación cruzada
 
-- **Google Drive sin importar archivos.** El recuadro ya no tiene selector de archivos. La primera vez en cada PC, SIMULA-GO
+- **Google Drive sin importar archivos.** El recuadro ya no tiene selector de archivos. La primera vez en cada PC, TEST-GO
   detecta solo el archivo `client_secret….json` de Google Cloud en Descargas, Escritorio o Documentos (o lo trae el instalador
-  personal con `SIMULAGO_DRIVE_CLIENT_SEED`); luego se pulsa *Conectar con Google* una sola vez.
+  personal con `TESTGO_DRIVE_CLIENT_SEED`); luego se pulsa *Conectar con Google* una sola vez.
 - **Guardar y actualizar en Drive.** Un botón sube lo hecho en esta PC y trae lo hecho en las otras: simulacros, avances,
-  estadísticas y también la lista de alumnos (`SIMULA-GO/Usuarios/perfiles.json`, gana la versión más reciente). Además se
+  estadísticas y también la lista de alumnos (`TEST-GO/Usuarios/perfiles.json`, gana la versión más reciente). Además se
   sincroniza solo al abrir la app, tras cada importación o cambio y cada 10 minutos.
 - **Verificación cruzada y revisión minuciosa.** La segunda revisión agrega una búsqueda en toda la clase (no solo entre vecinas)
   y una verificación cruzada: una clave se confirma sola si coinciden dos fuentes independientes (clave escrita, explicación de la
@@ -27,19 +27,19 @@ Aplicación web independiente. Importa una clase, reconstruye un cuestionario in
 ## Novedades de 2.10.0 · Sin importación por Drive
 
 - **Se retiró la importación desde Drive** (carpeta «PARA IMPORTAR», ícono de actualizar e importación nocturna). Los simulacros
-  se importan solo desde *Importar simulacro*. Drive sigue guardando y sincronizando `SIMULA-GO/Simulacros` y `SIMULA-GO/Usuarios`.
+  se importan solo desde *Importar simulacro*. Drive sigue guardando y sincronizando `TEST-GO/Simulacros` y `TEST-GO/Usuarios`.
   El aviso flotante sigue mostrando el avance de las importaciones en curso.
 
 ## Novedades de 2.9.0 · Drive como centro y pantalla más limpia
 
-- **Carpeta «SIMULA-GO» en Drive.** Al abrir SIMULA-GO en la PC del creador con Drive vinculado se sincroniza enseguida y se crea
-  `SIMULA-GO/` con `Simulacros/` (simulacros, audio y fuentes), `Usuarios/` (avance, intentos y notas de cada usuario, de donde salen
+- **Carpeta «TEST-GO» en Drive.** Al abrir TEST-GO en la PC del creador con Drive vinculado se sincroniza enseguida y se crea
+  `TEST-GO/` con `Simulacros/` (simulacros, audio y fuentes), `Usuarios/` (avance, intentos y notas de cada usuario, de donde salen
   estadísticas y rankings) y `PARA IMPORTAR/` con una subcarpeta por tipo. Luego se sincroniza cada 10 minutos.
 - **PARA IMPORTAR con un solo ícono.** Junto a *Cerrar sesión* hay un ícono de actualizar con el número de simulacros que esperan en
   Drive. Se importa solo de 02:00 a 08:00 (hasta 4 por día); el ícono lo adelanta en cualquier momento. Descarga, procesa y guarda
   en segundo plano, con un aviso flotante del avance. También lee cualquier otra carpeta «PARA IMPORTAR» de tu Drive.
   Reconoce dos PDF por fecha: el «Sin marcar» es el cuestionario y el otro, las diapositivas; acepta fechas como «(28. 01.25)».
-- **Sin Bandeja automática.** El panel y la carpeta local se retiraron (se puede reactivar con `SIMULAGO_INBOX=on`).
+- **Sin Bandeja automática.** El panel y la carpeta local se retiraron (se puede reactivar con `TESTGO_INBOX=on`).
 - **Importar simulacro compacto.** Solo queda el recuadro principal para arrastrar o elegir los archivos.
 
 ## Novedades de 2.8.0 · Correcciones de uso real
@@ -49,7 +49,7 @@ Aplicación web independiente. Importa una clase, reconstruye un cuestionario in
   *Sustento de la diapositiva*. Los simulacros ya importados se corrigen solos al abrirlos.
 - **Carpeta «PARA IMPORTAR» en Google Drive (creador).** Sube a esa carpeta de tu Drive los MP4 y PDF con la misma fecha en el
   nombre (sueltos: Simulacro del día; en subcarpetas con el nombre del tipo para los demás). Entre las 02:00 y las 08:00
-  SIMULA-GO descarga hasta 4 por día a la Bandeja y los importa solo. Si la carpeta está vacía, todo sigue manual.
+  TEST-GO descarga hasta 4 por día a la Bandeja y los importa solo. Si la carpeta está vacía, todo sigue manual.
   El botón *Traer ahora* adelanta la descarga dentro del cupo del día.
 - **Segunda revisión minuciosa.** *Volver a analizar las fuentes* busca lo que falta entre las preguntas vecinas ya vinculadas
   (texto, audio y clave dicha por la docente). Con `ANTHROPIC_API_KEY` en `.env` además trabaja un agente con herramientas
@@ -68,7 +68,7 @@ Aplicación web independiente. Importa una clase, reconstruye un cuestionario in
 
 ## Novedades de 2.6.0 · Seguimiento diario
 
-- **Bandeja automática (creador).** Deja el MP4 (o MP3) y el PDF en la carpeta `Bandeja` de los datos de SIMULA-GO
+- **Bandeja automática (creador).** Deja el MP4 (o MP3) y el PDF en la carpeta `Bandeja` de los datos de TEST-GO
   (archivos sueltos: Simulacro del día; para otro tipo, su subcarpeta). Se emparejan por la fecha del nombre
   (`20.02.24`, `20-02-2024`, `2024-02-20`) o, si solo hay un audio y un PDF, entre sí. Cuando el archivo deja de
   crecer se importa solo y los originales pasan a `Procesados` (o a `Con errores`, con el motivo en el panel).
@@ -87,9 +87,9 @@ Aplicación web independiente. Importa una clase, reconstruye un cuestionario in
 
 ## Novedades de 2.5.0 · Drive del creador como depósito central
 
-- **Simulacros en el Drive de nirvalca22@gmail.com.** La PC del creador publica cada importación en **SIMULA-GO/Simulacros**. Las PCs de los alumnos la descargan sola.
+- **Simulacros en el Drive de nirvalca22@gmail.com.** La PC del creador publica cada importación en **TEST-GO/Simulacros**. Las PCs de los alumnos la descargan sola.
 - **Permisos reales.** Google Drive comparte los simulacros con los alumnos como *solo lectura* y la subcarpeta de cada alumno como editable solo por ese alumno. Una PC de alumno no puede importar ni editar.
-- **Avance independiente.** Cada alumno guarda su avance en `SIMULA-GO/Usuarios/<su correo>`, también si resuelve en su propia PC. El creador ve todos los avances.
+- **Avance independiente.** Cada alumno guarda su avance en `TEST-GO/Usuarios/<su correo>`, también si resuelve en su propia PC. El creador ve todos los avances.
 - **Configuración desde la pantalla.** El creador elige el JSON del cliente de Google y comparte un **código de invitación**. Los alumnos lo pegan y conectan su propia cuenta. Ya no hace falta editar `.env`.
 - **Sincronización periódica** cada 10 minutos, además de la que corre tras cada cambio.
 
@@ -116,18 +116,18 @@ Probado con el caso real del 20/02/2024 (MP4 de 1 h 48 min + PDF de 20 preguntas
 
 ## Instalar y conectar
 
-1. **Windows de 64 bits.** Abre `SIMULA-GO_2-9-0_Instalar_Windows_x64.exe`. Crea el acceso directo **SIMULA-GO** con el cuervo verde y abre la aplicación en tu navegador. La edición distribuida lleva el motor Node.js incluido. La instalación es por usuario.
-2. **Android.** Instala `SIMULA-GO_Android.apk`. Si Android pide autorización para instalar el archivo desde tu navegador o gestor de archivos, concédela para esta instalación. Acepta la solicitud de añadir el icono a la pantalla de inicio o usa **Añadir a pantalla de inicio** dentro de la aplicación.
-3. **Conectar el celular.** En la PC inicia sesión y abre **Conectar celular**. Escribe en Android la dirección que muestra, por ejemplo `http://192.168.1.30:4173`. Cuando cambie la red o la dirección de la PC, usa **Cambiar PC**. Si Windows solicita acceso de red para el servidor, permite las redes privadas.
-4. **iPhone.** Abre esa misma dirección en Safari. En **Compartir**, selecciona **Añadir a pantalla de inicio** y activa **Abrir como app web** si aparece. El icono se añade con el nombre **SIMULA-GO**. [Guía de Apple](https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios)
+1. **Windows de 64 bits.** Abre `TEST-GO_2-9-0_Instalar_Windows_x64.exe`. Crea el acceso directo **TEST-GO** con el cuervo verde y abre la aplicación en tu navegador. La edición distribuida lleva el motor Node.js incluido. La instalación es por usuario.
+2. **Android.** Instala `TEST-GO_Android.apk`. Si Android pide autorización para instalar el archivo desde tu navegador o gestor de archivos, concédela para esta instalación. Acepta la solicitud de añadir el icono a la pantalla de inicio o usa **Añadir a pantalla de inicio** dentro de la aplicación.
+3. **Conectar el celular.** En la PC inicia sesión y abre **Conectar celular**. Escribe en Android la dirección que muestra, por ejemplo `http://192.168.1.30:4174`. Cuando cambie la red o la dirección de la PC, usa **Cambiar PC**. Si Windows solicita acceso de red para el servidor, permite las redes privadas.
+4. **iPhone.** Abre esa misma dirección en Safari. En **Compartir**, selecciona **Añadir a pantalla de inicio** y activa **Abrir como app web** si aparece. El icono se añade con el nombre **TEST-GO**. [Guía de Apple](https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios)
 
 En cada equipo inicia sesión con uno de los correos autorizados o escribe `invitado`. La contraseña inicial compartida es `1234`. El creador puede importar, organizar y eliminar simulacros. El número de cada categoría se actualiza cuando se confirma un cambio en el repositorio. En cada cuenta se conserva el propio avance.
 
-La PC y el celular necesitan la misma red privada y el servidor de la PC debe seguir funcionando. El repositorio vive en la PC. El respaldo en Drive se puede vincular por separado desde la PC y la sincronización entre dispositivos de la misma red funciona sin esa vinculación. Para desactivar el acceso desde otros equipos, configura `SIMULAGO_LAN=false` en `.env`. Para operar desde Internet se requiere un servidor accesible por HTTPS y una configuración de acceso adecuada.
+La PC y el celular necesitan la misma red privada y el servidor de la PC debe seguir funcionando. El repositorio vive en la PC. El respaldo en Drive se puede vincular por separado desde la PC y la sincronización entre dispositivos de la misma red funciona sin esa vinculación. Para desactivar el acceso desde otros equipos, configura `TESTGO_LAN=false` en `.env`. Para operar desde Internet se requiere un servidor accesible por HTTPS y una configuración de acceso adecuada.
 
 ## Actualizar conservando el avance
 
-- Si usabas la aplicación instalada con el ejecutable suelto, abre el nuevo instalador. Mantiene los datos de `%LOCALAPPDATA%\SimulacroAudioAI`.
+- Si usabas la aplicación instalada con el ejecutable suelto, abre el nuevo instalador. Mantiene los datos de `%LOCALAPPDATA%\TestGoAI`.
 - Si usabas una carpeta de proyecto, copia primero el instalador a la carpeta donde están `server/`, `data/` y la configuración. El acceso directo conservará esa ubicación. Una ruta personalizada `DATA_DIR` conserva prioridad.
 - Si aparece un aviso de versión anterior abierta, espera a que termine cualquier importación y acepta reiniciar el servidor. Para cambiar de PC, conserva por separado `data/` y tu `.env`.
 - Si administras el servidor directamente, puedes seguir ejecutando `npm start` con Node.js 22.13 o posterior. Ese comando usa `HOST` y `PORT` de la configuración. El lanzador de Windows configura automáticamente el acceso por la red privada.
@@ -172,10 +172,10 @@ La aplicación sube al servidor cada archivo por separado y prepara la voz en tr
 
 ## Google Drive: depósito central en el Drive del creador
 
-Todo queda en la carpeta **SIMULA-GO** del Drive de `nirvalca22@gmail.com`:
+Todo queda en la carpeta **TEST-GO** del Drive de `nirvalca22@gmail.com`:
 
 ```
-SIMULA-GO/
+TEST-GO/
   Simulacros/<id>/        simulacro.json, clase.mp3, fuentes.md…   (solo el creador escribe)
   Usuarios/<correo>/      <id>.json y <id>.propio.json            (avance de ese alumno)
 ```
@@ -184,31 +184,31 @@ Los permisos los aplica Google Drive. La PC del creador comparte **Simulacros** 
 
 ### 1. Crear el cliente de Google (una sola vez, con nirvalca22@gmail.com)
 
-1. Entra a [console.cloud.google.com](https://console.cloud.google.com) con `nirvalca22@gmail.com` y crea un proyecto llamado `SIMULA-GO`.
+1. Entra a [console.cloud.google.com](https://console.cloud.google.com) con `nirvalca22@gmail.com` y crea un proyecto llamado `TEST-GO`.
 2. En **APIs y servicios → Biblioteca**, busca **Google Drive API** y pulsa **Habilitar**.
 3. En **Google Auth Platform** (pantalla de consentimiento):
-   1. Elige tipo **Externo**, nombre `SIMULA-GO` y tu correo de soporte.
+   1. Elige tipo **Externo**, nombre `TEST-GO` y tu correo de soporte.
    2. En **Acceso a los datos**, agrega los permisos `.../auth/drive.file` y `.../auth/drive.readonly`.
    3. En **Público**, pulsa **Publicar la app** para pasarla a **En producción**. Si la dejas en *Prueba*, Google corta la sincronización cada 7 días. No hace falta la verificación de Google para un grupo pequeño.
 4. En **Clientes**, pulsa **Crear cliente** y elige el tipo **App de escritorio**. Descarga el archivo JSON (`client_secret_….json`).
 
 ### 2. Vincular la PC del creador
 
-1. Abre SIMULA-GO en la PC e ingresa como creador.
+1. Abre TEST-GO en la PC e ingresa como creador.
 2. En el panel **Google Drive**, elige el archivo JSON y pulsa **Guardar configuración**.
 3. Pulsa **Conectar Drive** e inicia sesión con `nirvalca22@gmail.com`.
-   - Google mostrará «Google no verificó esta app». Pulsa **Configuración avanzada** y luego **Ir a SIMULA-GO**. Acepta los permisos.
-4. Pulsa **Sincronizar ahora**. Se crea la carpeta **SIMULA-GO**, se suben los simulacros y se comparten las carpetas con los alumnos.
+   - Google mostrará «Google no verificó esta app». Pulsa **Configuración avanzada** y luego **Ir a TEST-GO**. Acepta los permisos.
+4. Pulsa **Sincronizar ahora**. Se crea la carpeta **TEST-GO**, se suben los simulacros y se comparten las carpetas con los alumnos.
 5. Abre **Invitar a los alumnos** y copia el código `SGO1-…`. Envíalo a cada alumno, por ejemplo por WhatsApp.
 
 ### 3. Vincular la PC de cada alumno
 
-1. Instala SIMULA-GO e ingresa con tu correo. La contraseña inicial es `1234`.
+1. Instala TEST-GO e ingresa con tu correo. La contraseña inicial es `1234`.
 2. En **Google Drive**, pega el código de invitación y pulsa **Guardar configuración**.
 3. Pulsa **Conectar Drive** con **tu propia** cuenta de Google. Debe ser el mismo correo con el que ingresaste a la aplicación. Acepta el aviso de app no verificada como en el paso anterior.
 4. Los simulacros llegan solos. Tu avance se guarda en tu subcarpeta del Drive del creador.
 
-La sincronización corre al vincular, después de cada importación o intento y cada 10 minutos mientras SIMULA-GO está abierto. La vinculación se hace desde la propia PC, no desde el celular. Los celulares conectados por la red local a una PC usan la vinculación de esa PC.
+La sincronización corre al vincular, después de cada importación o intento y cada 10 minutos mientras TEST-GO está abierto. La vinculación se hace desde la propia PC, no desde el celular. Los celulares conectados por la red local a una PC usan la vinculación de esa PC.
 
 Los alumnos autorizados se definen en `data/perfiles.json` (ver "Perfiles privados" más abajo); los correos no se publican.
 
@@ -224,11 +224,11 @@ Ejecuta `npm test` con FFmpeg disponible (72 pruebas en 2.9.0). Las pruebas cubr
 
 ## Compilar los instaladores
 
-- `bash scripts/build-windows.sh` compila el ejecutable con Go y Python 3. Para incluir el motor, define `SIMULAGO_NODE_EXE` y `SIMULAGO_NODE_LICENSE` con el ejecutable y la licencia de la distribución oficial indicados en `launcher/runtime.go`. Si se omiten, la primera apertura descarga el motor verificado cuando falta.
-- Para incluir el motor de audio en un instalador de Windows, compílalo con `scripts/build-media-tools.sh` y configura `SIMULAGO_MEDIA_BIN` con la carpeta de binarios y `SIMULAGO_MEDIA_SOURCES` con los archivos fuente de FFmpeg y LAME al ejecutar `scripts/build-windows.sh`. Consulta `server/vendor/FFmpeg.md`.
-- Si incluyes el transcriptor local en Windows, proporciona `SIMULAGO_WHISPER_BIN` y `SIMULAGO_WHISPER_LICENSE`. Para empaquetar la variante AVX2 opcional, define también `SIMULAGO_WHISPER_AVX2_BIN`. Se usó la versión [whisper.cpp 1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6).
-- `bash scripts/build-android.sh` usa `ANDROID_TOOLS`, `ANDROID_JAR` y `ECJ_JAR` con los componentes de compilación de Android. Para firmar define `SIMULAGO_KEYSTORE` y `SIMULAGO_STOREPASS_FILE`. Las actualizaciones de un APK instalado requieren la misma clave de firma. Guarda esa clave por separado.
-- `node scripts/portable-demo.mjs SIMULA-GO_Demo.html` prepara la demostración para abrir sin servicio.
+- `bash scripts/build-windows.sh` compila el ejecutable con Go y Python 3. Para incluir el motor, define `TESTGO_NODE_EXE` y `TESTGO_NODE_LICENSE` con el ejecutable y la licencia de la distribución oficial indicados en `launcher/runtime.go`. Si se omiten, la primera apertura descarga el motor verificado cuando falta.
+- Para incluir el motor de audio en un instalador de Windows, compílalo con `scripts/build-media-tools.sh` y configura `TESTGO_MEDIA_BIN` con la carpeta de binarios y `TESTGO_MEDIA_SOURCES` con los archivos fuente de FFmpeg y LAME al ejecutar `scripts/build-windows.sh`. Consulta `server/vendor/FFmpeg.md`.
+- Si incluyes el transcriptor local en Windows, proporciona `TESTGO_WHISPER_BIN` y `TESTGO_WHISPER_LICENSE`. Para empaquetar la variante AVX2 opcional, define también `TESTGO_WHISPER_AVX2_BIN`. Se usó la versión [whisper.cpp 1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6).
+- `bash scripts/build-android.sh` usa `ANDROID_TOOLS`, `ANDROID_JAR` y `ECJ_JAR` con los componentes de compilación de Android. Para firmar define `TESTGO_KEYSTORE` y `TESTGO_STOREPASS_FILE`. Las actualizaciones de un APK instalado requieren la misma clave de firma. Guarda esa clave por separado.
+- `node scripts/portable-demo.mjs TEST-GO_Demo.html` prepara la demostración para abrir sin servicio.
 
 ## Perfiles privados (correos reales)
 

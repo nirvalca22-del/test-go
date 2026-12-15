@@ -26,11 +26,11 @@ import {readFile} from 'node:fs/promises';
 const publicDir=resolve(dirname(fileURLToPath(import.meta.url)),'../public');
 const mime={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',
   mp3:'audio/mpeg',svg:'image/svg+xml',json:'application/json; charset=utf-8',png:'image/png',webmanifest:'application/manifest+json',woff2:'font/woff2'};
-const assets=new Set(['index.html','style.css','app.js','audio.js','quiz.js','demo.js','demo.mp3','icon.svg','categories.js','insights.js','session.js','demo-local.js','simula-go-192.png','simula-go-512.png','simula-go-180.png','manifest.webmanifest','review.js']);
+const assets=new Set(['index.html','style.css','app.js','audio.js','quiz.js','demo.js','demo.mp3','icon.svg','categories.js','insights.js','session.js','demo-local.js','test-go-192.png','test-go-512.png','test-go-180.png','manifest.webmanifest','review.js']);
 const jobPath=/^\/api\/jobs\/([\da-f-]{36})(?:\/(media|questionnaire|presentation|transcript|start))?$/i;
 const examPath=/^\/api\/exams\/([\da-f-]{36})(?:\/(audio|transcripcion|progreso|reprocesar|extracto|revision)(?:\/(ranking|\d{1,3}))?)?$/i;
 const formats={media:['.mp4','.mp3'],questionnaire:['.pdf'],presentation:['.ppt','.pptx','.pdf'],transcript:['.md']};
-const appVersion='2.12.0';
+const appVersion='1.0.0';
 const dataFolder=fileURLToPath(new URL('../data',import.meta.url));
 
 async function payload(req){
@@ -98,9 +98,9 @@ function limits(value,fallback,min,max){
 
 export function makeServer({env=process.env,providers=createProviders(env),processVideo=processClass,
   repository=createRepository(resolve(env.DATA_DIR||dataFolder)),drive=createDrive(env,repository),network,
-  // Google Drive para escritorio: solo en la app de escritorio (o con SIMULAGO_SYNC_DIR).
-  folder=createFolderSync({repo:repository,env,locate:()=>env.SAA_INSTANCE||env.SIMULAGO_SYNC_DIR?findDriveFolder(env):'',
-    interval:limits(env.SIMULAGO_SYNC_SECONDS,120,10,3600)*1000})}={}){
+  // Google Drive para escritorio: solo en la app de escritorio (o con TESTGO_SYNC_DIR).
+  folder=createFolderSync({repo:repository,env,locate:()=>env.SAA_INSTANCE||env.TESTGO_SYNC_DIR?findDriveFolder(env):'',
+    interval:limits(env.TESTGO_SYNC_SECONDS,120,10,3600)*1000})}={}){
   const maxMB=limits(env.MAX_UPLOAD_MB,600,1,1024),maxDocs=80;
   const maxDuration=limits(env.MAX_VIDEO_MINUTES,150,1,180)*60;
   function fileSpec(role,description){
@@ -219,8 +219,8 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     return id;
   }
   const inbox=createInbox({root:repository.root,intake:intakeInbox,
-    enabled:env.SIMULAGO_INBOX==='on',
-    interval:limits(env.SIMULAGO_INBOX_SECONDS,20,1,3600)*1000,settle:limits(env.SIMULAGO_INBOX_SETTLE,15,0,600)*1000});
+    enabled:env.TESTGO_INBOX==='on',
+    interval:limits(env.TESTGO_INBOX_SECONDS,20,1,3600)*1000,settle:limits(env.TESTGO_INBOX_SETTLE,15,0,600)*1000});
   async function membersProgress(rows){
     const people=profiles.filter(person=>person.login!=='invitado');
     return Promise.all(people.map(async person=>({profile:person,progress:await repository.progressMap(person,rows)})));
@@ -294,7 +294,7 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     if(url.pathname==='/api/health'&&req.method==='GET'&&env.SAA_INSTANCE){
       return json(res,200,{instance:env.SAA_INSTANCE});
     }
-    if(url.pathname==='/api/mobile'&&req.method==='GET') return json(res,200,{app:'simula-go',protocol:1});
+    if(url.pathname==='/api/mobile'&&req.method==='GET') return json(res,200,{app:'test-go',protocol:1});
     if(url.pathname==='/api/connect'&&req.method==='GET'){
       authenticated();
       return json(res,200,{addresses:network?.addresses()||[]});
@@ -388,7 +388,7 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
       const [removed]=list.splice(index,1);
       let warning='';
       try{await drive.revoke?.(removed.login);}
-      catch{warning=' No se pudo retirar el acceso en Drive: hazlo desde la carpeta SIMULA-GO de tu Drive.';}
+      catch{warning=' No se pudo retirar el acceso en Drive: hazlo desde la carpeta TEST-GO de tu Drive.';}
       await saveProfiles(repository.root,list);
       return json(res,200,{ok:true,message:removed.name+' ya no puede ingresar. Su avance se conserva.'+warning});
     }
@@ -660,7 +660,7 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     drive.close();
     folder.stop();
     for(const job of jobs.values()){
-      // Los trabajos en cola o en curso se conservan para reanudarlos al volver a abrir SIMULA-GO.
+      // Los trabajos en cola o en curso se conservan para reanudarlos al volver a abrir TEST-GO.
       if(['queued','working'].includes(job.state)) job.keep=true;
       job.controller.abort(new Error('Servidor cerrado'));
       if(!job.keep) void discard(job);
@@ -670,11 +670,11 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
 }
 
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  const host=process.env.HOST||'127.0.0.1',port=limits(process.env.PORT,4173,1,65535);
+  const host=process.env.HOST||'127.0.0.1',port=limits(process.env.PORT,4174,1,65535);
   const server=makeServer();
   server.listen(port,host,()=>{
     const address='http://localhost:'+port;
-    console.log('SIMULA-GO · '+address);
+    console.log('TEST-GO · '+address);
     if(process.argv.includes('--open')){
       const commands={win32:['rundll32.exe','url.dll,FileProtocolHandler'],darwin:['open'],linux:['xdg-open']};
       const [command,...args]=commands[process.platform]||[];
