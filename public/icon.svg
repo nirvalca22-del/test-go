@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="11" fill="#93F1C9"/><path d="M8 16v4m5-9v14m5-18v22m5-18v14m5-9v4" stroke="#13352C" stroke-width="2.2" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2A36"/><stop offset="1" stop-color="#0E161D"/>
+    </linearGradient>
+    <linearGradient id="rojo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4A3D"/><stop offset="1" stop-color="#C8141F"/>
+    </linearGradient>
+    <clipPath id="marco"><rect width="512" height="512" rx="116"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#fondo)"/>
+  <g clip-path="url(#marco)">
+  <!-- cresta -->
+  <path d="M232 168 C226 128 238 96 262 74 C262 104 270 126 286 146 C290 112 306 86 334 70 C328 104 330 128 344 152 C352 128 370 112 394 106 C380 136 378 162 384 190 Z" fill="#E11D28"/>
+  <!-- cuerpo -->
+  <path d="M286 122 C368 122 410 186 404 258 C400 300 392 330 396 370 C400 420 420 470 430 540 L236 540 C232 450 220 390 206 348 C176 312 164 268 172 222 C184 160 228 122 286 122 Z" fill="url(#rojo)"/>
+  <!-- ala plegada: rojo, amarillo y azul -->
+  <clipPath id="ala"><path d="M356 246 C424 276 460 360 462 540 L368 540 C356 450 342 340 356 246 Z"/></clipPath>
+  <g clip-path="url(#ala)">
+    <rect x="300" y="200" width="200" height="360" fill="#B3121C"/>
+    <path d="M300 352 C360 340 420 350 500 380 L500 600 L300 600 Z" fill="#F7C948"/>
+    <path d="M300 420 C360 410 420 420 500 450 L500 600 L300 600 Z" fill="#2F7FD8"/>
+    <path d="M300 482 C360 472 420 482 500 512 L500 600 L300 600 Z" fill="#1F5FAF"/>
+  </g>
+  <!-- cara blanca -->
+  <path d="M182 214 C194 182 230 170 258 184 C278 196 280 232 266 256 C250 282 210 286 190 270 C176 258 176 232 182 214 Z" fill="#FFF4EC"/>
+  <path d="M196 232 h18 M200 248 h22 M212 262 h16" stroke="#E9C9BC" stroke-width="5" stroke-linecap="round"/>
+  <!-- ojo -->
+  <circle cx="236" cy="216" r="19" fill="#F7C948"/>
+  <circle cx="238" cy="216" r="10" fill="#141414"/>
+  <circle cx="242" cy="211" r="3.5" fill="#FFFFFF"/>
+  <!-- pico -->
+  <path d="M196 222 C150 214 104 248 100 310 C99 334 114 346 124 330 C130 302 150 278 186 270 C204 264 210 238 196 222 Z" fill="#F3E6D3"/>
+  
+  <path d="M184 268 C162 274 148 290 146 310 C164 314 186 302 198 284 C200 274 194 268 184 268 Z" fill="#2B2B2B"/>
+  </g>
+</svg>

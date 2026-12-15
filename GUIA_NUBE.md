@@ -55,6 +55,16 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
 5. **Probar.** Pestaña *Actions → Importar desde Drive → Run workflow*. La primera vez tarda más (prepara Whisper). Al terminar,
    el resumen dice qué clases entraron y los simulacros quedan en la carpeta `biblioteca/` del repositorio.
 
+## Página de práctica (gratis, sin PC)
+
+Los simulacros importados se publican solos en una página web: `https://nirvalca22-del.github.io/test-go/`. Se abre en el
+celular o en cualquier PC, se practica con las preguntas y el audio de cada respuesta, y el avance de cada perfil se guarda en
+ese navegador. Se actualiza después de cada importación.
+
+Para activarla (una vez): en el repositorio, *Settings → Pages → Build and deployment → Source: GitHub Actions*. Luego, en
+*Actions → Publicar página de práctica → Run workflow*. Si el audio de todos los simulacros pasa de 900 MB (el límite de la
+página es 1 GB), los audios que no caben se reproducen directamente desde el repositorio.
+
 ## Límites
 
 - Todo lo del repositorio público es visible para cualquiera: preguntas, audios y diapositivas.

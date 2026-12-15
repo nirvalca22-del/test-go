@@ -4,7 +4,7 @@ import {grade,timeLabel,placement,scaleFor,scoreLabel} from './quiz.js';
 import {showReview} from './review.js';
 import {categories} from './categories.js';
 import {api as serverApi,newAttempt,readPending,writePending} from './session.js';
-import {createDemoApi,demoProfiles} from './demo-local.js';
+import {createDemoApi,demoProfiles,libraryProfiles} from './demo-local.js';
 import {setupInsights,toolsNav,bindTools,setupBackgroundStatus,newBanner,markSeen,resetAnnouncements,enrollSection,setupEnroll} from './insights.js';
 
 const app=document.querySelector('#app');
@@ -30,10 +30,13 @@ const icons={
 const icon=(name,size=20)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
 const escapeText=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const portable=document.documentElement.hasAttribute('data-portable')||location.protocol==='file:';
+// Página pública: lee los simulacros de una biblioteca estática (GitHub Pages) y guarda el avance en este navegador.
+const library=portable&&document.documentElement.dataset.biblioteca||null;
+const pickerProfiles=library?libraryProfiles:demoProfiles;
 const demoAudio='./demo.mp3';
 let browserStorage;
 if(portable){try{browserStorage=localStorage;}catch{}}
-const request=portable?createDemoApi(browserStorage,{audio:demoAudio}):serverApi;
+const request=portable?createDemoApi(browserStorage,{audio:demoAudio,library}):serverApi;
 let config={ready:false,reason:'',maxMB:600,maxDocs:80},timer,releaseAudio;
 const imports=new Map(), dismissedImports=new Set();
 let pollingImports=false;
@@ -83,8 +86,8 @@ function showLogin(message=''){
       ${hostPC?enrollSection():''}
     </section>
     <section class="surface flow"><h2>Tipos de simulacro</h2><ul class="plain-list">${Object.values(categories).map(label=>`<li>${label}</li>`).join('')}</ul></section></div>
-    ${mockCard()}`;
-  $('#mock').onclick=openDemo;
+    ${library?'':mockCard()}`;
+  if(!library) $('#mock').onclick=openDemo;
   setupEnroll(app,(login,name)=>{
     $('#login-form').elements.login.value=login;
     $('#login-form').elements.password.focus();
@@ -120,10 +123,10 @@ async function openDemo(){
 function showHome(error=''){
   if(!profile){showLogin(error);return;}
   display('home');
-  app.innerHTML=`<div class="question-top home-heading"><div><p class="muted">${portable?'Demostración local':escapeText(profile.name)+' · '+escapeText(profile.login)}</p>
+  app.innerHTML=`<div class="question-top home-heading"><div><p class="muted">${library?'Biblioteca de TEST-GO · tu avance se guarda en este navegador':portable?'Demostración local':escapeText(profile.name)+' · '+escapeText(profile.login)}</p>
     <h1>Repositorio de simulacros</h1>
-    ${portable?'':'<p id="live-status" class="live-status muted">Conectando actualizaciones…</p>'}</div>${portable?`<label class="demo-profile">Perfil de prueba
-      <select id="demo-profile">${demoProfiles.map(row=>`<option value="${row.id}" ${row.id===profile.id?'selected':''}>${row.name}</option>`).join('')}</select></label>`:
+    ${portable?'':'<p id="live-status" class="live-status muted">Conectando actualizaciones…</p>'}</div>${portable?`<label class="demo-profile">${library?'Perfil':'Perfil de prueba'}
+      <select id="demo-profile">${pickerProfiles.map(row=>`<option value="${row.id}" ${row.id===profile.id?'selected':''}>${row.name}</option>`).join('')}</select></label>`:
       '<div class="heading-actions">'+'<button class="secondary" id="logout">Cerrar sesión</button></div>'}</div>
     <nav class="categories" aria-label="Tipos de simulacro">${Object.entries(categories).map(([key,label])=>
       `<button class="secondary" type="button" data-category="${key}" aria-pressed="${category===key}">${label}</button>`).join('')}</nav>
@@ -153,8 +156,8 @@ function showHome(error=''){
       </section>
       </div>`:''}
     ${!portable&&profile.login!=='invitado'||portable&&profile.admin?driveSection():''}
-    ${mockCard()}`;
-  $('#mock').onclick=openDemo;
+    ${library?'':mockCard()}`;
+  if(!library) $('#mock').onclick=openDemo;
   if(portable) $('#demo-profile').onchange=async event=>{
     const id=event.currentTarget.value;
     try{
@@ -703,7 +706,7 @@ function startQuiz(data,audio,{id,isDemo=false,markdown,sources,ranking,state,no
   const resume=state?.draft, last=state?.attempts?.at(-1);
   app.innerHTML=`<section class="surface setup"><button class="text-button" id="back">${icon('back',17)} Volver al inicio</button>
     <div class="ready-icon">${icon('check',25)}</div><h1>${escapeText(quiz.titulo_simulacro)}</h1>
-    <p>${quiz.preguntas.length} preguntas · ${isDemo?'Examen de prueba':escapeText(categories[group]||'Simulacro guardado')}${meta?.fecha?' · Examen '+examDate(meta.fecha):''}${meta?.tema?' · '+escapeText(meta.tema):''}</p>
+    <p>${quiz.preguntas.length} preguntas · ${isDemo&&!library?'Examen de prueba':escapeText(categories[group]||'Simulacro guardado')}${meta?.fecha?' · Examen '+examDate(meta.fecha):''}${meta?.tema?' · '+escapeText(meta.tema):''}</p>
     <p class="muted">${scale==='jnj'?'Calificación JNJ sobre 100 · '+(Math.round(1000/quiz.preguntas.length)/10).toLocaleString('es-PE')+' puntos por acierto':'Nota vigesimal sobre 20'}${quiz.preguntas.some(q=>!q.respuesta_correcta)?' · Hay claves pendientes: el resultado será provisional':''}</p>
     <label for="mode-select">Modalidad</label><select id="mode-select">
       <option value="practica" ${mode==='practica'?'selected':''}>Práctica · comprobar cada respuesta</option>

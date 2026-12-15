@@ -1,0 +1,48 @@
+# Publica la página de práctica de TEST-GO en GitHub Pages con los simulacros de biblioteca/.
+# Se actualiza sola después de cada importación desde Drive y con cada cambio del código de la interfaz.
+# Requisito (una vez): Settings → Pages → Source: GitHub Actions.
+name: Publicar página de práctica
+
+on:
+  push:
+    branches: [main]
+    paths: ['public/**', 'biblioteca/**', 'scripts/construir-pagina.mjs', '.github/workflows/pagina.yml']
+  workflow_run:
+    workflows: ['Importar desde Drive']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pagina
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Construir la página
+        run: node scripts/construir-pagina.mjs biblioteca sitio
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: sitio
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4
