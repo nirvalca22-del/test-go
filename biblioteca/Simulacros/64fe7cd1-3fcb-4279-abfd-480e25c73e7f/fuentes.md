@@ -1,0 +1,2308 @@
+# Fuentes · 2) Resolucion Simulacro Penal (30-1-25)
+
+## Clase transcrita
+
+- **19.00–21.00 s** Buenas noches, doctoras.
+- **21.00–23.32 s** Doctoras, muy buenas noches.
+- **23.32–27.68 s** Vamos a dar inicio al desarrollo del singular
+- **27.68–30.12 s** agroprogramado para el día de hoy.
+- **30.12–33.32 s** Bien, este, sin más preámbulo, comenzamos, doctoras.
+- **36.84–43.88 s** Número uno, tiene que ver con el quinto pleno casatorio.
+- **43.88–48.88 s** Les comento brevemente lo que motivó el quinto pleno
+- **48.88–58.28 s** casatorio, que se trata de acuerdos tomados en una asociación.
+- **58.28–61.64 s** Bien, acuerdos que se toman en una asociación,
+- **61.64–68.32 s** que es una persona jurídica sin fin de lucro.
+- **68.32–76.80 s** Entonces, antes del pleno, cuando los asociados no estaban
+- **76.80–85.40 s** conforme con dichos acuerdos, algunos iban por la anulidad
+- **85.40–93.12 s** de acto jurídico y otros iban por la impugnación de acuerdo
+- **93.12–98.12 s** asociativo conforme el artículo 92.
+- **98.12–104.48 s** Entonces, había una especie de dos vías.
+- **104.48–110.72 s** Algunos utilizaban la vía de la anulidad del acto jurídico,
+- **110.72–116.76 s** porque cabe reconocer que los acuerdos asociativos en el fondo
+- **116.76–119.08 s** son actos jurídicos.
+- **119.08–125.40 s** Y obviamente, al entender eso, pues algunos asociados iban
+- **125.40–130.64 s** y planteaban anulidad de acto jurídico y otros iban por la
+- **130.64–131.64 s** impugnación.
+- **135.12–141.28 s** Entonces, el pleno, viendo ese panorama, no, ese panorama,
+- **141.28–145.36 s** es más, había otro detalle.
+- **145.36–151.56 s** El artículo 92 del Código Civil, que regula la impugnación
+- **151.56–157.92 s** de acuerdo asociativo, establece un plazo para interponer.
+- **157.92–160.20 s** Es un plazo relativamente corto.
+- **160.20–164.04 s** Son 30 días si el acuerdo está inscrito.
+- **164.04–166.40 s** 60 días si el acuerdo no está inscrito.
+- **166.40–171.48 s** Son plazos y son plazos de caducidad, y lo dice el pleno.
+- **171.48–179.32 s** Entonces, cuando los asociados no hacían nada en ese plazo y ya
+- **179.32–182.80 s** no podían hacer uso de la impugnación de acuerdo
+- **182.80–188.12 s** asociativos, entonces preguntaban, ¿qué hacemos?
+- **188.12–192.72 s** Entonces, los abogados, como no pueden plantear,
+- **192.72–197.32 s** en base al artículo 92, porque el plazo ya transcurrió,
+- **197.32–201.92 s** utilizaban la anulidad del acto jurídico como una alternativa,
+- **201.92–204.52 s** porque el plazo prescriptorio en la anulidad sabemos que es
+- **204.52–205.44 s** 10 años, ¿no?
+- **205.44–208.20 s** Es amplio, es tan so.
+- **208.20–215.80 s** Entonces, visto ese panorama, se da el quinto pleno casatorio.
+- **215.80–222.68 s** Y el quinto pleno casatorio establece que lo principal es
+- **222.68–228.24 s** que en caso de acuerdos asociativos,
+- **228.24–234.92 s** la demanda a interponer es la impugnación de acuerdo
+- **234.92–240.28 s** asociativo conforme el artículo 92 del Código Sirio.
+- **240.28–245.00 s** Entonces, no es, en eso así, no es la demanda anulidad de acto
+- **245.00–249.00 s** jurídico, no es lo que corresponde.
+- **249.00–255.28 s** Bien, entonces, tenemos que ir al artículo 92.
+- **255.28–261.36 s** Y el artículo 92 te dice, ¿quiénes interponen la demanda?
+- **261.36–263.80 s** ¿En qué vías el tramite que es vía breviado?
+- **263.80–267.20 s** ¿Qué jueces competente el juez civil?
+- **267.20–268.92 s** ¿Cuál es el plazo para interponer?
+- **268.92–271.84 s** Ahí te dice, 30 días si el acuerdo está inscrito,
+- **271.84–274.96 s** 60 días si no está inscrito.
+- **274.96–278.68 s** Entonces, ya ahí te establece quiénes están legitimados
+- **278.68–281.68 s** para interponer la demanda.
+- **281.68–286.44 s** Entonces, la demanda en caso de acuerdos asociativos tiene
+- **286.44–290.72 s** que ser la infunción del artículo 92.
+- **295.98–298.98 s** señal el artículo noventa y dos
+- **298.98–301.98 s** el asociado que asistió a la toma
+- **301.98–304.98 s** del acuerdo si dejó constancia de su
+- **304.98–307.98 s** oposición en el acta respectiva
+- **307.98–311.98 s** si está legitimado
+- **311.98–316.98 s** asistió a la toma del acuerdo y dejó
+- **316.98–319.98 s** constancia de su oposición en el acta
+- **319.98–321.98 s** respectiva si está legitimado
+- **321.98–325.98 s** los asociados no concurrentes en el
+- **325.98–327.98 s** momento del acuerdo también están
+- **327.98–330.98 s** legitimados también están
+- **330.98–331.98 s** legitimados
+- **331.98–335.98 s** hasta ahí uno y dos no hasta ahí
+- **335.98–339.98 s** uno y dos
+- **339.98–342.98 s** entonces ahí descartadísimo vea
+- **342.98–347.98 s** por qué el dos no lo pone por lo tanto
+- **347.98–350.98 s** está descartado descartado también sé
+- **350.98–352.98 s** por qué no está el uno
+- **352.98–355.98 s** entonces así tienen que ir en función
+- **355.98–357.98 s** de una evaluación tratar de también
+- **357.98–360.98 s** establecer los alternativos
+- **360.98–363.98 s** los asociados que fueron privados y
+- **363.98–365.98 s** legítimamente de emitir su voto
+- **365.98–367.98 s** también están legitimados
+- **370.98–374.98 s** y en el caso de el asociado
+- **374.98–376.98 s** expulsado por el acuerdo impugnado
+- **376.98–378.98 s** también está legitimado
+- **378.98–382.98 s** entonces todos están legitimados
+- **382.98–386.98 s** a interponer la demanda de impugnación
+- **386.98–389.98 s** de acuerdo asociativo
+- **389.98–393.98 s** bien cuérdense la vía para interponer
+- **393.98–396.98 s** esto es vía abreviado el competente
+- **396.98–399.98 s** juez civil y el plazo para interponerse
+- **399.98–403.98 s** es 30 días si el acuerdo está inscrito
+- **403.98–407.98 s** y si el acuerdo no es inscribible
+- **407.98–410.98 s** 60 días para interponer la demanda
+- **410.98–413.98 s** y el pleno también ha señalado
+- **413.98–416.98 s** que ese plazo previsto en el artículo
+- **416.98–421.98 s** 92 del código civil son plazos de caducidad
+- **421.98–424.98 s** y como ustedes entenderán los plazos
+- **424.98–427.98 s** de caducidad son perentorios
+- **427.98–430.98 s** no se interrumpen bien por lo tanto
+- **430.98–432.98 s** son plazos perentorios
+- **432.98–436.98 s** en consecuencia en la número 1
+- **436.98–440.98 s** la respuesta es a
+- **448.98–452.98 s** la número 2
+- **452.98–456.98 s** en relación a la rescisión de contrato
+- **456.98–460.98 s** señale la afirmación incorrecta
+- **463.98–466.98 s** la rescisión deja sin efecto un contrato
+- **466.98–470.98 s** por causal existente al momento de celebrarlo
+- **470.98–474.98 s** eso es correcto porque hay que recordar
+- **474.98–479.98 s** que la diferencia entre
+- **479.98–482.98 s** la rescisión y resolución clásica es eso no
+- **482.98–486.98 s** mientras que la causa que motiva la rescisión
+- **486.98–489.98 s** está presente al momento de celebrar el contrato
+- **489.98–493.98 s** en la resolución la causa está presente
+- **493.98–496.98 s** posterior a la celebración del contrato
+- **496.98–499.98 s** entonces eso en ese caso de la rescisión
+- **499.98–504.98 s** es una causa presente al momento de celebrar el contrato
+- **504.98–508.98 s** hay que también precisar el código civil
+- **508.98–511.98 s** en caso de rescisión señale la causa
+- **511.98–515.98 s** no dice vicio, no dice defecto
+- **515.98–519.98 s** porque entienden que el contrato
+- **519.98–522.98 s** en ese caso es válido
+- **522.98–525.98 s** entonces no habla de un vicio o de un defecto
+- **525.98–528.98 s** porque si fuera así estaríamos hablando
+- **528.98–531.98 s** de una anulidad por ejemplo
+- **531.98–534.98 s** en consecuencia la norma establece causa
+- **534.98–537.98 s** existente al momento de celebrarlo
+- **538.98–542.98 s** la segunda dice
+- **542.98–546.98 s** las causas que generan la rescisión lo establece la ley
+- **546.98–549.98 s** eso también es correcto
+- **549.98–554.98 s** porque las causas que motivan la rescisión
+- **554.98–557.98 s** la ley lo tiene que precisar
+- **557.98–561.98 s** no la ley, la ley tiene que señalar
+- **561.98–566.98 s** en qué situación, en qué circunstancia
+- **566.98–569.98 s** la rescisión
+- **569.98–574.98 s** el código civil ha regulado la rescisión
+- **574.98–577.98 s** en tres situaciones
+- **577.98–581.98 s** que yo voy a decir el artículo
+- **580.00–588.00 s** el artículo, bien, el artículo. Me comprometo en los próximos simulados,
+- **581.98–583.98 s** bien, el artículo
+- **588.00–595.64 s** por también casos concretos de resistción, pero digamos, la cuestión está los artículos que
+- **595.64–605.88 s** hablan de resistción en el Código Civil. A ver, el primero de ellos es el que tiene que ver con
+- **605.88–612.16 s** una figura que ustedes han escuchado en algún momento, seguramente que es la figura de la lesión,
+- **612.16–622.56 s** y la resistción por lesión, así lo establece el artículo 1447 del Código Civil. Entonces,
+- **622.56–630.76 s** ahí está la causa, la razón, la circunstancia por el cual se resínde el contrato, 1447.
+- **630.76–641.12 s** La otra situación, a ver, está también previsto en el Código Civil referente a la venta de bien
+- **641.12–651.64 s** ajeno, que está señalado en el artículo 1539, ahí también mencionan la resistción.
+- **653.08–667.60 s** También el tercero sería lo que está previsto en el artículo 1574 referente a la compraventa
+- **667.60–676.68 s** sobremedida, no 1575 es el artículo que se refiere a la resistción concretamente en ese caso de
+- **676.68–685.80 s** compraventa sobremedida. Entonces, ¿eso qué quiere decir? Que es la ley o el legislador el que
+- **685.80–693.44 s** previsto en determinada situación establecer la resistción. La resistción, las causas que lo
+- **693.44–693.96 s** motivan,
+- **693.96–701.72 s** no lo podemos pagar, no lo podemos establecer convencionalmente, crear, mejor dicho, constituir,
+- **701.72–709.24 s** crear nuevas causales para rescindir el contrato, no se puede. A diferencia en la resolución,
+- **709.24–716.72 s** sí, en caso de la resolución, las causas que pueden motivar una resolución de o contrato,
+- **716.72–724.32 s** sí podría apuntar, sí podría crear nuevas causales, además de las que la ley establece,
+- **724.32–730.16 s** se puede, ¿no? Pero en la resistción, no, la resistción es un tema estrictamente legal,
+- **730.16–737.32 s** por eso B es correcto. C, los efectos de la sentencia en la resistción se retrotraen al
+- **737.32–744.32 s** momento de la celebración del contrato, eso también es correcto, porque en el caso que haya
+- **744.32–753.16 s** una sentencia que rescinda el contrato, sus efectos se retrotraen hasta el momento de la celebración.
+- **753.16–761.96 s** Eso en términos concretos, términos prácticos, significa que las partes tienen que restituirse
+- **761.96–769.08 s** sus prestaciones, tienen que devolver lo que ejecutaron, lo que entregaron, tiene que restituirse.
+- **769.08–775.68 s** Ese es el efecto práctico de esto, ¿no? Es como si el contrato no se hubiera ejecutado, ¿no?
+- **775.68–776.24 s** Entonces,
+- **776.24–782.76 s** esa es la lógica de la resistción. Los efectos se retrotraen hasta la celebración del contrato.
+- **782.76–791.00 s** Muy bien, es la única manera, no hay otra. No puedo yo rescindir un contrato vía cartas notariales,
+- **791.00–798.68 s** o rescindir un contrato extrajudicialmente, no, se hace por sentencia. En el caso de un laudo
+- **798.68–803.60 s** arbitral también es posible, pero hay un convenio arbitral y además hay un proceso de
+- **803.60–809.96 s** arbitraje que finalmente deriva en un laudo arbitral que declara la resistción del contrato.
+- **809.96–810.68 s** Ahí sí,
+- **810.68–818.32 s** pero no se puede hacer vía comunicaciones privadas, ¿no? Como sí en la resolución. La resolución
+- **818.32–818.44 s** de
+- **818.44–824.28 s** un contrato se puede hacer mediante cartas notariales, pero la resistción no. Entonces,
+- **824.28–831.92 s** esa es otra gran diferencia entre uno y otro, ¿no? Por ende, se también es correcto. La
+- **831.92–844.40 s** resistción es un supuesto de invalidez. Invalidez quiere decir que el contrato estructuralmente
+- **844.40–851.76 s** es defectuoso. No cumple con los elementos esenciales los requisitos de validez del acto
+- **851.76–859.24 s** jurídico, en el ciento cuarenta, que se refiere a la manifestación de voluntad, el capacidad
+- **859.24–859.40 s** del
+- **859.40–867.00 s** gente, el finglícito, el objeto. Entonces, en este caso en concreto, la resistción no es un
+- **867.00–867.52 s** supuesto
+- **867.52–875.54 s** de invalidez. Aquí dice que es supuesto, eso es falso. ¿Por qué? La invalidez implica que el
+- **875.54–876.20 s** contrato
+- **878.60–880.48 s** contacto no cumple con la
+- **880.48–882.84 s** estructura, no cumple con los
+- **882.84–885.44 s** requisitos de validez del acto
+- **885.44–887.24 s** jurídico. En la rescisión se
+- **887.24–889.44 s** parte de la premisa que es el
+- **889.44–891.08 s** contrato si cumple con los
+- **891.08–892.92 s** requisitos de validez del acto
+- **892.92–896.92 s** jurídico. Tan es así que si no
+- **896.92–899.92 s** se interpone aún habiendo lesión,
+- **899.92–901.36 s** que es la típica causa de
+- **901.36–904.12 s** rescisión y la parte no lo
+- **904.12–906.00 s** plantea en el plazo que
+- **906.00–908.10 s** corresponde, no lo plantea la
+- **908.10–910.40 s** rescisión, un contrato seguirá
+- **910.40–913.04 s** produciendo efectos normales, no
+- **913.04–914.96 s** ese contrato es válido y por lo
+- **914.96–917.04 s** tanto seguirá produciendo efectos.
+- **917.04–920.12 s** La única manera de que deje de
+- **920.12–922.88 s** producir efectos es planteando la
+- **922.88–924.96 s** demanda, no hay otra manera,
+- **924.96–927.20 s** entonces porque mientras no haya
+- **927.20–929.52 s** eso el contrato seguirá produciendo
+- **929.52–932.36 s** efectos normales, es un contrato
+- **932.36–933.96 s** válido, estructuralmente bien
+- **933.96–936.60 s** hecho y por lo tanto por eso se
+- **936.60–938.60 s** considera que no es supuesto de
+- **938.60–940.32 s** invalidez. Los supuestos de
+- **940.32–943.20 s** invalidez son dos, la anulidad por
+- **943.20–945.72 s** un lado y la anulabilidad por
+- **945.72–948.00 s** otro lado, no es más si ustedes
+- **948.00–950.20 s** ven revisan el temario del profa
+- **950.20–953.00 s** de este año en parte de
+- **953.00–955.00 s** generalidades del derecho civil
+- **955.00–957.40 s** habrá encontrarán ineficacia
+- **957.40–959.72 s** estructural y dentro de la
+- **959.72–961.08 s** ineficancia estructural dos
+- **961.08–964.56 s** supuestos, nulidad y anulabilidad y
+- **964.56–965.80 s** por otro lado hablan de
+- **965.80–967.60 s** ineficacia funcional que es la
+- **967.60–969.48 s** propia mente cuando el contrato es
+- **969.48–972.00 s** válido pero por alguna razón no
+- **972.00–974.44 s** produce efectos y entre ellos está la
+- **974.44–976.76 s** rescisión, la revocación, la
+- **976.76–979.44 s** rescisión, perdón la resolución y
+- **979.44–982.24 s** todo ello, por eso es que decir que
+- **982.24–983.84 s** la rescisión es un supuesto de
+- **983.84–987.92 s** invalidez no es correcto, entonces
+- **987.92–991.76 s** dijo esto, la número dos lo que me
+- **991.76–995.12 s** pide es señal de firmación
+- **995.12–998.20 s** incorrecta y por lo tanto la
+- **998.20–1001.56 s** afirmación incorrecta es de
+- **1001.56–1008.80 s** dedo en ese caso, en ese sentido.
+- **1014.80–1019.52 s** El siguiente tiene que ver un caso
+- **1019.52–1025.00 s** Juan vende un bien inmueble a Roberto
+- **1025.00–1029.12 s** el bien está ocupado por Carlos
+- **1029.12–1033.56 s** una vez adquirido el bien inmueble
+- **1033.56–1036.92 s** Roberto decide interponer una
+- **1036.92–1039.40 s** demanda de desalojo por ocupación
+- **1039.40–1042.40 s** precaria
+- **1044.00–1046.40 s** hay que tener en cuenta es ese
+- **1046.40–1050.96 s** detalle, no la idea es
+- **1050.96–1053.28 s** Juan le vende a Roberto el Roberto
+- **1053.28–1055.92 s** es el actual propietario pero el
+- **1055.92–1058.68 s** bien está ocupado por Carlos
+- **1058.68–1062.00 s** bien y una vez adquirido Roberto
+- **1062.00–1063.88 s** interpone demanda de desalojo por
+- **1063.88–1067.04 s** precario debidamente notificado con
+- **1067.04–1070.40 s** la demanda Carlos contesta señalando
+- **1070.40–1072.40 s** que viene ocupando el bien en
+- **1072.40–1074.40 s** mérito a un contrato de antichresis
+- **1074.40–1076.24 s** celebrado con Juan hay que recordar
+- **1076.24–1078.32 s** que la antichresis es una garantía
+- **1078.32–1083.20 s** real es una garantía real
+- **1083.20–1086.64 s** que recae sobre bienes inmuebles
+- **1086.64–1091.12 s** inmuebles y la característica principal
+- **1091.12–1094.68 s** de esa garantía real es la
+- **1094.68–1097.36 s** disposición del bien es decir que si yo
+- **1097.36–1101.28 s** el doctor Carlos en antichresis
+- **1101.28–1105.40 s** mi casa le tengo que entregar la
+- **1105.40–1108.16 s** posesión de mi casa
+- **1108.16–1110.24 s** entonces él como acreedor
+- **1110.24–1112.20 s** anticrético tiene que estar en
+- **1112.20–1114.52 s** posesión de mi casa y yo tengo que
+- **1114.52–1116.08 s** salir de aquí
+- **1116.08–1118.88 s** entonces ese es el antichresis no a
+- **1118.88–1121.68 s** diferencia de la hipoteca la hipoteca
+- **1121.68–1124.40 s** no hay disposición no hay
+- **1124.40–1127.84 s** desplazamiento en la hipoteca en el
+- **1127.84–1131.20 s** en el antichresis si hay un hay un
+- **1131.20–1133.20 s** un un un un un un un un un un un un
+- **1133.20–1139.89 s** entonces por eso dice Carlos Contesta señalando que viene ocupando el bien en mérito a un contrato
+- **1139.89–1146.14 s** de antichresis celebrado con Juan supuestamente Juan le debe plata y el cambio de ese dinero
+- **1146.14–1152.98 s** pues le entregó en garantía el bien inmueble en antichresis en virtud a un préstamo de dinero
+- **1152.98–1153.80 s** que le hizo con
+- **1153.80–1157.68 s** que lo que le hizo con anterioridad para
+- **1157.68–1160.64 s** demostrar lo afirmado Carlos presenta como
+- **1160.64–1168.52 s** medio probatorio el contrato de antichresis en un documento legalizado ante una notaría
+- **1168.60–1175.80 s** Bueno, ahí lo que hay que recordar, el código civil en relación al contrato de antichresis
+- **1175.80–1178.64 s** establece una formalidad
+- **1178.64–1189.76 s** y dice claramente que el antichresis es por escritura pública bajo sanción de anulidad.
+- **1189.76–1196.96 s** No hay otra forma, es un acto solemne, es un acto formal.
+- **1196.96–1205.11 s** Por lo tanto, lo que está presentando Carlos como medio probatorio es un contrato nulo, un
+- **1205.11–1208.36 s** contrato de antichresis pero nulo.
+- **1208.36–1215.52 s** Bien, porque no cumple la forma establecida por ley bajo sanción de anulidad.
+- **1215.52–1218.16 s** Entonces,
+- **1218.16–1227.12 s** ahí tenemos que recordar y aplicar lo que señala el cuarto pleno casatorio civil.
+- **1227.12–1233.12 s** Cuarto pleno casatorio civil establece que
+- **1233.12–1245.32 s** si el juez del desalojo advierte el título presentado por el demandado es manifiestamente nulo,
+- **1245.32–1251.92 s** porque es evidente, acá no hay duda, acá nadie me puede decir que hay duda sobre la anulidad,
+- **1251.92–1257.56 s** dado que no cumple la formalidad establecida por ley bajo sanción de anulidad,
+- **1257.56–1262.40 s** entonces es una anulidad manifiesta, una anulidad evidente.
+- **1262.40–1267.80 s** Entonces, el cuarto pleno casatorio civil ha establecido,
+- **1267.80–1275.80 s** como precedente judicial vinculante, que el título manifiestamente nulo,
+- **1275.80–1280.24 s** presentado por el demandado, hace que el demandado sea un precario.
+- **1280.24–1285.40 s** Entonces, precario bajo el pleno también, entonces no es solamente aquel que no tiene título o
+- **1285.40–1287.52 s** el que tenía ofenecido,
+- **1287.52–1292.36 s** sino también aquel que tenga un título manifiestamente nulo.
+- **1292.36–1298.96 s** Y en el proceso de desalojo el juez puede declarar la anulidad del título del demandado,
+- **1298.96–1306.60 s** y como consecuencia de esa anulidad, declarar fundada la demanda de desalojo es lo que puede
+- **1306.60–1307.60 s** hacer el juez.
+- **1307.60–1317.16 s** Pero eso sí, previo contradictorio, es decir, lo mínimo que se busca es que el juez le oturgue
+- **1317.16–1318.48 s** la posibilidad
+- **1318.48–1325.88 s** de matarlos para que se pronuncie o diga al respecto de la anulidad algo,
+- **1325.88–1331.04 s** para que pueda ejercer su derecho a defenderse sobre ese argumento.
+- **1331.04–1337.32 s** Entonces, previo contradictorio, el juez tiene la facultad de declarar la anulidad del título,
+- **1337.32–1344.96 s** presentado por el demandado por un vicio manifiesto en el proceso de desalojo.
+- **1344.96–1348.96 s** Cuarto pleno casatorio, bien, en ese sentido.
+- **1348.96–1356.08 s** Dicho esto, dicho esto, tres, dicho eso, tres, vamos a ver.
+- **1356.08–1362.00 s** Carlos no es precario porque tiene un título que justifica su posesión,
+- **1362.00–1368.08 s** el cuarto pleno casatorio dice que sí es precario, por lo tanto, a no es correcto.
+- **1368.08–1376.27 s** Carlos tiene un título manifiestamente nulo, por ello es precario, sí, tiene un título manifiestamente
+- **1376.27–1376.88 s** nulo,
+- **1376.88–1380.88 s** aquí ese es un tema, que es nulidad manifiesta.
+- **1380.88–1386.96 s** Lo define el noveno pleno casatorio, noveno pleno casatorio dice,
+- **1386.96–1395.16 s** nulidad manifieste es aquella donde el vicio se advierte claramente, evidente,
+- **1395.16–1402.28 s** este inmediatamente perceptible, esa es la anulidad manifiesta, por lo tanto,
+- **1402.28–1406.04 s** puede ser declarado en un proceso de cognición.
+- **1406.04–1409.24 s** Entonces, eso ve es correcto.
+- **1409.24–1414.20 s** Carlos tiene un título viciado, sí, bueno, viciado sí lo tiene,
+- **1414.20–1420.36 s** pero suficiente para impedir el desalojo, en este caso no, en este caso al tener un vicio,
+- **1420.36–1427.80 s** si es que el vicio por decir no, si el juez tiene dudas respecto a la existencia del vicio,
+- **1427.80–1435.40 s** por lo tanto, dicen puede ser no, pero no es evidente, no es tan claro, pero el juez tiene la
+- **1435.40–1435.80 s** duda,
+- **1435.80–1441.80 s** no es cierto, en ese caso yo la recomendaría que no dictar la anulidad,
+- **1441.80–1446.84 s** declarar la anulidad cuando esté convencido claramente que el vicio existe,
+- **1446.84–1450.76 s** si tiene duda no, la duda favorece al contrato,
+- **1450.76–1456.76 s** principio de conservación de los títulos jurídicos, la duda favorece al contrato,
+- **1456.76–1460.76 s** entonces, mantenga usted el contrato, si es que usted tiene duda,
+- **1460.68–1462.98 s** contrato si es que usted tiene
+- **1462.98–1464.98 s** duda, porque si hay evidente
+- **1464.98–1466.98 s** clarísimo, no hay inobjetable,
+- **1466.98–1468.98 s** ahí sí, declare nulo en ese
+- **1468.98–1470.98 s** proceso, preciocontradictorio.
+- **1470.98–1472.98 s** Carlos tiene un título válido
+- **1472.98–1474.98 s** mientras no se declare lo
+- **1474.98–1476.98 s** contrario, en este caso es un
+- **1476.98–1478.98 s** título nulo, manifiesto, y no
+- **1478.98–1480.98 s** es válido porque el ley
+- **1480.98–1482.98 s** claramente dice que en caso de
+- **1482.98–1484.98 s** anticresis debe ser por
+- **1484.98–1486.98 s** la política pública bajo
+- **1486.98–1488.98 s** sanción de nulí, por lo tanto
+- **1488.98–1490.98 s** tres, la respuesta es B
+- **1490.98–1492.98 s** debe, Carlos tiene un
+- **1492.98–1494.98 s** título manifiestamente nulo
+- **1494.98–1496.98 s** por ello es precario.
+- **1496.98–1498.98 s** Cuatro, en relación al
+- **1498.98–1500.98 s** contrato de anticresis,
+- **1500.98–1502.98 s** para ser válido debe estar
+- **1502.98–1504.98 s** en, bueno, ahí sí
+- **1504.98–1506.98 s** queda claro que documento
+- **1506.98–1508.98 s** privado no, definitivamente
+- **1508.98–1510.98 s** ha descartado.
+- **1510.98–1514.98 s** Documento de fecha cierta,
+- **1514.98–1516.98 s** bueno, la escritura
+- **1516.98–1518.98 s** pública, ahí por ejemplo, mire
+- **1518.98–1520.98 s** ustedes, decir documento de
+- **1520.98–1522.98 s** fecha cierta es muy
+- **1522.98–1524.98 s** extenso, porque claro, la
+- **1524.98–1526.98 s** escritura pública en el fondo
+- **1526.98–1528.98 s** también es documento de fecha
+- **1528.98–1530.98 s** cierta, eso sin duda, pero
+- **1530.98–1532.98 s** decir documento de fecha cierta
+- **1532.98–1534.98 s** es muy hambre, porque podría
+- **1534.98–1536.98 s** estar un documento legalizado
+- **1536.98–1538.98 s** con firmas ante un notario
+- **1538.98–1540.98 s** nada más, no, nada
+- **1540.98–1542.98 s** más, entonces, tampoco
+- **1542.98–1544.98 s** no corresponde, porque en el caso
+- **1544.98–1546.98 s** del anticresis es una formalidad
+- **1546.98–1548.98 s** específica, concreta,
+- **1548.98–1550.98 s** por lo tanto, escritura pública
+- **1550.98–1552.98 s** bajo sanción de nulidad.
+- **1552.98–1554.98 s** Marcar documento público
+- **1554.98–1556.98 s** también es muy hambre, porque
+- **1556.98–1558.98 s** documento público, la escritura pública es un documento
+- **1558.98–1560.98 s** público, sí, sí, la
+- **1560.98–1562.98 s** escritura pública es un documento público
+- **1562.98–1564.98 s** conforme el código procesal civil,
+- **1564.98–1566.98 s** pero documento público
+- **1566.98–1568.98 s** es muy extenso, porque
+- **1568.98–1570.98 s** documento público, el código procesal civil
+- **1570.98–1572.98 s** lo define de esta manera, dice
+- **1572.98–1574.98 s** es todo aquel otorgado
+- **1574.98–1576.98 s** por funcionario público
+- **1576.98–1578.98 s** en ejercicio de sus funciones
+- **1578.98–1580.98 s** y además
+- **1580.98–1582.98 s** se considera el documento público
+- **1582.98–1584.98 s** la esquemita, el notario
+- **1584.98–1586.98 s** como la escritura pública,
+- **1586.98–1588.98 s** no, entonces, en ese sentido
+- **1588.98–1590.98 s** es muy extenso la definición
+- **1590.98–1592.98 s** de documento público que da el código
+- **1592.98–1594.98 s** procesal civil, pero en este
+- **1594.98–1596.98 s** caso de la anticrecia es una formalidad
+- **1596.98–1598.98 s** concreta, específica
+- **1598.98–1600.98 s** y en ese sentido es
+- **1600.98–1602.98 s** escritura pública.
+- **1602.98–1604.98 s** La respuesta sería
+- **1604.98–1606.98 s** C. La respuesta sería
+- **1606.98–1608.98 s** C. Bien,
+- **1608.98–1610.98 s** la número cuatro.
+- **1610.98–1612.98 s** Siguiente,
+- **1612.98–1614.98 s** antes de avanzar al siguiente
+- **1614.98–1616.98 s** hay una pregunta, creo que
+- **1616.98–1618.98 s** pertinente, en función
+- **1618.98–1620.98 s** de una pregunta anterior, ¿no?
+- **1620.98–1622.98 s** la autora Yeheda me dice
+- **1622.98–1624.98 s** ¿cuál es el plazo para pedir una
+- **1624.98–1626.98 s** rescisión y una resolución?
+- **1626.98–1628.98 s** Esa es una pregunta
+- **1628.98–1630.98 s** pertinente, una pregunta también
+- **1630.98–1632.98 s** importante,
+- **1632.98–1634.98 s** declaratoria
+- **1634.98–1636.98 s** y creo que esa es la idea
+- **1636.98–1638.98 s** de las preguntas que puedan ayudarnos
+- **1638.98–1640.98 s** a explicar algo más de lo que ya
+- **1640.98–1642.98 s** explicamos, ¿no?
+- **1642.98–1644.98 s** Para hacerlo un poquito más
+- **1644.98–1646.98 s** darle
+- **1646.98–1648.98 s** un mayor contenido, digamos, ¿no?
+- **1650.98–1652.98 s** Y antes de avanzar al siguiente
+- **1652.98–1654.98 s** hay una pregunta,
+- **1654.98–1656.98 s** ¿no?
+- **1656.98–1658.98 s** ¿que es la respuesta?
+- **1660.98–1662.98 s** ¿que es la respuesta?
+- **1664.98–1666.98 s** ¿que es la respuesta?
+- **1668.98–1670.98 s** ¿que es la respuesta?
+- **1672.98–1674.98 s** ¿que es la respuesta?
+- **1676.98–1678.98 s** ¿que es la respuesta?
+- **1680.98–1682.98 s** ¿que es la respuesta?
+- **1684.98–1686.98 s** ¿que es la respuesta?
+- **1688.98–1690.98 s** ¿que es la respuesta?
+- **1692.98–1694.98 s** ¿que es la respuesta?
+- **1696.98–1698.98 s** ¿que es la respuesta?
+- **1700.98–1702.98 s** ¿que es la respuesta?
+- **1704.98–1706.98 s** ¿que es la respuesta?
+- **1708.98–1710.98 s** ¿que es la respuesta?
+- **1712.98–1714.98 s** ¿que es la respuesta?
+- **1716.98–1718.98 s** ¿que es la respuesta?
+- **1720.98–1722.98 s** ¿que es la respuesta?
+- **1724.98–1726.98 s** ¿que es la respuesta?
+- **1728.98–1730.98 s** ¿que es la respuesta?
+- **1732.98–1734.98 s** ¿que es la respuesta?
+- **1736.98–1738.98 s** ¿que es la respuesta?
+- **1740.98–1742.98 s** ¿que es la respuesta?
+- **1744.98–1746.98 s** ¿que es la respuesta?
+- **1748.98–1750.98 s** ¿que es la respuesta?
+- **1755.08–1758.08 s** desalojo por ocupante precario.
+- **1758.08–1761.08 s** Al contestar la demanda, Luis
+- **1761.08–1764.08 s** alega que viene ocupando el bien a
+- **1764.08–1767.08 s** título de propiedad porque tiene una
+- **1767.08–1770.08 s** posesión por más de 10 años,
+- **1770.08–1773.08 s** por lo que ya habría adquirido el
+- **1773.08–1776.08 s** bien por prescripción
+- **1776.08–1780.08 s** que también fue desarrollado en el
+- **1780.08–1783.08 s** cuarto pleno casatorio.
+- **1783.08–1787.08 s** Ahí también se ha desarrollado este
+- **1787.08–1791.08 s** punto. Es un tema muy recurrente en la práctica
+- **1791.08–1795.08 s** judicial, en la práctica legal, porque
+- **1795.08–1798.08 s** hay una demanda de una persona que
+- **1798.08–1802.08 s** afirma ser propietario dirigida a un
+- **1802.08–1805.08 s** poseedor a quien considera
+- **1805.08–1808.08 s** picario, pero este poseedor dice
+- **1808.08–1811.08 s** yo tengo aquí más de 10 años, tengo 15
+- **1811.08–1814.08 s** años, 20 años y ya el bien es mío por
+- **1814.08–1817.08 s** prescripción adquisitiva.
+- **1817.08–1820.08 s** Entonces en ese escenario el pleno
+- **1820.08–1824.08 s** ha establecido algunas reglas
+- **1824.08–1827.08 s** que sería bueno tenerlos presente y
+- **1827.08–1829.08 s** esas reglas las voy a explicar conforme
+- **1829.08–1832.08 s** voy explicando las alternativas.
+- **1832.08–1835.08 s** Dice en relación al caso en concreto
+- **1835.08–1838.08 s** señalen la afirmación correcta.
+- **1838.08–1841.08 s** No puede interponer la demanda uno solo
+- **1841.08–1845.08 s** bueno, esta es una alternativa que
+- **1845.08–1848.08 s** en realidad es importante
+- **1848.08–1851.08 s** también tenerla presente, que si bien
+- **1851.08–1854.08 s** prescripción adquisitiva pero se importa
+- **1854.08–1857.08 s** en base a la copropiedad. No puede interponer
+- **1857.08–1860.08 s** la demanda uno solo de los copropietarios
+- **1860.08–1863.08 s** debiendo interponer todos los copropietarios.
+- **1863.08–1866.08 s** Esa afirmación no es correcta.
+- **1866.08–1869.08 s** No es correcta porque por ahí un artículo
+- **1869.08–1873.08 s** en el Código Civil, 979,
+- **1873.08–1877.08 s** que señala que cualquier
+- **1877.08–1881.08 s** copropietario puede ejercer
+- **1881.08–1885.08 s** acciones en defensa del bien común.
+- **1885.08–1889.08 s** El bien común es el bien de todos los copropietarios.
+- **1889.08–1893.08 s** Por ende, no es necesario
+- **1893.08–1896.08 s** que la demanda interpunde en todos.
+- **1896.08–1900.08 s** No, no, puede plantear cualquiera.
+- **1900.08–1903.08 s** Si quieren hacer todos también
+- **1903.08–1906.08 s** no hay problema, pero una demanda
+- **1906.08–1909.08 s** interpuesta por uno de ellos
+- **1909.08–1913.08 s** es legitimidad para obrar.
+- **1913.08–1916.08 s** A veces en la práctica legal
+- **1916.08–1919.08 s** cuando hay casos de copropiedad
+- **1919.08–1922.08 s** no solamente vinculado a desalucos, sino también
+- **1922.08–1925.08 s** a reivindicaciones, lo plantea un
+- **1925.08–1928.08 s** copropietario y el demandado
+- **1928.08–1931.08 s** cuestiona la legitimidad del copropietario
+- **1931.08–1934.08 s** incluso plantean excepciones de falta
+- **1934.08–1937.08 s** de legitimidad del demandante diciendo
+- **1937.08–1940.08 s** que es solo.
+- **1940.08–1943.08 s** Pero esas excepciones o esos argumentos
+- **1943.08–1946.08 s** que el demandado plantea no
+- **1946.08–1949.08 s** no prosperan y no prosperan porque hay
+- **1949.08–1952.08 s** una norma clara en el Código Civil, 979,
+- **1952.08–1955.08 s** dice claramente cualquier copropietario
+- **1955.08–1958.08 s** puede ejercer acciones en defensa del bien común.
+- **1958.08–1961.08 s** Por lo tanto, no es correcto.
+- **1961.08–1964.08 s** D, la sola alegación del demandado
+- **1964.08–1967.08 s** de haber adquirido la propiedad por el
+- **1967.08–1970.08 s** prescripción no será suficiente para impedir el desalucó.
+- **1970.08–1973.08 s** Eso es correcto.
+- **1976.08–1979.08 s** El Pleno Casatorio
+- **1979.08–1982.08 s** señala en un precedente judicial
+- **1982.08–1985.08 s** 5.6 del cuarto Pleno Casatorio Civil
+- **1985.08–1988.08 s** que la sola afirmación
+- **1988.08–1991.08 s** del demandado de la propiedad por prescripción
+- **1991.08–1994.08 s** no será suficiente para impedir el desalucó.
+- **1994.08–1997.08 s** No es correcto.
+- **1997.08–2000.08 s** Es correcto.
+- **2003.08–2006.08 s** Es correcto.
+- **2009.08–2012.08 s** Es correcto.
+- **2015.08–2018.08 s** Es correcto.
+- **2021.08–2024.08 s** No es suficiente para impedir el desalojo.
+- **2024.08–2027.08 s** Igual se va a desalojar.
+- **2027.08–2030.08 s** Ya lo ha establecido el cuarto Pleno Casatorio Civil.
+- **2030.08–2033.08 s** Es correcto.
+- **2033.08–2036.08 s** Sí, corresponde al juez del desalojo
+- **2036.08–2039.08 s** declarar la propiedad por prescripción adquisitiva?
+- **2039.08–2042.08 s** No, no corresponde.
+- **2042.08–2045.08 s** El juez del desalojo no va a desalojar.
+- **2045.00–2047.00 s** adquisitiva? No, no corresponde.
+- **2047.00–2051.00 s** El juez del desalojo no va a
+- **2051.00–2053.00 s** declarar la propiedad por prescripción
+- **2053.00–2055.00 s** adquisitiva. Lo que tendrá que hacer
+- **2055.00–2057.00 s** en todo caso, el demandado es
+- **2057.00–2059.00 s** otro proceso en la que pueda
+- **2059.00–2061.00 s** plantear una prescripción adquisitiva.
+- **2061.00–2064.00 s** En el supuesto que el demandado
+- **2064.00–2066.00 s** ha interpuesto una demanda de
+- **2066.00–2068.00 s** prescripción adquisitiva, ¿se
+- **2068.00–2070.00 s** puede hacer una prescripción adquisitiva?
+- **2070.00–2072.00 s** ¿Podrían caminar en paralelo?
+- **2072.00–2074.00 s** Sí, podrían caminar en
+- **2074.00–2076.00 s** paralelo. Y en
+- **2076.00–2078.00 s** ese caso que sucede,
+- **2078.00–2080.00 s** el pleno casatorio
+- **2080.00–2082.00 s** ha dado una
+- **2082.00–2084.00 s** solución. En caso
+- **2084.00–2086.00 s** que haya sentencias
+- **2086.00–2088.00 s** contradictorias. Porque claro,
+- **2088.00–2090.00 s** tener dos procesos en paralelo
+- **2090.00–2092.00 s** es posible que haya
+- **2092.00–2094.00 s** fallos contradictorios al final.
+- **2094.00–2096.00 s** Entonces,
+- **2096.00–2098.00 s** el pleno casatorio dice
+- **2098.00–2100.00 s** si el poseedor
+- **2100.00–2102.00 s** ya tiene
+- **2102.00–2104.00 s** sentencia firme
+- **2104.00–2106.00 s** de prescripción adquisitiva, ya le
+- **2106.00–2108.00 s** declararon propietario con sentencia.
+- **2108.00–2110.00 s** Ya está claro.
+- **2110.00–2112.00 s** Entonces, y el
+- **2112.00–2114.00 s** desalojo todavía no se ejecuta?
+- **2114.00–2116.00 s** Tos tendría que
+- **2116.00–2118.00 s** solicitar la inexecución
+- **2118.00–2120.00 s** de la sentencia del desalojo.
+- **2120.00–2122.00 s** Que no se ejecute la sentencia
+- **2122.00–2124.00 s** de la inexecutabilidad
+- **2124.00–2126.00 s** de la sentencia del desalojo.
+- **2126.00–2128.00 s** Es lo que tiene que hacer, dice, ¿no?
+- **2128.00–2130.00 s** Si el desalojo no se ejecuta.
+- **2130.00–2132.00 s** Ahora, me pongo en la
+- **2132.00–2134.00 s** posición, si el desalojo ya se hubiera ejecutado,
+- **2134.00–2136.00 s** porque es probable,
+- **2136.00–2138.00 s** dado que es sumarísimo,
+- **2138.00–2140.00 s** y la prescripción adquisitiva es abreviado.
+- **2140.00–2142.00 s** Si el desalojo ya se hubiera ejecutado
+- **2142.00–2144.00 s** y sale posteriormente
+- **2144.00–2146.00 s** la sentencia de prescripción adquisitiva
+- **2146.00–2148.00 s** firme, en el que se declara
+- **2148.00–2150.00 s** propietario un poseedor,
+- **2150.00–2152.00 s** el poseedor ahora propietario
+- **2152.00–2154.00 s** puede solicitar la restitución
+- **2154.00–2156.00 s** del bien. Entonces,
+- **2156.00–2158.00 s** los roles se invierten.
+- **2158.00–2160.00 s** Ahora, él solicitará la restitución del bien.
+- **2160.00–2162.00 s** Entonces, eso es lo que
+- **2162.00–2164.00 s** ha señalado el presidente
+- **2164.00–2166.00 s** Sim...
+- **2166.00–2168.00 s** propietario cazatorio civil.
+- **2168.00–2170.00 s** Y, pues, dicho esto,
+- **2170.00–2172.00 s** en relación señal de la afinación
+- **2172.00–2174.00 s** correcta, la respuesta
+- **2174.00–2176.00 s** es "B".
+- **2176.00–2178.00 s** Bien, en ese sentido, "B".
+- **2178.00–2180.00 s** La respuesta es "B".
+- **2184.00–2186.00 s** "B". Es correcto. Muy bien.
+- **2188.00–2190.00 s** Teniendo presente el caso de desalojo.
+- **2190.00–2192.00 s** Se puede decir.
+- **2192.00–2194.00 s** Acuérdense
+- **2194.00–2196.00 s** una cosa que les digo,
+- **2196.00–2198.00 s** una cosita.
+- **2198.00–2200.00 s** En los concursos...
+- **2200.00–2202.00 s** Estoy advirtiendo
+- **2202.00–2204.00 s** en los últimos años,
+- **2204.00–2206.00 s** en los últimos exámenes
+- **2206.00–2208.00 s** de concurso público.
+- **2208.00–2210.00 s** Esta...
+- **2210.00–2212.00 s** Esta tendencia a...
+- **2212.00–2214.00 s** a poner un caso,
+- **2214.00–2216.00 s** como el que hemos puesto hace un momento,
+- **2216.00–2218.00 s** poner un caso
+- **2218.00–2220.00 s** y sobre ese caso
+- **2220.00–2222.00 s** hacer dos preguntas.
+- **2222.00–2224.00 s** Dos preguntas.
+- **2224.00–2226.00 s** Normalmente, la primera
+- **2226.00–2228.00 s** está vinculada
+- **2228.00–2230.00 s** con el caso mismo.
+- **2232.00–2234.00 s** No.
+- **2234.00–2236.00 s** Está vinculada con el caso mismo.
+- **2236.00–2238.00 s** Y la segunda
+- **2238.00–2240.00 s** está vinculada
+- **2240.00–2242.00 s** con el tema
+- **2242.00–2244.00 s** del caso.
+- **2244.00–2246.00 s** Entonces, la segunda suele ser
+- **2246.00–2248.00 s** más teórica.
+- **2248.00–2250.00 s** En cambio, la primera suele ser
+- **2250.00–2252.00 s** más práctica.
+- **2252.00–2254.00 s** Entonces, en el presente
+- **2254.00–2256.00 s** es ese detalle.
+- **2256.00–2258.00 s** Entonces, ese estilo de preguntar.
+- **2258.00–2260.00 s** Entonces, y ojo.
+- **2260.00–2262.00 s** Si me plantean un caso
+- **2262.00–2264.00 s** y sobre ese caso
+- **2264.00–2266.00 s** y en dos preguntas,
+- **2266.00–2268.00 s** ustedes tienen que tener en cuenta
+- **2268.00–2270.00 s** que las respuestas en ambas
+- **2270.00–2272.00 s** tienen que tener relación.
+- **2272.00–2274.00 s** Porque no se podría
+- **2274.00–2276.00 s** contradecernos, así.
+- **2276.00–2278.00 s** Porque si se contradice, imagínese ya
+- **2278.00–2280.00 s** en una de ellas está mal.
+- **2280.00–2282.00 s** O puede ser que las dos estén mal.
+- **2282.00–2284.00 s** Hay que tener mucho sentido
+- **2284.00–2286.00 s** en tratar de ver
+- **2286.00–2288.00 s** las dos preguntas.
+- **2288.00–2290.00 s** Entonces, seis. Teniendo presente el caso
+- **2290.00–2292.00 s** de desalojo, se puede decir
+- **2292.00–2294.00 s** que el caso de desalojo
+- **2294.00–2296.00 s** es un desalojo
+- **2296.00–2298.00 s** que es un desalojo
+- **2300.00–2302.00 s** que es un desalojo
+- **2304.00–2306.00 s** que es un desalojo
+- **2308.00–2310.00 s** que es un desalojo
+- **2312.00–2314.00 s** que es un desalojo
+- **2316.00–2318.00 s** que es un desalojo
+- **2320.00–2322.00 s** que es un desalojo
+- **2324.00–2326.00 s** que es un desalojo
+- **2328.00–2330.00 s** que es un desalojo
+- **2332.00–2334.00 s** que es un desalojo
+- **2332.00–2340.07 s** le pongo un ejemplo. Ese es la gran diferencia con los interdictos. Ese es la gran diferencia
+- **2334.00–2336.00 s** que es un desalojo
+- **2340.07–2340.38 s** con los
+- **2340.38–2347.30 s** interdictos. En los interdictos, que también se protege su posesión, se protege más la posesión
+- **2347.30–2355.58 s** como hecho. En cambio, en el desalojo es la posesión como derecho. Por eso es que en los
+- **2355.58–2365.22 s** interdictos no te exigen título. Basta posesión efectiva. En cambio, en el desalojo sí te exigen
+- **2365.22–2373.64 s** qué derecho tienes. Qué derecho. ¿Cuál es tu título? ¿En qué justificas tu posesión? Por eso es
+- **2373.64–2380.56 s** el derecho a poseer. En un interdicto es distinto. Porque, por ejemplo, si yo soy poseedor de
+- **2380.56–2380.70 s** esta
+- **2380.70–2387.62 s** casa y a mí alguien me saca la fuerza mis bienes a la fuerza empujones toda mi familia y los
+- **2387.62–2388.14 s** inmuebles
+- **2388.14–2394.94 s** afuera, yo puedo planter interdicto y le digo al señor juez, señor juez, mira yo he tenido
+- **2394.94–2401.26 s** la posesión de esa casa, tengo cómo probarlo y me han despojado arbitrariamente sin mandato
+- **2401.26–2408.30 s** judicial, tengo cómo probarlo suficiente para ganar el en el interdicto. Si el juez me dijera,
+- **2408.30–2414.14 s** a ver qué derechos tiene sobre la casa, yo le puedo decir al juez, eso no tiene nada que ver,
+- **2414.14–2418.90 s** señor juez. A usted no le interesa saber qué derechos tengo sobre la casa, lo importante que
+- **2418.90–2423.70 s** yo tenía la posesión y que fui despojado de ella. Porque en el interdicto qué se protege,
+- **2423.70–2430.62 s** señor. La posesión fáctica, la posesión tal cual, no el derecho. Por eso no se pide el título.
+- **2430.62–2430.74 s** En
+- **2430.74–2436.38 s** el desalojo sí, ¿no? Qué es lo que tiene usted, señor. ¿Cuál es su título? Qué es lo que justifica
+- **2436.38–2442.82 s** su posesión. Entonces el cuarto pleno casatorio ha señalado, y lo que se debate en el desalojo,
+- **2442.82–2450.74 s** es que la disputa en el desalojo es el derecho a poseer, ¿eh? No la posesión como hecho.
+- **2450.74–2452.94 s** Entonces,
+- **2452.94–2459.02 s** A no es correcto porque ahí me hablan de posesión como hecho. B en un desalojo el derecho en
+- **2459.02–2465.38 s** disputa es el derecho a poseer, correcto. B es correcto. Con un desalojo el derecho en
+- **2465.38–2470.06 s** disputa es el derecho de propiedad. No, no es tan importante la propiedad, es el
+- **2470.06–2476.50 s** con la acción reivindicatoria. En una acción reivindicatoria sí es importante evaluar la
+- **2476.50–2484.74 s** propiedad. Tan es así que hay jurisprudencia que una acción reivindicatoria se puede
+- **2484.74–2491.26 s** debatir el mejor derecho de propiedad. Esa queso impensable en un desalojo, no se puede debatir
+- **2491.26–2498.58 s** ese tema. En un desalojo, hay bueno, es un error material, no, debe decir en, no. En un
+- **2498.58–2503.74 s** desalojo el derecho en disputa es indistintamente la oposición y la propiedad, no, no es indistinto,
+- **2503.74–2509.82 s** es derecho a poseer lo que es la dejuicio en un desalojo, lo que se debate en el desalojo,
+- **2509.82–2514.58 s** no. Por eso es importante evaluar el título, no, es como el juez le dice, a ver demandante,
+- **2514.58–2519.90 s** en un desalojo dice, no, demandante, ¿qué de estos tiene usted sobre este? Señor, yo soy
+- **2519.90–2525.02 s** propietario de ley. Ah, bueno, está bien. A ver demandado, ¿cuál es tu título? ¿En qué te
+- **2525.02–2530.06 s** basas? ¿En qué te sustenta? ¿En qué, en qué justificas tu posición? Esa es de derecho a posee.
+- **2533.02–2541.06 s** Muy bien, entonces, seis, puede decir lo correcto, en ese caso es B también.
+- **2542.38–2545.90 s** B, B, B es lo correcto, seis, B.
+- **2549.90–2554.30 s** Doctor Elena me pregunta, ¿qué es? ¿En qué consiste contrato anticrético, contrato de mutuo?
+- **2554.30–2563.18 s** Ah, bueno, doctora, mire, el contrato de mutuo es un contrato de préstamo, préstamo, el préstamo
+- **2563.18–2568.30 s** de dinero, es un mutuo dinerario, ¿no? Porque el mutuo, el mutuo es un contrato en la cual
+- **2570.30–2582.93 s** yo mutuante le presto a usted mutuataria un bien consumible, fungible, consumible, para que
+- **2582.93–2583.42 s** usted lo
+- **2583.42–2592.94 s** consuma y luego me lo devuelva, ¿no? en el plazo acordado, ¿no? Entonces, en la misma cantidad,
+- **2592.94–2599.42 s** calidad o especie, el mutuo es respecto de bienes consumibles, por ejemplo, puede ser mutuo,
+- **2599.42–2606.98 s** yo le presto 50 kilos de arroz, es eso un mutuo, pero el dinero también es préstamo de dinero,
+- **2606.98–2611.74 s** también es mutuo porque es bien fungible, yo le entrego el dinero y usted me tiene que devolver
+- **2611.74–2620.18 s** en la misma cantidad, ¿no? Entonces, en ese sentido es un mutuo, es préstamo. El anticresis es
+- **2620.18–2620.42 s** una
+- **2620.42–2629.38 s** garantía, justamente para asegurar ese préstamo, y aquí la garantía, lo peculiar de la garantía,
+- **2624.00–2632.08 s** asegurar ese préstamo. Y aquí la garantía, lo peculiar de la garantía es que yo, a diferencia
+- **2632.08–2636.44 s** de la hipoteca, que solamente se inscribe en el registro que hay una hipoteca sobre
+- **2636.44–2642.84 s** esta casa garantizando una deuda, en el anticresis yo le traigo la posesión de mi casa para
+- **2642.84–2649.28 s** que usted como acreedora posee mi casa y se vaya haciendo pago con los frutos que genera
+- **2649.28–2660.88 s** la casa. Entonces esa es la cuestión en el paso de la Antica. Muy bien. Pedro y Pablo
+- **2660.88–2675.56 s** deciden adquirir en propiedad un bien inmueble. Tiempo después, Pedro decide vender el 50%
+- **2675.56–2684.44 s** de los derechos que tiene respecto al bien a Juan. Por ello Pedro y Juan celebran un
+- **2684.44–2692.48 s** compato de compra-venta por el cual Pedro vende el 50% del bien inmueble y Juan paga
+- **2692.48–2701.68 s** el precio de 50 mil dólares. Sin embargo, Pablo no está de acuerdo con dicha transferencia
+- **2701.68–2709.76 s** dado que no conoce a Juan. Claro, es lógico que un co-cipietario, a veces cuando uno constituye
+- **2709.76–2716.36 s** una copropiedad con otra persona, es porque hay cierto grado de afinidad, hay cierto
+- **2716.36–2723.48 s** conoces a la otra persona y confianza en la otra persona y constituyen una copropiedad.
+- **2723.48–2729.20 s** En cierta manera hay un vínculo de amistad, una cercanía, no es así. Y a veces cuando
+- **2729.20–2736.04 s** sucede que uno de ellos transfiere los derechos y acciones a un tercero, el otro dice, pero
+- **2736.04–2744.92 s** este tercero quién es? Este tercero no lo confío. Entonces, y ahí viene el problema.
+- **2744.92–2756.08 s** ¿Qué puede hacer Pablo en este caso? Pablo, ¿qué puede hacer en este caso? Pablo, uno pregunta,
+- **2756.08–2764.16 s** Pablo podría impedir que el otro copropiedario, si Pedro quiere vender su 50% el copropiedario
+- **2764.16–2772.68 s** puede impedir que lo venda? No, no se puede impedir. ¿Por qué? Porque un copropiedario
+- **2772.68–2782.72 s** tiene la libertad de transferir esos derechos, salvo que haya pacto de indivisión, salvo
+- **2782.72–2789.84 s** que haya pacto de indivisión. Pero en una copropiedad normal no hay ese pacto de indivisión,
+- **2789.84–2795.48 s** tiene que ser expreso y lo siento. Pero no normal, no. Entonces, si por ejemplo, la doctora
+- **2795.48–2802.72 s** yajahida es mi copropietaria y ya tiene 50% y yo tengo 50% y si ella quiere vender eso
+- **2802.72–2808.88 s** 50% que no le voy a impedir. No puedo, en principio no le puedo impedir porque tiene
+- **2808.88–2816.84 s** el derecho de transferirlos, lo que sí puedo hacer y ahí viene el tema, ¿no? Existe la
+- **2816.84–2826.32 s** posibilidad de ejercer una demanda que se llama retrato, el derecho de retrato, el derecho
+- **2826.32–2837.72 s** de retrato. Entonces, cuando Pablo se entera de la transferencia, toma conocimiento de
+- **2837.72–2848.44 s** la transferencia del 50% de Pedro a Juan, Pablo tiene un plazo de 30 días, es un plazo
+- **2848.44–2857.32 s** corto, 30 días, plazo de caducidad también, 30 días. ¿Para qué? Para interponer una demanda
+- **2857.32–2871.44 s** que se llama retrato. ¿Y qué permite el retrato? El retrato permite que Pablo ingrese en Juan
+- **2871.44–2881.32 s** cuando de compra ven. Entonces, eso quiere decir, el retrato no busca dejar sin efecto el contrato,
+- **2881.32–2892.08 s** el retrato no pretende resolver el contrato, ni declararlo nulo, ni sin dirlo, ni resolverlo,
+- **2892.08–2903.72 s** no, no. La compraventa celebrada es válida, es válida, no hay problema. Entonces, la única
+- **2903.72–2913.32 s** posibilidad es que Pablo, al plantear retrato, sustituya en el contrato a Juan, pero no es
+- **2913.32–2918.76 s** que simplemente lo sustituya a Juan, sino que a Juan le tendrá que devolver lo que pagó.
+- **2919.00–2922.30 s** ¿Cuánto pagó Juan por el 50% de Pedro?
+- **2922.30–2924.60 s** 50 mil dólares.
+- **2924.60–2930.60 s** Entonces esos 150 mil dólares,
+- **2930.60–2933.30 s** tendrá que ser depositado por Pablo.
+- **2933.30–2936.70 s** Ese es el retracto, esa es la situación,
+- **2936.70–2938.60 s** tendrá el dinero para hacer el tracto,
+- **2938.60–2940.90 s** porque el tracto no es simplemente decir,
+- **2940.90–2942.80 s** quiero sustituir, el juez va a decir,
+- **2942.80–2945.00 s** muy bien, señor PEP, señor Pablo,
+- **2945.00–2946.40 s** ¿usted quiere sustituir a Juan?
+- **2946.40–2948.00 s** Sí, perfecto.
+- **2948.00–2952.10 s** Entonces, tiene que ser un dispósito de 50 mil dólares.
+- **2952.10–2954.10 s** Ah, no, el precio me parece muy caro.
+- **2954.10–2956.80 s** No, acá no estamos discutiendo cuánto el valor,
+- **2956.80–2961.00 s** acá no vamos a discutir si le parece caro o le parece barato.
+- **2961.00–2964.10 s** Lo concreto es que Juan pagó 50 mil dólares.
+- **2964.10–2968.30 s** Entonces, como pagó, usted tiene que depositar lo que pagó.
+- **2968.30–2971.20 s** Entonces, así funciona el retracto, ¿no?
+- **2971.20–2976.50 s** El retracto en cierta manera le da preferencia al copropietario,
+- **2976.50–2979.80 s** pero para ejercerlo, obviamente,
+- **2979.80–2983.80 s** tiene que devolver al compradur lo que pagó su comprador,
+- **2983.80–2987.80 s** porque el comprador en realidad es un contrato válido.
+- **2987.80–2991.60 s** O sea, el comprador está comprando algo que legalmente está vil,
+- **2991.60–2995.30 s** comprando el 50%, lo que le corresponde a Pedro.
+- **2995.30–2999.00 s** Entonces, si el otro copropietario quiere irse al retracto,
+- **2999.00–3002.70 s** bueno, hazlo, pero tú viste, sabes perfectamente
+- **3002.70–3006.20 s** que tienes que reembolsar lo que pagó el comprador,
+- **3006.20–3008.60 s** y para eso tendrás que tener el dinero, ¿no?
+- **3008.60–3010.00 s** En ese caso, ¿no?
+- **3010.00–3012.00 s** Entonces, en ese sentido,
+- **3012.00–3016.40 s** mucho fue esto, en ese aspecto hay que tener en cuenta, ya.
+- **3016.40–3019.10 s** En relación al caso planteado,
+- **3019.10–3023.50 s** señale la afirmación correcta.
+- **3023.50–3026.80 s** Pablo no puede interponer ninguna demanda,
+- **3026.80–3030.20 s** falsa, sí puede, al menos una.
+- **3030.20–3033.40 s** Pablo puede plantear la demanda de nulidad del contrato
+- **3033.40–3035.10 s** porque no prestó su consentimiento.
+- **3035.10–3036.40 s** No, no, no.
+- **3036.40–3039.80 s** Acá en principio la transferencia fue sobre el, sobre los 50,
+- **3039.80–3048.10 s** ahora, ¿qué hubiera pasado si es que Pedro transfiere la totalidad del bien?
+- **3048.10–3051.30 s** Si transfiere la totalidad del bien,
+- **3051.30–3054.30 s** sin el consentimiento del futuro copropietario,
+- **3054.30–3059.40 s** ahí sí podríamos hablar de un tema de nulidad, ahí sí,
+- **3059.40–3063.00 s** porque la transferencia es sobre la totalidad, ¿no?
+- **3063.00–3065.60 s** Porque el Código Civil dice que para transmitir,
+- **3065.60–3067.30 s** en caso de copropiedad,
+- **3067.30–3069.90 s** para que la transferencia sea la totalidad del bien,
+- **3069.90–3073.20 s** tiene que ser por unanimidad, ¿no?
+- **3073.20–3076.30 s** Pero en este caso no es la transferencia sobre la totalidad,
+- **3076.30–3079.90 s** la transferencia es respecto del 50%.
+- **3079.90–3083.90 s** Por lo tanto, en ese sentido no es un tema de nulidad, ¿bien?
+- **3083.90–3087.30 s** Pablo puede interponer la demanda buscando sustituir el comprador,
+- **3087.30–3089.70 s** claro, ese es el retrato.
+- **3089.70–3093.30 s** En eso consiste, buscando sustituir el comprador.
+- **3093.30–3094.90 s** Eso es correcto.
+- **3094.90–3097.70 s** Pablo puede plantear la demanda de resolución del contrato
+- **3097.70–3099.80 s** por no respetar su transferencia.
+- **3099.80–3102.90 s** Esta solución acá no hay ningún tema de resolución.
+- **3102.90–3107.10 s** Y además ninguna norma en el Código Civil me dice
+- **3107.10–3110.90 s** que para que Pedro venda sus derechos,
+- **3110.90–3114.90 s** él tiene como primero el otro copropietario,
+- **3114.90–3117.50 s** o le tiene que dar preferencia primero al otro copropiedad.
+- **3117.50–3122.30 s** No, a veces mucha gente cree que sí, que sí.
+- **3122.30–3125.30 s** No, por algún momento tal vez alguien lo ha dicho,
+- **3125.30–3128.20 s** y por lo tanto la gente piensa que sí,
+- **3128.20–3130.90 s** pero legalmente no hay.
+- **3130.90–3133.00 s** Ahora, si quieres darle preferencia,
+- **3133.00–3135.70 s** bueno, dale preferencia, pero no,
+- **3135.70–3139.10 s** no es que legalmente tengáis que hacerlo.
+- **3139.10–3145.50 s** Entonces, no hay aquí un tema de resolución de contrato.
+- **3145.50–3152.50 s** Con consecuencia, afirmación correcta en la número 7C.
+- **3163.50–3169.70 s** 8C. En relación al caso de ejercer Pablo el derecho de retrato
+- **3169.70–3172.60 s** tiene como finalidad.
+- **3172.60–3177.90 s** Bueno, esto ya es simplemente reiterar lo que ya dijimos anteriormente,
+- **3177.90–3182.60 s** y en otros términos, pero es lo mismo, es lo mismo.
+- **3182.60–3187.70 s** Resolver el contrato de compraventa, ni subrogar al comprador
+- **3187.70–3191.30 s** es lo mismo que decir sustituir al comprador.
+- **3191.30–3194.50 s** A veces lo van a encontrar como subrogar,
+- **3194.50–3197.60 s** o a veces lo van a encontrar como sustituir,
+- **3197.60–3201.00 s** pero subrogar al comprador, al comprador,
+- **3201.00–3204.10 s** no al vendedor, al comprador.
+- **3204.10–3206.70 s** Entonces, B es correcto.
+- **3206.70–3209.40 s** ¿Declarar la ineficacia del contrato en relación a Pablo?
+- **3209.40–3212.00 s** No, acá no hay un tema de ineficacia.
+- **3212.00–3213.98 s** policía, la policía, la
+- **3216.00–3217.98 s** policía, la policía, la
+- **3220.00–3221.98 s** policía, la policía, la
+- **3224.00–3225.98 s** policía, la policía, la
+- **3228.00–3229.98 s** policía, la policía, la
+- **3232.00–3233.98 s** policía, la policía, la
+- **3236.00–3237.98 s** policía, la policía, la
+- **3240.00–3241.98 s** policía, la policía, la
+- **3244.00–3245.98 s** policía, la policía, la
+- **3248.00–3249.98 s** policía, la policía, la
+- **3252.00–3253.98 s** policía, la policía, la
+- **3256.00–3257.98 s** policía, la policía, la
+- **3260.00–3261.98 s** policía, la policía, la
+- **3264.00–3265.98 s** policía, la policía, la
+- **3268.00–3269.98 s** policía, la policía, la
+- **3272.00–3273.98 s** policía, la policía, la
+- **3276.00–3277.98 s** policía, la policía, la
+- **3280.00–3281.98 s** policía, la policía, la
+- **3284.00–3285.98 s** policía, la policía, la
+- **3288.00–3289.98 s** policía, la policía, la
+- **3292.00–3293.98 s** policía, la policía, la
+- **3296.00–3297.98 s** policía, la policía, la
+- **3300.00–3301.98 s** policía, la policía, la
+- **3304.00–3305.98 s** policía, la policía, la
+- **3308.00–3309.98 s** policía, la policía, la
+- **3312.00–3313.98 s** policía, la policía, la
+- **3316.00–3317.98 s** policía, la policía, la
+- **3320.00–3321.98 s** policía, la policía, la
+- **3324.00–3325.98 s** policía, la policía, la
+- **3328.00–3329.98 s** policía, la policía, la
+- **3332.00–3333.98 s** policía, la policía, la
+- **3336.00–3337.98 s** policía, la policía, la
+- **3340.00–3341.98 s** policía, la policía, la
+- **3344.00–3345.98 s** policía, la policía, la
+- **3348.00–3349.98 s** policía, la policía, la
+- **3352.00–3353.98 s** policía, la policía, la
+- **3356.00–3357.98 s** policía, la policía, la
+- **3360.00–3361.98 s** policía, la policía, la
+- **3364.00–3365.98 s** policía, la policía, la
+- **3368.00–3369.98 s** policía, la policía, la
+- **3372.00–3373.98 s** policía, la policía, la
+- **3376.00–3377.98 s** policía, la policía, la
+- **3380.00–3381.98 s** policía, la policía, la
+- **3384.00–3385.98 s** policía, la policía, la
+- **3388.00–3389.98 s** policía, la policía, la
+- **3392.00–3393.98 s** policía, la policía, la
+- **3396.00–3397.98 s** policía, la policía, la
+- **3400.00–3401.98 s** policía, la policía, la
+- **3404.00–3405.98 s** policía, la policía, la
+- **3408.00–3409.98 s** policía, la policía, la
+- **3412.00–3413.98 s** policía, la policía, la
+- **3416.00–3417.98 s** policía, la policía, la
+- **3420.00–3421.98 s** policía, la policía, la
+- **3424.00–3425.98 s** policía, la policía, la
+- **3428.00–3429.98 s** policía, la policía, la
+- **3432.00–3433.98 s** policía, la policía, la
+- **3436.00–3437.98 s** policía, la policía, la
+- **3440.00–3441.98 s** policía, la policía, la
+- **3444.00–3445.98 s** policía, la policía, la
+- **3448.00–3449.98 s** policía, la policía, la
+- **3452.00–3453.98 s** policía, la policía, la
+- **3456.00–3457.98 s** policía, la policía, la
+- **3460.00–3461.98 s** policía, la policía, la
+- **3464.00–3465.98 s** policía, la policía, la
+- **3468.00–3469.98 s** policía, la policía, la
+- **3472.00–3473.98 s** policía, la policía, la
+- **3476.00–3477.98 s** policía, la policía, la
+- **3480.00–3481.98 s** policía, la policía, la
+- **3484.00–3485.98 s** policía, la policía, la
+- **3488.00–3489.98 s** policía, la policía, la
+- **3492.00–3493.98 s** policía, la policía, la
+- **3496.00–3497.98 s** policía, la policía, la
+- **3500.00–3501.98 s** policía, la policía, la
+- **3503.90–3505.90 s** la empresa, de la empresa, de la
+- **3505.90–3506.90 s** empresa, de la empresa, de la
+- **3509.90–3511.90 s** empresa, de la empresa, de la
+- **3513.90–3515.90 s** empresa, de la empresa, de la
+- **3517.90–3519.90 s** empresa, de la empresa, de la
+- **3521.90–3523.90 s** empresa, de la empresa, de la
+- **3525.90–3527.90 s** empresa, de la empresa, de la
+- **3529.90–3531.90 s** empresa, de la empresa, de la
+- **3533.90–3535.90 s** empresa, de la empresa, de la
+- **3537.90–3539.90 s** empresa, de la empresa, de la
+- **3541.90–3543.90 s** empresa, de la empresa, de la
+- **3545.90–3547.90 s** empresa, de la empresa, de la
+- **3549.90–3551.90 s** empresa, de la empresa, de la
+- **3553.90–3555.90 s** empresa, de la empresa, de la
+- **3557.90–3559.90 s** empresa, de la empresa, de la
+- **3561.90–3563.90 s** empresa, de la empresa, de la
+- **3565.90–3567.90 s** empresa, de la empresa, de la
+- **3569.90–3571.90 s** empresa, de la empresa, de la
+- **3573.90–3575.90 s** empresa, de la empresa, de la
+- **3577.90–3579.90 s** empresa, de la empresa, de la
+- **3581.90–3583.90 s** empresa, de la empresa, de la
+- **3585.90–3587.90 s** empresa, de la empresa, de la
+- **3589.90–3591.90 s** empresa, de la empresa, de la
+- **3593.90–3595.90 s** empresa, de la empresa, de la
+- **3597.90–3599.90 s** empresa, de la empresa, de la
+- **3601.90–3603.90 s** empresa, de la empresa, de la
+- **3605.90–3607.90 s** empresa, de la empresa, de la
+- **3609.90–3611.90 s** empresa, de la empresa, de la
+- **3613.90–3615.90 s** empresa, de la empresa, de la
+- **3617.90–3619.90 s** empresa, de la empresa, de la
+- **3621.90–3623.90 s** empresa, de la empresa, de la
+- **3625.90–3627.90 s** empresa, de la empresa, de la
+- **3629.90–3631.90 s** empresa, de la empresa, de la
+- **3633.90–3635.90 s** empresa, de la empresa, de la
+- **3637.90–3639.90 s** empresa, de la empresa, de la
+- **3641.90–3643.90 s** empresa, de la empresa, de la
+- **3645.90–3647.90 s** empresa, de la empresa, de la
+- **3649.90–3651.90 s** empresa, de la empresa, de la
+- **3653.90–3655.90 s** empresa, de la empresa, de la
+- **3657.90–3659.90 s** empresa, de la empresa, de la
+- **3661.90–3663.90 s** empresa, de la empresa, de la
+- **3665.90–3667.90 s** empresa, de la empresa, de la
+- **3669.90–3671.90 s** empresa, de la empresa, de la
+- **3673.90–3675.90 s** empresa, de la empresa, de la
+- **3677.90–3679.90 s** empresa, de la empresa, de la
+- **3681.90–3683.90 s** empresa, de la empresa, de la
+- **3685.90–3687.90 s** empresa, de la empresa, de la
+- **3689.90–3691.90 s** empresa, de la empresa, de la
+- **3693.90–3695.90 s** empresa, de la empresa, de la
+- **3697.90–3699.90 s** empresa, de la empresa, de la
+- **3701.90–3703.90 s** empresa, de la empresa, de la
+- **3705.90–3707.90 s** empresa, de la empresa, de la
+- **3709.90–3711.90 s** empresa, de la empresa, de la
+- **3713.90–3715.90 s** empresa, de la empresa, de la
+- **3717.90–3719.90 s** empresa, de la empresa, de la
+- **3721.90–3723.90 s** empresa, de la empresa, de la
+- **3725.90–3727.90 s** empresa, de la empresa, de la
+- **3729.90–3731.90 s** empresa, de la empresa, de la
+- **3733.90–3735.90 s** empresa, de la empresa, de la
+- **3737.90–3739.90 s** empresa, de la empresa, de la
+- **3741.90–3743.90 s** empresa, de la empresa, de la
+- **3745.90–3747.90 s** empresa, de la empresa, de la
+- **3749.90–3751.90 s** empresa, de la empresa, de la
+- **3753.90–3755.90 s** empresa, de la empresa, de la
+- **3757.90–3759.90 s** empresa, de la empresa, de la
+- **3761.90–3763.90 s** empresa, de la empresa, de la
+- **3765.90–3767.90 s** empresa, de la empresa, de la
+- **3769.90–3771.90 s** empresa, de la empresa, de la
+- **3773.90–3775.90 s** empresa, de la empresa, de la
+- **3777.90–3779.90 s** empresa, de la empresa, de la
+- **3781.90–3783.90 s** empresa, de la empresa, de la
+- **3785.90–3787.90 s** empresa, de la empresa, de la
+- **3789.90–3791.90 s** empresa, de la empresa, de la
+- **3793.90–3795.90 s** empresa, de la empresa, de la
+- **3798.54–3802.34 s** contrato preparatorio descartado
+- **3802.34–3805.72 s** porque el contrato preparatorio es
+- **3805.72–3810.12 s** algo así el día de hoy la
+- **3810.12–3813.96 s** doctora Elena y yo celebramos un
+- **3813.96–3817.46 s** contrato preparatorio obligándonos
+- **3817.46–3820.00 s** a celebrar en el futuro otro
+- **3820.00–3823.26 s** contrato por alguna razón hoy no
+- **3823.26–3824.90 s** celebramos un contrato de
+- **3824.90–3827.06 s** compraventa por ejemplo por alguna
+- **3827.06–3829.78 s** razón pero nos obligamos a que en
+- **3829.78–3831.90 s** seis meses vamos a celebrar el
+- **3831.90–3834.54 s** contrato de compraventa en eso
+- **3834.54–3836.28 s** consiste un contrato preparatorio
+- **3836.28–3838.84 s** aquí por ningún lado es un contrato
+- **3838.84–3841.62 s** preparatorio descartado
+- **3841.62–3843.46 s** descartado también contrato de
+- **3843.46–3845.72 s** compensación acá no hay compensación
+- **3845.72–3848.66 s** la compensación es esta
+- **3848.66–3854.30 s** la doctora Elena me debe 500
+- **3854.30–3856.74 s** dólares que yo presté
+- **3856.74–3858.74 s** ella es ahora deudora yo soy
+- **3858.74–3861.34 s** acreador 500 dólares un préstamo
+- **3861.34–3865.70 s** que le hice devolución 31 de enero
+- **3865.70–3867.78 s** mañana vence mañana me tiene que
+- **3867.78–3869.68 s** devolver los 500 dólares que yo le
+- **3869.68–3873.08 s** presté mañana ella viene con los
+- **3873.08–3876.26 s** 500 dólares me dice primera que están
+- **3876.26–3878.18 s** tus 500 dólares yo le digo doctora
+- **3878.18–3880.18 s** me dice a mí me dice a mí me
+- **3880.18–3882.22 s** dice a mí me dice a mí me dice
+- **3882.22–3884.42 s** a mí me dice a mí me dice a mí
+- **3884.42–3886.26 s** dice a mí me dice a mí me dice
+- **3886.26–3888.30 s** a mí me dice a mí me dice a mí
+- **3888.30–3890.30 s** dice a mí me dice a mí me dice
+- **3890.30–3892.34 s** a mí me dice a mí me dice
+- **3894.34–3896.34 s** a mí me dice a mí me dice
+- **3898.34–3900.34 s** a mí me dice a mí me dice
+- **3902.34–3904.34 s** a mí me dice a mí me dice
+- **3906.34–3908.34 s** a mí me dice a mí me dice
+- **3910.34–3912.34 s** a mí me dice a mí me dice
+- **3914.34–3916.34 s** a mí me dice a mí me dice
+- **3918.34–3920.34 s** a mí me dice a mí me dice
+- **3922.34–3924.34 s** a mí me dice a mí me dice
+- **3926.34–3928.34 s** a mí me dice a mí me dice
+- **3928.34–3930.34 s** a mí me dice
+- **3932.34–3934.34 s** a mí me dice
+- **3936.34–3938.34 s** a mí me dice
+- **3940.34–3942.34 s** a mí me dice
+- **3944.34–3946.34 s** a mí me dice
+- **3948.34–3950.34 s** a mí me dice
+- **3952.34–3954.34 s** a mí me dice
+- **3956.34–3958.34 s** a mí me dice
+- **3960.34–3962.34 s** a mí me dice
+- **3964.34–3966.34 s** a mí me dice
+- **3968.34–3970.34 s** a mí me dice
+- **3972.34–3974.34 s** a mí me dice
+- **3976.34–3978.34 s** a mí me dice
+- **3980.34–3982.34 s** a mí me dice
+- **3984.34–3986.34 s** a mí me dice
+- **3988.34–3990.34 s** a mí me dice
+- **3992.34–3994.34 s** a mí me dice
+- **3996.34–3998.34 s** a mí me dice
+- **4000.34–4002.34 s** a mí me dice
+- **4004.34–4006.34 s** a mí me dice
+- **4008.34–4010.34 s** a mí me dice
+- **4012.34–4014.34 s** a mí me dice
+- **4016.34–4018.34 s** a mí me dice
+- **4020.34–4022.34 s** a mí me dice
+- **4024.34–4026.34 s** a mí me dice
+- **4028.34–4030.34 s** a mí me dice
+- **4032.34–4034.34 s** a mí me dice
+- **4036.34–4038.34 s** a mí me dice
+- **4040.34–4042.34 s** a mí me dice
+- **4044.34–4046.34 s** a mí me dice
+- **4048.34–4050.34 s** a mí me dice
+- **4052.34–4054.34 s** a mí me dice
+- **4056.34–4058.34 s** a mí me dice
+- **4060.34–4062.34 s** a mí me dice
+- **4064.34–4066.34 s** a mí me dice
+- **4068.34–4070.34 s** a mí me dice
+- **4072.34–4074.34 s** a mí me dice
+- **4076.34–4078.34 s** a mí me dice
+- **4080.34–4082.34 s** a mí me dice
+- **4084.00–4092.08 s** es el contenido es el contenido la naturaleza de un contrato lo da el
+- **4084.34–4086.34 s** a mí me dice
+- **4092.08–4097.68 s** contenido más que el título que le pone más si me pone en promesa de venta
+- **4097.68–4102.44 s** pero del contenido se advierte el compromiso de ambos partes de celebrar en
+- **4102.44–4107.72 s** el futuro un conceso es contrato preparatorio más allá que me pongan
+- **4107.72–4113.00 s** promesa de venta nada más no entonces pero el término legal por ejemplo en el
+- **4113.00–4119.12 s** caso de el contrato preparatorio hay dos modalidades el es el compromiso para
+- **4119.12–4124.64 s** contratar es uno y el contrato de opción es el otro no pero promesa de venta lo
+- **4124.64–4130.76 s** he visto si dependiendo el contenido si en esa promesa de venta que ellos ponen
+- **4130.76–4135.92 s** establecen la obligación de celebrar en el futuro un contrato preparado un
+- **4135.92–4140.96 s** contrato definitivo un contrato de compraventa si sería un con un contrato
+- **4140.96–4147.68 s** preparado si sería entonces tiene que ver más con el contenido
+- **4151.28–4157.40 s** doctora maría me dice la opción cd no es lo mismo cd
+- **4157.40–4163.16 s** posición contractual y compensación no son diferentes posición contractuales
+- **4163.16–4169.76 s** cuando una parte el ejemplo es claro el arrendatario sale ingresa otro en su
+- **4169.76–4174.08 s** lugar pero con consentimiento de la otra parte que es el arrendador ese es un
+- **4174.08–4179.72 s** caso de sesión de posición contractual en caso de compensación es distinto
+- **4179.72–4186.08 s** porque en compensación es dos obliga existen dos obligaciones entre la entre
+- **4186.08–4189.68 s** las mismas personas que son recíprocamente acreedoras y deudoras y
+- **4189.68–4195.60 s** lo que haces descontar una obligación de otra no compensar no no lo veo que sea
+- **4195.60–4197.80 s** igual
+- **4198.40–4207.04 s** a respecto de la pregunta 9 a ver vuelve lucha la pregunta 9 de la pregunta 9
+- **4207.04–4212.72 s** a ver a ya el contrato original se mantiene el contrato original si se
+- **4212.72–4217.68 s** mantiene entre a
+- **4217.68–4224.08 s** entre a pero pero el contrato se mantiene en a con c no va a ser ahora aquí en
+- **4224.08–4230.88 s** adelante a con c el último me dice el contrato continúa entre a y b eso no es
+- **4230.88–4239.16 s** no es correcto porque porque ve ya no continúa en el contrato bien porque el
+- **4239.16–4243.80 s** quien sale del contrato es ve
+- **4244.16–4248.36 s** y en su lugar ingresa c
+- **4248.36–4254.24 s** ahí se produjo lo que llaman sesión de posición contractual que también le
+- **4254.24–4260.92 s** llaman sesión de arrendamiento o que algunos le dicen contrato de traspaso
+- **4260.92–4268.72 s** en la que su calidad de arrendatario lo sed entonces el contrato va a seguir en
+- **4268.72–4274.08 s** las mismas condiciones va a seguir pero ya no ve
+- **4274.08–4279.76 s** sino c ahora en adelante
+- **4279.88–4283.80 s** bien volvemos lucha al siguiente
+- **4290.56–4296.40 s** en relación al tercer pleno casatorio civil la indemnización que le
+- **4296.40–4301.58 s** corresponde al con yuja perjudicado como consecuencia del divorcio por la
+- **4301.58–4308.56 s** causal de separación de hecho señale la afirmación incorrecta
+- **4309.28–4313.40 s** hay que tener en consideración
+- **4314.68–4322.04 s** el caso que motivó el tercer pleno casatorio el caso que motivó el tercer
+- **4322.04–4326.56 s** pleno casatorio se trata de una demanda de divorcio por la causal de separación
+- **4326.56–4335.04 s** de hecho interpuesta por el con yuja contra la con yuja
+- **4335.04–4342.48 s** pero al momento de contestar la demanda la con yuja manifiesta
+- **4342.48–4345.28 s** que ella
+- **4345.28–4351.12 s** apoyó económicamente a su con yuja
+- **4351.12–4361.72 s** durante un tiempo porque porque él estudiaba para ser profesor
+- **4362.16–4370.16 s** y entonces ella económicamente lo apoyaba para que estudiara y sea profesor
+- **4370.16–4374.80 s** por efectos de que el proyecto familiar mientras ella trabajaba en la
+- **4374.80–4382.80 s** chacra en zona de puno trabajaba en el campo entonces él se encarga de estudiar
+- **4376.00–4384.80 s** en el zona de Puno trabajaba en el campo, entonces él se encarga de estudiar, prepararse, para
+- **4384.80–4386.00 s** luego trabajar.
+- **4387.60–4393.60 s** Quien se encarga del cuidado de los niños es ella, ella se queda con los niños.
+- **4394.96–4403.28 s** Quien asume toda la carga familiar es ella, él prácticamente dice es y sovida de soltero en una
+- **4403.28–4411.20 s** ciudad distinta y que ahora ha pasado el tiempo pues quiere divorciarse por separación de hecho.
+- **4414.24–4420.80 s** En consecuencia, evaluan el caso y efectivamente la causal de divorcio se da,
+- **4422.56–4428.72 s** pero el tema analizando el caso establece que hay un desequilibrio económico,
+- **4430.16–4437.68 s** porque efectivamente él ya es profesor, es un profesional, ella no, ella sigue trabajando en el
+- **4437.68–4437.76 s** campo
+- **4438.48–4445.68 s** y sus condiciones económicas son precarias y además queda claramente establecido que ella sí
+- **4445.68–4451.44 s** contribuyó para el desenvolvimiento profesional de él inicialmente para sus estudios y ella sí
+- **4451.44–4454.48 s** se quedó con la carga familiar cuidando y manteniendo de los hijos.
+- **4456.00–4462.72 s** Entonces esa situación de cónyuge perjudicada que se evaluó en ese caso,
+- **4463.92–4472.16 s** la merita que le corresponde a ella una indemnización para restablecer de algún modo ese desequilibrio
+- **4472.16–4480.32 s** económico que existía. Entonces ordenó al cónyuge demandante pagarle una suma
+- **4481.60–4488.32 s** a la cónyuge demandante porque esa separación de hecho generó obviamente una afectada,
+- **4488.32–4499.36 s** una afectación perjudicada en ese sentido. Entonces el pleno dice y aquí vienen las alternativas
+- **4499.36–4507.12 s** y sobre eso vamos a girar. La indemnización tiene por finalidad corregir un evidente desequilibrio
+- **4507.12–4514.80 s** económico perfecto. En eso tiene por finalidad corregir un evidente desequilibrio económico
+- **4515.60–4520.24 s** y ahí en ese caso se advirtió que hay un evidente desequilibrio económico.
+- **4523.12–4531.36 s** Su fundamento es la responsabilidad civil extra contractual. No, el pleno dice no, no es su
+- **4531.36–4537.92 s** fundamento la responsabilidad civil extra contractual. ¿Por qué? Porque acá no vamos a evaluar
+- **4537.92–4538.56 s** cómo se
+- **4538.56–4546.40 s** evalúa un caso de responsabilidad civil. Acuérdense que la responsabilidad civil tiene sus propios
+- **4546.40–4554.54 s** elementos. Es más, la Corte Suprema en reiteradas jurisprudencia ha establecido que la
+- **4554.54–4555.60 s** responsabilidad
+- **4555.60–4562.56 s** civil tiene cuatro elementos que deben ser analizados por el juez, ¿no? La conducta anti jurídica,
+- **4562.56–4571.28 s** el baño, el exocausal, criterio de imputación. Entonces eso se analiza en un caso responsable
+- **4571.28–4578.16 s** civil. ¿De divorcio por separación de hecho? No, hay que acreditar la causal, la separación de
+- **4578.16–4585.00 s** hecho como tal. Es la causa del cónio que está perjudicado. Hay que evaluar si hay cónio que
+- **4585.00–4593.72 s** perjudicado en esa situación que hace consecuencia de la separación de hecho. Entonces ese es
+- **4593.72–4593.80 s** el
+- **4593.80–4598.48 s** análisis distinto a un caso responsable civil. Entonces el fundamento no va a ser un caso
+- **4598.48–4603.88 s** responsable civil extra contractual. Por lo tanto acá no vamos a aplicar las normas de
+- **4603.88–4610.88 s** responsabilidad civil extra contractual 19-69 en adelante. Tampoco es contractual. Se fundamenta
+- **4610.88–4621.36 s** en la equidad y la solidaridad familiar, sí, se fundamenta en la equidad y solidaridad familiar.
+- **4621.36–4631.56 s** No, en ese caso dice así como hubo un interés familiar. Ella te apoyó inicialmente, contribuyó
+- **4631.56–4631.88 s** al
+- **4631.88–4639.08 s** desarrollo de la familia, cuidando a los hijos, manteniendo un proyecto. Entonces obviamente tú
+- **4639.08–4647.16 s** ahora en dado que hay una cuestión de desequilibrio corresponde a tu ahora acudir en respaldo
+- **4647.16–4647.52 s** de esa
+- **4647.52–4653.40 s** situación. Entonces hay una solidaridad que debe estar presente. Y la equidad, la equidad es
+- **4653.40–4653.84 s** tratar
+- **4653.84–4660.91 s** de ver el caso concreto y establecer en función al caso concreto el monto indemnizatorio. Y ahí
+- **4660.91–4661.12 s** el
+- **4661.12–4667.82 s** juez va a tener que evaluar, va a tener que evaluar. Eso sí lo dice el pleno. La indemnización
+- **4667.82–4668.36 s** tiene
+- **4668.36–4675.28 s** la naturaleza de una obligación legal, también lo dice el pleno. Tiene naturaleza de una obligación
+- **4672.50–4675.40 s** la la la la la la la la la la
+- **4678.40–4681.40 s** la la la la la la la la la la
+- **4684.40–4688.40 s** la la la la la la la la la la
+- **4692.40–4696.40 s** la la la la la la la la la la
+- **4696.40–4704.43 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4706.75–4708.36 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4711.64–4716.78 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4721.88–4726.40 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4726.40–4734.44 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4736.80–4738.08 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4739.76–4745.51 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4751.20–4756.40 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4756.40–4760.80 s** la la la la la la la la la la
+- **4763.80–4766.80 s** la la la la la la la la la la
+- **4766.80–4785.20 s** la la la la la la la la la
+- **4787.20–4790.20 s** la la la la la la la la la la
+- **4792.20–4794.20 s** la la la la la la la la la la
+- **4794.20–4796.20 s** la la la la la la la la la
+- **4796.20–4803.34 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4805.58–4807.88 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4811.60–4816.72 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4821.84–4826.20 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4826.20–4832.39 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4835.80–4836.48 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4836.81–4843.29 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4850.01–4856.20 s** la la la la la la la la la la la la la la la la la la la la la la la la la la la
+- **4856.20–4859.20 s** la la la la la la la la la la la
+- **4859.20–4879.20 s** la la la la la la la la la la
+- **4879.20–4890.20 s** la la la la la la la la la la la
+- **4892.20–4894.20 s** la la la la la la la la la la la
+- **4896.20–4898.20 s** la la la la la la la la la la la
+- **4900.20–4902.20 s** la la la la la la la la la la la
+- **4904.20–4906.20 s** la la la la la la la la la la la
+- **4908.20–4910.20 s** la la la la la la la la la la la
+- **4912.20–4914.20 s** la la la la la la la la la la la
+- **4916.20–4918.20 s** la la la la la la la la la la la
+- **4920.20–4922.20 s** la la la la la la la la la la la
+- **4924.20–4926.20 s** la la la la la la la la la la la
+- **4926.20–4928.20 s** la la la la la la la la la la
+- **4928.20–4930.20 s** la la la la la la la la la la la
+- **4930.20–4932.20 s** la la la la la la la la la la
+- **4934.20–4936.20 s** la la la la la la la la la la
+- **4938.20–4940.20 s** la la la la la la la la la la
+- **4942.20–4944.20 s** la la la la la la la la la la
+- **4944.20–4946.20 s** la la la la la la la la la la la
+- **4948.20–4950.20 s** la la la la la la la la la la la
+- **4952.20–4954.20 s** la la la la la la la la la la la
+- **4956.20–4958.20 s** la la la la la la la la la la la
+- **4958.20–4960.20 s** la la la la la la la la la la
+- **4962.20–4964.20 s** la la la la la la la la la la
+- **4963.60–4964.60 s** y el Técnico y el Técnico
+- **4965.60–4966.60 s** y el Técnico y el Técnico
+- **4967.60–4968.60 s** y el Técnico y el Técnico
+- **4969.60–4970.60 s** y el Técnico y el Técnico
+- **4971.60–4972.60 s** y el Técnico y el Técnico
+- **4973.60–4974.60 s** y el Técnico y el Técnico
+- **4975.60–4976.60 s** y el Técnico y el Técnico
+- **4977.60–4995.20 s** y el Técnico y el Técnico
+- **4996.20–4997.20 s** y el Técnico y el Técnico
+- **4998.20–4999.20 s** y el Técnico y el Técnico
+- **5000.20–5001.20 s** y el Técnico y el Técnico
+- **5002.20–5003.20 s** y el Técnico y el Técnico
+- **5004.20–5005.20 s** y el Técnico y el Técnico
+- **5006.20–5007.20 s** y el Técnico y el Técnico
+- **5008.20–5009.20 s** y el Técnico y el Técnico
+- **5010.20–5011.20 s** y el Técnico y el Técnico
+- **5012.20–5013.20 s** y el Técnico y el Técnico
+- **5014.20–5015.20 s** y el Técnico y el Técnico
+- **5016.20–5017.20 s** y el Técnico y el Técnico
+- **5018.20–5019.20 s** y el Técnico y el Técnico
+- **5020.20–5021.20 s** y el Técnico y el Técnico
+- **5022.20–5037.20 s** y el Técnico y el Técnico
+- **5038.20–5039.20 s** y el Técnico y el Técnico
+- **5040.20–5041.20 s** y el Técnico y el Técnico
+- **5042.20–5043.20 s** y el Técnico y el Técnico
+- **5044.20–5045.20 s** y el Técnico y el Técnico
+- **5046.20–5047.20 s** y el Técnico y el Técnico
+- **5048.20–5049.20 s** y el Técnico y el Técnico
+- **5050.20–5051.20 s** y el Técnico y el Técnico
+- **5052.20–5053.20 s** y el Técnico y el Técnico
+- **5054.20–5055.20 s** y el Técnico y el Técnico
+- **5056.20–5057.20 s** y el Técnico y el Técnico
+- **5058.20–5059.20 s** y el Técnico y el Técnico
+- **5060.20–5061.20 s** y el Técnico y el Técnico
+- **5062.20–5063.20 s** y el Técnico y el Técnico
+- **5064.20–5065.20 s** y el Técnico y el Técnico
+- **5066.20–5081.20 s** y el Técnico y el Técnico
+- **5082.20–5083.20 s** y el Técnico y el Técnico
+- **5084.20–5085.20 s** y el Técnico y el Técnico
+- **5086.20–5087.20 s** y el Técnico y el Técnico
+- **5088.20–5089.20 s** y el Técnico y el Técnico
+- **5090.20–5091.20 s** y el Técnico y el Técnico
+- **5092.20–5093.20 s** y el Técnico y el Técnico
+- **5094.20–5095.20 s** y el Técnico y el Técnico
+- **5096.20–5097.20 s** y el Técnico y el Técnico
+- **5098.20–5099.20 s** y el Técnico y el Técnico
+- **5100.20–5101.20 s** y el Técnico y el Técnico
+- **5102.20–5103.20 s** y el Técnico y el Técnico
+- **5104.20–5105.20 s** y el Técnico y el Técnico
+- **5106.20–5107.20 s** y el Técnico y el Técnico
+- **5108.20–5109.20 s** y el Técnico y el Técnico
+- **5110.20–5136.20 s** y el Técnico y el Técnico
+- **5141.20–5142.20 s** y el Técnico y el Técnico
+- **5143.20–5144.20 s** y el Técnico y el Técnico
+- **5145.20–5146.20 s** y el Técnico y el Técnico
+- **5147.20–5148.20 s** y el Técnico y el Técnico
+- **5149.20–5150.20 s** y el Técnico y el Técnico
+- **5151.20–5152.20 s** y el Técnico y el Técnico
+- **5153.20–5154.20 s** y el Técnico y el Técnico
+- **5155.20–5166.20 s** y el Técnico y el Técnico
+- **5167.20–5168.20 s** y el Técnico y el Técnico
+- **5169.20–5170.20 s** y el Técnico y el Técnico
+- **5171.20–5172.20 s** y el Técnico y el Técnico
+- **5173.20–5174.20 s** y el Técnico y el Técnico
+- **5175.20–5176.20 s** y el Técnico y el Técnico
+- **5177.20–5178.20 s** y el Técnico y el Técnico
+- **5179.20–5180.20 s** y el Técnico y el Técnico
+- **5185.20–5186.20 s** y el Técnico y el Técnico
+- **5187.20–5188.20 s** y el Técnico y el Técnico
+- **5189.20–5190.20 s** y el Técnico y el Técnico
+- **5191.20–5192.20 s** y el Técnico y el Técnico
+- **5193.20–5194.20 s** y el Técnico y el Técnico
+- **5195.20–5196.20 s** y el Técnico y el Técnico
+- **5197.20–5198.20 s** y el Técnico y el Técnico
+- **5199.20–5210.20 s** y el Técnico y el Técnico
+- **5211.20–5212.20 s** y el Técnico y el Técnico
+- **5213.20–5214.20 s** y el Técnico y el Técnico
+- **5215.20–5216.20 s** y el Técnico y el Técnico
+- **5217.20–5218.20 s** y el Técnico y el Técnico
+- **5219.20–5220.20 s** y el Técnico y el Técnico
+- **5221.20–5222.20 s** y el Técnico y el Técnico
+- **5223.20–5224.20 s** y el Técnico y el Técnico
+- **5229.20–5230.20 s** y el Técnico y el Técnico
+- **5231.20–5232.20 s** y el Técnico y el Técnico
+- **5233.20–5234.20 s** y el Técnico y el Técnico
+- **5235.20–5236.20 s** y el Técnico y el Técnico
+- **5237.20–5238.20 s** y el Técnico y el Técnico
+- **5239.20–5240.20 s** y el Técnico y el Técnico
+- **5241.20–5242.20 s** y el Técnico y el Técnico
+- **5243.20–5254.20 s** y el Técnico y el Técnico
+- **5255.20–5256.20 s** y el Técnico y el Técnico
+- **5259.98–5270.72 s** despertado. Obligación mancomunada, sí, sí, mancomunada, ese. Obligación plural, no,
+- **5270.72–5277.44 s** cuando habla obligación plural, sí, en la doctrina se habla de obligación plural, en la
+- **5277.44–5286.56 s** doctrina, pero eso está rejerido más cuando hay pluralidad de prestaciones, varias prestaciones,
+- **5286.56–5295.76 s** no varias prestaciones. Por ejemplo, estaciones conjuntas, no, es decir, un paquete turístico,
+- **5295.76–5301.88 s** no yo contrato una empresa de turismo y esa empresa de turismo se compromete a comprarme
+- **5301.88–5309.32 s** el pasaje aéreo, la estadía, alimentación, el paseo en los lugares turísticos o sea,
+- **5309.32–5315.88 s** prácticamente se compromete una serie de prestaciones, no, y yo simplemente quiero
+- **5315.88–5321.72 s** disfrutar el viaje. Entonces, por lo tanto, eso es plural, pero acá nos refiere a un tema de
+- **5321.72–5327.96 s** pluralidad de prestaciones, no, entonces, descartado. De obligación con pluralidad de sujetos,
+- **5327.96–5334.88 s** podría ser eso, alguien podría decir sí, por ejemplo, hay dos deudores, pluralidad de sujetos,
+- **5334.88–5341.64 s** sí, pero decir pluralidad de sujetos es muy extenso, es más amplio, porque pluralidad de
+- **5341.64–5346.68 s** sujetos involucra obligaciones mancomunadas y también involucra obligaciones solidarias,
+- **5346.68–5355.28 s** entonces involucraría las dos solidarias en sus condadas, entonces creo que es muy extenso,
+- **5355.28–5362.40 s** entonces hay que ir a lo específico. Entonces, obligación mancomunada, lo concreto, donde
+- **5362.40–5369.20 s** cada deudor se obliga en la parte proporcional, cada deudor 10.000 entre 2, si hubiera 3, 10.000
+- **5369.20–5376.28 s** entre 3, si hubiera 1, 10.000 entre 4, así opera la mancomunidad y eso se presume, en cambio,
+- **5376.28–5383.80 s** la solidaridad no se presume, tiene que estar señalado expresamente en el contrato. Dicho esto,
+- **5383.80–5397.64 s** 13, respuesta B de bebé, 13 B de bebé. Siguiente.
+- **5401.48–5409.28 s** María es propietaria de un terreno, Alberto construye en el terreno sabiendo perfectamente
+- **5409.28–5416.58 s** que le pertenece a María. Entendemos entonces que si sabe perfectamente que le pertenece a
+- **5416.58–5416.88 s** María,
+- **5416.88–5426.44 s** es una construcción de mala fe, de mala fe, bien, construcción de mala fe. Es una figura en
+- **5426.44–5436.59 s** derechos reales que se reciben en un figura que se llama sesión, accesión en cuanto a la
+- **5436.59–5437.48 s** construcción
+- **5437.48–5449.40 s** en terrenos ajenos, edificaciones en terrenos ajenos. Entonces, aquí cuando hay un problema de
+- **5449.40–5458.68 s** edificaciones en terrenos ajenos, el tema es qué va a suceder con la edificación.
+- **5458.68–5466.52 s** Ese es el gran tema. No tanto qué va a pasar con el terreno, porque se entiende que el propietario
+- **5466.52–5472.44 s** hay un propietario del terreno. Ahí no hay problema respecto a la propiedad del terreno,
+- **5472.44–5480.64 s** pero claro, si se demuestra claramente, claramente María es propietaria del terreno.
+- **5480.64–5491.20 s** María tiene que demostrar es propietaria del terreno. Y si eso está claro, es propietaria
+- **5491.20–5498.24 s** del terreno, pues ahí el problema va a ser respecto de la edificación. O sea, qué va a pasar
+- **5498.24–5499.40 s** con la
+- **5499.40–5505.71 s** edificación, qué va a suceder con la edificación. Muy bien, entonces eso es lo que hay que
+- **5505.71–5505.80 s** tener
+- **5505.80–5516.60 s** presente. Ahora, la buena fe y la mala fe en cuanto al que edifica, en cuanto al que construye,
+- **5516.60–5525.24 s** bien, en cuanto al que construye. Si el que construye lo hace, como el caso de mala fe,
+- **5526.24–5534.32 s** de mala fe, ahí hay opciones del propietario del suelo. Y ahí las opciones lo voy a ir
+- **5534.32–5543.76 s** explicando conforme voy explicando las alternativas. Dice, María puede optar entre hacer suyo
+- **5543.76–5550.56 s** edificado. Claro, hasta ahí bien, me quedo señor juez con lo edificado, porque la edificación
+- **5574.00–5576.00 s** la edificación no hay derecho
+- **5576.00–5578.00 s** a que el que construye no tiene
+- **5578.00–5580.00 s** derecho a que yo le pague. Es
+- **5580.00–5582.00 s** la última parte no si fuera de
+- **5582.00–5584.00 s** buena fe ahí sí hay que pagarle
+- **5584.00–5586.00 s** el valor de la edificación pero
+- **5586.00–5588.00 s** si es de mala fe no por lo tanto
+- **5588.00–5590.00 s** a no es correcto.
+- **5590.00–5592.00 s** María puede optar
+- **5592.00–5594.00 s** para que se le pague el valor
+- **5594.00–5596.00 s** del terreno. No.
+- **5596.00–5598.00 s** Si fuera de buena fe
+- **5598.00–5600.00 s** no es correcto.
+- **5602.00–5604.00 s** Si fuera de buena
+- **5604.00–5606.00 s** fe sí.
+- **5606.00–5608.00 s** Señor pague en usted lo que el
+- **5608.00–5610.00 s** valor del terreno. Pues ven con
+- **5610.00–5612.00 s** ello María pero en este caso de
+- **5612.00–5614.00 s** mala fe no.
+- **5614.00–5616.00 s** María puede exigir la demolición
+- **5616.00–5618.00 s** de lo edificado si le puede
+- **5618.00–5620.00 s** usar.
+- **5620.00–5622.00 s** Tal vez su
+- **5622.00–5624.00 s** tiene la opción también de
+- **5624.00–5626.00 s** no le gusta la edificación no
+- **5626.00–5628.00 s** quiere nada saber con la edificación
+- **5628.00–5630.00 s** solicito señor la demolición
+- **5630.00–5632.00 s** de lo edificado.
+- **5632.00–5634.00 s** Y además puede solicitar una
+- **5634.00–5636.00 s** indemnización por daños y
+- **5636.00–5638.00 s** prejuicios acá dice no por pero
+- **5638.00–5640.00 s** no podrá solicitar una indemnización
+- **5640.00–5642.00 s** falso ese no podrá no es correcto
+- **5642.00–5644.00 s** puede plantear
+- **5644.00–5646.00 s** indemnización por daños y prejuicios.
+- **5646.00–5648.00 s** La demolición
+- **5648.00–5650.00 s** de lo edificado.
+- **5650.00–5652.00 s** El demandado señor juez
+- **5652.00–5654.00 s** que lo asuma el demandado.
+- **5654.00–5656.00 s** Entonces en
+- **5656.00–5658.00 s** ese caso.
+- **5658.00–5660.00 s** Es es es verdad hasta la
+- **5660.00–5662.00 s** coma pero después de la coma no es
+- **5662.00–5664.00 s** correcto pero mal logró todo no
+- **5664.00–5666.00 s** alternativa.
+- **5666.00–5668.00 s** De María puede hacer su yo lo edificado
+- **5668.00–5670.00 s** sin pago alguno.
+- **5670.00–5672.00 s** María puede hacer
+- **5672.00–5674.00 s** su yo lo edificado sin pago alguno
+- **5674.00–5676.00 s** porque la construcción fue de mala fe.
+- **5676.00–5678.00 s** En ese
+- **5678.00–5680.00 s** caso catorce.
+- **5680.00–5682.00 s** Correcto de dedo.
+- **5682.00–5684.00 s** Catorce.
+- **5684.00–5686.00 s** De
+- **5686.00–5688.00 s** dedo.
+- **5688.00–5690.00 s** Correcto.
+- **5690.00–5692.00 s** Dice no.
+- **5692.00–5694.00 s** Respecto al mismo caso.
+- **5694.00–5696.00 s** Si la edificación de Alberto
+- **5696.00–5698.00 s** haya sido de buena fe vamos a ver
+- **5698.00–5700.00 s** si la edificación de Alberto haya sido
+- **5700.00–5702.00 s** de buena fe.
+- **5702.00–5704.00 s** ¿Cuál sería la consecuencia?
+- **5704.00–5706.00 s** Asumiendo que fuera de buena fe.
+- **5706.00–5708.00 s** María puede optar entre hacer
+- **5708.00–5710.00 s** su yo lo edificado sin
+- **5710.00–5712.00 s** pagar el valor de la edificación.
+- **5712.00–5714.00 s** Falso pues.
+- **5714.00–5716.00 s** ¿Por qué no lo dices?
+- **5716.00–5718.00 s** Eso no es eso no es eso no
+- **5718.00–5720.00 s** hay sin pagar nada no.
+- **5720.00–5722.00 s** No aquí sí hay que pagar cuando es
+- **5722.00–5724.00 s** de buena fe hay que pagar.
+- **5724.00–5726.00 s** María puede optar a que se le pague
+- **5726.00–5728.00 s** el valor del terreno.
+- **5728.00–5730.00 s** Eso bueno en ese sentido
+- **5730.00–5732.00 s** no.
+- **5732.00–5734.00 s** En ese sentido
+- **5734.00–5736.00 s** puede optar a que se le pague el valor
+- **5736.00–5738.00 s** del terreno esos corres.
+- **5738.00–5740.00 s** A veces no quiere
+- **5740.00–5742.00 s** que le no quiere pues
+- **5742.00–5744.00 s** pagar el valor del terreno pero sí
+- **5744.00–5746.00 s** el que construyó que le pague el valor del terreno.
+- **5746.00–5748.00 s** María puede exigir
+- **5748.00–5750.00 s** la demolición de lo edificado no eso es cuando hay
+- **5750.00–5752.00 s** mala fe acá acá estamos
+- **5752.00–5754.00 s** hablando de buena fe.
+- **5754.00–5756.00 s** María puede hacer su yo
+- **5756.00–5758.00 s** no hacer su yo
+- **5758.00–5760.00 s** pero hacer su yo sin nada
+- **5760.00–5762.00 s** más no eso creo que ahí
+- **5762.00–5764.00 s** no pagando
+- **5764.00–5766.00 s** pagando.
+- **5766.00–5768.00 s** Entonces dicho esto
+- **5768.00–5770.00 s** lo correcto sería B
+- **5770.00–5772.00 s** de bebé.
+- **5772.00–5774.00 s** Pero si se dan cuenta
+- **5774.00–5776.00 s** en ningún
+- **5776.00–5778.00 s** caso cuando la
+- **5778.00–5780.00 s** edificación
+- **5780.00–5782.00 s** en un terreno
+- **5782.00–5784.00 s** ajeno en ningún caso dicen
+- **5784.00–5786.00 s** que el que construye tiene
+- **5786.00–5788.00 s** derechos de propiedad
+- **5788.00–5790.00 s** en ningún caso
+- **5790.00–5792.00 s** en ningún caso dicen
+- **5792.00–5794.00 s** que el que construye ya tiene
+- **5794.00–5796.00 s** derechos reales no.
+- **5796.00–5798.00 s** A lo mucho el
+- **5798.00–5800.00 s** que construye
+- **5800.00–5802.00 s** de buena fe tiene derecho a que le
+- **5802.00–5804.00 s** reembolsen lo que edificó
+- **5804.00–5806.00 s** o tiene derecho
+- **5806.00–5808.00 s** a que el propietario
+- **5808.00–5810.00 s** del suelo le venga el terreno
+- **5810.00–5812.00 s** pero de
+- **5812.00–5814.00 s** ningún modo la
+- **5814.00–5816.00 s** construcción
+- **5816.00–5818.00 s** nos hagen
+- **5818.00–5820.00 s** nos hagenos
+- **5820.00–5822.00 s** va conceder derecho reales
+- **5824.00–5826.00 s** no a menos
+- **5826.00–5828.00 s** que el propietario
+- **5828.00–5830.00 s** del suelo voluntariamente
+- **5830.00–5832.00 s** conceda la facultad
+- **5832.00–5834.00 s** que construyas sobre su suelo
+- **5834.00–5836.00 s** en cuyo caso estaríamos
+- **5836.00–5838.00 s** ante un caso de
+- **5838.00–5840.00 s** sobreficier
+- **5841.50–5843.44 s** propietario del suelo le
+- **5843.44–5845.84 s** conocen el derecho a otro para
+- **5845.84–5848.44 s** que construya sobre ese suelo.
+- **5848.44–5850.44 s** Entonces, ese derecho de
+- **5850.44–5852.44 s** superficie, pero si no hay,
+- **5852.44–5854.44 s** entonces no, pues el solo
+- **5854.44–5856.44 s** construir, construir en el
+- **5856.44–5858.44 s** lector algo sobre un solo ageno
+- **5858.44–5860.44 s** y en ese derecho. A lo mucho, si
+- **5860.44–5862.44 s** es de buena fe, te da derecho a
+- **5862.44–5864.44 s** que te paguen el valor de
+- **5864.44–5866.44 s** su superficie, pero si no
+- **5866.44–5868.44 s** tienes la oportunidad de
+- **5868.44–5870.44 s** comprarle el terreno al
+- **5870.44–5872.44 s** propietario del suelo. Muy bien
+- **5872.44–5876.44 s** 15 y BDB. Siguiente.
+- **5886.44–5888.44 s** Está interesado
+- **5888.44–5890.44 s** lograr que un banco
+- **5890.44–5892.44 s** le preste 100.000 soles.
+- **5892.44–5894.44 s** Pero en sus gestiones no ha
+- **5894.44–5896.44 s** tenido éxito. En estas
+- **5896.44–5898.44 s** circunstancias,
+- **5898.44–5900.44 s** ma,
+- **5900.44–5902.44 s** que tiene conexiones
+- **5902.44–5904.44 s** con una entidad bancaria,
+- **5904.44–5906.44 s** promete a B
+- **5906.44–5908.44 s** que el banco X
+- **5908.44–5910.44 s** podría aprestarle
+- **5910.44–5912.44 s** los 100.000 soles. La
+- **5912.44–5914.44 s** palabra clave aquí
+- **5914.44–5916.44 s** obligaría. La palabra clave
+- **5916.44–5918.44 s** obligaría.
+- **5922.44–5924.44 s** Quedando obligado a
+- **5924.44–5926.44 s** indemnizar a B con la suma
+- **5926.44–5928.44 s** de 10.000 soles en caso que el
+- **5928.44–5930.44 s** banco no asume este compromiso.
+- **5930.44–5932.44 s** Claro.
+- **5932.44–5934.44 s** A se está comprometiendo,
+- **5934.44–5936.44 s** se está obligando
+- **5936.44–5938.44 s** frente a B a que X
+- **5938.44–5940.44 s** se obligaría a prestar.
+- **5940.44–5942.44 s** Es un tema de gestión.
+- **5942.44–5944.44 s** Bien, entonces gestión.
+- **5944.44–5946.44 s** Ahora, si no es fructífera
+- **5946.44–5948.44 s** la gestión, a asume.
+- **5950.44–5952.44 s** A la vez que el banco
+- **5952.44–5954.44 s** se asume,
+- **5954.44–5956.44 s** va a indemnizar por 10.000
+- **5956.44–5958.44 s** soles.
+- **5958.44–5960.44 s** Entonces, eso se llama
+- **5960.44–5962.44 s** en derecho civil lo que estaría
+- **5962.44–5964.44 s** haciendo.
+- **5964.44–5966.44 s** Comprometiéndose
+- **5966.44–5968.44 s** frente a otro.
+- **5968.44–5970.44 s** Respecto
+- **5970.44–5972.44 s** de una obligación
+- **5972.44–5974.44 s** de un tercero.
+- **5974.44–5976.44 s** En este caso es el banco.
+- **5976.44–5978.44 s** Esta operación
+- **5978.44–5980.44 s** consiste en
+- **5980.44–5982.44 s** lo que el código civil
+- **5982.44–5984.44 s** llama "prometa
+- **5984.44–5986.44 s** de la obligación
+- **5986.44–5988.44 s** de un tercero".
+- **5988.44–5990.44 s** "Promesa
+- **5990.44–5992.44 s** de la obligación
+- **5992.44–5994.44 s** de un tercero".
+- **5994.44–5996.44 s** Entonces,
+- **5996.44–5998.44 s** en este caso 16 la respuesta
+- **5998.44–6000.44 s** sería B.
+- **6000.44–6002.44 s** Porque es "prometa de la obligación
+- **6002.44–6004.44 s** de un tercero".
+- **6004.44–6006.44 s** Acá lo descartado es
+- **6006.44–6008.44 s** "ah, locación de servicios bancarios".
+- **6008.44–6010.44 s** Ah, descartado.
+- **6010.44–6012.44 s** No, ahí no tiene nada que ver con eso.
+- **6014.44–6016.44 s** Aquí es una promesa.
+- **6016.44–6018.44 s** Donde hace compromete
+- **6018.44–6020.44 s** frente a B y decir "mira, yo voy a hacer
+- **6020.44–6022.44 s** que el banco de B se
+- **6022.44–6024.44 s** obliga a imprimir esta".
+- **6024.44–6026.44 s** Y si, y si, y si,
+- **6026.44–6028.44 s** y si no tengo éxito en mi gestión
+- **6028.44–6030.44 s** yo te voy a dar 10.000 soles
+- **6030.44–6032.44 s** por indemnización.
+- **6032.44–6034.44 s** Eso es "prometa de obligación
+- **6034.44–6036.44 s** de un tercero".
+- **6036.44–6038.44 s** Bien, en eso consiste.
+- **6040.44–6042.44 s** Ya, ahora.
+- **6042.44–6044.44 s** Alguien diría
+- **6044.44–6046.44 s** "prometa del hecho de un tercero podría ser
+- **6046.44–6048.44 s** podría ser
+- **6048.44–6050.44 s** siempre y cuando
+- **6050.44–6052.44 s** pasa lo siguiente".
+- **6052.44–6054.44 s** Donde
+- **6054.44–6056.44 s** "ah, se obliga"
+- **6056.44–6058.44 s** se compromete
+- **6058.44–6060.44 s** frente a B
+- **6060.44–6062.44 s** a que el banco
+- **6062.44–6064.44 s** le entregaría físicamente
+- **6064.44–6066.44 s** los 100.000 soles.
+- **6066.44–6068.44 s** Entonces, el
+- **6068.44–6070.44 s** compromiso o la obligación
+- **6070.44–6072.44 s** es que el banco le entregue los 100.000
+- **6072.44–6074.44 s** esos hechos de tercero.
+- **6074.44–6076.44 s** Pero acá yo me estoy simplemente obligando
+- **6076.44–6078.44 s** que el banco
+- **6078.44–6080.44 s** se obliga a prestarte.
+- **6080.44–6082.44 s** Yo me comprometo a que el banco
+- **6082.44–6084.44 s** se obliga a prestarte. Sin ningún hecho.
+- **6084.44–6086.44 s** Esto es un tema de detalles.
+- **6086.44–6088.44 s** Detalles.
+- **6088.44–6090.44 s** Vamos a imaginar que yo soy
+- **6090.44–6092.44 s** ah
+- **6092.44–6094.44 s** yo soy el que va a hacer la gestión.
+- **6094.44–6096.44 s** Yo me comprometo
+- **6096.44–6098.44 s** frente a la doctora
+- **6098.44–6100.44 s** y a Jaya. Y la doctora
+- **6100.44–6102.44 s** es la que necesita el dinero.
+- **6102.44–6104.44 s** La que necesita el dinero.
+- **6104.44–6106.44 s** Entonces,
+- **6106.44–6108.44 s** yo me comprometo frente a ella
+- **6108.44–6110.44 s** a yo gestionar al banco
+- **6110.44–6112.44 s** para que el banco se oblige
+- **6112.44–6114.44 s** a prestarle a ella 100.000.
+- **6114.44–6116.44 s** Y en caso yo no consiga
+- **6116.44–6118.44 s** eso, yo le pago a la doctora
+- **6118.44–6120.44 s** y a Jaya 10.000 soles
+- **6120.44–6122.44 s** por indemnización.
+- **6122.44–6124.44 s** Así vamos a acordar.
+- **6124.44–6126.44 s** Entonces,
+- **6126.44–6128.44 s** yo voy a hacer mis gestiones.
+- **6128.44–6130.44 s** Hablo con los funcionarios del banco
+- **6130.44–6132.44 s** y el banco dice perfecto.
+- **6133.00–6136.08 s** sé si lo que le decía, pero
+- **6136.08–6139.88 s** lo que le decía, pero lo
+- **6139.88–6141.24 s** que le decía, pero lo que
+- **6141.24–6143.24 s** le decía, pero lo que le
+- **6143.24–6145.08 s** decía, pero lo que le decía,
+- **6145.08–6146.08 s** pero lo que le decía, pero
+- **6146.08–6147.08 s** lo que le decía, pero lo
+- **6147.08–6148.08 s** que le decía, pero lo que
+- **6148.08–6149.00 s** le decía, pero lo que le
+- **6149.00–6149.60 s** decía, pero lo que le decía,
+- **6149.60–6150.10 s** pero lo que le decía, pero
+- **6150.10–6150.60 s** lo que le decía, pero lo
+- **6150.60–6151.10 s** que le decía, pero lo que
+- **6151.10–6151.50 s** le decía, pero lo que le
+- **6151.50–6152.10 s** decía, pero lo que le decía,
+- **6152.10–6152.60 s** pero lo que le decía, pero
+- **6152.60–6153.10 s** lo que le decía, pero lo
+- **6153.10–6153.60 s** que le decía, pero lo que
+- **6153.60–6153.84 s** le decía, pero lo que le
+- **6153.84–6154.20 s** decía, pero lo que le decía,
+- **6154.20–6154.60 s** pero lo que le decía, pero
+- **6154.60–6155.20 s** lo que le decía, pero lo
+- **6155.20–6157.20 s** que le decía, pero lo que
+- **6157.20–6158.20 s** le decía, pero lo que le
+- **6158.20–6159.20 s** decía, pero lo que le decía,
+- **6159.20–6160.20 s** pero lo que le decía, pero
+- **6160.20–6161.20 s** lo que le decía, pero lo
+- **6161.20–6162.20 s** que le decía, pero lo que
+- **6162.20–6163.20 s** le decía, pero lo que le
+- **6163.20–6164.20 s** decía, pero lo que le decía,
+- **6164.20–6165.20 s** pero lo que le decía, pero
+- **6165.20–6166.20 s** lo que le decía, pero lo
+- **6166.20–6167.20 s** que le decía, pero lo que
+- **6167.20–6168.20 s** le decía, pero lo que le
+- **6168.20–6169.20 s** decía, pero lo que le decía,
+- **6169.20–6170.20 s** pero lo que le decía, pero
+- **6170.20–6171.20 s** lo que le decía, pero lo
+- **6171.20–6172.20 s** que le decía, pero lo que
+- **6172.20–6173.20 s** le decía, pero lo que le
+- **6173.20–6174.20 s** decía, pero lo que le
+- **6175.20–6176.20 s** decía, pero lo que le
+- **6177.20–6178.20 s** decía, pero lo que le
+- **6179.20–6180.20 s** decía, pero lo que le
+- **6185.20–6186.20 s** decía, pero lo que le decía,
+- **6186.20–6187.20 s** pero lo que le decía, pero
+- **6187.20–6188.20 s** lo que le decía, pero lo
+- **6188.20–6189.20 s** que le decía, pero lo
+- **6189.20–6190.20 s** decía, pero lo que le decía,
+- **6190.20–6191.20 s** pero lo que le decía, pero
+- **6191.20–6192.20 s** lo que le decía, pero lo
+- **6192.20–6193.20 s** decía, pero lo que le decía,
+- **6193.20–6194.20 s** pero lo que le decía, pero
+- **6194.20–6195.20 s** lo que le decía, pero lo
+- **6195.20–6196.20 s** decía, pero lo que le decía,
+- **6196.20–6197.20 s** pero lo que le decía, pero
+- **6197.20–6198.20 s** lo que le decía, pero lo
+- **6198.20–6199.20 s** decía, pero lo que le decía,
+- **6199.20–6200.20 s** pero lo que le decía, pero
+- **6200.20–6201.20 s** lo que le decía, pero
+- **6202.20–6203.20 s** lo que le decía, pero
+- **6204.20–6205.20 s** lo que le decía, pero
+- **6206.20–6207.20 s** lo que le decía, pero
+- **6208.20–6209.20 s** lo que le decía, pero
+- **6210.20–6215.20 s** lo que le decía, pero lo
+- **6215.20–6216.20 s** decía, pero lo que le decía,
+- **6216.20–6217.20 s** pero lo que le decía, pero
+- **6217.20–6218.20 s** lo que le decía, pero
+- **6219.20–6220.20 s** lo que le decía, pero
+- **6221.20–6222.20 s** lo que le decía, pero
+- **6223.20–6224.20 s** lo que le decía, pero
+- **6225.20–6226.20 s** lo que le decía, pero
+- **6227.20–6228.20 s** lo que le decía, pero
+- **6229.20–6230.20 s** lo que le decía, pero
+- **6231.20–6232.20 s** lo que le decía, pero
+- **6233.20–6234.20 s** lo que le decía, pero
+- **6235.20–6236.20 s** lo que le decía, pero
+- **6237.20–6238.20 s** lo que le decía, pero
+- **6239.20–6240.20 s** lo que le decía, pero
+- **6241.20–6242.20 s** lo que le decía, pero
+- **6243.20–6244.20 s** lo que le decía, pero
+- **6245.20–6246.20 s** lo que le decía, pero
+- **6247.20–6248.20 s** lo que le decía, pero
+- **6249.20–6250.20 s** lo que le decía, pero
+- **6251.20–6252.20 s** lo que le decía, pero
+- **6253.20–6254.20 s** lo que le decía, pero
+- **6255.20–6256.20 s** lo que le decía, pero
+- **6257.20–6258.20 s** lo que le decía, pero
+- **6259.20–6260.20 s** lo que le decía, pero
+- **6261.20–6262.20 s** lo que le decía, pero
+- **6263.20–6264.20 s** lo que le decía, pero
+- **6265.20–6266.20 s** lo que le decía, pero
+- **6269.20–6270.20 s** lo que le decía, pero
+- **6271.20–6272.20 s** lo que le decía, pero
+- **6273.20–6274.20 s** lo que le decía, pero
+- **6275.20–6276.20 s** lo que le decía, pero
+- **6277.20–6278.20 s** lo que le decía, pero
+- **6279.20–6280.20 s** lo que le decía, pero
+- **6281.20–6282.20 s** lo que le decía, pero
+- **6283.20–6284.20 s** lo que le decía, pero
+- **6285.20–6286.20 s** lo que le decía, pero
+- **6287.20–6288.20 s** lo que le decía, pero
+- **6289.20–6290.20 s** lo que le decía, pero
+- **6291.20–6292.20 s** lo que le decía, pero
+- **6293.20–6294.20 s** lo que le decía, pero
+- **6296.20–6297.20 s** lo que le decía, pero
+- **6298.20–6299.20 s** lo que le decía, pero
+- **6300.20–6301.20 s** lo que le decía, pero
+- **6302.20–6303.20 s** lo que le decía, pero
+- **6304.20–6305.20 s** lo que le decía, pero
+- **6306.20–6307.20 s** lo que le decía, pero
+- **6308.20–6309.20 s** lo que le decía, pero
+- **6310.20–6311.20 s** lo que le decía, pero
+- **6312.20–6313.20 s** lo que le decía, pero
+- **6314.20–6315.20 s** lo que le decía, pero
+- **6316.20–6317.20 s** lo que le decía, pero
+- **6318.20–6319.20 s** lo que le decía, pero
+- **6320.20–6321.20 s** lo que le decía, pero
+- **6322.20–6324.20 s** lo que le decía, pero
+- **6325.20–6326.20 s** lo que le decía, pero
+- **6327.20–6328.20 s** lo que le decía, pero
+- **6329.20–6330.20 s** lo que le decía, pero
+- **6331.20–6332.20 s** lo que le decía, pero
+- **6333.20–6334.20 s** lo que le decía, pero
+- **6335.20–6336.20 s** lo que le decía, pero
+- **6337.20–6338.20 s** lo que le decía, pero
+- **6339.20–6340.20 s** lo que le decía, pero
+- **6341.20–6342.20 s** lo que le decía, pero
+- **6343.20–6344.20 s** lo que le decía, pero
+- **6345.20–6346.20 s** lo que le decía, pero
+- **6347.20–6348.20 s** lo que le decía, pero
+- **6349.20–6350.20 s** lo que le decía, pero
+- **6352.20–6353.20 s** lo que le decía, pero
+- **6354.20–6355.20 s** lo que le decía, pero
+- **6356.20–6357.20 s** lo que le decía, pero
+- **6358.20–6359.20 s** lo que le decía, pero
+- **6360.20–6361.20 s** lo que le decía, pero
+- **6362.20–6363.20 s** lo que le decía, pero
+- **6364.20–6365.20 s** lo que le decía, pero
+- **6366.20–6367.20 s** lo que le decía, pero
+- **6368.20–6369.20 s** lo que le decía, pero
+- **6370.20–6371.20 s** lo que le decía, pero
+- **6372.20–6373.20 s** lo que le decía, pero
+- **6374.20–6375.20 s** lo que le decía, pero
+- **6376.20–6377.20 s** lo que le decía, pero
+- **6378.20–6380.20 s** lo que le decía, pero
+- **6381.20–6382.20 s** lo que le decía, pero
+- **6383.20–6384.20 s** lo que le decía, pero
+- **6385.20–6386.20 s** lo que le decía, pero
+- **6387.20–6388.20 s** lo que le decía, pero
+- **6389.20–6390.20 s** lo que le decía, pero
+- **6391.20–6392.20 s** lo que le decía, pero
+- **6393.20–6394.20 s** lo que le decía, pero
+- **6395.20–6396.20 s** lo que le decía, pero
+- **6397.20–6398.20 s** lo que le decía, pero
+- **6399.20–6400.20 s** lo que le decía, pero
+- **6401.20–6402.20 s** lo que le decía, pero
+- **6403.20–6404.20 s** lo que le decía, pero
+- **6405.20–6406.20 s** lo que le decía, pero
+- **6408.20–6409.20 s** lo que le decía, pero
+- **6410.20–6411.20 s** lo que le decía, pero
+- **6412.20–6413.20 s** lo que le decía, pero
+- **6414.20–6415.20 s** lo que le decía, pero
+- **6416.20–6417.20 s** lo que le decía, pero
+- **6418.20–6419.20 s** lo que le decía, pero
+- **6420.20–6421.20 s** lo que le decía, pero
+- **6422.20–6423.20 s** lo que le decía, pero
+- **6427.66–6433.80 s** promesa de obligación del hecho de un tercero, no la ley civil habla de promesa de obligación
+- **6433.80–6433.94 s** de
+- **6433.94–6440.06 s** un tercero o promesa del hecho de un tercero, promesa de obligación de tercero o promesa de
+- **6440.06–6447.18 s** hecho de un tercero, así menciona la ley no habla de los dos en conjunción, ya promesa de hecho
+- **6447.18–6447.30 s** de
+- **6447.30–6456.82 s** un tercero podría existir claro claro por supuesto yo me comprometo frente a usted vamos a suponer
+- **6456.82–6470.58 s** no me dice a cano por ejemplo usted actualmente se está preparando para dar un examen a futuro
+- **6470.58–6480.96 s** no un poco un poco tiempo y ocurre que ahorita necesita usted un especialista este en derecho
+- **6480.96–6487.84 s** laboral porque usted está buscando ser juez laboral usted buscando una especialidad laboral
+- **6487.84–6496.34 s** este especialista en derecho laboral alguien que la rompa no es cierto entonces yo tengo un
+- **6496.34–6497.02 s** conocido
+- **6497.02–6506.74 s** un amigo que es un troma en derecho en derecho laboral entonces es más es conocido es catedrático
+- **6506.74–6515.50 s** universitario es es cierta manera tiene tiene renombre y yo entonces yo me comprometo frente
+- **6515.50–6523.10 s** a usted a que él le dicte la clase yo no le estoy diciendo que él asuma la obligación de no no
+- **6523.10–6531.34 s** yo le estoy diciendo yo me con el día tantas horas tal día tantos días me comprometo y si
+- **6531.34–6541.02 s** no lo hace yo le pago un mundo tendrán eso es promesa de hecho de tercero ahí yo no voy a decir
+- **6541.02–6548.66 s** yo me comprometo a que él asuma la obligación de dictar porque si yo lo digo en esos términos
+- **6548.66–6554.66 s** yo me comprometo a que la sumí asumirá la obligación entonces eso es obligación de un tercero
+- **6554.66–6554.82 s** que
+- **6554.82–6562.50 s** finalmente el asunto pero si yo me comprometo a que él dicte la clase es un hecho dicta la
+- **6562.50–6569.50 s** clase no es suma una obligación sino que dicte que enseña y si no lo hace yo le pago a usted es
+- **6569.50–6569.78 s** de
+- **6569.78–6581.74 s** eso trate esta figura promesa de obligación o del hecho de un tercero claro eso es promesa de
+- **6581.74–6587.30 s** obligación o promesa del hecho de un tercero no es que es la misma cosa distinto de dos
+- **6587.30–6592.34 s** contras de maneras diferentes sino son dos situaciones distintas es mucho tiene que ver la
+- **6592.34–6598.86 s** forma cómo se puede establecer no por en ese sentido estamos hablando importante es lo que digo
+- **6598.86–6604.26 s** este en el ejemplo que estoy plato que estoy diciendo no que estoy diciendo no es así es
+- **6604.26–6614.26 s** decir no es lo mismo decir yo me frente a usted a que este especialista se obligue a dictar la
+- **6614.26–6623.82 s** clase a decir yo compro mi tofrenta a usted a que él le va a dictar la clase son diferentes no
+- **6623.82–6631.22 s** porque en ese sentido yo me comprometo que se que este especialista se obligue a que le dicte
+- **6631.22–6631.70 s** la clase
+- **6631.70–6639.70 s** y efectivamente él se comunica con usted doctor alex dice yo me comprometo si lo voy a dictar
+- **6639.70–6647.18 s** la clase señor a lo no hay problema perfecto muy bien ya cumplí cierto mi gestión cumplí
+- **6647.18–6653.18 s** ahora qué pasa si ese especialista al día siguiente fallece y las clases no se dan nunca el
+- **6653.18–6659.90 s** doctor alex me puede reclamar a mí oye no cumplí no no no me puede ya cumplí la obligación
+- **6659.90–6661.14 s** ahora
+- **6661.14–6669.06 s** decir fallece es algo extremo no porque alguien podría alejar pero ya es un tema de caso fortuito
+- **6669.06–6679.54 s** no pero digamos el doctor por ejemplo el doctor dice no no puedo se me complicó el horario no
+- **6679.54–6683.82 s** puedo se tengo que enseñar en esta universidad tengo que enseñar en nuestra universidad no
+- **6683.82–6684.26 s** puedo
+- **6684.26–6689.02 s** entonces el doctor alex viene donde mirese pero el doctor a él me todo usted se comprometió a
+- **6689.02–6689.22 s** quien
+- **6689.22–6694.42 s** me iba a dictar pero él se obligó no doctor alex se obligó no le ya habló con usted o no sí sí
+- **6694.42–6694.62 s** se
+- **6694.62–6701.74 s** compró entonces yo cumplí pues mi mi gestión que más sí pero no me dictó no pues yo me yo me
+- **6701.74–6707.78 s** comprometía que él asumiera la obligación todo caso reclámela él pero no a mí en cambio si yo
+- **6707.78–6715.90 s** hubiera dicho yo me comprometo a otro alex que él es de hecho de promesa del hecho del tercero
+- **6717.00–6719.00 s** promesa del hecho del tercero,
+- **6719.00–6721.00 s** ahí la cosa cambia, ahí sí,
+- **6721.00–6723.00 s** pues tiene que hacerse la clase,
+- **6723.00–6725.00 s** si no lo hace, no hay cumplido,
+- **6725.00–6727.00 s** por lo tanto, me reclama a mí,
+- **6727.00–6729.00 s** yo le pago la indemnización.
+- **6729.00–6731.00 s** Entonces, de eso trata.
+- **6731.00–6733.00 s** Muy bien, en relación al mismo
+- **6733.00–6735.00 s** caso, señale lo correcto.
+- **6735.00–6737.00 s** Ya hemos dicho, este, la
+- **6737.00–6739.00 s** obligación del prometente es una
+- **6739.00–6741.00 s** cuestión de la acción correcta.
+- **6741.00–6743.00 s** Acá no es que yo hice todo lo
+- **6743.00–6745.00 s** posible, no. Es la cuestión.
+- **6745.00–6747.00 s** Tienes que conseguir.
+- **6747.00–6749.00 s** Bien, por lo tanto, sé,
+- **6749.00–6751.00 s** la respuesta es sé.
+- **6753.00–6755.00 s** En relación al proceso
+- **6755.00–6757.00 s** sobre mejor derecho de
+- **6757.00–6759.00 s** propiedad, señale la
+- **6759.00–6761.00 s** afirmación incorrecta.
+- **6761.00–6763.00 s** En relación al proceso sobre
+- **6763.00–6765.00 s** mejor derecho de propiedad,
+- **6765.00–6767.00 s** señale la afirmación incorrecta.
+- **6767.00–6769.00 s** En principio,
+- **6769.00–6771.00 s** hay que recordar,
+- **6771.00–6773.00 s** no hay una base legal
+- **6773.00–6775.00 s** de un proceso de mejor derecho
+- **6775.00–6777.00 s** de propiedad, es decir, no hay una
+- **6777.00–6779.00 s** norma expresamente en el Código
+- **6779.00–6781.00 s** Civil que hable sobre
+- **6781.00–6783.00 s** acción de mejor derecho de
+- **6783.00–6785.00 s** propiedad, como si hay una
+- **6785.00–6787.00 s** norma expresa que habla sobre
+- **6787.00–6789.00 s** acción reivindicatoria, por
+- **6789.00–6791.00 s** ejemplo, 927
+- **6791.00–6793.00 s** del Código Civil, no, pero
+- **6793.00–6795.00 s** no de mejor derecho de propiedad,
+- **6795.00–6797.00 s** eso no significa que no pueda
+- **6797.00–6799.00 s** darse, se puede dar, es más,
+- **6799.00–6801.00 s** se da, y es muy recurrente
+- **6801.00–6803.00 s** en los últimos años este proceso.
+- **6803.00–6805.00 s** El mejor derecho de propiedad
+- **6805.00–6807.00 s** es una denominación que se nos
+- **6807.00–6809.00 s** ha ocurrido a nosotros, los
+- **6809.00–6811.00 s** abogados en la práctica y en el
+- **6811.00–6813.00 s** ejercicio, donde es un proceso
+- **6813.00–6815.00 s** donde se evalúa títulos de
+- **6815.00–6817.00 s** propiedad de ambos partes,
+- **6817.00–6819.00 s** donde el demandante afirma
+- **6819.00–6821.00 s** soy propietario, donde el
+- **6821.00–6823.00 s** demandado también afirma
+- **6823.00–6825.00 s** soy propietario del mismo bien,
+- **6825.00–6827.00 s** y entonces lo que se hace es una
+- **6827.00–6829.00 s** evaluación de títulos, entonces
+- **6829.00–6831.00 s** es ese tema de mejor derecho de
+- **6831.00–6833.00 s** propiedad. Entonces como no hay
+- **6833.00–6835.00 s** una norma específica, lo que
+- **6835.00–6837.00 s** acá se establece es lo que se
+- **6837.00–6839.00 s** utiliza son las normas de
+- **6839.00–6841.00 s** oponibilidad. El Código
+- **6841.00–6843.00 s** Civil tiene normas de
+- **6843.00–6845.00 s** oponibilidad, son aquellas
+- **6845.00–6847.00 s** normas que regulan
+- **6847.00–6849.00 s** preferencias, que regulan
+- **6849.00–6851.00 s** establecen relación, que
+- **6851.00–6853.00 s** establece este se prefiere
+- **6853.00–6855.00 s** frente a este.
+- **6855.00–6857.00 s** Una norma de oponibilidad clásica
+- **6857.00–6859.00 s** es el 1135
+- **6859.00–6861.00 s** del Código Civil que habla
+- **6861.00–6863.00 s** de concurrencia de acreedores.
+- **6863.00–6865.00 s** Acuérdese de ese caso donde
+- **6865.00–6867.00 s** yo vendo mi casa al
+- **6867.00–6869.00 s** doctor Alex y luego la
+- **6869.00–6871.00 s** misma casa se lo vendo a la
+- **6871.00–6873.00 s** doctora Yahayda y luego la
+- **6873.00–6875.00 s** misma casa se lo vendo a la
+- **6875.00–6877.00 s** doctora Elena.
+- **6877.00–6879.00 s** Y entonces la ley
+- **6879.00–6881.00 s** 1135 dice a quién
+- **6881.00–6883.00 s** se prefiere.
+- **6883.00–6885.00 s** 1135 dice se prefiere a quien
+- **6885.00–6887.00 s** tenga derecho inscrito siempre que
+- **6887.00–6889.00 s** sea de buena fe.
+- **6889.00–6891.00 s** Y si ninguno tiene derecho
+- **6891.00–6893.00 s** inscrito, se prefiere a
+- **6893.00–6895.00 s** quien tenga documento de fecha
+- **6895.00–6897.00 s** cierta.
+- **6897.00–6899.00 s** Y si nadie tiene documento de
+- **6899.00–6901.00 s** fecha cierta, aquel que tenga
+- **6901.00–6903.00 s** documento más antiguo,
+- **6903.00–6905.00 s** entonces esas normas que regulan
+- **6905.00–6907.00 s** preferencias, que establecen
+- **6907.00–6909.00 s** mejor derecho de propiedad.
+- **6909.00–6911.00 s** Entonces,
+- **6911.00–6913.00 s** ¿no? Esas son normas de
+- **6913.00–6915.00 s** oponibilidad.
+- **6915.00–6917.00 s** El 2016 que habla prioridad
+- **6917.00–6919.00 s** registral, el 2022 que habla
+- **6919.00–6921.00 s** de conflictos de derechos,
+- **6921.00–6923.00 s** el 2014 de la buena
+- **6923.00–6925.00 s** fe registral son normas de
+- **6925.00–6927.00 s** oponibilidad y esas normas son
+- **6927.00–6929.00 s** los que nos ayudan a resolver
+- **6929.00–6931.00 s** temas de mejor derecho de
+- **6931.00–6933.00 s** propiedad.
+- **6933.00–6935.00 s** Entonces, dicho esto, son las
+- **6935.00–6937.00 s** normas de oponibilidad.
+- **6937.00–6939.00 s** Y si alguien tiene
+- **6939.00–6941.00 s** propiedad, lo que es lo que
+- **6941.00–6943.00 s** es lo que es lo que es lo que
+- **6943.00–6945.00 s** es lo que es lo que es lo que es
+- **6945.00–6947.00 s** lo que es lo que es lo que es
+- **6947.00–6949.00 s** lo que es lo que es lo que es lo
+- **6949.00–6951.00 s** que es lo que es lo que es lo que
+- **6951.00–6953.00 s** es lo que es lo que es lo que es
+- **6953.00–6955.00 s** lo que es lo que es lo que es lo
+- **6955.00–6957.00 s** que es lo que es lo que es lo que
+- **6957.00–6959.00 s** es lo que es lo que es lo que es
+- **6959.00–6961.00 s** lo que es lo que es lo que es
+- **6963.00–6965.00 s** lo que es lo que es lo que es
+- **6967.00–6969.00 s** lo que es lo que es lo que es
+- **6971.00–6973.00 s** lo que es lo que es lo que es
+- **6975.00–6977.00 s** lo que es lo que es lo que es
+- **6979.00–6981.00 s** lo que es lo que es lo que es
+- **6983.00–6985.00 s** lo que es lo que es lo que es
+- **6987.00–6989.00 s** lo que es lo que es lo que es
+- **6991.00–6993.00 s** lo que es lo que es lo que es
+- **6995.00–6997.00 s** lo que es lo que es lo que es
+- **6999.00–7001.00 s** lo que es lo que es lo que es
+- **7003.00–7005.00 s** lo que es lo que es lo que es
+- **7008.00–7014.38 s** propietario porque nadie puede decir que yo no tengo derecho de propiedad, si lo tengo, porque
+- **7014.38–7019.00 s** el registro no me da el derecho de propiedad, el derecho de propiedad me lo da el contrato, el
+- **7019.00–7026.27 s** registro publicita pero no la constituye, y además porque nuestro sistema es declarativo, no es
+- **7026.27–7027.00 s** constituctivo.
+- **7027.00–7034.59 s** Entonces por esa razón, la contraferencia es válida, pasan los años, es más, me entrega la
+- **7034.59–7040.00 s** posesión del bien, yo estoy poseyendo el bien, y además tener el contengo, el contrato.
+- **7040.00–7047.11 s** Pasan los años que el doctor Alex, aprovechándose que el bien se guía inscrito a su nombre, lo
+- **7047.11–7054.18 s** transfiere a otra persona, a la doctora Noemilo, se lo transfiere a la doctora Noemilo, la
+- **7054.18–7061.00 s** doctora Noemilo compra, y además de comprar lo inscribe inmediatamente.
+- **7061.00–7068.27 s** Entonces ahí surge un problema entre ella y yo, ella tiene derecho inscrito, yo no lo tengo
+- **7068.27–7073.00 s** pero tengo un título más antiguo y tengo la posesión encima.
+- **7073.00–7076.00 s** ¿Quién plantea mejor derecho de propiedad?
+- **7076.00–7078.00 s** ¿Lo puede plantear ella?
+- **7078.00–7080.00 s** ¿Sí?
+- **7080.00–7082.00 s** ¿Lo puedo plantear yo?
+- **7082.00–7084.00 s** ¿También?
+- **7084.00–7090.00 s** Entonces para plantear mejor derecho de propiedad no necesita que el demandado esté poselleno.
+- **7090.00–7096.57 s** Porque incluso yo que estando poseyendo el bien, puedo yo plantear mejor derecho de propiedad a
+- **7096.57–7098.00 s** la otra persona.
+- **7098.00–7103.00 s** Entonces no es necesariamente estar en posesión, cosa que es diferente a una acción reivindicatoria,
+- **7103.00–7108.00 s** en una acción reivindicatoria sí es necesaria que hace la imposición del bien.
+- **7108.00–7111.00 s** Porque la acción reivindicatoria busca la restitución del bien.
+- **7111.00–7114.00 s** ¿Para el mejor derecho de propiedad? No.
+- **7114.00–7118.18 s** Lo más probable es que la doctora no emite, teniendo derecho inscrito, pero no la posesión
+- **7118.18–7122.00 s** solicite ella mejor derecho de propiedad y además la reivindicación del bien.
+- **7122.00–7126.56 s** Pero en el caso que yo plantee mejor derecho, yo voy a plantear mejor derecho, pero no voy a
+- **7126.56–7131.00 s** solicitar reivindicación porque no tengo nada que solicitar si yo tengo la posesión.
+- **7131.00–7137.00 s** Entonces 18 señalen la afirmación incorrecta.
+- **7137.00–7145.00 s** En ese caso sería de dedo.
+- **7145.00–7153.00 s** Muy bien. Siguiente.
+- **7153.00–7156.00 s** La autora no emite, me dice disculpen, no es referente.
+- **7156.00–7162.12 s** Bueno, no se preocupe a ver el padre que no reconoció ni firmó el acta de nacimiento. Ese hijo
+- **7162.12–7166.00 s** tiene hecho la más segura.
+- **7166.00–7174.63 s** Bueno, ahí lo que habrá que hacer un proceso de filiación, primero, no tratar de que haya un
+- **7174.63–7184.00 s** reconocimiento de esa persona para luego iniciar el tema de lerencia.
+- **7184.00–7188.00 s** Porque si no hay eso previo, pues definitivamente no.
+- **7188.00–7193.00 s** Entonces ahí hay que tener en cuenta eso.
+- **7193.00–7201.24 s** Las dos pruebas de una afiliación extramatrimonial, caso de hijo extramatrimonial, son una sentencia
+- **7201.24–7208.00 s** que lo declare como tan o un reconocimiento voluntario por parte de los padres.
+- **7208.00–7210.00 s** Esas son las pruebas.
+- **7210.00–7216.00 s** Entonces habrá que hacer primero eso para luego pensar en lerencia.
+- **7216.00–7227.07 s** 19. El recurso de casación procede contra las sentencias y autos expedidos por la, por las salas
+- **7227.07–7232.00 s** superiores que como órganos de segundo grado ponen fin al proceso.
+- **7232.00–7236.00 s** Siempre qué. Siempre qué.
+- **7236.00–7247.00 s** Hay que recordar que el recurso de casación fue modificado en el año 2022.
+- **7247.00–7251.00 s** Mien hace unos años, pocos años atrás.
+- **7251.00–7258.00 s** Y entonces se estableció que la casación procederá en ciertos casos.
+- **7258.00–7266.00 s** Y vamos a ver en qué casos y para ello vamos a explicar los alternativas.
+- **7266.00–7272.82 s** El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores
+- **7272.82–7277.00 s** que como órganos de segundo grado ponen fin al proceso.
+- **7277.00–7280.00 s** Siempre qué. Hasta ahí.
+- **7280.00–7288.00 s** En la sentencia o auto se discuta una prevención mayor a las 200 unidades de referencia procesar.
+- **7288.00–7290.00 s** Eso falso.
+- **7290.00–7295.00 s** Porque es 500 unidades de referencia procesar.
+- **7295.00–7301.00 s** Siempre qué sea mayor a 500 unidades de referencia procesar.
+- **7301.22–7305.30 s** Entonces, eso va a ser muy importante en aquellas pretensiones donde la
+- **7305.30–7307.18 s** cuantía es relevante.
+- **7307.22–7309.34 s** Temas de indemnización, por ejemplo.
+- **7310.06–7314.90 s** Estoy calculando, no, este, no, este, no tengo a la mano una calculadora,
+- **7314.90–7323.34 s** pero estoy calculando la, la, la URP está a 535 hoy por 500,
+- **7324.34–7329.74 s** más de 250 mil solos que supere ese monto proceder a casación,
+- **7329.74–7332.36 s** si no supe ese monto no va a proceder casación.
+- **7332.90–7335.30 s** Así definitivo, no va a proceder casación.
+- **7336.02–7341.14 s** Ya entonces tener en cuenta la cuantía, pero hay que tener presente
+- **7341.14–7345.10 s** pues en aquellas pretensiones donde la cuantía sea relevante.
+- **7347.02–7350.22 s** Segundo, que la pretensión sea inestimable en dinero.
+- **7350.46–7356.30 s** Ahí sí, inestimable en dinero. Ahí va a ingresar nulidad de acto jurídico,
+- **7356.30–7361.98 s** mejor derecho de propiedad, ahí va a ingresar filiación, ahí va a ingresar
+- **7362.38–7368.46 s** temas de acción pauliana, ahí va a ingresar ahí, porque le sea inestimable
+- **7368.46–7373.74 s** en dinero. Entonces ahí va a ingresar divorcio, no, por causa de específica,
+- **7374.18–7376.66 s** no, que la pretensión sea inestimable en dinero.
+- **7376.98–7382.06 s** Eso sí, tres, el pronunciamiento de segunda instancia revoque la decisión de
+- **7382.06–7389.06 s** primera instancia, correcto, si revoca sí, si revoca va a dar, si confirma no,
+- **7389.42–7392.74 s** si confirma no, no, si confirma no va a dar.
+- **7394.06–7398.02 s** Cuatro, el pronunciamiento de segunda instancia anule la decisión de primera
+- **7398.02–7402.50 s** instancia, no, no, ahí no procede casación, cuando anula no, cuando revocó sí.
+- **7403.26–7407.82 s** La diferencia de anular y revocar es cuando se anula se regresa,
+- **7409.22–7412.54 s** cuando se revoca no, cuando se revoca se reforma,
+- **7413.78–7419.42 s** cuando se anula se regresa y es por temas estrictamente procesales,
+- **7419.54–7424.58 s** por vicios estrictamente procesales, cuando se revoca es por tema de fondo.
+- **7425.50–7429.06 s** Entonces ahí hay que tener en cuenta que cuando se anula no regresa,
+- **7429.82–7437.18 s** sino cuando revoca, entonces en ese aspecto procede en la dos y tres,
+- **7437.98–7444.02 s** procede en dos y tres, la respuesta sería el C, la respuesta sería C.
+- **7446.22–7446.70 s** Muy bien.
+- **7450.98–7454.14 s** Dice, Luis presta un monto dinerario
+- **7455.50–7461.78 s** a Carlos, quien es el deudor principal, a efectos de garantizar dicho préstamo.
+- **7462.78–7467.22 s** Víctor constituye una garantía hipotecaria a favor de Luis.
+- **7468.58–7471.34 s** Ante el incumplimiento de Carlos,
+- **7472.30–7477.62 s** Luis decide iniciar un proceso de ejecución de la garantía real.
+- **7479.10–7481.22 s** Señale la afirmación correcta.
+- **7483.94–7486.26 s** Bueno, hay que tener claro aquí, no.
+- **7487.62–7490.50 s** Los procesos de ejecución de garantías reales
+- **7491.62–7497.02 s** se dirigen contra el deudor principal y contra el garante hipotecario.
+- **7498.50–7502.42 s** Ambos el código procesal civil los considera
+- **7503.46–7505.74 s** litis consortes necesarios.
+- **7507.02–7511.98 s** Hay que recordar que la calidad de litis consorcio necesario significa
+- **7513.06–7518.74 s** que una demanda en un paso así tiene que dirigirse contra los dos.
+- **7519.62–7523.70 s** Si por alguna razón no se dirige contra uno de ellos
+- **7524.38–7528.30 s** o no se le notifica válidamente a uno de ellos,
+- **7528.86–7533.54 s** el proceso no tendrá validez y al final se podría anular.
+- **7534.46–7539.86 s** Entonces el el emplazamiento a los dos es importante
+- **7540.26–7544.14 s** más allá de la forma como ellos se presentan,
+- **7544.78–7549.90 s** porque ambos podrían presentarse el proceso o uno podría no hacerlo,
+- **7550.54–7554.98 s** pero más allá de cómo se presentan o más allá de lo que dicen,
+- **7555.58–7559.02 s** porque los argumentos de uno puede ser distinto al argumento del otro.
+- **7560.02–7565.62 s** Entonces más allá de los argumentos lo importante acá es que ambos sean debidamente
+- **7565.62–7570.58 s** notificados para que el proceso de ejecución sea correcto, sea válido,
+- **7571.46–7576.74 s** porque ser litis consorte necesario no significa que los dos digan lo mismo,
+- **7577.94–7579.50 s** porque claro en un caso así
+- **7580.90–7584.78 s** podrían ejercer defensas, podrían argumentar distinto,
+- **7585.78–7589.98 s** pero lo importante es que los dos estén debidamente notificados.
+- **7592.00–7594.00 s** la deuda principal no tiene
+- **7594.00–7596.00 s** debidamente notificados, ¿Mien?
+- **7596.00–7598.00 s** Entonces, en un caso, si la demanda
+- **7598.00–7600.00 s** de ejecución se interpone solo
+- **7600.00–7602.00 s** contra el garante hipotecal o no,
+- **7602.00–7604.00 s** la demanda de ejecución se interpone
+- **7604.00–7606.00 s** solo contra el deudor principal, no.
+- **7606.00–7608.00 s** La demanda de ejecución se interpone
+- **7608.00–7610.00 s** contra el deudor principal y el garante
+- **7610.00–7612.00 s** en calidad de elitis con sorta
+- **7612.00–7614.00 s** necesarios, es correcto.
+- **7614.00–7616.00 s** La demanda de ejecución se interpone
+- **7616.00–7618.00 s** contra el garante. ¿Por qué
+- **7618.00–7620.00 s** contra los dos? La lógica es ésta,
+- **7620.00–7622.00 s** ¿No? Porque el juez cuando
+- **7622.00–7624.00 s** cuando expide el mandato ejecutivo,
+- **7624.00–7626.00 s** que en este caso se llama mandato,
+- **7626.00–7628.00 s** no es autoadmisorio, es un mandato,
+- **7628.00–7630.00 s** en el mandato el juez dice, no,
+- **7630.00–7632.00 s** admitimos la demanda
+- **7632.00–7634.00 s** y se ordena al demandado
+- **7634.00–7636.00 s** y se ordena
+- **7636.00–7638.00 s** a los demandados y que paguen
+- **7638.00–7640.00 s** el musulto establecido
+- **7640.00–7642.00 s** en la demanda,
+- **7642.00–7644.00 s** bajo apercibimiento
+- **7644.00–7646.00 s** de iniciarse la ejecución
+- **7646.00–7648.00 s** forzada del bien.
+- **7648.00–7650.00 s** Entonces, porque en principio lo que se busca
+- **7650.00–7652.00 s** antes de iniciar
+- **7652.00–7654.00 s** la ejecución del bien, el remate
+- **7654.00–7656.00 s** del bien, en principio se busca el pago
+- **7656.00–7658.00 s** porque es por eso se pide
+- **7658.00–7660.00 s** primero, ¿No?
+- **7660.00–7662.00 s** Se ordena el cumplimiento, le doy un plazo
+- **7662.00–7664.00 s** para que cumplan
+- **7664.00–7666.00 s** bajo apercibimiento que en
+- **7666.00–7668.00 s** caso no cumplan,
+- **7668.00–7670.00 s** no se inicia la ejecución forzada
+- **7670.00–7672.00 s** y que es ejecución forzada
+- **7672.00–7674.00 s** básicamente iniciar el remate
+- **7674.00–7676.00 s** del bien.
+- **7676.00–7678.00 s** Entonces, por eso es que tiene que ir contra
+- **7678.00–7680.00 s** los dos, eventualmente
+- **7680.00–7682.00 s** puede pagar el deudor directo,
+- **7682.00–7684.00 s** el deudor principal,
+- **7684.00–7686.00 s** puede también pagar el garante
+- **7686.00–7688.00 s** la obligación a efecto de salvar
+- **7688.00–7690.00 s** su casa y que no se remate su casa, ¿No?
+- **7690.00–7692.00 s** Y salvar el garante
+- **7692.00–7694.00 s** poder pagar.
+- **7694.00–7696.00 s** Entonces, la idea es y cuando
+- **7696.00–7698.00 s** el garante paga, pues
+- **7698.00–7700.00 s** es pago con su brogación y se
+- **7700.00–7702.00 s** broga y se convierte en acreedor
+- **7702.00–7704.00 s** respecto del deudor principal y puede
+- **7704.00–7706.00 s** dirigirse posteriormente contra el deudor principal.
+- **7706.00–7708.00 s** Entonces, pero es esa
+- **7708.00–7710.00 s** posibilidad, ¿No?
+- **7710.00–7712.00 s** Entonces, la respuesta y este es un
+- **7712.00–7714.00 s** litis consorcio necesario
+- **7714.00–7716.00 s** determinado por ley.
+- **7716.00–7718.00 s** La ley lo establece,
+- **7718.00–7720.00 s** ¿No? Hay otros litis consortes
+- **7720.00–7722.00 s** necesarios que lo determina la propia
+- **7722.00–7724.00 s** naturaleza de la relación
+- **7724.00–7726.00 s** obligacional, la propia naturaleza
+- **7726.00–7728.00 s** del problema, ¿No?
+- **7728.00–7730.00 s** Entonces, el deudor principal
+- **7730.00–7732.00 s** es un litis consorcio necesario que nace
+- **7732.00–7734.00 s** de la realidad, ¿No?
+- **7734.00–7736.00 s** Pero en este caso es un litis consorcio
+- **7736.00–7738.00 s** necesario que nace de la ley,
+- **7738.00–7740.00 s** mandato de ley.
+- **7740.00–7742.00 s** Entonces, C, la respuesta en la número
+- **7742.00–7744.00 s** 20 es C.
+- **7744.00–7746.00 s** La respuesta en la número
+- **7746.00–7748.00 s** 20 es C.
+- **7748.00–7750.00 s** Muy bien.
+- **7750.00–7752.00 s** Voy a repetir las alternativas.
+- **7752.00–7754.00 s** Bien, el, bien.
+- **7754.00–7756.00 s** Finalmente, ¿No?
+- **7756.00–7758.00 s** La respuesta A.
+- **7758.00–7760.00 s** La número 2,
+- **7760.00–7762.00 s** señale la afirmación
+- **7762.00–7764.00 s** incorrecta, es la D de dedo.
+- **7764.00–7766.00 s** La número 3,
+- **7766.00–7768.00 s** ¿Eh?
+- **7768.00–7770.00 s** En relación al caso concreto,
+- **7770.00–7772.00 s** la respuesta es B de bebé.
+- **7772.00–7774.00 s** Número 4,
+- **7774.00–7776.00 s** para ser válido debe estar en
+- **7776.00–7778.00 s** escritura pública C.
+- **7778.00–7780.00 s** Número 5,
+- **7780.00–7782.00 s** señale la
+- **7782.00–7784.00 s** afirmación correcta B de bebé.
+- **7784.00–7786.00 s** Número 6,
+- **7786.00–7788.00 s** se puede decir B de bebé.
+- **7788.00–7790.00 s** Número 7,
+- **7790.00–7792.00 s** señale la
+- **7792.00–7794.00 s** afirmación correcta,
+- **7794.00–7796.00 s** es C.
+- **7796.00–7798.00 s** Número 8,
+- **7798.00–7800.00 s** B de bebé,
+- **7800.00–7802.00 s** subrogar al comprador.
+- **7802.00–7804.00 s** Número 9,
+- **7804.00–7806.00 s** con esta operación es C.
+- **7806.00–7808.00 s** El contrato original se mantiene.
+- **7808.00–7810.00 s** Número 10,
+- **7810.00–7812.00 s** ahí abre a la respuesta
+- **7812.00–7814.00 s** B de bebé.
+- **7814.00–7816.00 s** Entonces, ahí habría que precisar,
+- **7816.00–7818.00 s** hay un error,
+- **7818.00–7820.00 s** hay un error material,
+- **7820.00–7822.00 s** contrato de sesión
+- **7822.00–7824.00 s** de posición contractual.
+- **7824.00–7826.00 s** El alternativo C es correcto,
+- **7826.00–7828.00 s** pero ahí agregar,
+- **7828.00–7830.00 s** sesión de posición contractual.
+- **7830.00–7832.00 s** Número 11,
+- **7832.00–7834.00 s** B de bebé.
+- **7834.00–7836.00 s** Número 12,
+- **7838.00–7840.00 s** no, antinomio,
+- **7842.00–7844.00 s** Número 13,
+- **7844.00–7846.00 s** B de bebé,
+- **7846.00–7848.00 s** obligación mancomunada.
+- **7848.00–7850.00 s** Número 14,
+- **7852.00–7854.00 s** la número 14,
+- **7854.00–7856.00 s** la 13 B de bebé, y ya lo dijimos, número 14,
+- **7858.00–7860.00 s** señale la afirmación correcta
+- **7860.00–7862.00 s** de dedo.
+- **7862.00–7864.00 s** Número 15,
+- **7864.00–7866.00 s** B de bebé.
+- **7866.00–7868.00 s** Número 16,
+- **7868.00–7870.00 s** B de bebé.
+- **7870.00–7872.00 s** Número 16,
+- **7872.00–7874.00 s** esta operación consiste
+- **7874.00–7876.00 s** en un contrato de promesa de la obligación de un tercero.
+- **7876.00–7878.00 s** 16 B de bebé,
+- **7880.00–7882.00 s** 17 C, señale lo correcto.
+- **7880.00–7892.92 s** de C señalando correcto, 18, afirmación incorrecta de dedo, 19 C y número 20 C.
+- **7898.12–7903.04 s** Muy bien, perfecto, muy bien doctores.
+- **7905.96–7912.96 s** Bien, muchas gracias por hoy, por su atención, por su presencia, su asistencia. Bien, esperamos
+- **7912.96–7920.08 s** la siguiente semana, volvernos a encontrar con otras preguntas, siempre orientándolos,
+- **7920.08–7928.60 s** bien, al tema civil y obviamente voy a tratar de siempre variar temas, obviamente, no,
+- **7928.60–7934.36 s** siempre buscar variar temas. Muchísimas gracias a todos, muy amables, hasta la próxima.
+
+## Tramos sin texto reconocido
+
+- 0.00–19.00 s
+- 5550.56–5574.00 s
+
+## Repaso de claves
+
+- 11. B · 7830.00 s
+- 13. B · 7854.00 s
+- 15. B · 7862.00 s
+- 16. B · 7876.00 s
+- 17. C · 7880.00 s
+- 19. C · 7880.00 s
+- 20. C · 7880.00 s
+
+## Solución por pregunta
+
+### Pregunta 1 · A
+
+Texto de la clase
+
+Número uno, tiene que ver con el quinto pleno casatorio. Les comento brevemente lo que motivó el quinto pleno casatorio, que se trata de acuerdos tomados en una asociación. Bien, acuerdos que se toman en una asociación, que es una persona jurídica sin fin de lucro. Entonces, antes del pleno, cuando los asociados no estaban conforme con dichos acuerdos, algunos iban por la anulidad de acto jurídico y otros iban por la impugnación de acuerdo asociativo conforme el artículo 92. Entonces, había una especie de dos vías. Algunos utilizaban la vía de la anulidad del acto jurídico, porque cabe reconocer que los acuerdos asociativos en el fondo son actos jurídicos. Y obviamente, al entender eso, pues algunos asociados iban y planteaban anulidad de acto jurídico y otros iban por la impugnación. Entonces, el pleno, viendo ese panorama, no, ese panorama, es más, había otro detalle. El artículo 92 del Código Civil, que regula la impugnación de acuerdo asociativo, establece un plazo para interponer. Es un plazo relativamente corto. Son 30 días si el acuerdo está inscrito. 60 días si el acuerdo no está inscrito. Son plazos y son plazos de caducidad, y lo dice el pleno. Entonces, cuando los asociados no hacían nada en ese plazo y ya no podían hacer uso de la impugnación de acuerdo asociativos, entonces preguntaban, ¿qué hacemos? Entonces, los abogados, como no pueden plantear, en base al artículo 92, porque el plazo ya transcurrió, utilizaban la anulidad del acto jurídico como una alternativa, porque el plazo prescriptorio en la anulidad sabemos que es 10 años, ¿no? Es amplio, es tan so. Entonces, visto ese panorama, se da el quinto pleno casatorio. Y el quinto pleno casatorio establece que lo principal es que en caso de acuerdos asociativos, la demanda a interponer es la impugnación de acuerdo asociativo conforme el artículo 92 del Código Sirio. Entonces, no es, en eso así, no es la demanda anulidad de acto jurídico, no es lo que corresponde. Bien, entonces, tenemos que ir al artículo 92. Y el artículo 92 te dice, ¿quiénes interponen la demanda? ¿En qué vías el tramite que es vía breviado? ¿Qué jueces competente el juez civil? ¿Cuál es el plazo para interponer? Ahí te dice, 30 días si el acuerdo está inscrito, 60 días si no está inscrito. Entonces, ya ahí te establece quiénes están legitimados para interponer la demanda. Entonces, la demanda en caso de acuerdos asociativos tiene que ser la infunción del artículo 92. señal el artículo noventa y dos el asociado que asistió a la toma del acuerdo si dejó constancia de su oposición en el acta respectiva si está legitimado asistió a la toma del acuerdo y dejó constancia de su oposición en el acta respectiva si está legitimado los asociados no concurrentes en el momento del acuerdo también están legitimados también están legitimados hasta ahí uno y dos no hasta ahí uno y dos entonces ahí descartadísimo vea por qué el dos no lo pone por lo tanto está descartado descartado también sé por qué no está el uno entonces así tienen que ir en función de una evaluación tratar de también establecer los alternativos los asociados que fueron privados y legítimamente de emitir su voto también están legitimados y en el caso de el asociado expulsado por el acuerdo impugnado también está legitimado entonces todos están legitimados a interponer la demanda de impugnación de acuerdo asociativo bien cuérdense la vía para interponer esto es vía abreviado el competente juez civil y el plazo para interponerse es 30 días si el acuerdo está inscrito y si el acuerdo no es inscribible 60 días para interponer la demanda y el pleno también ha señalado que ese plazo previsto en el artículo 92 del código civil son plazos de caducidad y como ustedes entenderán los plazos de caducidad son perentorios no se interrumpen bien por lo tanto son plazos perentorios en consecuencia en la número 1 la respuesta es a
+
+### Pregunta 2 · B
+
+Texto de la clase
+
+la número 2 en relación a la rescisión de contrato señale la afirmación incorrecta la rescisión deja sin efecto un contrato por causal existente al momento de celebrarlo eso es correcto porque hay que recordar que la diferencia entre la rescisión y resolución clásica es eso no mientras que la causa que motiva la rescisión está presente al momento de celebrar el contrato en la resolución la causa está presente posterior a la celebración del contrato entonces eso en ese caso de la rescisión es una causa presente al momento de celebrar el contrato hay que también precisar el código civil en caso de rescisión señale la causa no dice vicio, no dice defecto porque entienden que el contrato en ese caso es válido entonces no habla de un vicio o de un defecto porque si fuera así estaríamos hablando de una anulidad por ejemplo en consecuencia la norma establece causa existente al momento de celebrarlo la segunda dice las causas que generan la rescisión lo establece la ley eso también es correcto porque las causas que motivan la rescisión la ley lo tiene que precisar no la ley, la ley tiene que señalar en qué situación, en qué circunstancia la rescisión el código civil ha regulado la rescisión en tres situaciones que yo voy a decir el artículo el artículo, bien, el artículo. Me comprometo en los próximos simulados, bien, el artículo por también casos concretos de resistción, pero digamos, la cuestión está los artículos que hablan de resistción en el Código Civil. A ver, el primero de ellos es el que tiene que ver con una figura que ustedes han escuchado en algún momento, seguramente que es la figura de la lesión, y la resistción por lesión, así lo establece el artículo 1447 del Código Civil. Entonces, ahí está la causa, la razón, la circunstancia por el cual se resínde el contrato, 1447. La otra situación, a ver, está también previsto en el Código Civil referente a la venta de bien ajeno, que está señalado en el artículo 1539, ahí también mencionan la resistción. También el tercero sería lo que está previsto en el artículo 1574 referente a la compraventa sobremedida, no 1575 es el artículo que se refiere a la resistción concretamente en ese caso de compraventa sobremedida. Entonces, ¿eso qué quiere decir? Que es la ley o el legislador el que previsto en determinada situación establecer la resistción. La resistción, las causas que lo motivan, no lo podemos pagar, no lo podemos establecer convencionalmente, crear, mejor dicho, constituir, crear nuevas causales para rescindir el contrato, no se puede. A diferencia en la resolución, sí, en caso de la resolución, las causas que pueden motivar una resolución de o contrato, sí podría apuntar, sí podría crear nuevas causales, además de las que la ley establece, se puede, ¿no? Pero en la resistción, no, la resistción es un tema estrictamente legal, por eso B es correcto. C, los efectos de la sentencia en la resistción se retrotraen al momento de la celebración del contrato, eso también es correcto, porque en el caso que haya una sentencia que rescinda el contrato, sus efectos se retrotraen hasta el momento de la celebración. Eso en términos concretos, términos prácticos, significa que las partes tienen que restituirse sus prestaciones, tienen que devolver lo que ejecutaron, lo que entregaron, tiene que restituirse. Ese es el efecto práctico de esto, ¿no? Es como si el contrato no se hubiera ejecutado, ¿no? Entonces, esa es la lógica de la resistción. Los efectos se retrotraen hasta la celebración del contrato. Muy bien, es la única manera, no hay otra. No puedo yo rescindir un contrato vía cartas notariales, o rescindir un contrato extrajudicialmente, no, se hace por sentencia. En el caso de un laudo arbitral también es posible, pero hay un convenio arbitral y además hay un proceso de arbitraje que finalmente deriva en un laudo arbitral que declara la resistción del contrato. Ahí sí, pero no se puede hacer vía comunicaciones privadas, ¿no? Como sí en la resolución. La resolución de un contrato se puede hacer mediante cartas notariales, pero la resistción no. Entonces, esa es otra gran diferencia entre uno y otro, ¿no? Por ende, se también es correcto. La resistción es un supuesto de invalidez. Invalidez quiere decir que el contrato estructuralmente es defectuoso. No cumple con los elementos esenciales los requisitos de validez del acto jurídico, en el ciento cuarenta, que se refiere a la manifestación de voluntad, el capacidad del gente, el finglícito, el objeto. Entonces, en este caso en concreto, la resistción no es un supuesto de invalidez. Aquí dice que es supuesto, eso es falso. ¿Por qué? La invalidez implica que el contrato contacto no cumple con la estructura, no cumple con los requisitos de validez del acto jurídico. En la rescisión se parte de la premisa que es el contrato si cumple con los requisitos de validez del acto jurídico. Tan es así que si no se interpone aún habiendo lesión, que es la típica causa de rescisión y la parte no lo plantea en el plazo que corresponde, no lo plantea la rescisión, un contrato seguirá produciendo efectos normales, no ese contrato es válido y por lo tanto seguirá produciendo efectos. La única manera de que deje de producir efectos es planteando la demanda, no hay otra manera, entonces porque mientras no haya eso el contrato seguirá produciendo efectos normales, es un contrato válido, estructuralmente bien hecho y por lo tanto por eso se considera que no es supuesto de invalidez. Los supuestos de invalidez son dos, la anulidad por un lado y la anulabilidad por otro lado, no es más si ustedes ven revisan el temario del profa de este año en parte de generalidades del derecho civil habrá encontrarán ineficacia estructural y dentro de la ineficancia estructural dos supuestos, nulidad y anulabilidad y por otro lado hablan de ineficacia funcional que es la propia mente cuando el contrato es válido pero por alguna razón no produce efectos y entre ellos está la rescisión, la revocación, la rescisión, perdón la resolución y todo ello, por eso es que decir que la rescisión es un supuesto de invalidez no es correcto, entonces dijo esto, la número dos lo que me pide es señal de firmación incorrecta y por lo tanto la afirmación incorrecta es de dedo en ese caso, en ese sentido. El siguiente tiene que ver un caso Juan vende un bien inmueble a Roberto el bien está ocupado por Carlos una vez adquirido el bien inmueble Roberto decide interponer una demanda de desalojo por ocupación precaria hay que tener en cuenta es ese detalle, no la idea es Juan le vende a Roberto el Roberto es el actual propietario pero el bien está ocupado por Carlos bien y una vez adquirido Roberto interpone demanda de desalojo por precario debidamente notificado con la demanda Carlos contesta señalando que viene ocupando el bien en mérito a un contrato de antichresis celebrado con Juan hay que recordar que la antichresis es una garantía real es una garantía real que recae sobre bienes inmuebles inmuebles y la característica principal de esa garantía real es la disposición del bien es decir que si yo el doctor Carlos en antichresis mi casa le tengo que entregar la posesión de mi casa entonces él como acreedor anticrético tiene que estar en posesión de mi casa y yo tengo que salir de aquí entonces ese es el antichresis no a diferencia de la hipoteca la hipoteca no hay disposición no hay desplazamiento en la hipoteca en el en el antichresis si hay un hay un un un un un un un un un un un un un entonces por eso dice Carlos Contesta señalando que viene ocupando el bien en mérito a un contrato de antichresis celebrado con Juan supuestamente Juan le debe plata y el cambio de ese dinero pues le entregó en garantía el bien inmueble en antichresis en virtud a un préstamo de dinero que le hizo con que lo que le hizo con anterioridad para demostrar lo afirmado Carlos presenta como medio probatorio el contrato de antichresis en un documento legalizado ante una notaría Bueno, ahí lo que hay que recordar, el código civil en relación al contrato de antichresis establece una formalidad y dice claramente que el antichresis es por escritura pública bajo sanción de anulidad. No hay otra forma, es un acto solemne, es un acto formal. Por lo tanto, lo que está presentando Carlos como medio probatorio es un contrato nulo, un contrato de antichresis pero nulo. Bien, porque no cumple la forma establecida por ley bajo sanción de anulidad. Entonces, ahí tenemos que recordar y aplicar lo que señala el cuarto pleno casatorio civil. Cuarto pleno casatorio civil establece que si el juez del desalojo advierte el título presentado por el demandado es manifiestamente nulo, porque es evidente, acá no hay duda, acá nadie me puede decir que hay duda sobre la anulidad, dado que no cumple la formalidad establecida por ley bajo sanción de anulidad, entonces es una anulidad manifiesta, una anulidad evidente. Entonces, el cuarto pleno casatorio civil ha establecido, como precedente judicial vinculante, que el título manifiestamente nulo, presentado por el demandado, hace que el demandado sea un precario. Entonces, precario bajo el pleno también, entonces no es solamente aquel que no tiene título o el que tenía ofenecido, sino también aquel que tenga un título manifiestamente nulo. Y en el proceso de desalojo el juez puede declarar la anulidad del título del demandado, y como consecuencia de esa anulidad, declarar fundada la demanda de desalojo es lo que puede hacer el juez. Pero eso sí, previo contradictorio, es decir, lo mínimo que se busca es que el juez le oturgue la posibilidad de matarlos para que se pronuncie o diga al respecto de la anulidad algo, para que pueda ejercer su derecho a defenderse sobre ese argumento. Entonces, previo contradictorio, el juez tiene la facultad de declarar la anulidad del título, presentado por el demandado por un vicio manifiesto en el proceso de desalojo. Cuarto pleno casatorio, bien, en ese sentido. Dicho esto, dicho esto, tres, dicho eso, tres, vamos a ver. Carlos no es precario porque tiene un título que justifica su posesión, el cuarto pleno casatorio dice que sí es precario, por lo tanto, a no es correcto. Carlos tiene un título manifiestamente nulo, por ello es precario, sí, tiene un título manifiestamente nulo, aquí ese es un tema, que es nulidad manifiesta. Lo define el noveno pleno casatorio, noveno pleno casatorio dice, nulidad manifieste es aquella donde el vicio se advierte claramente, evidente, este inmediatamente perceptible, esa es la anulidad manifiesta, por lo tanto, puede ser declarado en un proceso de cognición. Entonces, eso ve es correcto. Carlos tiene un título viciado, sí, bueno, viciado sí lo tiene, pero suficiente para impedir el desalojo, en este caso no, en este caso al tener un vicio, si es que el vicio por decir no, si el juez tiene dudas respecto a la existencia del vicio, por lo tanto, dicen puede ser no, pero no es evidente, no es tan claro, pero el juez tiene la duda, no es cierto, en ese caso yo la recomendaría que no dictar la anulidad, declarar la anulidad cuando esté convencido claramente que el vicio existe, si tiene duda no, la duda favorece al contrato, principio de conservación de los títulos jurídicos, la duda favorece al contrato, entonces, mantenga usted el contrato, si es que usted tiene duda, contrato si es que usted tiene duda, porque si hay evidente clarísimo, no hay inobjetable, ahí sí, declare nulo en ese proceso, preciocontradictorio. Carlos tiene un título válido mientras no se declare lo contrario, en este caso es un título nulo, manifiesto, y no es válido porque el ley claramente dice que en caso de anticresis debe ser por la política pública bajo sanción de nulí, por lo tanto tres, la respuesta es B debe, Carlos tiene un título manifiestamente nulo por ello es precario. Cuatro, en relación al contrato de anticresis, para ser válido debe estar en, bueno, ahí sí queda claro que documento privado no, definitivamente ha descartado. Documento de fecha cierta, bueno, la escritura pública, ahí por ejemplo, mire ustedes, decir documento de fecha cierta es muy extenso, porque claro, la escritura pública en el fondo también es documento de fecha cierta, eso sin duda, pero decir documento de fecha cierta es muy hambre, porque podría estar un documento legalizado con firmas ante un notario nada más, no, nada más, entonces, tampoco no corresponde, porque en el caso del anticresis es una formalidad específica, concreta, por lo tanto, escritura pública bajo sanción de nulidad. Marcar documento público también es muy hambre, porque documento público, la escritura pública es un documento público, sí, sí, la escritura pública es un documento público conforme el código procesal civil, pero documento público es muy extenso, porque documento público, el código procesal civil lo define de esta manera, dice es todo aquel otorgado por funcionario público en ejercicio de sus funciones y además se considera el documento público la esquemita, el notario como la escritura pública, no, entonces, en ese sentido es muy extenso la definición de documento público que da el código procesal civil, pero en este caso de la anticrecia es una formalidad concreta, específica y en ese sentido es escritura pública. La respuesta sería C. La respuesta sería C. Bien, la número cuatro. Siguiente, antes de avanzar al siguiente hay una pregunta, creo que pertinente, en función de una pregunta anterior, ¿no? la autora Yeheda me dice ¿cuál es el plazo para pedir una rescisión y una resolución? Esa es una pregunta pertinente, una pregunta también importante, declaratoria y creo que esa es la idea de las preguntas que puedan ayudarnos a explicar algo más de lo que ya explicamos, ¿no? Para hacerlo un poquito más darle un mayor contenido, digamos, ¿no? Y antes de avanzar al siguiente hay una pregunta, ¿no? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? ¿que es la respuesta? desalojo por ocupante precario. Al contestar la demanda, Luis alega que viene ocupando el bien a título de propiedad porque tiene una posesión por más de 10 años, por lo que ya habría adquirido el bien por prescripción que también fue desarrollado en el cuarto pleno casatorio. Ahí también se ha desarrollado este punto. Es un tema muy recurrente en la práctica judicial, en la práctica legal, porque hay una demanda de una persona que afirma ser propietario dirigida a un poseedor a quien considera picario, pero este poseedor dice yo tengo aquí más de 10 años, tengo 15 años, 20 años y ya el bien es mío por prescripción adquisitiva. Entonces en ese escenario el pleno ha establecido algunas reglas que sería bueno tenerlos presente y esas reglas las voy a explicar conforme voy explicando las alternativas.
+
+### Pregunta 3 · Clave pendiente
+
+Texto de la clase
+
+Dice en relación al caso en concreto señalen la afirmación correcta. No puede interponer la demanda uno solo bueno, esta es una alternativa que en realidad es importante también tenerla presente, que si bien prescripción adquisitiva pero se importa en base a la copropiedad. No puede interponer la demanda uno solo de los copropietarios debiendo interponer todos los copropietarios. Esa afirmación no es correcta. No es correcta porque por ahí un artículo en el Código Civil, 979, que señala que cualquier copropietario puede ejercer acciones en defensa del bien común. El bien común es el bien de todos los copropietarios. Por ende, no es necesario que la demanda interpunde en todos. No, no, puede plantear cualquiera. Si quieren hacer todos también no hay problema, pero una demanda interpuesta por uno de ellos es legitimidad para obrar. A veces en la práctica legal cuando hay casos de copropiedad no solamente vinculado a desalucos, sino también a reivindicaciones, lo plantea un copropietario y el demandado cuestiona la legitimidad del copropietario incluso plantean excepciones de falta de legitimidad del demandante diciendo que es solo. Pero esas excepciones o esos argumentos que el demandado plantea no no prosperan y no prosperan porque hay una norma clara en el Código Civil, 979, dice claramente cualquier copropietario puede ejercer acciones en defensa del bien común. Por lo tanto, no es correcto. D, la sola alegación del demandado de haber adquirido la propiedad por el prescripción no será suficiente para impedir el desalucó. Eso es correcto. El Pleno Casatorio señala en un precedente judicial
+
+### Pregunta 4 · B
+
+Texto de la clase
+
+escritura pública es un documento público conforme el código procesal civil, pero documento público es muy extenso, porque documento público, el código procesal civil lo define de esta manera, dice
+
+### Pregunta 5 · B
+
+Texto de la clase
+
+5.6 del cuarto Pleno Casatorio Civil que la sola afirmación del demandado de la propiedad por prescripción no será suficiente para impedir el desalucó. No es correcto. Es correcto. Es correcto. Es correcto. Es correcto. No es suficiente para impedir el desalojo. Igual se va a desalojar. Ya lo ha establecido el cuarto Pleno Casatorio Civil. Es correcto. Sí, corresponde al juez del desalojo declarar la propiedad por prescripción adquisitiva? No, no corresponde. El juez del desalojo no va a desalojar. adquisitiva? No, no corresponde. El juez del desalojo no va a declarar la propiedad por prescripción adquisitiva. Lo que tendrá que hacer en todo caso, el demandado es otro proceso en la que pueda plantear una prescripción adquisitiva. En el supuesto que el demandado ha interpuesto una demanda de prescripción adquisitiva, ¿se puede hacer una prescripción adquisitiva? ¿Podrían caminar en paralelo? Sí, podrían caminar en paralelo. Y en ese caso que sucede, el pleno casatorio ha dado una solución. En caso que haya sentencias contradictorias. Porque claro, tener dos procesos en paralelo es posible que haya fallos contradictorios al final. Entonces, el pleno casatorio dice si el poseedor ya tiene sentencia firme de prescripción adquisitiva, ya le declararon propietario con sentencia. Ya está claro. Entonces, y el desalojo todavía no se ejecuta? Tos tendría que solicitar la inexecución de la sentencia del desalojo. Que no se ejecute la sentencia de la inexecutabilidad de la sentencia del desalojo. Es lo que tiene que hacer, dice, ¿no? Si el desalojo no se ejecuta. Ahora, me pongo en la posición, si el desalojo ya se hubiera ejecutado, porque es probable, dado que es sumarísimo, y la prescripción adquisitiva es abreviado. Si el desalojo ya se hubiera ejecutado y sale posteriormente la sentencia de prescripción adquisitiva firme, en el que se declara propietario un poseedor, el poseedor ahora propietario puede solicitar la restitución del bien. Entonces, los roles se invierten. Ahora, él solicitará la restitución del bien. Entonces, eso es lo que ha señalado el presidente Sim... propietario cazatorio civil. Y, pues, dicho esto, en relación señal de la afinación correcta, la respuesta es "B". Bien, en ese sentido, "B". La respuesta es "B". "B". Es correcto. Muy bien. Teniendo presente el caso de desalojo.
+
+### Pregunta 6 · Clave pendiente
+
+Texto de la clase
+
+Teniendo presente el caso de desalojo. Se puede decir. Acuérdense una cosa que les digo, una cosita. En los concursos... Estoy advirtiendo en los últimos años, en los últimos exámenes de concurso público. Esta... Esta tendencia a... a poner un caso, como el que hemos puesto hace un momento, poner un caso y sobre ese caso hacer dos preguntas. Dos preguntas. Normalmente, la primera está vinculada con el caso mismo. No. Está vinculada con el caso mismo. Y la segunda está vinculada con el tema del caso. Entonces, la segunda suele ser más teórica. En cambio, la primera suele ser más práctica. Entonces, en el presente es ese detalle. Entonces, ese estilo de preguntar. Entonces, y ojo. Si me plantean un caso y sobre ese caso y en dos preguntas, ustedes tienen que tener en cuenta que las respuestas en ambas tienen que tener relación. Porque no se podría contradecernos, así. Porque si se contradice, imagínese ya en una de ellas está mal. O puede ser que las dos estén mal. Hay que tener mucho sentido en tratar de ver las dos preguntas. Entonces, seis. Teniendo presente el caso de desalojo, se puede decir que el caso de desalojo es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo que es un desalojo le pongo un ejemplo. Ese es la gran diferencia con los interdictos. Ese es la gran diferencia que es un desalojo con los interdictos. En los interdictos, que también se protege su posesión, se protege más la posesión como hecho. En cambio, en el desalojo es la posesión como derecho. Por eso es que en los interdictos no te exigen título. Basta posesión efectiva. En cambio, en el desalojo sí te exigen qué derecho tienes. Qué derecho. ¿Cuál es tu título? ¿En qué justificas tu posesión? Por eso es el derecho a poseer. En un interdicto es distinto. Porque, por ejemplo, si yo soy poseedor de esta casa y a mí alguien me saca la fuerza mis bienes a la fuerza empujones toda mi familia y los inmuebles afuera, yo puedo planter interdicto y le digo al señor juez, señor juez, mira yo he tenido la posesión de esa casa, tengo cómo probarlo y me han despojado arbitrariamente sin mandato judicial, tengo cómo probarlo suficiente para ganar el en el interdicto. Si el juez me dijera, a ver qué derechos tiene sobre la casa, yo le puedo decir al juez, eso no tiene nada que ver, señor juez. A usted no le interesa saber qué derechos tengo sobre la casa, lo importante que yo tenía la posesión y que fui despojado de ella. Porque en el interdicto qué se protege, señor. La posesión fáctica, la posesión tal cual, no el derecho. Por eso no se pide el título. En el desalojo sí, ¿no? Qué es lo que tiene usted, señor. ¿Cuál es su título? Qué es lo que justifica su posesión. Entonces el cuarto pleno casatorio ha señalado, y lo que se debate en el desalojo, es que la disputa en el desalojo es el derecho a poseer, ¿eh? No la posesión como hecho. Entonces, A no es correcto porque ahí me hablan de posesión como hecho. B en un desalojo el derecho en disputa es el derecho a poseer, correcto. B es correcto. Con un desalojo el derecho en disputa es el derecho de propiedad. No, no es tan importante la propiedad, es el con la acción reivindicatoria. En una acción reivindicatoria sí es importante evaluar la propiedad. Tan es así que hay jurisprudencia que una acción reivindicatoria se puede debatir el mejor derecho de propiedad. Esa queso impensable en un desalojo, no se puede debatir ese tema. En un desalojo, hay bueno, es un error material, no, debe decir en, no. En un desalojo el derecho en disputa es indistintamente la oposición y la propiedad, no, no es indistinto, es derecho a poseer lo que es la dejuicio en un desalojo, lo que se debate en el desalojo, no. Por eso es importante evaluar el título, no, es como el juez le dice, a ver demandante, en un desalojo dice, no, demandante, ¿qué de estos tiene usted sobre este? Señor, yo soy propietario de ley. Ah, bueno, está bien. A ver demandado, ¿cuál es tu título? ¿En qué te basas? ¿En qué te sustenta? ¿En qué, en qué justificas tu posición? Esa es de derecho a posee. Muy bien, entonces, seis, puede decir lo correcto, en ese caso es B también. B, B, B es lo correcto, seis, B. Doctor Elena me pregunta, ¿qué es? ¿En qué consiste contrato anticrético, contrato de mutuo? Ah, bueno, doctora, mire, el contrato de mutuo es un contrato de préstamo, préstamo, el préstamo de dinero, es un mutuo dinerario, ¿no? Porque el mutuo, el mutuo es un contrato en la cual yo mutuante le presto a usted mutuataria un bien consumible, fungible, consumible, para que usted lo consuma y luego me lo devuelva, ¿no? en el plazo acordado, ¿no? Entonces, en la misma cantidad, calidad o especie, el mutuo es respecto de bienes consumibles, por ejemplo, puede ser mutuo, yo le presto 50 kilos de arroz, es eso un mutuo, pero el dinero también es préstamo de dinero, también es mutuo porque es bien fungible, yo le entrego el dinero y usted me tiene que devolver en la misma cantidad, ¿no? Entonces, en ese sentido es un mutuo, es préstamo. El anticresis es una garantía, justamente para asegurar ese préstamo, y aquí la garantía, lo peculiar de la garantía, asegurar ese préstamo. Y aquí la garantía, lo peculiar de la garantía es que yo, a diferencia de la hipoteca, que solamente se inscribe en el registro que hay una hipoteca sobre esta casa garantizando una deuda, en el anticresis yo le traigo la posesión de mi casa para que usted como acreedora posee mi casa y se vaya haciendo pago con los frutos que genera la casa. Entonces esa es la cuestión en el paso de la Antica. Muy bien. Pedro y Pablo deciden adquirir en propiedad un bien inmueble. Tiempo después, Pedro decide vender el 50% de los derechos que tiene respecto al bien a Juan. Por ello Pedro y Juan celebran un compato de compra-venta por el cual Pedro vende el 50% del bien inmueble y Juan paga el precio de 50 mil dólares. Sin embargo, Pablo no está de acuerdo con dicha transferencia dado que no conoce a Juan. Claro, es lógico que un co-cipietario, a veces cuando uno constituye una copropiedad con otra persona, es porque hay cierto grado de afinidad, hay cierto conoces a la otra persona y confianza en la otra persona y constituyen una copropiedad. En cierta manera hay un vínculo de amistad, una cercanía, no es así. Y a veces cuando sucede que uno de ellos transfiere los derechos y acciones a un tercero, el otro dice, pero este tercero quién es? Este tercero no lo confío. Entonces, y ahí viene el problema. ¿Qué puede hacer Pablo en este caso? Pablo, ¿qué puede hacer en este caso? Pablo, uno pregunta, Pablo podría impedir que el otro copropiedario, si Pedro quiere vender su 50% el copropiedario puede impedir que lo venda? No, no se puede impedir. ¿Por qué? Porque un copropiedario tiene la libertad de transferir esos derechos, salvo que haya pacto de indivisión, salvo que haya pacto de indivisión. Pero en una copropiedad normal no hay ese pacto de indivisión, tiene que ser expreso y lo siento. Pero no normal, no. Entonces, si por ejemplo, la doctora yajahida es mi copropietaria y ya tiene 50% y yo tengo 50% y si ella quiere vender eso 50% que no le voy a impedir. No puedo, en principio no le puedo impedir porque tiene el derecho de transferirlos, lo que sí puedo hacer y ahí viene el tema, ¿no? Existe la posibilidad de ejercer una demanda que se llama retrato, el derecho de retrato, el derecho de retrato. Entonces, cuando Pablo se entera de la transferencia, toma conocimiento de la transferencia del 50% de Pedro a Juan, Pablo tiene un plazo de 30 días, es un plazo corto, 30 días, plazo de caducidad también, 30 días. ¿Para qué? Para interponer una demanda que se llama retrato. ¿Y qué permite el retrato? El retrato permite que Pablo ingrese en Juan cuando de compra ven. Entonces, eso quiere decir, el retrato no busca dejar sin efecto el contrato, el retrato no pretende resolver el contrato, ni declararlo nulo, ni sin dirlo, ni resolverlo, no, no. La compraventa celebrada es válida, es válida, no hay problema. Entonces, la única posibilidad es que Pablo, al plantear retrato, sustituya en el contrato a Juan, pero no es que simplemente lo sustituya a Juan, sino que a Juan le tendrá que devolver lo que pagó. ¿Cuánto pagó Juan por el 50% de Pedro? 50 mil dólares. Entonces esos 150 mil dólares, tendrá que ser depositado por Pablo. Ese es el retracto, esa es la situación, tendrá el dinero para hacer el tracto, porque el tracto no es simplemente decir, quiero sustituir, el juez va a decir, muy bien, señor PEP, señor Pablo, ¿usted quiere sustituir a Juan? Sí, perfecto. Entonces, tiene que ser un dispósito de 50 mil dólares. Ah, no, el precio me parece muy caro. No, acá no estamos discutiendo cuánto el valor, acá no vamos a discutir si le parece caro o le parece barato. Lo concreto es que Juan pagó 50 mil dólares. Entonces, como pagó, usted tiene que depositar lo que pagó. Entonces, así funciona el retracto, ¿no? El retracto en cierta manera le da preferencia al copropietario, pero para ejercerlo, obviamente, tiene que devolver al compradur lo que pagó su comprador, porque el comprador en realidad es un contrato válido. O sea, el comprador está comprando algo que legalmente está vil, comprando el 50%, lo que le corresponde a Pedro. Entonces, si el otro copropietario quiere irse al retracto, bueno, hazlo, pero tú viste, sabes perfectamente que tienes que reembolsar lo que pagó el comprador, y para eso tendrás que tener el dinero, ¿no? En ese caso, ¿no? Entonces, en ese sentido, mucho fue esto, en ese aspecto hay que tener en cuenta, ya.
+
+### Pregunta 7 · Clave pendiente
+
+Texto de la clase
+
+En relación al caso planteado, señale la afirmación correcta. Pablo no puede interponer ninguna demanda, falsa, sí puede, al menos una. Pablo puede plantear la demanda de nulidad del contrato porque no prestó su consentimiento. No, no, no. Acá en principio la transferencia fue sobre el, sobre los 50, ahora, ¿qué hubiera pasado si es que Pedro transfiere la totalidad del bien? Si transfiere la totalidad del bien, sin el consentimiento del futuro copropietario, ahí sí podríamos hablar de un tema de nulidad, ahí sí, porque la transferencia es sobre la totalidad, ¿no? Porque el Código Civil dice que para transmitir, en caso de copropiedad, para que la transferencia sea la totalidad del bien, tiene que ser por unanimidad, ¿no? Pero en este caso no es la transferencia sobre la totalidad, la transferencia es respecto del 50%. Por lo tanto, en ese sentido no es un tema de nulidad, ¿bien? Pablo puede interponer la demanda buscando sustituir el comprador, claro, ese es el retrato. En eso consiste, buscando sustituir el comprador. Eso es correcto. Pablo puede plantear la demanda de resolución del contrato por no respetar su transferencia. Esta solución acá no hay ningún tema de resolución. Y además ninguna norma en el Código Civil me dice que para que Pedro venda sus derechos, él tiene como primero el otro copropietario, o le tiene que dar preferencia primero al otro copropiedad. No, a veces mucha gente cree que sí, que sí. No, por algún momento tal vez alguien lo ha dicho, y por lo tanto la gente piensa que sí, pero legalmente no hay. Ahora, si quieres darle preferencia, bueno, dale preferencia, pero no, no es que legalmente tengáis que hacerlo. Entonces, no hay aquí un tema de resolución de contrato. Con consecuencia, afirmación correcta en la número 7C.
+
+### Pregunta 8 · Clave pendiente
+
+Texto de la clase
+
+8C. En relación al caso de ejercer Pablo el derecho de retrato tiene como finalidad. Bueno, esto ya es simplemente reiterar lo que ya dijimos anteriormente, y en otros términos, pero es lo mismo, es lo mismo. Resolver el contrato de compraventa, ni subrogar al comprador es lo mismo que decir sustituir al comprador. A veces lo van a encontrar como subrogar, o a veces lo van a encontrar como sustituir, pero subrogar al comprador, al comprador, no al vendedor, al comprador. Entonces, B es correcto. ¿Declarar la ineficacia del contrato en relación a Pablo? No, acá no hay un tema de ineficacia. policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la policía, la la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la empresa, de la contrato preparatorio descartado porque el contrato preparatorio es algo así el día de hoy la doctora Elena y yo celebramos un contrato preparatorio obligándonos a celebrar en el futuro otro contrato por alguna razón hoy no celebramos un contrato de compraventa por ejemplo por alguna razón pero nos obligamos a que en seis meses vamos a celebrar el contrato de compraventa en eso consiste un contrato preparatorio aquí por ningún lado es un contrato preparatorio descartado descartado también contrato de compensación acá no hay compensación la compensación es esta la doctora Elena me debe 500 dólares que yo presté ella es ahora deudora yo soy acreador 500 dólares un préstamo que le hice devolución 31 de enero mañana vence mañana me tiene que devolver los 500 dólares que yo le presté mañana ella viene con los 500 dólares me dice primera que están tus 500 dólares yo le digo doctora me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí dice a mí me dice a mí me dice a mí me dice a mí me dice a mí dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice a mí me dice es el contenido es el contenido la naturaleza de un contrato lo da el a mí me dice contenido más que el título que le pone más si me pone en promesa de venta pero del contenido se advierte el compromiso de ambos partes de celebrar en el futuro un conceso es contrato preparatorio más allá que me pongan promesa de venta nada más no entonces pero el término legal por ejemplo en el caso de el contrato preparatorio hay dos modalidades el es el compromiso para contratar es uno y el contrato de opción es el otro no pero promesa de venta lo he visto si dependiendo el contenido si en esa promesa de venta que ellos ponen establecen la obligación de celebrar en el futuro un contrato preparado un contrato definitivo un contrato de compraventa si sería un con un contrato preparado si sería entonces tiene que ver más con el contenido doctora maría me dice la opción cd no es lo mismo cd posición contractual y compensación no son diferentes posición contractuales cuando una parte el ejemplo es claro el arrendatario sale ingresa otro en su lugar pero con consentimiento de la otra parte que es el arrendador ese es un caso de sesión de posición contractual en caso de compensación es distinto porque en compensación es dos obliga existen dos obligaciones entre la entre las mismas personas que son recíprocamente acreedoras y deudoras y lo que haces descontar una obligación de otra no compensar no no lo veo que sea igual a respecto de la pregunta 9 a ver vuelve lucha la pregunta 9 de la pregunta 9
+
+### Pregunta 9 · Clave pendiente
+
+Texto de la clase
+
+a respecto de la pregunta 9 a ver vuelve lucha la pregunta 9 de la pregunta 9 a ver a ya el contrato original se mantiene el contrato original si se mantiene entre a entre a pero pero el contrato se mantiene en a con c no va a ser ahora aquí en adelante a con c el último me dice el contrato continúa entre a y b eso no es no es correcto porque porque ve ya no continúa en el contrato bien porque el quien sale del contrato es ve y en su lugar ingresa c ahí se produjo lo que llaman sesión de posición contractual que también le llaman sesión de arrendamiento o que algunos le dicen contrato de traspaso en la que su calidad de arrendatario lo sed entonces el contrato va a seguir en las mismas condiciones va a seguir pero ya no ve sino c ahora en adelante bien volvemos lucha al siguiente en relación al tercer pleno casatorio civil la indemnización que le corresponde al con yuja perjudicado como consecuencia del divorcio por la causal de separación de hecho señale la afirmación incorrecta hay que tener en consideración el caso que motivó el tercer pleno casatorio el caso que motivó el tercer pleno casatorio se trata de una demanda de divorcio por la causal de separación de hecho interpuesta por el con yuja contra la con yuja pero al momento de contestar la demanda la con yuja manifiesta que ella apoyó económicamente a su con yuja durante un tiempo porque porque él estudiaba para ser profesor y entonces ella económicamente lo apoyaba para que estudiara y sea profesor por efectos de que el proyecto familiar mientras ella trabajaba en la chacra en zona de puno trabajaba en el campo entonces él se encarga de estudiar en el zona de Puno trabajaba en el campo, entonces él se encarga de estudiar, prepararse, para luego trabajar. Quien se encarga del cuidado de los niños es ella, ella se queda con los niños. Quien asume toda la carga familiar es ella, él prácticamente dice es y sovida de soltero en una ciudad distinta y que ahora ha pasado el tiempo pues quiere divorciarse por separación de hecho. En consecuencia, evaluan el caso y efectivamente la causal de divorcio se da, pero el tema analizando el caso establece que hay un desequilibrio económico, porque efectivamente él ya es profesor, es un profesional, ella no, ella sigue trabajando en el campo y sus condiciones económicas son precarias y además queda claramente establecido que ella sí contribuyó para el desenvolvimiento profesional de él inicialmente para sus estudios y ella sí se quedó con la carga familiar cuidando y manteniendo de los hijos. Entonces esa situación de cónyuge perjudicada que se evaluó en ese caso, la merita que le corresponde a ella una indemnización para restablecer de algún modo ese desequilibrio económico que existía. Entonces ordenó al cónyuge demandante pagarle una suma a la cónyuge demandante porque esa separación de hecho generó obviamente una afectada, una afectación perjudicada en ese sentido. Entonces el pleno dice y aquí vienen las alternativas y sobre eso vamos a girar. La indemnización tiene por finalidad corregir un evidente desequilibrio económico perfecto. En eso tiene por finalidad corregir un evidente desequilibrio económico y ahí en ese caso se advirtió que hay un evidente desequilibrio económico. Su fundamento es la responsabilidad civil extra contractual. No, el pleno dice no, no es su fundamento la responsabilidad civil extra contractual. ¿Por qué? Porque acá no vamos a evaluar cómo se evalúa un caso de responsabilidad civil. Acuérdense que la responsabilidad civil tiene sus propios elementos. Es más, la Corte Suprema en reiteradas jurisprudencia ha establecido que la responsabilidad civil tiene cuatro elementos que deben ser analizados por el juez, ¿no? La conducta anti jurídica, el baño, el exocausal, criterio de imputación. Entonces eso se analiza en un caso responsable civil. ¿De divorcio por separación de hecho? No, hay que acreditar la causal, la separación de hecho como tal. Es la causa del cónio que está perjudicado. Hay que evaluar si hay cónio que perjudicado en esa situación que hace consecuencia de la separación de hecho. Entonces ese es el análisis distinto a un caso responsable civil. Entonces el fundamento no va a ser un caso responsable civil extra contractual. Por lo tanto acá no vamos a aplicar las normas de responsabilidad civil extra contractual 19-69 en adelante. Tampoco es contractual. Se fundamenta en la equidad y la solidaridad familiar, sí, se fundamenta en la equidad y solidaridad familiar. No, en ese caso dice así como hubo un interés familiar. Ella te apoyó inicialmente, contribuyó al desarrollo de la familia, cuidando a los hijos, manteniendo un proyecto. Entonces obviamente tú ahora en dado que hay una cuestión de desequilibrio corresponde a tu ahora acudir en respaldo de esa situación. Entonces hay una solidaridad que debe estar presente. Y la equidad, la equidad es tratar de ver el caso concreto y establecer en función al caso concreto el monto indemnizatorio. Y ahí el juez va a tener que evaluar, va a tener que evaluar. Eso sí lo dice el pleno. La indemnización tiene la naturaleza de una obligación legal, también lo dice el pleno. Tiene naturaleza de una obligación la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico y el Técnico despertado. Obligación mancomunada, sí, sí, mancomunada, ese. Obligación plural, no, cuando habla obligación plural, sí, en la doctrina se habla de obligación plural, en la doctrina, pero eso está rejerido más cuando hay pluralidad de prestaciones, varias prestaciones, no varias prestaciones. Por ejemplo, estaciones conjuntas, no, es decir, un paquete turístico, no yo contrato una empresa de turismo y esa empresa de turismo se compromete a comprarme el pasaje aéreo, la estadía, alimentación, el paseo en los lugares turísticos o sea, prácticamente se compromete una serie de prestaciones, no, y yo simplemente quiero disfrutar el viaje. Entonces, por lo tanto, eso es plural, pero acá nos refiere a un tema de pluralidad de prestaciones, no, entonces, descartado. De obligación con pluralidad de sujetos, podría ser eso, alguien podría decir sí, por ejemplo, hay dos deudores, pluralidad de sujetos, sí, pero decir pluralidad de sujetos es muy extenso, es más amplio, porque pluralidad de sujetos involucra obligaciones mancomunadas y también involucra obligaciones solidarias, entonces involucraría las dos solidarias en sus condadas, entonces creo que es muy extenso, entonces hay que ir a lo específico. Entonces, obligación mancomunada, lo concreto, donde cada deudor se obliga en la parte proporcional, cada deudor 10.000 entre 2, si hubiera 3, 10.000 entre 3, si hubiera 1, 10.000 entre 4, así opera la mancomunidad y eso se presume, en cambio, la solidaridad no se presume, tiene que estar señalado expresamente en el contrato. Dicho esto, 13, respuesta B de bebé, 13 B de bebé. Siguiente. María es propietaria de un terreno, Alberto construye en el terreno sabiendo perfectamente que le pertenece a María. Entendemos entonces que si sabe perfectamente que le pertenece a María, es una construcción de mala fe, de mala fe, bien, construcción de mala fe. Es una figura en derechos reales que se reciben en un figura que se llama sesión, accesión en cuanto a la construcción en terrenos ajenos, edificaciones en terrenos ajenos. Entonces, aquí cuando hay un problema de edificaciones en terrenos ajenos, el tema es qué va a suceder con la edificación. Ese es el gran tema. No tanto qué va a pasar con el terreno, porque se entiende que el propietario hay un propietario del terreno. Ahí no hay problema respecto a la propiedad del terreno, pero claro, si se demuestra claramente, claramente María es propietaria del terreno. María tiene que demostrar es propietaria del terreno. Y si eso está claro, es propietaria del terreno, pues ahí el problema va a ser respecto de la edificación. O sea, qué va a pasar con la edificación, qué va a suceder con la edificación. Muy bien, entonces eso es lo que hay que tener presente. Ahora, la buena fe y la mala fe en cuanto al que edifica, en cuanto al que construye, bien, en cuanto al que construye. Si el que construye lo hace, como el caso de mala fe, de mala fe, ahí hay opciones del propietario del suelo. Y ahí las opciones lo voy a ir explicando conforme voy explicando las alternativas. Dice, María puede optar entre hacer suyo edificado. Claro, hasta ahí bien, me quedo señor juez con lo edificado, porque la edificación la edificación no hay derecho a que el que construye no tiene derecho a que yo le pague. Es la última parte no si fuera de buena fe ahí sí hay que pagarle el valor de la edificación pero si es de mala fe no por lo tanto a no es correcto. María puede optar para que se le pague el valor del terreno. No. Si fuera de buena fe no es correcto. Si fuera de buena fe sí. Señor pague en usted lo que el valor del terreno. Pues ven con ello María pero en este caso de mala fe no. María puede exigir la demolición de lo edificado si le puede usar. Tal vez su tiene la opción también de no le gusta la edificación no quiere nada saber con la edificación solicito señor la demolición de lo edificado. Y además puede solicitar una indemnización por daños y prejuicios acá dice no por pero no podrá solicitar una indemnización falso ese no podrá no es correcto puede plantear indemnización por daños y prejuicios. La demolición de lo edificado. El demandado señor juez que lo asuma el demandado. Entonces en ese caso. Es es es verdad hasta la coma pero después de la coma no es correcto pero mal logró todo no alternativa. De María puede hacer su yo lo edificado sin pago alguno. María puede hacer su yo lo edificado sin pago alguno porque la construcción fue de mala fe. En ese caso catorce. Correcto de dedo. Catorce. De dedo. Correcto. Dice no. Respecto al mismo caso. Si la edificación de Alberto haya sido de buena fe vamos a ver si la edificación de Alberto haya sido de buena fe. ¿Cuál sería la consecuencia? Asumiendo que fuera de buena fe. María puede optar entre hacer su yo lo edificado sin pagar el valor de la edificación. Falso pues. ¿Por qué no lo dices? Eso no es eso no es eso no hay sin pagar nada no. No aquí sí hay que pagar cuando es de buena fe hay que pagar. María puede optar a que se le pague el valor del terreno. Eso bueno en ese sentido no. En ese sentido puede optar a que se le pague el valor del terreno esos corres. A veces no quiere que le no quiere pues pagar el valor del terreno pero sí el que construyó que le pague el valor del terreno. María puede exigir la demolición de lo edificado no eso es cuando hay mala fe acá acá estamos hablando de buena fe. María puede hacer su yo no hacer su yo pero hacer su yo sin nada más no eso creo que ahí no pagando pagando. Entonces dicho esto lo correcto sería B de bebé. Pero si se dan cuenta en ningún caso cuando la edificación en un terreno ajeno en ningún caso dicen que el que construye tiene derechos de propiedad en ningún caso en ningún caso dicen que el que construye ya tiene derechos reales no. A lo mucho el que construye de buena fe tiene derecho a que le reembolsen lo que edificó o tiene derecho a que el propietario del suelo le venga el terreno pero de ningún modo la construcción nos hagen nos hagenos va conceder derecho reales no a menos que el propietario del suelo voluntariamente conceda la facultad que construyas sobre su suelo en cuyo caso estaríamos ante un caso de sobreficier propietario del suelo le conocen el derecho a otro para que construya sobre ese suelo. Entonces, ese derecho de superficie, pero si no hay, entonces no, pues el solo construir, construir en el lector algo sobre un solo ageno y en ese derecho. A lo mucho, si es de buena fe, te da derecho a que te paguen el valor de su superficie, pero si no tienes la oportunidad de comprarle el terreno al propietario del suelo. Muy bien 15 y BDB. Siguiente. Está interesado lograr que un banco le preste 100.000 soles. Pero en sus gestiones no ha tenido éxito. En estas circunstancias, ma, que tiene conexiones con una entidad bancaria, promete a B que el banco X podría aprestarle los 100.000 soles. La palabra clave aquí obligaría. La palabra clave obligaría. Quedando obligado a indemnizar a B con la suma de 10.000 soles en caso que el banco no asume este compromiso. Claro. A se está comprometiendo, se está obligando frente a B a que X se obligaría a prestar. Es un tema de gestión. Bien, entonces gestión. Ahora, si no es fructífera la gestión, a asume. A la vez que el banco se asume, va a indemnizar por 10.000 soles. Entonces, eso se llama en derecho civil lo que estaría haciendo. Comprometiéndose frente a otro. Respecto de una obligación de un tercero. En este caso es el banco. Esta operación consiste en lo que el código civil llama "prometa de la obligación de un tercero". "Promesa de la obligación de un tercero". Entonces, en este caso 16 la respuesta sería B. Porque es "prometa de la obligación de un tercero". Acá lo descartado es "ah, locación de servicios bancarios". Ah, descartado. No, ahí no tiene nada que ver con eso. Aquí es una promesa. Donde hace compromete frente a B y decir "mira, yo voy a hacer que el banco de B se obliga a imprimir esta". Y si, y si, y si, y si no tengo éxito en mi gestión yo te voy a dar 10.000 soles por indemnización. Eso es "prometa de obligación de un tercero". Bien, en eso consiste. Ya, ahora. Alguien diría "prometa del hecho de un tercero podría ser podría ser siempre y cuando pasa lo siguiente". Donde "ah, se obliga" se compromete frente a B a que el banco le entregaría físicamente los 100.000 soles. Entonces, el compromiso o la obligación es que el banco le entregue los 100.000 esos hechos de tercero. Pero acá yo me estoy simplemente obligando que el banco se obliga a prestarte. Yo me comprometo a que el banco se obliga a prestarte. Sin ningún hecho. Esto es un tema de detalles. Detalles. Vamos a imaginar que yo soy ah yo soy el que va a hacer la gestión. Yo me comprometo frente a la doctora y a Jaya. Y la doctora es la que necesita el dinero. La que necesita el dinero. Entonces, yo me comprometo frente a ella a yo gestionar al banco para que el banco se oblige a prestarle a ella 100.000. Y en caso yo no consiga eso, yo le pago a la doctora y a Jaya 10.000 soles por indemnización. Así vamos a acordar. Entonces, yo voy a hacer mis gestiones. Hablo con los funcionarios del banco y el banco dice perfecto. sé si lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero lo que le decía, pero promesa de obligación del hecho de un tercero, no la ley civil habla de promesa de obligación de un tercero o promesa del hecho de un tercero, promesa de obligación de tercero o promesa de hecho de un tercero, así menciona la ley no habla de los dos en conjunción, ya promesa de hecho de un tercero podría existir claro claro por supuesto yo me comprometo frente a usted vamos a suponer no me dice a cano por ejemplo usted actualmente se está preparando para dar un examen a futuro no un poco un poco tiempo y ocurre que ahorita necesita usted un especialista este en derecho laboral porque usted está buscando ser juez laboral usted buscando una especialidad laboral este especialista en derecho laboral alguien que la rompa no es cierto entonces yo tengo un conocido un amigo que es un troma en derecho en derecho laboral entonces es más es conocido es catedrático universitario es es cierta manera tiene tiene renombre y yo entonces yo me comprometo frente a usted a que él le dicte la clase yo no le estoy diciendo que él asuma la obligación de no no yo le estoy diciendo yo me con el día tantas horas tal día tantos días me comprometo y si no lo hace yo le pago un mundo tendrán eso es promesa de hecho de tercero ahí yo no voy a decir yo me comprometo a que él asuma la obligación de dictar porque si yo lo digo en esos términos yo me comprometo a que la sumí asumirá la obligación entonces eso es obligación de un tercero que finalmente el asunto pero si yo me comprometo a que él dicte la clase es un hecho dicta la clase no es suma una obligación sino que dicte que enseña y si no lo hace yo le pago a usted es de eso trate esta figura promesa de obligación o del hecho de un tercero claro eso es promesa de obligación o promesa del hecho de un tercero no es que es la misma cosa distinto de dos contras de maneras diferentes sino son dos situaciones distintas es mucho tiene que ver la forma cómo se puede establecer no por en ese sentido estamos hablando importante es lo que digo este en el ejemplo que estoy plato que estoy diciendo no que estoy diciendo no es así es decir no es lo mismo decir yo me frente a usted a que este especialista se obligue a dictar la clase a decir yo compro mi tofrenta a usted a que él le va a dictar la clase son diferentes no porque en ese sentido yo me comprometo que se que este especialista se obligue a que le dicte la clase y efectivamente él se comunica con usted doctor alex dice yo me comprometo si lo voy a dictar la clase señor a lo no hay problema perfecto muy bien ya cumplí cierto mi gestión cumplí ahora qué pasa si ese especialista al día siguiente fallece y las clases no se dan nunca el doctor alex me puede reclamar a mí oye no cumplí no no no me puede ya cumplí la obligación ahora decir fallece es algo extremo no porque alguien podría alejar pero ya es un tema de caso fortuito no pero digamos el doctor por ejemplo el doctor dice no no puedo se me complicó el horario no puedo se tengo que enseñar en esta universidad tengo que enseñar en nuestra universidad no puedo entonces el doctor alex viene donde mirese pero el doctor a él me todo usted se comprometió a quien me iba a dictar pero él se obligó no doctor alex se obligó no le ya habló con usted o no sí sí se compró entonces yo cumplí pues mi mi gestión que más sí pero no me dictó no pues yo me yo me comprometía que él asumiera la obligación todo caso reclámela él pero no a mí en cambio si yo hubiera dicho yo me comprometo a otro alex que él es de hecho de promesa del hecho del tercero promesa del hecho del tercero, ahí la cosa cambia, ahí sí, pues tiene que hacerse la clase, si no lo hace, no hay cumplido, por lo tanto, me reclama a mí, yo le pago la indemnización. Entonces, de eso trata. Muy bien, en relación al mismo caso, señale lo correcto. Ya hemos dicho, este, la obligación del prometente es una cuestión de la acción correcta. Acá no es que yo hice todo lo posible, no. Es la cuestión. Tienes que conseguir. Bien, por lo tanto, sé, la respuesta es sé. En relación al proceso sobre mejor derecho de propiedad, señale la afirmación incorrecta. En relación al proceso sobre mejor derecho de propiedad, señale la afirmación incorrecta. En principio, hay que recordar, no hay una base legal de un proceso de mejor derecho de propiedad, es decir, no hay una norma expresamente en el Código Civil que hable sobre acción de mejor derecho de propiedad, como si hay una norma expresa que habla sobre acción reivindicatoria, por ejemplo, 927 del Código Civil, no, pero no de mejor derecho de propiedad, eso no significa que no pueda darse, se puede dar, es más, se da, y es muy recurrente en los últimos años este proceso. El mejor derecho de propiedad es una denominación que se nos ha ocurrido a nosotros, los abogados en la práctica y en el ejercicio, donde es un proceso donde se evalúa títulos de propiedad de ambos partes, donde el demandante afirma soy propietario, donde el demandado también afirma soy propietario del mismo bien, y entonces lo que se hace es una evaluación de títulos, entonces es ese tema de mejor derecho de propiedad. Entonces como no hay una norma específica, lo que acá se establece es lo que se utiliza son las normas de oponibilidad. El Código Civil tiene normas de oponibilidad, son aquellas normas que regulan preferencias, que regulan establecen relación, que establece este se prefiere frente a este. Una norma de oponibilidad clásica es el 1135 del Código Civil que habla de concurrencia de acreedores. Acuérdese de ese caso donde yo vendo mi casa al doctor Alex y luego la misma casa se lo vendo a la doctora Yahayda y luego la misma casa se lo vendo a la doctora Elena. Y entonces la ley 1135 dice a quién se prefiere. 1135 dice se prefiere a quien tenga derecho inscrito siempre que sea de buena fe. Y si ninguno tiene derecho inscrito, se prefiere a quien tenga documento de fecha cierta. Y si nadie tiene documento de fecha cierta, aquel que tenga documento más antiguo, entonces esas normas que regulan preferencias, que establecen mejor derecho de propiedad. Entonces, ¿no? Esas son normas de oponibilidad. El 2016 que habla prioridad registral, el 2022 que habla de conflictos de derechos, el 2014 de la buena fe registral son normas de oponibilidad y esas normas son los que nos ayudan a resolver temas de mejor derecho de propiedad. Entonces, dicho esto, son las normas de oponibilidad. Y si alguien tiene propiedad, lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es lo que es propietario porque nadie puede decir que yo no tengo derecho de propiedad, si lo tengo, porque el registro no me da el derecho de propiedad, el derecho de propiedad me lo da el contrato, el registro publicita pero no la constituye, y además porque nuestro sistema es declarativo, no es constituctivo. Entonces por esa razón, la contraferencia es válida, pasan los años, es más, me entrega la posesión del bien, yo estoy poseyendo el bien, y además tener el contengo, el contrato. Pasan los años que el doctor Alex, aprovechándose que el bien se guía inscrito a su nombre, lo transfiere a otra persona, a la doctora Noemilo, se lo transfiere a la doctora Noemilo, la doctora Noemilo compra, y además de comprar lo inscribe inmediatamente. Entonces ahí surge un problema entre ella y yo, ella tiene derecho inscrito, yo no lo tengo pero tengo un título más antiguo y tengo la posesión encima. ¿Quién plantea mejor derecho de propiedad? ¿Lo puede plantear ella? ¿Sí? ¿Lo puedo plantear yo? ¿También? Entonces para plantear mejor derecho de propiedad no necesita que el demandado esté poselleno. Porque incluso yo que estando poseyendo el bien, puedo yo plantear mejor derecho de propiedad a la otra persona. Entonces no es necesariamente estar en posesión, cosa que es diferente a una acción reivindicatoria, en una acción reivindicatoria sí es necesaria que hace la imposición del bien. Porque la acción reivindicatoria busca la restitución del bien. ¿Para el mejor derecho de propiedad? No. Lo más probable es que la doctora no emite, teniendo derecho inscrito, pero no la posesión solicite ella mejor derecho de propiedad y además la reivindicación del bien. Pero en el caso que yo plantee mejor derecho, yo voy a plantear mejor derecho, pero no voy a solicitar reivindicación porque no tengo nada que solicitar si yo tengo la posesión. Entonces 18 señalen la afirmación incorrecta. En ese caso sería de dedo. Muy bien. Siguiente. La autora no emite, me dice disculpen, no es referente. Bueno, no se preocupe a ver el padre que no reconoció ni firmó el acta de nacimiento. Ese hijo tiene hecho la más segura. Bueno, ahí lo que habrá que hacer un proceso de filiación, primero, no tratar de que haya un reconocimiento de esa persona para luego iniciar el tema de lerencia. Porque si no hay eso previo, pues definitivamente no. Entonces ahí hay que tener en cuenta eso. Las dos pruebas de una afiliación extramatrimonial, caso de hijo extramatrimonial, son una sentencia que lo declare como tan o un reconocimiento voluntario por parte de los padres. Esas son las pruebas. Entonces habrá que hacer primero eso para luego pensar en lerencia. 19. El recurso de casación procede contra las sentencias y autos expedidos por la, por las salas superiores que como órganos de segundo grado ponen fin al proceso. Siempre qué. Siempre qué. Hay que recordar que el recurso de casación fue modificado en el año 2022. Mien hace unos años, pocos años atrás. Y entonces se estableció que la casación procederá en ciertos casos. Y vamos a ver en qué casos y para ello vamos a explicar los alternativas. El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores que como órganos de segundo grado ponen fin al proceso. Siempre qué. Hasta ahí. En la sentencia o auto se discuta una prevención mayor a las 200 unidades de referencia procesar. Eso falso. Porque es 500 unidades de referencia procesar. Siempre qué sea mayor a 500 unidades de referencia procesar. Entonces, eso va a ser muy importante en aquellas pretensiones donde la cuantía es relevante. Temas de indemnización, por ejemplo. Estoy calculando, no, este, no, este, no tengo a la mano una calculadora, pero estoy calculando la, la, la URP está a 535 hoy por 500, más de 250 mil solos que supere ese monto proceder a casación, si no supe ese monto no va a proceder casación. Así definitivo, no va a proceder casación. Ya entonces tener en cuenta la cuantía, pero hay que tener presente pues en aquellas pretensiones donde la cuantía sea relevante. Segundo, que la pretensión sea inestimable en dinero. Ahí sí, inestimable en dinero. Ahí va a ingresar nulidad de acto jurídico, mejor derecho de propiedad, ahí va a ingresar filiación, ahí va a ingresar temas de acción pauliana, ahí va a ingresar ahí, porque le sea inestimable en dinero. Entonces ahí va a ingresar divorcio, no, por causa de específica, no, que la pretensión sea inestimable en dinero. Eso sí, tres, el pronunciamiento de segunda instancia revoque la decisión de primera instancia, correcto, si revoca sí, si revoca va a dar, si confirma no, si confirma no, no, si confirma no va a dar. Cuatro, el pronunciamiento de segunda instancia anule la decisión de primera instancia, no, no, ahí no procede casación, cuando anula no, cuando revocó sí. La diferencia de anular y revocar es cuando se anula se regresa, cuando se revoca no, cuando se revoca se reforma, cuando se anula se regresa y es por temas estrictamente procesales, por vicios estrictamente procesales, cuando se revoca es por tema de fondo. Entonces ahí hay que tener en cuenta que cuando se anula no regresa, sino cuando revoca, entonces en ese aspecto procede en la dos y tres, procede en dos y tres, la respuesta sería el C, la respuesta sería C. Muy bien. Dice, Luis presta un monto dinerario a Carlos, quien es el deudor principal, a efectos de garantizar dicho préstamo. Víctor constituye una garantía hipotecaria a favor de Luis. Ante el incumplimiento de Carlos, Luis decide iniciar un proceso de ejecución de la garantía real. Señale la afirmación correcta. Bueno, hay que tener claro aquí, no. Los procesos de ejecución de garantías reales se dirigen contra el deudor principal y contra el garante hipotecario. Ambos el código procesal civil los considera litis consortes necesarios. Hay que recordar que la calidad de litis consorcio necesario significa que una demanda en un paso así tiene que dirigirse contra los dos. Si por alguna razón no se dirige contra uno de ellos o no se le notifica válidamente a uno de ellos, el proceso no tendrá validez y al final se podría anular. Entonces el el emplazamiento a los dos es importante más allá de la forma como ellos se presentan, porque ambos podrían presentarse el proceso o uno podría no hacerlo, pero más allá de cómo se presentan o más allá de lo que dicen, porque los argumentos de uno puede ser distinto al argumento del otro. Entonces más allá de los argumentos lo importante acá es que ambos sean debidamente notificados para que el proceso de ejecución sea correcto, sea válido, porque ser litis consorte necesario no significa que los dos digan lo mismo, porque claro en un caso así podrían ejercer defensas, podrían argumentar distinto, pero lo importante es que los dos estén debidamente notificados. la deuda principal no tiene debidamente notificados, ¿Mien? Entonces, en un caso, si la demanda de ejecución se interpone solo contra el garante hipotecal o no, la demanda de ejecución se interpone solo contra el deudor principal, no. La demanda de ejecución se interpone contra el deudor principal y el garante en calidad de elitis con sorta necesarios, es correcto. La demanda de ejecución se interpone contra el garante. ¿Por qué contra los dos? La lógica es ésta, ¿No? Porque el juez cuando cuando expide el mandato ejecutivo, que en este caso se llama mandato, no es autoadmisorio, es un mandato, en el mandato el juez dice, no, admitimos la demanda y se ordena al demandado y se ordena a los demandados y que paguen el musulto establecido en la demanda, bajo apercibimiento de iniciarse la ejecución forzada del bien. Entonces, porque en principio lo que se busca antes de iniciar la ejecución del bien, el remate del bien, en principio se busca el pago porque es por eso se pide primero, ¿No? Se ordena el cumplimiento, le doy un plazo para que cumplan bajo apercibimiento que en caso no cumplan, no se inicia la ejecución forzada y que es ejecución forzada básicamente iniciar el remate del bien. Entonces, por eso es que tiene que ir contra los dos, eventualmente puede pagar el deudor directo, el deudor principal, puede también pagar el garante la obligación a efecto de salvar su casa y que no se remate su casa, ¿No? Y salvar el garante poder pagar. Entonces, la idea es y cuando el garante paga, pues es pago con su brogación y se broga y se convierte en acreedor respecto del deudor principal y puede dirigirse posteriormente contra el deudor principal. Entonces, pero es esa posibilidad, ¿No? Entonces, la respuesta y este es un litis consorcio necesario determinado por ley. La ley lo establece, ¿No? Hay otros litis consortes necesarios que lo determina la propia naturaleza de la relación obligacional, la propia naturaleza del problema, ¿No? Entonces, el deudor principal es un litis consorcio necesario que nace de la realidad, ¿No? Pero en este caso es un litis consorcio necesario que nace de la ley, mandato de ley. Entonces, C, la respuesta en la número 20 es C. La respuesta en la número 20 es C. Muy bien. Voy a repetir las alternativas. Bien, el, bien. Finalmente, ¿No? La respuesta A. La número 2, señale la afirmación incorrecta, es la D de dedo. La número 3, ¿Eh? En relación al caso concreto, la respuesta es B de bebé. Número 4, para ser válido debe estar en escritura pública C. Número 5, señale la afirmación correcta B de bebé. Número 6, se puede decir B de bebé. Número 7, señale la afirmación correcta, es C. Número 8, B de bebé, subrogar al comprador. Número 9, con esta operación es C. El contrato original se mantiene. Número 10,
+
+### Pregunta 10 · Clave pendiente
+
+Texto de la clase
+
+Número 10, ahí abre a la respuesta B de bebé. Entonces, ahí habría que precisar, hay un error, hay un error material, contrato de sesión de posición contractual. El alternativo C es correcto, pero ahí agregar, sesión de posición contractual.
+
+### Pregunta 11 · B
+
+### Pregunta 12 · Clave pendiente
+
+### Pregunta 13 · B
+
+### Pregunta 14 · Clave pendiente
+
+### Pregunta 15 · B
+
+### Pregunta 16 · B
+
+### Pregunta 17 · C
+
+### Pregunta 18 · Clave pendiente
+
+### Pregunta 19 · C
+
+### Pregunta 20 · C

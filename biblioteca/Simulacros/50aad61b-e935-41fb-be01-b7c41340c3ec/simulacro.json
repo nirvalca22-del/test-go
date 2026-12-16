@@ -1,0 +1,883 @@
+{
+  "id": "50aad61b-e935-41fb-be01-b7c41340c3ec",
+  "updated": "2026-12-16T18:25:39.656Z",
+  "created": "2026-12-16T18:25:39.656Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-02-04",
+    "tema": "Derecho Penal"
+  },
+  "exam": {
+    "titulo_simulacro": "4) Resolucion Simulacro Penal (4-2-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "No expresa el principio de culpabilidad:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Principio de personalidad de las penas que determina que corresponda la sanción por hechos propios y no ajenos."
+          },
+          {
+            "letra": "B",
+            "texto": "Principio de responsabilidad por el hecho que determina que se castigue por las características de personalidad del sujeto."
+          },
+          {
+            "letra": "C",
+            "texto": "Proscripción de la responsabilidad objetiva que determina que se responda solo por conductas dolosas o culposas."
+          },
+          {
+            "letra": "D",
+            "texto": "Principio de culpabilidad en sentido estricto o atribuibilidad que implica que solo se puede imponer una pena a quien tiene capacidad de recibir el reproche penal."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 18.9,
+        "audio_fin_segundos": 402.62
+      },
+      {
+        "id": 2,
+        "enunciado": "El encausado reconoció haber sostenido relaciones sexuales con la agraviada dentro de una relación sentimental, producto del cual procreó un hijo que va a cumplir seis meses, agregó que desconocía la edad exacta de la menor agraviada, quien no aparentaba tener unos catorce años edad. Ella nunca comentó su edad, aseveración que adquiere verosimilitud por el mérito de las declaraciones dadas por la agraviada y del paneaux fotográfico, se aprecia que ésta aparenta físicamente una edad superior a la que tiene, todo lo cual evidencia que efectivamente el precitado encausado practicó el acto sexual con la agraviada en su creencia que contaba con más de catorce años. En la determinación del error se tiene:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Error en el objeto."
+          },
+          {
+            "letra": "B",
+            "texto": "Error de tipo por desconocimiento."
+          },
+          {
+            "letra": "C",
+            "texto": "Error de tipo por equivocada representación."
+          },
+          {
+            "letra": "D",
+            "texto": "Error de prohibición."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 402.62,
+        "audio_fin_segundos": 907.12
+      },
+      {
+        "id": 3,
+        "enunciado": "En el caso anterior, de acuerdo con las características del error corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Atenuar un tercio por debajo del mínimo y del máximo de la pena."
+          },
+          {
+            "letra": "B",
+            "texto": "Eximir de responsabilidad."
+          },
+          {
+            "letra": "C",
+            "texto": "Realizar la adecuación de los hechos a un tipo penal culposo."
+          },
+          {
+            "letra": "D",
+            "texto": "Reducir la pena concreta."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 907.12,
+        "audio_fin_segundos": 1106.04
+      },
+      {
+        "id": 4,
+        "enunciado": "Señale la afirmación incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "En el estado de necesidad justificante se trata de superar un estado de peligro actual sacrificando un bien jurídico de menor valor."
+          },
+          {
+            "letra": "B",
+            "texto": "El estado de necesidad justificante se basa en un principio de interés preponderante."
+          },
+          {
+            "letra": "C",
+            "texto": "El estado de necesidad justificante perfecto exime de responsabilidad penal pero no civil."
+          },
+          {
+            "letra": "D",
+            "texto": "El estado de necesidad justificante puede ser agresivo o defensivo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1106.04,
+        "audio_fin_segundos": 1280.22
+      },
+      {
+        "id": 5,
+        "enunciado": "Bertha fue intervenida con un arma de fuego sin contar con la autorización correspondiente. Realizada las investigaciones se encontró que era compatible con las municiones que fueron halladas el mismo día de la intervención y en una zona muy próxima cuando encontraron el cadáver del Rocío quien había muerto como consecuencia de una hemorragia interna provocada por los proyectiles de arma de fuego. Preguntada Bertha por estos hechos señaló que ella mató a Rocío debido a constantes problemas por una vivienda que ambas ocupaban. Estos hechos configuran:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Concurso aparente de leyes."
+          },
+          {
+            "letra": "B",
+            "texto": "Concurso real homogéneo."
+          },
+          {
+            "letra": "C",
+            "texto": "Concurso ideal heterogéneo."
+          },
+          {
+            "letra": "D",
+            "texto": "Concurso real heterogéneo."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "pero estos hechos configura un concurso real de delitos, es un concurso real heterogéneo porque son delitos de distinta naturales. ¿Por qué no marco concurso aparente de leyes? Porque un concurso aparente de leyes supondría que dentro del homicidio esté prevista por ejemplo la tenencia de un arma o el uso de un arma. Ustedes no van a encontrar en ninguna de las formas de homicidio que diga utilizando un arma o teniendo un arma. No, no es agravante como si pasa por ejemplo en el robo a mano armada y si subsume. Cuando se da que un tipo penal está comprendido",
+        "audio_inicio_segundos": 1280.22,
+        "audio_fin_segundos": 1960.8
+      },
+      {
+        "id": 6,
+        "enunciado": "El 08.08.2020, aproximadamente a las 06:00 horas, Vilma fue víctima de su ex conviviente Pedro, en el interior de su vivienda, lugar donde cohabitaban en compañía de sus menores hijos. En circunstancias en que la agraviada se encontraba descansando, luego de haber estado en una reunión familiar en la que también estuvo el acusado, este ingresó a su dormitorio y, al verla durmiendo sobre la cama y sin previo aviso, le propinó golpes de puño en la cara, para después tomarla del cuello y comenzar a estrangularla con ambas manos por aproximadamente dos minutos, mientras le cuestionaba por una supuesta relación extramatrimonial, hasta el punto de dejarla sin aire. En esos instantes, sonó la puerta de la casa y el acusado cesó su ataque. El Certificado Médico Legal que concluyó que la agraviada presentaba lesiones traumáticas recientes ocasionadas por acción reiterativa con agente contundente duro, por borde romo, por presión continua en el cuello (amago de estrangulación), con una prescripción de atención facultativa de dos (02) días e incapacidad medicolegal de dieciocho (18) días, salvo complicaciones, requiriendo evaluación por psicología forense. Estos hechos se pueden calificar como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Agresiones por violencia contra la mujer."
+          },
+          {
+            "letra": "B",
+            "texto": "Lesiones graves agravadas por la violencia contra la mujer."
+          },
+          {
+            "letra": "C",
+            "texto": "Lesiones leves agravadas por la violencia contra la mujer."
+          },
+          {
+            "letra": "D",
+            "texto": "Feminicidio en grado de tentativa."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1960.8,
+        "audio_fin_segundos": 2133.68
+      },
+      {
+        "id": 7,
+        "enunciado": "En el caso anterior, es determinante para la calificación del grado de desarrollo de delito:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El lugar en que se producen los hechos."
+          },
+          {
+            "letra": "B",
+            "texto": "El contexto en que se realizó la conducta típica."
+          },
+          {
+            "letra": "C",
+            "texto": "El comportamiento que muestra en el agente un animus necandi."
+          },
+          {
+            "letra": "D",
+            "texto": "Los motivos que dieron lugar a la conducta."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2133.68,
+        "audio_fin_segundos": 2243.52
+      },
+      {
+        "id": 8,
+        "enunciado": "En el mismo caso, es uno de los elementos que permite ver la violencia de género en el relato incriminatorio es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El cuestionamiento a las relaciones de la agraviada."
+          },
+          {
+            "letra": "B",
+            "texto": "La reiteración al ocasionar las lesiones."
+          },
+          {
+            "letra": "C",
+            "texto": "La condición de ex conviviente del agresor."
+          },
+          {
+            "letra": "D",
+            "texto": "La cercanía entre el agresor y la víctima."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2243.52,
+        "audio_fin_segundos": 2782.63
+      },
+      {
+        "id": 9,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El objeto del delito de lavado de activos son los activos maculados, es decir, los valores patrimoniales que corresponden a actividades criminales con capacidad para generar ganancias ilegales."
+          },
+          {
+            "letra": "B",
+            "texto": "La actividad criminal debe ser un hecho típico y antijurídico, y es relevante que exista prueba suficiente que acredite que el activo cuestionado proviene de un delito."
+          },
+          {
+            "letra": "C",
+            "texto": "El tipo subjetivo del delito de lavado de activos exige, primero, dolo, y, segundo, el elemento trascendente de “evitar la identificación de su origen, su incautación o su decomiso” lo que lo define como delito de intención."
+          },
+          {
+            "letra": "D",
+            "texto": "El agente delictivo debe conocer –solo admite dolo directo– el origen ilícito de los activos maculados – es necesario que conozca con seguridad la existencia del delito precedente, su calificación jurídica y quienes intervinieron en su comisión–."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2782.63,
+        "audio_fin_segundos": 3269.08
+      },
+      {
+        "id": 10,
+        "enunciado": "Sobre la figura del autolavado, no es correcto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La represión del autolavado de activos se halla proscrita en la normativa nacional."
+          },
+          {
+            "letra": "B",
+            "texto": "Los operadores de justicia deben determinar la licitud o ilicitud de los activos sometidos a proceso, considerando la naturaleza de este tipo penal."
+          },
+          {
+            "letra": "C",
+            "texto": "Es posible aplicar la modalidad de autolavado por la teoría de la autonomía absoluta que asume nuestra legislación penal."
+          },
+          {
+            "letra": "D",
+            "texto": "En este caso, se presenta un concurso real entre los delitos que constituyen la actividad criminal previa y el lavado de activos."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3269.08,
+        "audio_fin_segundos": 3627.9
+      },
+      {
+        "id": 11,
+        "enunciado": "En el delito de negociación incompatible, un indicio fuerte es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Si el funcionario o servidor público se conoce con el interesado en la contratación de lo que se deduce el interés por el favorecimiento."
+          },
+          {
+            "letra": "B",
+            "texto": "Si el contratista no reúne las condiciones más idóneas se deduce que fue favorecido al celebrar con aquel el contrato."
+          },
+          {
+            "letra": "C",
+            "texto": "Si se advierte un crecimiento económico en la empresa contratista se deduce que fue favorecida indebidamente."
+          },
+          {
+            "letra": "D",
+            "texto": "Si se detectan infracciones a la legislación sobre contrataciones estatales de las que se deduce un sesgo en las decisiones adoptadas."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3627.9,
+        "audio_fin_segundos": 3709.76
+      },
+      {
+        "id": 12,
+        "enunciado": "El abogado cuestiona que sea la policía quien se haya hecho cargo de dirigir el registro en el domicilio de su patrocinado y haya dispuesto que se perennice los hallazgos a través de fotografías y registro de video. El cuestionamiento de la defensa es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Correcto, puesto que debe conducir la investigación el fiscal."
+          },
+          {
+            "letra": "B",
+            "texto": "Incorrecto, pues la policía tiene la dirección operativa de los actos de investigación."
+          },
+          {
+            "letra": "C",
+            "texto": "Incorrecto, pues la policía ha asumido la dirección de la investigación preliminar."
+          },
+          {
+            "letra": "D",
+            "texto": "Correcto, dado que es necesaria la presencia formal del fiscal en todas las actuaciones de investigación."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "Incorrecto puesto que la policía tiene la dirección operativa de los actos de investigación. Es incorrecto por la policía asumido la dirección de la investigación preliminar. Poc correcto dado que es necesaria la presencia formate el fiscal en todas las actuaciones. Es incorrecta si el abogado cuestiona el que la policía haya dispuesto la pereinización y la fotografías y el registro y es que la parte operativa de una diligencia está a cargo de la policía. Cuando digo de la parte operativa es digamos la aplicación en sí las medidas que se adoptan en la ejecución. ¿Cómo pasa con este tema de pereinizar, tomar fotografías que básicamente en la conducción operativa por parte de la policía se pueden realizar sin mayor inconveniente? Entonces el cuestionamiento de la defensa es incorrecto puesto que la policía tiene la dirección operativa de los actos de investigación. Entonces en la 12 la respuesta correcta es la B.",
+        "audio_inicio_segundos": 3711.28,
+        "audio_fin_segundos": 3962.38
+      },
+      {
+        "id": 13,
+        "enunciado": "En la zona de Puente Piedra un comerciante recibe en diversas ocasiones mensajes que amenazan acabar con su vida y con su negocio. El afectado presenta su denuncia por el delito de extorsión. Para disponer el inicio de diligencias preliminares el fiscal tiene un plazo de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "15 días."
+          },
+          {
+            "letra": "B",
+            "texto": "48 horas."
+          },
+          {
+            "letra": "C",
+            "texto": "24 horas."
+          },
+          {
+            "letra": "D",
+            "texto": "No tiene plazo legal."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3962.38,
+        "audio_fin_segundos": 4283.87
+      },
+      {
+        "id": 14,
+        "enunciado": "Sobre la disposición de archivo de denuncia por parte del fiscal, es incorrecto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Se puede emitir cuando no existe un hecho relevante penalmente o cuando el sujeto presunto autor de este no ha sido individualizado."
+          },
+          {
+            "letra": "B",
+            "texto": "Se puede interponer contra esta disposición un recurso de elevación de actuados que será conocida por un Fiscal Superior."
+          },
+          {
+            "letra": "C",
+            "texto": "Constituye cosa decidida si se ha agotado los recursos en su contra y en ningún supuesto será posible reabrir la investigación por los mismos hechos."
+          },
+          {
+            "letra": "D",
+            "texto": "Una posibilidad de reabrir la investigación luego de expedida la disposición de archivo está dado por la deficiente labor fiscal."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4283.87,
+        "audio_fin_segundos": 4381.48
+      },
+      {
+        "id": 15,
+        "enunciado": "Sobre la notificación de la disposición de conclusión de la investigación preparatoria corresponde decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Permite la conclusión de la suspensión de plazo de prescripción de la acción penal."
+          },
+          {
+            "letra": "B",
+            "texto": "Es fundamental para iniciar el cómputo del plazo para formular el requerimiento acusatorio o de sobreseimiento."
+          },
+          {
+            "letra": "C",
+            "texto": "No es necesaria puesto que esta etapa concluye automáticamente al vencer los plazos."
+          },
+          {
+            "letra": "D",
+            "texto": "Esta disposición se emite únicamente cuando se hayan vencido los plazos máximos de investigación."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4381.48,
+        "audio_fin_segundos": 4720.63
+      },
+      {
+        "id": 16,
+        "enunciado": "Si los medios de prueba ofrecidos en el requerimiento acusatorio no permiten superar el umbral de sospecha suficiente o una probabilidad preponderante, dicha causa puede sustentar:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Nulidad del requerimiento acusatorio."
+          },
+          {
+            "letra": "B",
+            "texto": "Corrección inmediata de la acusación."
+          },
+          {
+            "letra": "C",
+            "texto": "Devolución del requerimiento acusatorio."
+          },
+          {
+            "letra": "D",
+            "texto": "Sobreseimiento."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4720.63,
+        "audio_fin_segundos": 4748.72
+      },
+      {
+        "id": 17,
+        "enunciado": "Los actos de control de acusación en un proceso inmediato se realizan en:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Audiencia de incoación del proceso inmediato."
+          },
+          {
+            "letra": "B",
+            "texto": "Audiencia única de juicio."
+          },
+          {
+            "letra": "C",
+            "texto": "En la fase intermedia."
+          },
+          {
+            "letra": "D",
+            "texto": "No se realizan."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "Por eso en la 17, la respuesta correcta es la B. Dice no, en un proceso inmediato tenemos una audiencia de incoación del proceso inmediato que el objeto es decidir si se inicia o no el proceso inmediato, pero tenemos también una audiencia única de cuicio, que es una audiencia inaplazable, oral, pública, única, dividida en varias sesiones que debe realizarse en máximo de 72 horas de recibido del experiente, y entiéndase que está formada por dos partes.",
+        "audio_inicio_segundos": 4748.72,
+        "audio_fin_segundos": 4972.81
+      },
+      {
+        "id": 18,
+        "enunciado": "Señale qué afirmación es correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El objeto de debate está conformado por las afirmaciones realizadas por el Ministerio Público y los hechos impeditivos, modificatorios o extintivos que alega la defensa."
+          },
+          {
+            "letra": "B",
+            "texto": "La conclusión anticipada del juicio oral solo puede aplicarse cuando la pluralidad de acusados acepta y se conforma con la acusación efectuada en su contra."
+          },
+          {
+            "letra": "C",
+            "texto": "El reexamen de la inadmisión de medios probatorios puede dar lugar a una decisión negativa que se recurrible."
+          },
+          {
+            "letra": "D",
+            "texto": "La declaración previa de acusado puede ser oralizada sin ningún examen sobre su validez."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4972.81,
+        "audio_fin_segundos": 5046
+      },
+      {
+        "id": 19,
+        "enunciado": "En un caso de homicidio con defensa propia. El fiscal pregunta ¿En qué forma y dónde ocurrieron los hechos que dieron lugar a su reacción violenta de tomar el arma y disparar? Esta pregunta puede ser objetada por…, y el Juez puede ordenar que …",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Impertinente – continue."
+          },
+          {
+            "letra": "B",
+            "texto": "Inconducente – reformule."
+          },
+          {
+            "letra": "C",
+            "texto": "Inútil – reformule."
+          },
+          {
+            "letra": "D",
+            "texto": "Compleja - reformule."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5046,
+        "audio_fin_segundos": 5149
+      },
+      {
+        "id": 20,
+        "enunciado": "Es una condición para considerar cuando el Juez plantea la tesis de desvinculación:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Comprenda hechos relativamente diferentes a la acusación."
+          },
+          {
+            "letra": "B",
+            "texto": "Se trate de delitos que protegen el mismo bien jurídico."
+          },
+          {
+            "letra": "C",
+            "texto": "Requiere una actividad probatoria adicional."
+          },
+          {
+            "letra": "D",
+            "texto": "Se realice antes de expedir sentencia."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5149,
+        "audio_fin_segundos": 5280.08
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "keySlide": 45,
+      "transcript": "Vamos a comenzar el desarrollo del simulacro y nos vamos a la pregunta número 1. La pregunta número 1, doctor, es que tiene que ver con el principio de culpabilidad y señala la pregunta, no expresa el principio de culpabilidad. El principio de culpabilidad reconocido expresamente en el título preliminar del Código Penal, no ha sido en la Constitución, pero tiene relevancia constitucional a partir del principio de legalidad y relacionado también con el principio de protección de bienes jurídicos. En relación al principio de legalidad, nadie va a ser responsable o culpable de un hecho que no esté en su tiempo previsto en la ley penal. Es un presupuesto para poder hablar de la culpabilidad de que las conductas estén reprimidas o estén sancionadas en la norma penal. Este principio tiene un contenido que está dado por varios aspectos y es justamente a donde nos lleva la pregunta número 1 señalando cuál de estas afirmaciones no expresa el principio de culpabilidad. Al respecto, tomamos en consideración lo que ha señalado el Tribunal Constitucional en diversas decisiones. Primero que es un límite al poder punitivo, puesto que no se va a castigar a cualquier sujeto por más de que haya desarrollado una conducta típica o anti jurídica, sino que requerimos que tenga cierta capacidad y condiciones para recibir el reproche penal. De modo tal que en torno a la culpabilidad observamos que tiene el sujeto que cumplir determinadas condiciones de disornimiento de la anti juridicidad de su comportamiento, capacidad de tomar decisiones, capacidad de elegir entre hacer y no hacer determinado tipo de comportamiento que podría estar prohibido. Por otro lado, proscribe nuestro código penal a responsabilidad objetiva y el derecho sancionador en general y se acepta lo que se llama la responsabilidad subjetiva, que no es otra cosa que en materia penal y en derecho sancionador se responda por comportamientos que están gobernados por la voluntad, que estén conducidos por la voluntad. Esto implica la presencia necesaria de el dolo o la culpa. Y se responde por hechos propios, la responsabilidad es personalísima. No cabe que podamos responder por hechos de terceros, como si sucede, por ejemplo, en el ámbito civil en torno al tema de deudas o la responsabilidad solidaria, por ejemplo, en base a la vinculación que se puede tener con un sujeto respecto del otro o respecto de determinados bienes. Como la responsabilidad de siempre es subjetiva y está proscrita la responsabilidad objetiva, los comportamientos sancionables son siempre conductas dolosas o culposas. Y la culpabilidad es el presupuesto para la imposición de la pena. La pena no se va a dar si es que el sujeto no es culpable. No basta, entonces, que la conducta sea típica, que sea anti-jurídica, sino que sea reprochable para poder dar la condición o el presupuesto para la imposición de la pena, que además termina siendo su medida a mayor grado de culpabilidad, mayor grado de pena. A su vez se responde penalmente por comportamientos, no se responde por la personalidad o por el modo de ser. Esto a partir de que no se acepta en el sistema jurídico nacional el derecho penal de autor, sino más bien el derecho penal de acto. Por lo tanto, dejamos de lado, doctores, cuestiones que tengan que ver con características, con rasgos, sino más bien nos centramos en el comportamiento en la conducta que debe ser típica, anti-jurídica, culpable. De modo tal que en el contenido del principio de culpabilidad se dice que hay una responsabilidad personal, que quien tiene que responder es aquel que realizó el comportamiento descrito en el tipo penal, es una responsabilidad subjetiva a la que se admite, se proscribe la responsabilidad objetiva, es decir, necesitamos verificar la realización de un comportamiento doloso, culposo, que haya dependido de la voluntad de la persona y por hechos propios y no ajenos, lo que tiene que ver con la responsabilidad personal, pero a su vez sobre hechos y no características personales, porque no estamos ante un derecho penal de autor, sino ante un derecho penal de acto. Esa en función de este contenido que vamos a responder la pregunta número uno dice no expresa el principio de culpabilidad, el principio de personalidad de las penas que determina que corresponde corresponde la sanción por hechos propios y no ajenos. Efectivamente, el principio de culpabilidad concentra la atención en quien realice el comportamiento y es quien tiene que responder penalmente y a quien se le tiene que imponer la pena. La es verdadera. Principios de responsabilidad por el hecho que determina que se castigue por las características del sujeto, eso no estaría admitido en nuestro sistema jurídico, puesto que acabamos de señalar que el principio de culpabilidad se centra no en las características de personalidad del sujeto, sino en la realización de la conducta típica y antijurídica, porque estamos ante un derecho penal de acto y no ante un derecho penal de autor. Por si acaso leemos la que viene, dice, \"proscripción de la responsabilidad objetiva que determina que se responda solo por conductas o los asoculpos\". Así, en penal, la diferencia de la responsabilidad civil que puede ser solo por los resultados en penal tiene que ser necesariamente subjetiva, por lo tanto se debe atribuir por dolo o por culpa o por la presencia de ambas con la figura de la preta de intención. El principio de culpabilidad en sentido estricto o de atribuibilidad que implica que solo puede imponerse una pena a quien tiene capacidad de recibir reproche penal. Claro, el comportamiento va a ser atribuible, va a ser el sujeto culpable en la medida que tenga capacidad de recibir el reproche penal y esa capacidad de recibir el reproche penal pasa por la capacidad de discernir, de darse cuenta, de entender o comprender la anticurricidad de actos, pero también la capacidad de decidir libremente entre qué sí se puede y no se puede desarrollar. Entonces, doctor, es en la pregunta número uno, la respuesta que no correspondería, digamos, al principio de culpabilidad que nos pide la pregunta uno, es justamente la B. Seguimos avanzando y nos vamos a la pregunta dos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 18.9,
+        "end": 402.62
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "keySlide": 45,
+      "transcript": "Seguimos avanzando y nos vamos a la pregunta dos. En la pregunta dos tenemos un caso. En esta pregunta dos nos hacen ver que el encausado reconoce haber sostenido relaciones sexuales con la gravia de dentro de una relación sentimental. Es importante ver que hay un reconocimiento de parte del sujeto de que sí se dieron las relaciones, hay el marco que dice él de una relación sentimental y propósito de ello habrían propreado un hijo que ella tiene para cumplir seis meses. Agregó que desconocía la edad que tenía la gravia de exactamente, quien no aparentaba tener unos 14 años de edad. Ella nunca comentó su edad, aseveración que quiere ver o similitud por el hecho de las declaraciones dadas por la graviada. La propia graviada señala no haber dado información de su edad. Y además que por el panión fotográfico se tiene que aparenta físicamente un edad superior a la que tiene. Todo lo cual evidencia que efectivamente el presitado encausado practicó el acto sexual con la graviada en su creencia de que contaba con 14 años. Entonces aquí nos encontramos, doctor, es ante las figuras del error del tipo y el error de prohibición. Nuestras formas de error se basan en el desconocimiento básicamente en que la persona no sabe o tiene una equivocada representación. En realidad se manifiestan los errores en una situación de ignorancia o en una situación de equivocada representación o si quieren una creencia que es errada. Pero funciona de manera diferente. Cuando hablamos del error del tipo también se llama error de hecho. Y es que tiene que ver con la evaluación de la conducta en relación al tipo penal y el que esté presente un error de tipo determina la presencia de una causa de atipicidad. El error de tipo se define como una causa de atipicidad porque al estar ante este desconocimiento o ante esta equivocada representación, pues en realidad lo que se va a eliminar es el dolo que es un elemento de la atipicidad. Ahora, el error, esa equivocada concepción o ese desconocimiento recae en uno o en todos los elementos del tipo penal, pero en función de un hecho concreto. Por eso se habla también de error de hecho en función de un comportamiento concreto. O es desconocimiento o es que sería una ignorancia no saber o es una errónea de representación que es tener una creencia equivocada. Si el error de tipo es vencible por las circunstancias del caso, no había forma de enterarse de este elemento o elementos, pues responderá por la modalidad culposa. Pero si es invencible, es decir, de acuerdo a las circunstancias, no había forma, aún cuando la persona actuara con la diligencia de vida, de saber de este elemento, pues el exime. La cortesumbre me ha dejado claro que si no hay modalidad culposa en el delito al que se alegue el error de tipo, pues por el respeto al principio de legalidad tendrá que eximirse de responsabilidad. Mientras que el error de prohibición no es una causa de atípicidad, sino es una causa de desculpación. Quiere decir que la conducta es típica, es anti-jurídica, pero no va a haber reproche porque el sujeto desconocen, igual que en el primer caso, o tiene una rara representación, pero no de elementos del tipo, sino de la anti-juridicidad. Es decir, de lo que está permitido o de lo que está prohibido. Básicamente vivíamos sobre lo que está prohibido. No conoce que algo esté prohibido o tiene una equivocada idea de que está permitida determinado tipo de conducta. Y estamos en una situación en donde más que un error de hecho es un error derecho. El sujeto desconocen la norma prohibitiva o creen por un teme de algún equivoco que está frente a una norma permisiva. Pues igual pasa de acuerdo a las circunstancias, a las condiciones que se presenten en el caso concreto. El sujeto podría haberse enterado, en cuyo caso el error de previsión va a servir como una causa de disminución de punibilidad, atenúa la pena. Pero si no había forma de que la persona saliera del error, simplemente se exime de responsabilidad. Cuando en un error de previsión, doctores, existe el error sobre la norma prohibitiva. No se sabía o se desconocía la norma prohibitiva. Por ejemplo, yo digo yo no sabía que manejar por más de 0.5 gramos litro del col era adredito. Yo creía que estaba dentro de lo permitido. Estoy señalando cuando digo que no sabía que había una prohibición, un error de prohibición directo. Pero a veces la persona más bien cree que está de creer raramente de una creencia equivocada que está dentro de una norma permisiva. Entonces la persona dice, bueno, yo pensé que hacer estas publicaciones está dentro de mi derecho a la libertad de expresión. Y entonces pienso que estoy dentro del ejercicio legítimo de un derecho dentro de una causa de justificación o aquella persona que dice que actuó pensando que estaba dentro de su derecho a la legítima defensa o al ejercicio de un deber. Entonces creer raramente estarán parado por una norma permisiva. A eso se llama error de prohibición indirecta. Muy bien, en base a ello regresamos a nuestro caso y que encontramos que este señor tiene una equivocada representación, tiene una creencia de que la chica con la que mantuvo una relación sexual contaba con más de 14 años. Entonces nuestro desconocimiento se está dando o en este caso la equivocada representación se está dando en relación de la evaluación del caso concreto en función del tipo penal. Y vemos que el error, la falsa representación, recae en un elemento del tipo que es la edad. Estamos ante un error de tipo, no por desconocimiento, sino por una equivocada representación. Entonces la respuesta correcta en la 2 sería la C. Y en la pregunta de Bess dice, en el caso anterior, de acuerdo con las características del error, corresponde. Entonces veo las características del error que está dentro de una relación sentimental. Las características físicas de esta persona le hacían ver que era de una edad superior. Ella nunca le comentó la edad. Bien, entonces hay elementos que nos permiten pensar que él efectivamente podría confundirse y aún con la diligencia de vida por la imagen y por la falta de información que ya le dio podría haber caído en esta falsa o equivocada representación. De modo que parece que estamos ante un error invencible. Bien, bajo estas características. Esto implica atenuar un tercio por debajo del mínimo y del máximo. El error de tipo no sirve de atenuante. El error de tipo o te hace ir por la fórmula culposa, si el delito tiene fórmula culposa o te exime. Eximir de responsabilidad es lo más posible porque estamos viendo que, de acuerdo a la circunstancia, será muy difícil que saliera del error. Pero aún así, si hubiera habido una O sea, de todas maneras va a responder, perdón, a generar que se extima de responsabilidad. Realiza la adecuación de los hechos un tipo culposo, no hay tipo culposo en violación. Reducir la pena no es el error de tipo, una causa de reducción y atenuación de la pena. Entonces, lo que corresponde es eximir de responsabilidad. Mientras que en la 2 tenemos como respuesta correcta la C, es un error de tipo por una equivocada representación, en el 3 que nos dice de acuerdo a las características de este error que corresponde,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 402.62,
+        "end": 907.12
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "keySlide": 45,
+      "transcript": "en el 3 que nos dice de acuerdo a las características de este error que corresponde, pues no se trata de una violación, aún cuando sea evitable el error, no va a haber modalidad culposa y va a concluir de todas maneras en que se exime de responsabilidad. Muy bien, entonces en la 3 la respuesta correcta es la B. Muy bien, ahora nos vamos a la siguiente pregunta. La siguiente pregunta tiene que ver con un instituto que ya hemos estado viendo, de la parte general del Concompo Penal que tiene que ver con una causa de justificación, que es el estado de necesidad justificante, y que corresponde que lo diferenciemos del estado de necesidad esculpante. Miren que se trata de dos situaciones que se mueven en ámbitos distintos del derecho penal. El estado de necesidad justificante es una causa de justificación, es decir, elimina la antijuriricidad, a pesar de que la situación estímpica no termina siendo antijurídica, y la causa de esculpación elimina la culpabilidad, que si bien estoy ante una circunstancia típica, antijurídica pues no va a ser culpable. En ambos casos estamos ante la amenaza de un mal, se puede provenir de otro ser humano, que puede provenir de la naturaleza, y en el caso del estado de necesidad justificante funciona sobre bienes individuales o colectivos, que puedan estar en peligro ante esa amenaza de mal, cierto y minente, mientras que en el esculpante solamente se protege la vida, la salud y la libertad, que son los bienes más valiosos para un ser humano. En ambas situaciones estamos en una situación de necesidad, es decir, tanto en el estado de necesidad justificante como en el esculpante, la persona que está siendo afectada está en una situación extrema, donde la única alternativa que tiene es ponderar. En el caso del estado de necesidad justificante, ponderar y ubicar que hay un bien más valioso que otro, y se le autoriza pues sacrificar el menos valioso. Entiéndase que se actúa con cierta razónabilidad en el sentido de evaluar esta situación de necesidad, en el sentido de ver quién bienes están comprometidos, y en el caso concreto ponderar cuál es el más valioso y cuál es el menos para efectos de ver qué bien se está sacrificando y en salvaguarda de qué otro bien. Mientras que en el caso de la estación de la necesidad de la desculpante, se ponderá también pero entre bienes del mismo valor. Eso quiere decir que mientras que en el otro puede estar la habilidad del domicilio frente al patrimonio, o la vida frente a la seguridad pública, o el medio ambiente frente a la integridad personal, pues aquí vamos a tener que es la vida frente a la vida de otro, la libertad frente a la libertad de otro, la integridad frente a la integridad de otro. O sea, son bienes de igual valor, y por un tema básicamente de conservación, que es una tendencia natural, puede ser, excluye de todo reproche el que la persona haya actuado, con el afán de salvaguardar su interés, de proteger su interés. Muy bien, a ello se refiere, entonces la pregunta número cuatro,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 907.12,
+        "end": 1106.04
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "keySlide": 45,
+      "transcript": "Muy bien, a ello se refiere, entonces la pregunta número cuatro, señale cuál es la incorrecta en la número cuatro, dice, el estado de necesidad justificante se trata de superar un peligro actual, sacrificando un bien jurídico de menor valor, si en el justificante un bien es más importante que el otro, se sacrifica el menos importante para salvaguardar el de mayor valor. La A es correcta, la B, el estado de necesidad justificante se basa en un principio de interés preponderante, así es, un bien es más valioso que el otro, eso es cierto. C, el estado de necesidad justificante, perfecto, exímenes de responsabilidad penal, pero no civil, ese es lo equivocado, doctores, porque las causas de justificación, entiendas en la legítima defensa, el estado de necesidad, el obra de ejercicio de un derecho, de un deber, bueno, pues todas esas causas, si cumplen con todos los requisitos, es decir, son perfectas, exímen tanto de responsabilidad penal o civil. ¿Por qué de la responsabilidad civil? antijuridicidad. Entonces parece que esta no es la correcta porque dice que no exime de lo civil cuando sí funciona para eximir tanto lo penal como lo civil cuando reúne todos los requisitos. El estado de necesidad justificante puede ser agresivo y defensivo si quien ejerce el estado de necesidad justificante, doctor, puede hacerlo enfrentándose a un tercero que es la amenaza y sacrificando un bien jurídico ante esa amenaza y en ese caso estamos ejecutando una acción contra quien está generando el peligro agresivo y puede ser defensivo en el sentido de tomar la medida, adoptar el sacrificio de un bien más importante respecto del otro, no para afectar a otros sino para evitar el daño, para evitar o salvaguardar el bien protegido, en ese caso es defensivo. Esta es una clasificación doctrina que suele hacerse sobre el estado de necesidad justificante. Entonces cuando es agresivo es cuando la fuente de peligro de mal proviene de un tercero y quien actúa en este caso como afectado hace lo necesario para salvaguardar el bien jurídico en contra de esas personas, es casi muy parecido a una legítima defensa. Mientras que en el defensivo yo sujeto más que hacer algo contra alguien lo que hace es tomar medidas para evitar o prevenir o evitar que se dañe algún bien jurídico. Entonces la incorrecta sería en la 4 la C porque el estado de necesidad justificante si logra tener todos los requisitos que establece la ley pues definitivamente no solo exime responsabilidad penal sino también de responsabilidad civil. Muy bien eso en la pregunta número 4 sería la que corresponde la C. Muy bien nos vamos ahora a la pregunta 5.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1106.04,
+        "end": 1280.22
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "keySlide": 45,
+      "transcript": "La pregunta 5 tenemos el caso y dice, Bertha fue intervenida con un arma de fuego sin contar con la autorización correspondiente. Entonces Bertha tenía un arma sin autorización, estamos ante una tenencia ilegal de armas. Realizar las investigaciones se encontró que era compatible con las municiones que fueron halladas el mismo día de la intervención en una zona muy próxima en el Cadáver de Rocío quien había muerto como consecuencia de una hemorragia interna provocada por proyectiles de arma de fuego. Pregunta de Bertha por estos hechos señaló que ella mató a Rocío. Entonces acá hay dos hechos, el que Bertha tenga un arma sin licencia y el que Bertha haya disparado contra Rocío. Bueno estos hechos que configura, pero estos hechos configura un concurso real de delitos, es un concurso real heterogéneo porque son delitos de distinta naturales. ¿Por qué no marco concurso aparente de leyes? Porque un concurso aparente de leyes supondría que dentro del homicidio esté prevista por ejemplo la tenencia de un arma o el uso de un arma. Ustedes no van a encontrar en ninguna de las formas de homicidio que diga utilizando un arma o teniendo un arma. No, no es agravante como si pasa por ejemplo en el robo a mano armada y si subsume. Cuando se da que un tipo penal está comprendido dentro de otro, por ejemplo cuando se dice usando un arma que es básicamente el que se prevéa el medio comisivo dentro del tipo penal, un medio determinado, un medio concreto, pues se produce un concurso aparente y absorbe o subsume. Pues no es el caso porque el homicidio no prevé el uso de armas, armas de fuego. No, no, no está, ustedes no van a encontrar expresamente, habla de uso de fuego por ejemplo, habla de uso de explosivos, pero no de armas de fuego. Y entiéndase que es un concurso real porque son dos comportamientos claramente identificables. Cada acto es independiente del otro, el poseer el arma sin la licencia y el haber disparado y matado a rocío. Son dos altos que además de ser materialmente distintos e independientes uno de otro porque no se contempla la tenencia de arma en el homicidio ni al revés ni viceversa, pues obedecen también a decisiones criminales distintas. Bertha, cuando tuvo el arma sin licencia, lo que hizo fue decidir actuar de esta manera, digamos entiéndase con el afán de no obedecer o cumplir la ley porque es tener el arma sin la licencia. Y el segundo comportamiento es una decisión criminal diferente que se matara a rocío por algún motivo personal, bien, entre ellas, entre verte y rocío, pero que nada tiene ámbito, entonces tienen decisiones criminales con motivos distintos, eso hace que el concurso sea real, en cambio cuando el concurso es ideal se identifica solamente un acto, un solo comportamiento y ese comportamiento está en varios tipos penales, aquí no por eso se habla de concurso real o material porque cuando uno mira el caso lo que arriba de doctores es que estamos frente a comportamientos claramente identificables, materialmente diferentes, una cosa es poseer el armas sin licencia y otra cosa es disparar a alguien para matarlo y desde el punto de vista de lo heterogéneo está dado por el hecho de que son dos figuras distintas que pertenecen a familias diferentes, la tenencia ilegal de armas es un delito contra la seguridad pública mientras que el homicidio es un delito contra la vida, entonces estaríamos ante un concurso real heterogéneo que marquen las cinco en la respuesta de, no sirve para ello ver doctores o recordar el tema de los concursos, el concurso ideal o formal así se llama prevé una sola acción y esa sola acción da lugar a una pluralidad de tipos penales que se van a aplicar al caso, no es como el concurso aparente que finalmente se termina aplicando un solo tipo penal, no concurren varios tipos penales, uno absorbe al otro, el específico excluye el genérico, finalmente en un concurso aparente terminamos quedándonos con un tipo, en un concurso ideal o formal, no doctores, en un concurso ideal o formal concurren varios tipos penales de la misma naturaleza, pueden ser todos lesiones, pueden ser todos homicidio, que sería un concurso ideal homogéneo, pero también puede ser de distintas naturales, como cuando alguien se va de lugar del accidente y entonces fuga de lugar de accidente pero tampoco presta auxilio, pero también será el caso que no presta auxilio a la víctima, genera ese comportamiento de irse dos delitos que son de naturaleza distinta y ahí se presenta el concurso heterogéneo, en un concurso ideal o formal la decisión criminal, la resolución criminal es una sola, el que se va de lugar tiene una sola decisión criminal, el irse y esto termina provocando la fuga del lugar del accidente, pero también el homicidio de la auxilio, el concurso ideal o formal tiene como consecuencia que se imponga el máximo de la pena más grave y se puede terminar incrementando hasta un cuarto por encima del máximo, el acuerdo plenario 1 de 2023 ha ubicado el concurso ideal o formal dentro de las causas que incrementa la punibilidad señalando que este cuarto implica una extensión del máximo, no un nuevo marco punitivo sino una extensión del máximo, yo no estoy tan de acuerdo porque para empezar el código penal cuando habla del concurso ideal o formal dice que podrá el juez incrementar, eso es un tema finalmente facultativo, depende de cada juez, pero además doctores es importante ver que la norma dice que se impondrá el máximo de la pena, o sea ya de por sí tiene una consecuencia negativa y digamos el hecho de que a esa consecuencia yo le sume una más que es el incremento de un cuarto, parece que no es justificado, no hay una digamos justificación concreta, sin embargo no ha hondado el acuerdo plenario 1 vión 2023, no ha hondado en este tema y simplemente lo ha reconocido como una causa de incremento de la punibilidad, eso referiendo al concurso ideal o formal. El concurso real, también llamado material, su nombre es así porque realmente hay una pluralidad de acciones, se trata de un solo sujeto, se trata de una pluralidad de acciones, esa pluralidad de acciones da lugar a una pluralidad de delitos y esos delitos pueden ser de la misma naturaleza o pueden ser de naturaleza distinta, como en el caso que hemos visto que es un homicidio con una tenencia ilegal de armas y en un concurso real las decisiones criminales son diferentes, el efecto también va a ser distinto, en un concurso real como señala el acuerdo plenario 4 vión 2009, tendremos primero que imponer una pena concreta a cada uno de los delitos y luego habrá que sumar las penas concretas parciales teniendo en cuenta los límites que establece la ley de entiéndase el doble de la pena concreta más grave o en todo caso no más de 35 años de pena privativa de libertad. Y el concurso real puede ser un concurso real ordinario, que es el que hemos mencionado, o el concurso real retrospectivo, que si nos damos cuenta son los mismos elementos de un solo sujeto, una pluralidad de acciones, que dan lugar a una pluralidad de delitos que pueden ser iguales o de distinta naturaleza. De ahí surge lo homogéneo y lo heterogéneo. Pero adicionalmente, hay decisiones criminales distintas. Pero cuando es retrospectivo, es que un caso se dio primero y otro caso después. Es decir, son casos que se dan en momentos diferentes. Cuando son simultáneos, normalmente se acumulan en un solo expediente y dan lugar a una sola sentencia. Pero cuando son, digamos, de tiempos distintos, lo que llamamos concurso retrospectivo, pues cada pena se impone en su momento y luego se puede pedir con un incidente y una ejecución que se proceda a la acumulación o sumatoria de penas. Bien, si es que corresponde, digamos, a tiempos diferentes, antes se archivaba o se sobreceía. Este concurso real retrospectivo daba lugar a que se sobreceyera el caso que no tuviera todavía, digamos, una sentencia, que el caso que todavía estuviera en trámite. En la medida que la pena no fuera más grave, se terminaba aplicando la pena más grave. Cuando se cambió esto en el año 2016, se dice no, el caso del concurso real se suman las penas concretas teniendo en cuenta los límites. Y esto es posible dentro del marco de un incidente de ejecución que, adicionalmente, será visto por el juez todo lo que tiene que ver con beneficios, está el juez universal, todo lo que tiene que ver con acumulaciones, refundiciones de penas, está con los juzgaros colegiados. Muy bien, eso sí es que no es simultáneo, ¿no? Un caso serio antes y un segundo después. Eso ya implica que estemos ante un concurso retrospectivo. Muy bien, entonces, en el caso 5, decíamos que en este caso de Bertha, se habían dado dos comportamientos distintos, que es tener el arma sin la licencia. Y por otro lado, el disparar contra Rocío y matarla, lo que da lugar a dos comportamientos diferenciables, aunque se hubieran tratado de las mismas municiones y se hubiera tratado del mismo arma, pues son dos comportamientos distintos los que van a sancionar. Por un lado, el tema del arma de fuego, que da lugar a la tenencia y la de armas. Y por otro lado, el homicidio, cada uno dando lugar a una pena concreta, que se sumará teniendo en cuenta los límites que establecen la ley penal, que en este caso es que no supere el doble de la pena concreta más grave, o en todo caso no supere los 35 años de pena privativa de libertad, salvo que alguno de los casos contemple la pena de cadena perpetua, en cuyo caso se aplica la cadena perpetua. Muy bien, ello es la pregunta número 5. Muy bien, pasamos a derecho penal especial. Pasamos a derecho penal especial. ¿Y qué es lo que tenemos en el derecho penal especial? Tenemos un caso, tenemos un caso que tiene las siguientes características.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1280.22,
+        "end": 1960.8
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "keySlide": 45,
+      "transcript": "Dice que Vilma fue víctima de su ex conviviente. Entonces hay una relación entre víctima y quien ejecuta los hechos, que sería su ex conviviente Pedro. Todo esto sucede al interior de una vivienda o de su vivienda donde cohabitan con sus menores hijos. Entonces esto se da dentro del marco de un hogar, la víctima es una mujer, el presunto autor del hecho es su ex conviviente, y dice en circunstancias que la graviada se encontraba descansando, luego de haber estado en una reunión familiar en la que también estuvo el acusado, este ingreso a su dormitorio y al verle reuniendo sobre la cama y siempre le aviso y le propinó golpes. Pero ellos salieron a una reunión familiar, este ingreso al dormitorio de ella, cuando estaba durmiendo y sin previo aviso, comenzó a propinarle golpes de puño en la cara para luego tomarla del cuello y amenazarla con estrangularla con ambas manos por aproximadamente dos minutos. Mientras cuestionaba por una supuesta relación, mientras la cuestionaba por una supuesta relación extramatrimonial hasta el punto de quejarla sin aire, en estos instantes sonó la puerta de la casa y el acusado se hizo su ataque. El certificado médico legal que concluyó que la graviada traumáticas recientes por una por acción de agente contundente duro con borde de romo por presión continua en el cuello hay un hay un golpes como objeto romo hay el amago de una estrangulación y entonces le dan 2x18 días de atención facultativa o incapacidad para trabajar. Se hablamos de 18 días porque se considera el monto mayor estaríamos ante unas lesiones graves no. No perdón porque lesiones graves es de 20 a más estaríamos frente a lesiones leves al ser una mujer y estos hechos se habrían producido dentro de la familia entiéndase por un es conviviente que al parecer quiere controlar su vida puesto que se habla de unas le reclamar digamos una supuesta relación extramatrimonial estos hechos como pueden ser calificados bueno pues podríamos calificarlo como lesiones graves agravadas porque se trata de una mujer, pero del momento que este señor la cogió del cuello y la quiso estrangular con ambas manos es más si no hubiera sonado la puerta de la casa posiblemente esta persona hubiera continuado con su ataque. Estamos entonces ante una tentativa de feminicidio, estamos ante una tentativa de un feminicidio perdón en grado de tentativa eso en la pregunta número 6",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1960.8,
+        "end": 2133.68
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "keySlide": 45,
+      "transcript": "tomando en cuenta que el eliter criminis los delitos que tienen tentativa son delitos pues de resultado ahí están todos los homicidios donosos necesariamente tienen que ser conductas premeditadas con una intencionalidad y el caso de la tendencia perdón de la tentativa lo que abre es una causa de disminución de la punibilidad de de acuerdo al acuerdo plenario 1 de 2023 que permite reducir la mitad por debajo del mínimo y la mitad por debajo del máximo. Muy bien nos dice la pregunta número 2 en el caso anterior es determinante para la calificación del grao de desarrollo del delito bueno pues si estamos ante este caso que no logró configurarse y quedó en grado de tentativa va a ser fundamental determinar que el sujeto en este caso la mujer tenía una voluntad de causar la muerte que actuaba bajo un ánimo de candi y eso se tiene que desprender del comportamiento que desarrolla la gente que utiliza determinados medios que actúa en determinadas circunstancias que tal vez ha manifestado su voluntad en forma oral o en forma escrita pero de la propio comportamiento o de la conducta se puede determinar si estamos ante unas lesiones leves consumadas o estamos ante una tentativa de feminicidio y la respuesta es que estamos ante una tentativa de feminicidio porque el comportamiento que se advierte muestra que la gente cuando estrangula y la deja sin aire por unos minutos es porque actuaba bajo un ánimo de candi no es otra cosa que un ánimo de mata entonces en la 7 la respuesta correcta",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2133.68,
+        "end": 2243.52
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "keySlide": 45,
+      "transcript": "viene a ser la c seguimos avanzando y dice en el mismo caso uno de los elementos uno de los elementos que permite ver la violencia de género en el relato incriminatorio está dado por bueno para que exista violencia de género tienen que darse ciertas características de asimetría de abuso de poder de dependencia de exclusión de discriminación pero también se pueden dar elementos que muestran violencia intrafamilidad violencia cíclica progresiva dentro de la familia pero eventualmente también cuando existe pues un contexto en el que hay cierto control vigilancia ejercicio de poder y es lo que parece que detona esta situación porque lo que da cuenta de que estamos ante un tema de violencia de género es el control que tiene este sujeto sobre las relaciones que la víctima tendría entonces lo que determina que estemos ante un caso de violencia de género no es la condición de conviviente del agresor no es la reiteración de las lesiones ni la cercanía sino el cuestionamiento de las relaciones que en ese momento tenía la graviad es como buscarte en mantener el control de la vida de esta persona a pesar de que ya no convivían pues justamente se hablaba de su ex conviviente en la ocho entonces la respuesta correcta es la Pueblamos, doctor, el feminicidio, porque hemos hablado de la figura del feminicidio. El feminicidio es un tipo penal que inicialmente se incluye en el parricidio. Se da esta inclusión de modo equivoco porque se observa en su desarrollo o en su evolución que la mayor cantidad de muertes de mujeres suele suceder en el ámbito doméstico. Y entonces se cree que es un problema semejante, digamos, al del parricidio, pero con el tiempo se va advirtiendo que no, que tiene que ver con un fenómeno distinto justamente basado en la desigualdad, en el trato discriminatorio que sufre la mujer y que no solamente se da en el ámbito doméstico, sino también en el ámbito no doméstico y que es fruto, digamos, un poco de el quebramiento o la ruptura de estereotipos o preconcepciones de género, un poco de la reacción frente a acabar, digamos, con el status quo, con ese estado de sometimiento, de desigualdad, de ejercicio de poder abusivo respecto a las mujeres y esa, digamos, el empoderamiento femenino, el salir de esos estándares o esos esquemas, trae consigo respuestas violentas que pueden traducirse justamente en dar muerte a una mujer por su condición de tal. Entonces, el feminicidio es incluido a partir del fenómeno de violencia de género y algunos cuestionan, por ejemplo, hace pocas semanas en Argentina se ha decidido excluir el feminicidio del código penal porque se considera que no tiene por qué darse un trato distinto a matar a una persona porque, bueno, todos los seres humanos somos iguales. Yo entiendo, doctores, que por un tema de igualdad pareciera que es injustificado, pero hay que tener en consideración que cuando existe discriminación y cuando existe una desigualdad incluso estructural y diversa, no porque no solamente es porque es mujer, sino porque hay una interseccionalidad, es porque es mujer pobre, porque mujer rural, porque es mujer que tiene cierto origen étnico. Bueno, todo esto suma a que este sea un fenómeno mundial y la necesidad de darle un nombre, con el afán de reforzar la política criminal y dar una protección especial, en este caso, un sector vulnerable, como es el sector de las mujeres. Pues bien, el sujeto activo, de acuerdo a la interpretación que hace el Acorte Suprema en el Acuerdo Plenario 1 de 2016 y se mantiene todavía hasta la actualidad, es que el sujeto activo sea un varón y la víctima sea una mujer. En los instrumentos supranacionales, comenzando por Belendo para la concepción inicial, es de el concepto de varón y mujer en el sentido biológico, no en el sentido de género, en el sentido de que pueda ser alguien que ha sumido el rol masculino o el rol femenino. Sin embargo, ya en los últimos años se ha comenzado a discutir la posibilidad de que las mujeres trans, por ejemplo, sean protegidas en este ámbito y no necesariamente el autor del hecho sea un varón, sino alguien que podría estar cumpliendo un rol masculino, por ejemplo, en una relación lésbica. Sin embargo, nuestra Corte Suprema no ha manifestado avances al respecto y ha sumido más bien una posición restrictiva, una interpretación limitante, señalando que solamente puede ser autor de estos hechos el varón y la víctima de la mujer, tomando en cuenta por un lado una interpretación histórica, considerando que la violencia contra la mujer estadísticamente y en el tiempo se ha manifestado por parte de los varones y desde un punto de vista sistémico también tomando en cuenta que los instrumentos supranacionales, valendo para el convenio de eliminación de toda forma de discriminación contra la mujer, el SEDAO, pues son prácticamente hechos en función a la mujer y el varón en sentido biológico, en una realidad física, genital, digamos. La conducta central pasa por matar a una mujer, acabar con su vida, en contextos particulares de violencia familiar, de hostigamiento sexual o acoso sexual, situaciones de abuso de poder, abuso de confianza y también de discriminación. Los elementos contextuales son fundamentales porque justamente caracterizan situaciones de asimetría, situaciones donde la mujer es excluida, es cosificada, donde existen, digamos, condiciones en donde la mujer no es tratada originamente, son, digamos, los contextos o el entorno que hay que considerar para calificar los hechos como feminicidio. Y a nivel de tipicidad subjetiva exige la presencia del dolo, es un comportamiento estrictamente doloso, pero su vez también acompañado de un elemento subjetivo adicional que es que quien mata lo hace por la condición de mujer, ¿no? Porque está motivado, porque se trata de una mujer y este es un elemento de tendencia interna trascendente, ¿no? Que es un elemento que acompaña al dolo, que muestra el motivo o el propósito de la gente y es un elemento que permite distinguir a la figura del feminicidio de otras fórmulas penales. Muy bien. Señale, vamos a regresar entonces a la pregunta. En el caso, perdón, planteado, estaríamos ante un feminicidio en grado de tentativa. ¿Por qué feminicidio? Porque la víctima es mujer, el agresor es un varón. Pareciera que fuera un marco de, digamos, de búsqueda de control, de ejercicio de poder sobre la mujer. Y por otro lado, estamos viendo que los actos desarrollados por este sujeto tendrían el ánimo de acabar con la vida de esta mujer. Por eso se habla de un grado de tentativa y no de lesiones graves o lesiones leves contra la mujer. Adicionalmente, en la 6, entonces, la respuesta correcta era la D, en la 7, es determinante el hecho de, para calificar el grado de desarrollo, el grado de desarrollo de un delito es consumado o en grado de tentativa. No es consumado porque no muere en grado de tentativa, pero para que sea en grado de tentativa se tiene que manifestar en el comportamiento del sujeto el ánimo de matar, la voluntad de querer matar. Por eso se habla del ánimo de Nikandi en la pregunta número Es la C. En la 8 dice, en este mismo caso, que elementos permiten sostener que estamos ante una situación de violencia de género, pues básicamente el comportamiento del agreso de reclamarle a la víctima con quién sale o con quién está tratando de controlar las relaciones interpersonales de esta gravia. Por eso en la 8 martamos como respuesta correcta la A. Muy bien, nos vamos ahora, doctores, a la pregunta número 9.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2243.52,
+        "end": 2782.63
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "keySlide": 45,
+      "transcript": "a la pregunta número 9. La pregunta número 9 nos lleva otro delito, que es el delito de lavado de activos. Cabe señalar que el delito de lavado de activos tiene una legislación especial. Justamente con la convención de Palermo se apertura la posibilidad de que los activos maculados no solamente provengan del tráfico ilícito de drogas. Se había tenido una relación o se había considerado siempre una relación como exclusiva entre lavado y el tráfico de drogas. Así estaba en la convención de Viena sobre lucha contra el narcotráfico, pero en Palermo, que es la convención de lucha contra la criminalidad transnacional, pues se apertura para que no solamente pueden ser activos originados en el tráfico de drogas, sino en otros delitos que tengan capacidad de generar activos. Se habla del tráfico de personas, de tráfico de migrantes, de tráfico de armas. Y luego en Mérida se incorpora, por ejemplo, todo el tema de corrupción como, digamos, fuente de lavado. El delito de lavado de activos tiene una fórmula autónoma en nuestro país. Eso quiere decir que no depende ni desde el punto de vista material ni desde el punto de vista procesal de los delitos entre comidas fuente. No es que para aquella lavado de activos tenga que configurarse necesariamente un delito con todos sus elementos. Tampoco es que necesitemos una condena sobre ese delito. Hay una autonomía absoluta. Pero no quiere decir que sea un delito que esté desconectado. Como lo ha sentado claramente la jurisprudencia, es un tipo penal que está con exo a otros tipos. Hay una conexión esencial con otros delitos, que son lo que hemos denominado con la sentencia plenaria 1 de 2017 actividades criminales previas, refiriéndonos pues a que no se trata necesariamente de un solo hecho o un solo delito, sino que puede ser una pluralidad de actividades que tengan la capacidad de generar recursos Los activos son todos los valores económicos que tendrían justamente origen en esta actividad criminal previa, lo que antes llamábamos delito fuente o delito precedente. Hay una independencia de esa actividad criminal previa con el abado de activos, como decía, una autonomía absoluta. Esto determina que sobre el delito fuente o las actividades criminales previas, nos va a tener solamente indicios, elementos que permitan vincular los activos con esa actividad criminal, que haya indicios de que esa actividad criminal se desarrolla, pero no cualquier actividad criminal, sino que pueda generar activos suficientes. Y por otro lado, se ve que esta actividad criminal previa tiene que estar definida en torno a conductas típicas, conductas antijuríricas. Es decir, basta con el injusto penal, sin necesidad de que tengamos, digamos, conductas impables. Basta que sean típicas y antijuríricas y que tengan capacidad de generar activos, siendo necesario que se identifique estos elementos y que el sujeto haya conocido, aunque fuese de modo genérico, este origen de los activos maculados no necesitamos que tenga detalles de quiénes intervienen, cuándo se intervienen, de qué modo intervienen en las actividades criminales previas. Basta un conocimiento genérico. Como es autónomo, pues no corresponde una cuestión prejudicial donde se diga que hay que primero resolver los expedientes de delitos, digamos, previos o las actividades criminales previas para decir que se ha configurado o no el ababo de activos. Muy bien. Adicionalmente, en nuestro país, tenemos ver que ver que la jurisprudencia ha ido exigiendo mayores elementos y, por ejemplo, señala que deben darse datos objetivos que permitan establecer la vinculación de los activos con la actividad criminal previa y esa conexión previa y subsiguiente es esencial. Lamentablemente, a veces se ve que se habla de desbalances, se habla de operaciones sospechosas, pero no se tiene ningún elemento de conexión con actividades criminales que puedan tener capacidad de generar activos. Y por otro lado, desde el punto de vista subjetivo, pues permite el delito de lavado tanto el dolo directo, que es su cueco conozca, que sepa de que estamos frente a un hecho en donde los activos son de procedencia ilícita, aunque su conocimiento sea genérico, o un doble eventual en el sentido de que pueda presumir de que tiene un origen ilícito, de repente porque no es justificado, de repente porque es una cantidad importante de dinero, de repente porque utiliza a interpósitas personas, porque no tiene de repente formalidades, son aspectos que permitirían presumir el origen ilícito. Y el agente, el sujeto activo de este delito, pues comete diversos verbos, que son los que determinan el momento consumativo del delito, puede ser poseer, puede ser ocultar, puede ser transferir, puede ser convertir, transportar, importar, exportar, dentro del territorio, o sea ingresar o sacar del territorio activos de origen ilícito. Y estos comportamientos tienen que haber sido desarrollados de manera idónea para, digamos, justamente evitar que los activos sean descubiertos. Muy bien, es en función de ello que regresamos, doctor, al caso o a la pregunta, perdón, la 10 nos dice que no es correcto. La represión del, creo que hay un antes, perdón, doctor, es la 9, ¿no? No corresponde, ¿qué afirmación no corresponde en la 9? El objeto del delito de la bau de activos son activos maculados, es decir, valores patrimoniales que corresponden a actividades criminales con capacidad para generar ganancias ilegales, que es verdadero. La actividad criminal debe ser un hecho típico, anti-judírico y irrelevante, que existe a prueba suficiente que acredite que el activo cuestionado proviene de ese delito, ¿no? Hay que establecer la conexión entre el activo y la actividad criminal. Eso es verdadero. El tipo subjetivo del delito de la bau de activos exige, primero, dolo, y segundo, el elemento trascendente de evitar la identificación del origen, su incautación del comiso. Lo que lo define como un delito de intención, sí, efectivamente, el delito de la bau de activos es un delito interna trascendente, porque además de tener el dolo tiene una finalidad o propósito específico que es justamente evitar que los activos sean descubiertos. La C es verdadera. El agente delitivo de que conocer solo admite el dolo directo, el origen listo de los activos maculados, es necesario que conozca con seguridad la existencia del delito presidente, su calificación y los que interviene en su comisión. La respuesta es no, doctor, es no basta que sea un dolo directo, puede ser un dolo indirecto o eventual, que el sujeto pueda presumir y esa presunción pues no va a implicar una seguridad, sino una probabilidad de que justamente los activos pueden tener origen lísito, pero desde un punto de vista genérico sin tener en cuenta cuando, como quienes participaron de estos actos criminales previos. Entonces, la que no corresponde en la nueve sería la de.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2782.63,
+        "end": 3269.08
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "keySlide": 45,
+      "transcript": "10 sobre la figura del autolabado no es correcto decir el autolabado, doctor, se presenta en nuestro país porque existe la autonomía, o sea, some este principio o de autonomía de la bar. Esto permite que el sujeto activo del delito presidente o de las actividades criminales previas pueda ser también autor de lavado de activos, es decir, el traficante de drogas puede luego ocultar, puede luego transferir, puede transportar, puede convertir los activos de origen lísito a eso se llama autolabado, que no sería posible si es que adoptáramos la teoría del agotamiento, si adoptáramos la teoría del agotamiento el autor del delito digamos fuente o de la actividad criminal previa no podría ser autor de lavado de activos, porque el lavado padre pasaría a ser el agotamiento del delito anterior. Como no asumimos esta postura, pues el autolabado en nuestro país está admitido, es posible, sin ningún tipo de objeción de que se pueda tipificar como autolabado determinado tipo de comportamiento. Entonces, dice que no es correcto. La represión del autolabado de activos se haya, se haya proscrita en la normatividad nacional, no, no está proscrita. Bien, es posible aplicar el autolabado por el principio o teoría de la autonomía. Los operadores de justicia deben determinar la licitud o ilicitud de los activos sometidos a proceso considerando la naturaleza del tipo penal, así es, los operadores de justicia tienen que considerar si es que se acredita la licitud o ilicitud de los activos, por lo menos tiene que haber prueba indiciaria que permita concluir de que los bienes, el dinero o algunos valores son de procedencia ilícita. Es posible aplicar la modalidad de autolabado por la teoría de la autonomía absoluta que rigen nuestra legislación, así es, por esta teoría de autonomía absoluta es posible hablar del autolabado. En este caso se presenta un curso real entre el delito, en este caso cuando es autolabado, hay un concurso real entre el delito de la actividad criminal previa y el abado de activos, así es, cuando por ejemplo hay autolabado y el sujeto se dedicaba a la minería ilegal y como consecuencia de las ganancias, transfiere, convierte y comete el abado, pues el concurso que se va a dar entre este delito de fuente, digamos, y el abado va a ser un concurso real, heterogéneo regularmente. Entonces, en la 10 la que no es correcta es la A. Bien, en la 10 la que no es correcta es la A. Muy bien, tenemos ahora en la 11 un delito que es de la administración pública que se llama negociación incompatible y vemos que este delito tiene como bien protegido la expectativa que tiene el Estado en sus contrataciones, en sus operaciones. Hay pues un interés de obtener ciertas ganancias o ciertos beneficios en los diversos contratos y operaciones que realiza el Estado y eso es lo que se afecta en los casos de negociación incompatible, esa expectativa de enfró de los intereses del Estado. Ahora, la negociación incompatible es un delito especial propio, solamente puede ser cometido por un funcionario o servidor público, no cualquiera puede cometer este tipo de delitos, en la medida que tiene pues este funcionario o servidor cierto poder, cierta competencia y es un delito de infracción de deber, no, porque en vez de actuar de manera correcta en el cuidado digamos de los intereses de la administración pública y cumplir con sus deberes, lo que se da pues es justamente el quebramiento de estas obligaciones y implica Y implico una situación de preválimiento, porque es el funcionario servidor a cargo de, que digamos haciendo un poco abuso de su poder, de la situación en la que se encuentra, del poder que tiene, es que comete el elito, que se manifiesta en su conducta central en actuar interesadamente. Es un delito unilateral, no es un delito de participación necesaria, no es como la colusión que requiere el encuentro del comportamiento del sujeto activo, que es el funcionario servidor con el interesado, aquí no, aquí se juzga única y exclusivamente el comportamiento de la gente, que es el funcionario servidor que haciendo aprovechamiento digamos o uso indebido de su poder, actúa interesadamente en un contrato, en una operación para beneficiar a un tercio. Entonces bastará con que se materialice esta actuación indebida, lógicamente que hay un comportamiento dolozo, pero además hay una tendencia interna que es para obtener un provecho propio o para terceros. Se dice que es el acto preparatorio de la colusión, que la colusión está un poco más avanzada en tanto que ya la colusión supone un acuerdo, un pacto entre el interesado, el contratista y el funcionario. Acá no, acá estamos en un momento previo donde lo que se está dando es simplemente algún tipo de ayuda quebrando, digamos los deberes, pero a su vez también mostrando digamos cierta inclinación o sesgando, cierta inclinación por determinado contratista o tercero interesado. Bien, puede haber una intervención sucesiva de sujetos, pueden varios funcionarios o servidores intervenir de modo que actúen interesadamente, levantando algunas condiciones o no exigiéndolas o siendo más flexible, con plazos, con requisitos, lo que da lugar a una serie de irregularidades. Pues, refiriéndonos a esta figura de la negociación incompatible, tenemos la pregunta número 11.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3269.08,
+        "end": 3627.9
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 45,
+      "transcript": "tenemos la pregunta número 11. Dice un indicio fuerte. Pues un indicio fuerte en la negociación es incompatible, son las irregularidades detectadas en la contratación o en la operación efectuada. Dicen las si el funcionario o servidor se conoce con el interesado, no es el que haya un conocimiento o una relación, digamos, cercana o lejana, no es un indicio fuerte, que el contratista no reúne las condiciones idóneas, poco que se advierta un crecimiento económico en la empresa, contratista y se deduce, que fue favorecida indebidamente, o que se detecten infracciones en la legislación sobre contrataciones, de las que se deduce que hay un sesgo en nuestras decisiones. Efectivamente, como es un actúo bilateral, donde el funcionario muestra, doctor, es cierto interés, lo que se ve en su comportamiento es infracciones irregularidades en la contratación, lo que muestra un sesgo de su interés. Es por ello que en la 11 la respuesta correcta es que existan diversas infracciones a la normatividad de contrataciones. En la 11 la respuesta correcta es la D. Muy bien, pasamos ahora a derecho procesal, pasamos ahora a derecho procesal y tenemos, doctor, es la pregunta número 12.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3627.9,
+        "end": 3709.76
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "12": {
+      "keySlide": 45,
+      "transcript": "En la pregunta número 12, qué es lo que tenemos, pero vamos y viendo a ver cómo les ha ido en el examen, doctor, es antes de entrar a procesar. Ahí está Luis Calderón, se está mandando el examen. Buenas noches, Luchito. Me dice que 47, doctor, es han dado el examen de estos 47. A ver, doctor, es de los 47 que han dado. Vamos a ver. Cómo les ha ido. Uy. Ahí está la doctora Melina Miguel tiene 20, muy bien, doctora. El doctor Roni Chamorro tiene 19, muy bien. La doctora Flor tiene 18. La doctora Gina Arcana tiene 18. Ellos ocupan el primer puesto de la doctora Melina con 20. El segundo puesto el doctor Roni con 19. En tercer puesto la doctora Flor y la doctora Gina. Gina Arcana 18. El cuarto puesto la doctora Flor Guerrero con 17. Y de ahí comienza a bajar bien, pero vemos que la mayor parte ha aprobado aunque todavía existe un número, aunque pequeño, pero existe un número de personas desaprobadas, no, pero la mayoría tiene. catorce, y muchísimos once, pero todavía existe un número de desaprobados. Entonces, vamos a la pregunta número 12. La pregunta número 12 tiene que ver con el registro domiciliario o allanamiento del cual ya hemos hablado, que se presenta o se está legitimado cuando estamos ante una situación de flagrancia o grave de peligro de perpetración de un delito o cuando estamos ante una autorización judicial o por la autorización expresa del titular del domicilio o por razones sanitarias. También se ha visto que con las modificaciones que se han dado, básicamente con la 32.130, con la 32.138, se ha establecido que tiene que estar en estos registros el defensor, que se tiene que registrar, digamos, con audio y video y con la 32.130 se estableció que la conducción jurídica de este tipo de actuaciones corresponde al ministerio público, pero la parte operativa le corresponde a la policía. Pues bien, esto dentro del marco de la ley 32.130 dice la pregunta 12. El abogado cuestiona que sea la policía quien se haya hecho cargo de dirigir el registro domiciliario de su patrocinado y haya dispuesto que se pereinice los hallazgos a través de fotografías y registros de video. Entonces el abogado está cuestionando por qué la policía está como que dirigiendo este registro ordenando que se pereinice los hallazgos, que se tome fotografías, que se registren videos. El cuestionamiento de la defensa es correcto puesto que debe conducir la investigación del fiscal. Incorrecto puesto que la policía tiene la dirección operativa de los actos de investigación. Es incorrecto por la policía asumido la dirección de la investigación preliminar. Poc correcto dado que es necesaria la presencia formate el fiscal en todas las actuaciones. Es incorrecta si el abogado cuestiona el que la policía haya dispuesto la pereinización y la fotografías y el registro y es que la parte operativa de una diligencia está a cargo de la policía. Cuando digo de la parte operativa es digamos la aplicación en sí las medidas que se adoptan en la ejecución. ¿Cómo pasa con este tema de pereinizar, tomar fotografías que básicamente en la conducción operativa por parte de la policía se pueden realizar sin mayor inconveniente? Entonces el cuestionamiento de la defensa es incorrecto puesto que la policía tiene la dirección operativa de los actos de investigación. Entonces en la 12 la respuesta correcta es la B. Muy bien nos vamos a la pregunta número 13 y la pregunta 13 nos dice en la zona",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3711.28,
+        "end": 3962.38
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "13": {
+      "keySlide": 45,
+      "transcript": "Muy bien nos vamos a la pregunta número 13 y la pregunta 13 nos dice en la zona de piedra puerta piedra un comerciante recibe en varias ocasiones mensajes que van a acabar con su vida y con su negocio y afectado denuncia por el elito de extorsión para iniciar el para iniciar o para disponer el inicio de diligencia preliminares. ¿Qué plazo tiene el fiscal? Bueno, normalmente nunca ha habido un plazo para disponer las diligencias preliminares. El fiscal tiene como que libertad en torno a cuánto va a demorarse en iniciar o disponer diligencia preliminares. Sin embargo, se da un régimen especial en el año 2023 para los casos de extorsión y en este régimen especial el decreto legislativo 1605 justamente dado por el aumento o el incremento de las cifras de extorsiones en nuestro país pues autoriza a que el ministro público cuando se vean casos que amenazan a la vida, la integridad, la libertad de las personas que son básicamente los casos de extorsión pues emitirá una disposición de inicio de diligencia preliminares dentro de las 24 horas de que se hubiera comunicado la noticia crímenes y en ese mismo plazo debe remitir a la policía para que lleve adelante las diligencias preliminares que está bajo su condición operativa. Como consecuencia de estas diligencias preliminares se da el informe policial donde se indicará las actuaciones que se han llevado adelante, se emitirá teniendo en cuenta el plazo que la fiscalía le ha otorgado a la policía, no vincula este informe a la fiscalía ni al poder judicial, pero a diferencia de antes de esta modificatoria pues los informes policiales solamente contenían las diligencias actuadas y ahora es posible de que se indique los delitos calificándolos jurídicamente, el grado de responsabilidad a las que se hubiera arribado, de modo tal que se ha vuelto añadir un contenido que antes se consideraba en el atestado policial y que ahora sería parte del informe policial. Bueno, este tema ha causado pugnas entre el Ministerio Público y la Policía en torno a quién tiene el poder o quién tiene el control de las investigaciones y no cabe más que decir que sigue siendo quien conduce el fiscal, porque en todo caso la parte operativa que es la que le encargan a la Policía es la parte aplicativa de ingresar rompiendo la puerta, la chapa de la puerta, el personal policial puede estar armado, puede no estar armado, levantar un atas, todo eso es la parte operativa. Muy bien, en torno a ello, doctora, regresamos a la pregunta y dice, bueno, en este caso el señor presentó su denuncia por el delito de extorsión y para disponer el inicio de direcencia preliminares entiéndase que la fiscalía, de acuerdo a este régimen especial que se establece para casos de extorsión justamente por el incremento tan importante o tan ingresante que se ha dado justamente en los casos de extorsión en estos últimos años principalmente por estos préstamos de dinero, el gota a gota, donde luego de que la persona se presta y le van a cobrar, pues si no entrega lo que le requieren comienzan a amenazarlo y dentro de ellos se pueden producir actos de esta naturaleza, bueno son 24 horas de acuerdo al decreto legislativo 1605, entonces en el 13 la respuesta correcta va a ser la C. Muy bien, ahora vamos a la pregunta que sigue. 14 dice sobre la disposición de archivo de denuncia. La disposición de archivo de denuncia se da inicialmente cuando realizan las diligencias preliminares, el fiscal en cuenta pues que el hecho no tiene relevancia penal, que el sujeto imputado no está debidamente individualizado, que la acción a prescrito se ha extinguido y entonces ante esta situación se decide el archivo. Si fuera así se emite una disposición de archivo con tal la cual procede un recurso de queja que también llamamos recurso de elevación de actuados que en cinco días hábiles se puede interponer después de conocido la disposición de archivo y esta disposición de archivo si es que pues no es ratificada por las distracciones superiores de la fiscalía, pues puede adquirir calidad de cosa decidida, no es cosa juzgada porque la fiscalía no es un órgano jurisdiccional, pero sí puede tener calidad de cosa decidida, lo que implica que pues no se pueda reabrir el hecho, el hecho haya quedado concluido, salvo situaciones particulares que la norma prevé y que de algún modo la suprema ha aceptado en su jurisprudencia como que existen nuevos elementos, relevantes, el caso que pueden cambiar digamos un poco lo que se tenía sobre el caso o que ha habido falta de diligencia de parte del fiscal al momento de realizar las investigaciones. Muy bien en base a ello regresamos a la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3962.38,
+        "end": 4283.87
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "14": {
+      "keySlide": 45,
+      "transcript": "pregunta número 14 y dice la 14 sobre la disposición de archivo de denuncia por parte del fiscal es incorrecto, buscamos la incorrecta, es incorrecto decir se puede emitir cuando no existe un hecho relevante penalmente o cuando el sujeto presunta a un doctor de este hecho no ha sido individualizado, eso es correcto, se puede interponer contra la disposición, contesta a disposición un recurso de elevación de actuados para ser visto por un fiscal superior, correcto, constituye cosa decidida, si se ha gotado los recursos en su contra en ningún supuesto será posible reabrir la investigación por los mismos hechos, bueno si es cosa decidida no se dan los supuestos de nueva prueba, no será digamos las razones de una falta de diligencia en las investigaciones, entonces pues se cerró el asunto y no se puede volver a reabrir la investigación por esos hechos, ahora una posibilidad de reabrir la investigación luego de expedida la disposición de archivo estado por la deficiente del labor del fiscal, así es, entonces nos preguntamos cuál vendría a ser lo incorrecto de todas las planteadas, constituye cosa decidida si se ha gotado los recursos en su contra y en ningún supuesto será posible reabrir, no hemos dicho que sí hay supuestos, cuáles son esos supuestos nuevos elementos o nuevas pruebas, nuevos elementos por donde convicción o el hecho de acreditar la falta de diligencia de parte del ministerio público en las investigaciones, en la 14 entonces la respuesta correcta es la C, 15, en la 15 hablamos de En la 15 hablamos de otra disposición,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4283.87,
+        "end": 4381.48
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "15": {
+      "keySlide": 45,
+      "transcript": "las investigaciones, en la 14 entonces la respuesta correcta es la C, 15, en la 15 hablamos de En la 15 hablamos de otra disposición, que es la disposición de conclusión de la investigación preparatoria. Entiende a hacer que el trombo proceso común tiene una etapa de investigación preliminar, una investigación preparatoria, y una vez concluida esa investigación preparatoria, es importante que una vez, perdón, que ha concluido la investigación preparatoria, se dé esta disposición. ¿Por qué? Primero, porque permite la conclusión de la suspensión, no. No tiene nada que ver esta disposición de conclusión de la investigación con la prescripción, no va a afectar de ninguna manera. Es fundamental para iniciar el cómputo del plazo para formular requerimiento acusatorio sobre el seguimiento. Sí, el que nos notifiquen de la disposición de conclusión, es el momento desde el cual podemos comenzar a computar los 15 días que tiene la Fiscalía para formular un requerimiento acusatorio o formular un sobreseimiento. Parece que si es la vez, no es necesario apuesto que esta etapa concluya automáticamente. No, no concluya automáticamente. La Fiscalía tiene que señalar que está dándole fin a la etapa de investigación preparatoria, emitir una disposición que además les será notificada las partes. Esta disposición se emite únicamente cuando sea vencido los plazos máximos, no necesariamente la conclusión de la investigación preparatoria lo dice el código expresamente, o cuando empecemos los plazos o cuando ya se obtuvieron previamente o anteriormente los objetivos de esta etapa. Ya sea, digamos, reunido lo suficiente. Entonces, cabe que no es que se tenga que llegar necesariamente a los plazos máximos para considerar que ya concluyó la investigación. Puede ser que concluya antes y es que se lograron los objetivos que se hubieran planteado. Entonces, la que corresponde decir es que es fundamental esta notificación de disposición de conclusión para poder computar el plazo que tiene la Fiscalía para formular un requerimiento acusatorio o un requerimiento de sobreseimiento. Y bien, eso en la 15. La 15 la ve. Esta disposición, entonces, de conclusión de la investigación preparatoria, nos dice que una vez que han vencido los plazos o si ya se alcanzó el objeto, se puede dar por concluida esta etapa. Una vez que se notifica comienzan a computarse los plazos para el requerimiento acusatorio o para el de sobreseimiento. Y hasta aquí puede constituirse alguna de las partes. Y, por lo tanto, si la investigación preparatoria se formó, va finalmente esta conclusión restringir o evitar que pueda constituirse el actor civil. Ha tenido toda la investigación preparatoria perdón desde que se formalizó para constituirse como actor civil. Por lo tanto, cierra, digamos, esta restricción, esta posibilidad de que ya estemos frente a una conclusión y recién se quieran constituir las partes. Muy bien, dice, pasamos a otro tema. Pasamos al tema del estándar probatorio para hablar de la insuficiencia probatoria. La insuficiencia probatoria puede ser una causal de sobreseimiento. Ha sido establecida el artículo 344 del Código Procesal Penal. Que, además, ha sido materia de este acuerdo plenario 7, y en 2023, que nos dice que en el literal D del artículo 344, como causa de sobreseimiento, se encuentra el que no se pueda razonablemente incluir más datos en la investigación. Porque, de repente, las personas fallecieron, el lugar se destruyó, diversos factores. Pero también nos hace ver que corresponder al sobreseimiento si estamos ante una situación de insuficiencia probatoria. Y eso se da porque no se ha alcanzado el estándar suficiente. Que justamente lo establece la sentencia plenaria 1 de hoy, en 2017. Que dice que se puede iniciar diligencia preliminares con una sospecha simple. Que se puede formalizar la investigación preparatoria con una sospecha reveladora. Y entiéndase que, si se va a acusar, se tiene que tener una sospecha suficiente. Entonces, para efectos de formular un requerimiento acusatorio, debemos tener cierto margen, cierto umbral, cierto estándar sobre el tema probatorio. Que lo que, de acuerdo a nuestra jurisprudencia, se establece para una acusación, se requiere una sospecha suficiente. Entiéndase que ese aspecto probatorio pasa por una comprobación racional, donde existe información, datos, huellas, objetos que pueden corroborar, digamos, de alguna manera, o versiones que pueden corroborar determinadas afirmaciones sobre Pero, cuando yo voy a formular la acusación, este estándar de sospecha suficiente implica pues una probabilidad preponderante o prevaleciente de que efectivamente el delito sea cometido y que el sujeto es presuntamente responsable del hecho. Entiéndase que en esta valoración, entre la prueba de cargo, entre la prueba de descargo, se tiene que ver si es que ya no hay más elementos que incorporar y no se trata de ver estadísticamente, sino como dice Tarufo, establecer qué hipótesis es probablemente la más cierta, si es la hipótesis de cargo o la hipótesis de descargo, la que tenga un mayor grado de confirmación para decir que estamos ante una sospecha creditar. Pues, ante ello, regresamos a la pregunta 16.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 4381.48,
+        "end": 4720.63
+      },
+      "conflict": {
+        "key": [
+          "C",
+          "B"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 45,
+      "transcript": "Pues, ante ello, regresamos a la pregunta 16. Y en la pregunta 16, doctor, les dice si los medios probatorios, si los medios de prueba ofrecidos en el requerimiento acusatorio no permiten superar el umbral de sospecha suficiente o probabilidad preponderante, pues si no hay una sospecha suficiente o probabilidad preponderante, se puede pedir el sobreseimiento. Entonces, marcamos en la 16 como correcta la de de dedo.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4720.63,
+        "end": 4748.72
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 45,
+      "transcript": "Vamos ahora a la 17. Los actos de control de acusación en un proceso inmediato. Un proceso inmediato es un proceso rápido, doctor, es que puede darse por flagrancia, por evidencia probatoria, por confesión. Entiéndase que no tiene pues las etapas de un proceso común, justamente es un proceso abreviado donde hay una etapa de incoación del proceso inmediato, una audiencia de incoación del proceso inmediato y una audiencia única de cuicio. La primera etapa intermedia no está en este proceso, sin embargo, los actos que se desarrollan en la etapa intermedia y la etapa de control de acusación básicamente se pueden dar en la etapa de o en la audiencia única de acusamiento. En la audiencia única de acusamiento, la primera parte está dedicada a ver temas de control de acusación formal, material, ofrecimiento de medios probatorios que son los que normalmente se realizarían en la etapa intermedia. Por eso en la 17, la respuesta correcta es la B. Dice no, en un proceso inmediato tenemos una audiencia de incoación del proceso inmediato que el objeto es decidir si se inicia o no el proceso inmediato, pero tenemos también una audiencia única de cuicio, que es una audiencia inaplazable, oral, pública, única, dividida en varias sesiones que debe realizarse en máximo de 72 horas de recibido del experiente, y entiéndase que está formada por dos partes. La primera parte de esa audiencia única de acusamiento es para realizar los actos que corresponden a la etapa de control de acusación o etapa intermedia. Y las partes antes de que se inicia esta audiencia única de juicio tendrán que preparar a sus órganos de prueba, convocarlos, si no están constituidos en actores civiles tendrán que hacerlo antes de que se inicie, o para justamente el inicio, o antes, o para que se inicie esta audiencia única de juicio. Muy bien, entonces, en esta pregunta la respuesta correcta es que los actos de control de acusación se dan en la audiencia única de juicio, en el proceso inmediato. Muy bien, ahora nos vamos a la siguiente pregunta, la 18 y la 18 tiene que ver con el tema de el juicio oral y el objeto de debate. Acuérdense que el objeto de prueba tiene que ver con las afirmaciones que hace la fiscalía, tiene la imputación sosteniendo una serie de elementos que exigen tipo penal, a su vez que de repente se requieren para la punibilidad, y eso va a ser objeto de prueba porque la fiscalía tiene el \"homus probandi\", es el titular de la carga de la prueba. Pero es distinto al objeto de debate. El objeto de debate va estardado por lo que señala además la defensa en cuanto a hechos imperitivos, hechos modificatorios, hechos extintivos o excluyentes de la responsabilidad penal, pues una legítima defensa, una prescripción, una amnistía, una inimputabilidad, son las cuestiones que plantea la defensa y todo eso será objeto de debate en el juicio oral. Para probar lo que diga la fiscalía, para probar lo que dice la defensa, pues hay libertad probatoria, se puede utilizar los medios que prevé el código procesal, pero también podríamos utilizar otros que no están previstos expresamente, y las partes pueden llegar a estipulaciones o convenciones probatorias sobre aquello que no es controvertido, sobre controvertido, sobre aquello que no requiere ser probado, puede haber acuerdos probatorios. Bien, no hay ningún problema en ese sentido, el código lo permite. Y vamos a la 18 que nos pide cuál es la afirmación correcta.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4748.72,
+        "end": 4972.81
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 45,
+      "transcript": "Y vamos a la 18 que nos pide cuál es la afirmación correcta. El objeto de debate está conformado por las afirmaciones realizadas por el Ministerio Público y los hechos impeditivos, modificatorios o extintivos que alegan la defensa. Esa sí, el objeto de debate está conformado por ambos, no por las afirmaciones tanto del Ministerio Público como la defensa. Esa sería la correcta. La conclusión anticipada y adjuicional sólo puede aplicarse cuando la pluralidad de acusados acepta y se conforma. No, la conclusión anticipada y adjuicional puede ser total cuando todos aceptan, pero también podría ser parcial. Algunos acusados podrían conformarse y otros no. Esta es incorrecta. El reexame de la inadmisión de los medioprobatorios puede dar lugar a una decisión negativa que es recurrible, que es recurrible, no. Todo el tema de la admisión de pruebas o inadmisión es irrecurrible, doctor, no hay ningún recurso al respecto. Y la declaración previa del acusado puede ser realizada sin ningún exámenes de validez. Al contrario, cuando se declara, se va a dar lectura a la declaración previa del acusado, se observa si estuvo el fiscal, si estuvo el abogado, a qué hora se hizo, si estaba en pleno uso de sus facultades. Por lo tanto, la correcta sería la A. La correcta sería la A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4972.81,
+        "end": 5046
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 45,
+      "transcript": "Muy bien, pasamos ahora a la 19 y, doctor, tenemos que se hace una pregunta por parte de la fiscalía. Es un caso de homicidio con defensa propia. Entonces, un sujeto ha ejercido su propia defensa y en esas condiciones acaba con la vida de otro. Y el fiscal le hace la siguiente pregunta. ¿En qué forma y dónde ocurrieron los hechos que dieron lugar a la reacción violenta de tomar el arma y disparar? Esa es la pregunta. Y nos dice, ¿Puede o no puede ser objetada? Y en todo caso, que era el juez. Cuando hablamos de preguntas objetables, estamos ante preguntas subgestivas, son aquellas que tienen incorporada la respuesta. Diga si usted estuvo en el lugar, si o no, es para responder positivo o negativamente. Infartinentes, aquellas que no guardan relación con lo que es objeto de pregunta, o lo que deberá ser objeto de pregunta. Complejas aquellas que tienen más de una pregunta. Repetitivas, cuando ya se preguntó y se está volviendo a preguntar al respecto. Ambiguas, cuando están mal redactadas y resultan dudosas, inentendibles. ¿Qué indignas aquellas que puedan afectar algún derecho, como la intimidad, la dignidad de la persona? Pues bien, en este caso, que tenemos en la pregunta 19, es una pregunta compleja, porque en realidad hay dos preguntas. ¿En qué forma se dieron los hechos y dónde ocurrieron los hechos y todo lo ha juntado? Entonces, es una pregunta compleja. ¿Dónde lo que hará el juez? Es ordenar que se reformule. Es compleja y que se reformule, con lo cual en la 19 la respuesta correcta sería la D. Compleja y que se reformule.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5046,
+        "end": 5149
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 45,
+      "transcript": "Bien, 20. Es una condición para considerar cuando el juez plantea la tesis de desvinculación. Es una condición para la tesis de desvinculación. La tesis de desvinculación, doctor, se basa en el yuranoviculia. El juez se puede desvincular de la calificación jurídica, el juez conoce más derecho que cualquiera, sin modificar la prueba, sin modificar los hechos. Y también puede desvincularse de la pena, imponiendo una pena más grave de modo excepcional, siempre que la pena solicitada por el fiscal no esté de acuerdo a la legalidad. Esta tesis de desvinculación se da una vez que concluye el debate probatorio durante el cuicio. Se puede imponer una pena más grave de la que el fiscal requirió, si es que hubo alguna afectación al principio de la legalidad. El que se pueda variar la calificación jurídica no implica modificar los hechos, no se puede. Sobre los hechos hay una congruencia absoluta. Se puede cambiar por delitos que son homogéneos, que protegen el mismo bien jurídico, por fórmulas más favorables y siempre debe comunicarse a las partes. No se comunica a las partes cuando ya es algo que la defensa hubiera puesto a discusión, cuando sea una situación que es favorable, cuando no modifique los hechos y se trate del mismo tipo de delitos. Entonces, serán determinadas condiciones para efectos de que se pueda dar la desvinculación y dice que condición es posible para que el juez plantee la tesis de desvinculación. Dice comprender hechos relativamente diferentes, no, los hechos tienen que ser los mismos, no se pueden cambiar de ninguna manera. Se trata de delitos que protegen el mismo bien jurídico, bueno, sí es una condición de que sean Bueno, sí, es una condición de que sean delitos homogéneos que requiere actividad probatoria adicional, ya no, porque se da justamente cuando ya concluyó la etapa probatoria y se realiza antes de pedir sentencias. Se puede realizar efectivamente antes en la etapa final del juicio y eventualmente podrían darse en la propia sentencia bajo lo que se llama la determinación alternativa. Entonces, la condición sería la B.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 5149,
+        "end": 5280.08
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    }
+  },
+  "ranking": {
+    "entries": [
+      {
+        "place": 2,
+        "score": null,
+        "points": 19,
+        "name": "Roni",
+        "at": 3769.6
+      },
+      {
+        "place": 4,
+        "score": null,
+        "points": 17,
+        "name": "Flor Guerrero",
+        "at": 3779.7200000000003
+      }
+    ],
+    "at": 3769.6,
+    "end": 3791.7200000000003,
+    "basis": "nota",
+    "max": 20,
+    "pointsPerCorrect": null
+  },
+  "duration": 7400.756825,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "El motor local no pudo transcribir este tramo de la grabación. Verificación cruzada: 7 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 15. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1558 tramos con marcas de tiempo. Claves por confirmar: 20. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.772 s, extracción 20.549 s, transcripción 2702.065 s, análisis 0.449 s. Tramos de voz · 0 reutilizados de caché, 25 nuevos, 1 fallidos.",
+  "processing": {
+    "at": "2026-12-16T18:25:39.631Z",
+    "timings": {
+      "lectura": 0.772,
+      "extraccion": 20.549,
+      "transcripcion": 2702.065,
+      "analisis": 0.449,
+      "total": 2723.8
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 25,
+      "failed": 1,
+      "windows": 26,
+      "total": 1558,
+      "gaps": 1
+    },
+    "engine": "whisper-local"
+  },
+  "history": []
+}
