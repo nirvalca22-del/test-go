@@ -5,8 +5,8 @@ en los servidores de GitHub, sin que tu PC esté encendida. Revisa la carpeta ca
 
 ## Cómo ordena la videoteca
 
-1. Si en la carpeta hay un **ZIP** (por ejemplo el `OneDrive_1_14-12-2026.zip` que bajaste de OneDrive), TEST-GO lo descarga
-   y lo descomprime en el servidor de GitHub.
+1. Si en la carpeta hay un **ZIP** (por ejemplo el `OneDrive_1_14-12-2026.zip` que bajaste de OneDrive), TEST-GO lee su índice
+   desde Drive sin bajarlo entero y trae un simulacro a la vez al servidor de GitHub (si Google no deja leerlo por partes, lo baja entero).
 2. Junta en un mismo simulacro los archivos que tienen **la misma fecha** en el nombre (o en el nombre de su carpeta).
 3. Los ordena del más antiguo al más reciente y los numera 1, 2, 3…: `1) Resolucion Simulacro Penal (29-5-25)`,
    `2) Resolucion Simulacro Penal (12-6-25)`, etc. Ese es el título del simulacro en TEST-GO.
@@ -34,7 +34,8 @@ materia), crea en GitHub la variable `TESTGO_NOMBRE_SIMULACRO`.
 ## Configuración (una sola vez, unos 10 minutos)
 
 1. **Repositorio.** En la cuenta de GitHub de SIMULA-GO (`nirvalca22-del`) crea un repositorio nuevo llamado `test-go`
-   (público, para que GitHub Actions sea gratis; vacío, sin README). SIMULA-GO queda intacto. Para subir el código, en una PC con Git:
+   (público, para que GitHub Actions sea gratis; vacío, sin README). SIMULA-GO queda intacto. Claude puede subir el código
+   si GitHub está conectado en Claude; si no, en una PC con Git:
    ```
    git clone TEST-GO_historial.bundle test-go
    cd test-go
