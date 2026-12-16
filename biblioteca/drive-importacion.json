@@ -21,7 +21,14 @@
       "exam": "50aad61b-e935-41fb-be01-b7c41340c3ec"
     }
   },
-  "failed": {},
+  "failed": {
+    "1MYBmxl5nBmxO6YEQqxFfWeVXayG2jZqS": {
+      "name": "OneDrive_1_14-12-2026.zip",
+      "attempts": 1,
+      "error": "El archivo no es un ZIP válido o está incompleto. (Drive informa 8117982510 bytes; termina en 006500000072000000610000006100000060000000a60000).",
+      "at": "2026-12-16T22:37:39.426Z"
+    }
+  },
   "numbers": {
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-01-28": 1,
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-01-30": 2,
