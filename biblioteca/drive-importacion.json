@@ -24,21 +24,21 @@
   "failed": {
     "1MYBmxl5nBmxO6YEQqxFfWeVXayG2jZqS": {
       "name": "OneDrive_1_14-12-2026.zip",
-      "attempts": 2,
+      "attempts": 3,
       "error": "El archivo no es un ZIP válido o está incompleto.",
-      "at": "2026-12-16T20:01:56.625Z"
+      "at": "2026-12-16T20:58:28.215Z"
     },
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-02-08": {
       "name": "6) Resolucion Simulacro Penal (8-2-25)",
-      "attempts": 1,
+      "attempts": 2,
       "error": "La clase supera el máximo de 150 minutos.",
-      "at": "2026-12-16T20:02:02.654Z"
+      "at": "2026-12-16T20:58:34.105Z"
     },
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-02-13": {
       "name": "8) Resolucion Simulacro Penal (13-2-25)",
-      "attempts": 1,
+      "attempts": 2,
       "error": "La clase supera el máximo de 150 minutos.",
-      "at": "2026-12-16T20:02:03.031Z"
+      "at": "2026-12-16T20:58:34.584Z"
     }
   },
   "numbers": {
