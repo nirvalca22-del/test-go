@@ -115,16 +115,21 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         const dir=keep?join(keep,archive.id):join(work,archive.id);
         const marker=keep?join(keep,archive.id+'.extraido'):null;
         const indexPath=join(keep||work,archive.id+'.indice.json');
+        let zipOpened=null;
         if(marker&&await exists(marker)){
           log('Se usa lo ya extraído de «'+archive.name+'» en una pasada anterior.');
           if(await exists(indexPath)) remote.set(archive.id,{index:await readJson(indexPath,{}),open:null});
-        }else if(drive.zip){
+        }else if(drive.zip&&await drive.zip(archive.id).then(opened=>{zipOpened=opened;return true;},error=>{
+          if(!error?.noRange) throw error;
+          log('No se pudo leer «'+archive.name+'» por partes ('+error.message+'); se descarga entero.');
+          return false;
+        })){
           // Sin bajar el ZIP entero: se lee su índice y se deja una marca vacía por archivo; cada simulacro
           // se descarga recién cuando le toca y se borra al terminar.
           await rm(dir,{recursive:true,force:true});
           await mkdir(dir,{recursive:true});
           log('Leyendo el índice de «'+archive.name+'» sin descargarlo entero.');
-          const opened=await drive.zip(archive.id);
+          const opened=zipOpened;
           const index={};
           for(const entry of opened.entries){
             if(entry.directory||!wanted(entry.name)) continue;

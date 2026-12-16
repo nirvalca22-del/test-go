@@ -5,6 +5,8 @@ import {execFile} from 'node:child_process';
 import {mkdir,rm,stat} from 'node:fs/promises';
 import {dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {Readable} from 'node:stream';
+import {parseEntries} from './zip.mjs';
 
 const HELPER=fileURLToPath(new URL('../scripts/drive-publica.py',import.meta.url));
 
@@ -18,7 +20,7 @@ function runHelper(python,args,{signal}={}){
   });
 }
 
-export function createPublicDriveFolder({python='python3',run=runHelper}={}){
+export function createPublicDriveFolder({python='python3',run=runHelper,request=fetch}={}){
   async function list(id){
     const rows=JSON.parse(await run(python,['listar',id]));
     // Igual que con la cuenta de servicio: archivos de la carpeta y de sus subcarpetas directas.
@@ -34,5 +36,29 @@ export function createPublicDriveFolder({python='python3',run=runHelper}={}){
     catch(error){await rm(path,{force:true});throw error;}
     return path;
   }
-  return {email:'el enlace público de la carpeta',folder,list,download};
+  // ZIP leído por partes (Range), igual que con la cuenta vinculada: solo el índice y luego cada simulacro.
+  // Si Google no lo permite (por ejemplo, una página de aviso), se marca noRange y se baja el ZIP entero.
+  async function zip(id){
+    const url='https://drive.usercontent.google.com/download?id='+encodeURIComponent(id)+'&export=download&confirm=t';
+    const noRange=text=>Object.assign(new Error(text),{noRange:true});
+    async function ranged(start,end){
+      const response=await request(url,{headers:{range:'bytes='+start+'-'+end}});
+      if(response.status!==206){await response.body?.cancel?.();throw noRange('Drive no permitió leer el ZIP por partes ('+response.status+').');}
+      return response;
+    }
+    const first=await ranged(0,0);
+    const size=Number(String(first.headers.get('content-range')||'').split('/')[1]);
+    await first.arrayBuffer();
+    if(!(size>0)) throw noRange('Drive no informó el tamaño del ZIP.');
+    async function read(position,length){
+      if(length<=0) return Buffer.alloc(0);
+      for(let attempt=1;;attempt++){
+        try{return Buffer.from(await (await ranged(position,Math.min(size,position+length)-1)).arrayBuffer());}
+        catch(error){if(attempt>=3||error.noRange) throw error;await new Promise(done=>setTimeout(done,2000*attempt));}
+      }
+    }
+    const stream=async(start,end)=>Readable.fromWeb((await ranged(start,end)).body);
+    return {size,entries:await parseEntries(read,size),read,stream};
+  }
+  return {email:'el enlace público de la carpeta',folder,list,download,zip};
 }

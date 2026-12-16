@@ -160,3 +160,31 @@ test('con poco disco se detiene antes del siguiente simulacro y lo dice claro',a
   const state=JSON.parse(await readFile(join(root,'drive-importacion.json'),'utf8'));
   assert.deepEqual(state.failed,{},'la falta de espacio no cuenta como intento fallido');
 });
+
+test('en la nube, con la carpeta pública, también se baja un simulacro a la vez (y si no se puede, el ZIP entero)',async()=>{
+  const {createPublicDriveFolder}=await import('../server/drive-publica.mjs');
+  const {importFromDrive}=await import('../server/drive-import.mjs');
+  const zip=await makeZip({'A/Simulacro 29-5-25.mp4':'v1','A/Simulacro 29-5-25 preguntas.pdf':'q1','A/Simulacro 12-6-25.mp4':'v2','A/Simulacro 12-6-25 preguntas.pdf':'q2'});
+  const data=await readFile(zip);
+  for(const ranges of [true,false]){
+    let whole=0;
+    const request=async(url,options={})=>{
+      const match=String(options.headers?.range||'').match(/bytes=(\d+)-(\d+)/);
+      if(!ranges||!match) return new Response('<html>aviso</html>',{status:200});
+      const start=Number(match[1]),end=Number(match[2]);
+      return new Response(data.subarray(start,end+1),{status:206,headers:{'content-range':`bytes ${start}-${end}/${data.length}`}});
+    };
+    const run=async(python,args)=>{
+      if(args[0]==='listar') return JSON.stringify([{id:'zipA',name:'OneDrive.zip',folder:null,depth:0}]);
+      whole++;await writeFile(args[2],data);return '';
+    };
+    const drive=createPublicDriveFolder({run,request});
+    const root=await mkdtemp(join(tmpdir(),'tg-pub-'));
+    const seen=[];
+    const summary=await importFromDrive({drive,folder:'carpeta',root,repository:createRepository(root),providers:{},limit:2,
+      keep:join(root,'cache'),processVideo:async args=>{seen.push(await readFile(args.source,'utf8'));return {exam:{titulo_simulacro:'x',preguntas:[]},duration:60};}});
+    assert.equal(summary.imported.length,2);
+    assert.deepEqual(seen,['v1','v2']);
+    assert.equal(whole,ranges?0:1,ranges?'no baja el ZIP entero':'sin lectura por partes, lo baja entero');
+  }
+});

@@ -7,10 +7,11 @@
 // TESTGO_NOMBRE_SIMULACRO (nombre base, «Resolucion Simulacro Penal» por omisión) y TESTGO_MINUTOS_POR_PASADA
 // (tiempo máximo de una pasada antes de dejar el resto para la siguiente, 300 por omisión) y TESTGO_DRIVE_CACHE
 // (carpeta que se conserva entre pasadas con lo extraído de los ZIP y aún no importado).
-import {resolve} from 'node:path';
+import {join,resolve} from 'node:path';
 import {createDriveFolder,folderId} from '../server/drive-folder.mjs';
 import {createPublicDriveFolder} from '../server/drive-publica.mjs';
-import {importFromDrive} from '../server/drive-import.mjs';
+import {importFromDrive,STATE_FILE} from '../server/drive-import.mjs';
+import {readJson,atomicJson} from '../server/repository.mjs';
 import {createRepository} from '../server/repository.mjs';
 import {createProviders} from '../server/providers.mjs';
 import {processClass} from '../server/pipeline.mjs';
@@ -32,11 +33,20 @@ catch(error){fail(error.message);}
 console.log('Leyendo la carpeta de Drive con '+(env.GOOGLE_SERVICE_ACCOUNT?'la cuenta de servicio '+drive.email:drive.email)+'.');
 let summary;
 try{
-  summary=await importFromDrive({drive,folder,root,repository:createRepository(root),providers,
+  summary=await importFromDrive({drive,folder,root,repository:createRepository(root),providers:{...providers,failOnLimit:true},
   processVideo:processClass,limit:Math.max(1,Math.min(20,Number(env.TESTGO_DRIVE_POR_PASADA)||4)),
   maxDuration:Math.max(60,Math.min(180,Number(env.MAX_VIDEO_MINUTES)||150))*60,log:text=>console.log(text),
   label:env.TESTGO_NOMBRE_SIMULACRO??'Resolucion Simulacro Penal',deadline:started+minutes*60000,keep:env.TESTGO_DRIVE_CACHE?resolve(env.TESTGO_DRIVE_CACHE):null});
 }catch(error){fail(error.message);}
+// El límite del plan de Groq no es un error del simulacro: lo transcrito queda en la caché y la próxima pasada sigue.
+const limited=summary.failed.filter(row=>/l[ií]mite de uso/.test(row.error));
+if(limited.length){
+  const stateFile=join(root,STATE_FILE);
+  const state=await readJson(stateFile,{done:{},failed:{}});
+  for(const [key,row] of Object.entries(state.failed||{})) if(/l[ií]mite de uso/.test(row.error||'')) delete state.failed[key];
+  await atomicJson(stateFile,state);
+  console.log('Groq llegó al límite de su plan; lo pendiente sigue en la próxima pasada.');
+}
 console.log('Importadas: '+summary.imported.length+' · con errores: '+summary.failed.length+' · pendientes al empezar: '+summary.found+'.');
 if(env.GITHUB_STEP_SUMMARY){
   const {appendFile}=await import('node:fs/promises');
@@ -45,4 +55,4 @@ if(env.GITHUB_STEP_SUMMARY){
     ...(summary.skipped||[]).map(row=>'- ⏭️ Fecha '+row.date+' sin importar (no forman un simulacro claro): '+row.files.join(', ')),summary.found?'':'No había clases nuevas.'];
   await appendFile(env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(summary.failed.length&&!summary.imported.length) process.exitCode=1;
+if(summary.failed.length>limited.length&&!summary.imported.length) process.exitCode=1;
