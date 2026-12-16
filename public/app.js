@@ -278,7 +278,8 @@ if(!portable){
 function videotecaSection(){
   return `<section class="surface flow videoteca" id="videoteca-panel" aria-labelledby="videoteca-title">
     <h2 id="videoteca-title">Importar desde la videoteca de Drive</h2>
-    <p class="muted">Lee tu carpeta «VIDEOTECA PARA TEST-GO», descomprime los ZIP, ordena los simulacros del más antiguo al más reciente y los importa uno por uno. Puedes seguir usando TEST-GO mientras trabaja; si se corta, vuelve a pulsar el botón y sigue donde quedó.</p>
+    <p class="muted">Lee tu carpeta «VIDEOTECA PARA TEST-GO», ordena los simulacros del más antiguo al más reciente y los importa uno por uno. No baja el ZIP entero: trae de Drive solo el simulacro que toca y lo borra de la PC al terminar. Puedes seguir usando TEST-GO mientras trabaja; si se corta, vuelve a pulsar el botón y sigue donde quedó.</p>
+    <p class="muted small">Versión 1.0.1</p>
     <ul id="videoteca-needs" class="videoteca-needs"></ul>
     <form id="keys-form" class="fields keys-form" hidden>
       <label>Clave de Groq (obligatoria, para transcribir las clases)<input name="groq" autocomplete="off" spellcheck="false" placeholder="gsk_…"></label>
