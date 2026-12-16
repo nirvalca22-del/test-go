@@ -226,3 +226,23 @@ test('lee una carpeta compartida con enlace público sin cuenta de servicio',asy
   const failing=createPublicDriveFolder({run:async()=>{throw new Error('compártelo como «Cualquier persona con el enlace»');}});
   await assert.rejects(failing.list('raiz'),/Cualquier persona con el enlace/);
 });
+
+test('nombra cada simulacro por su materia, según las carpetas del ZIP',async()=>{
+  const {packagesIn,simulacroName,subjectLabel}=await import('../server/drive-archive.mjs');
+  const {mkdir}=await import('node:fs/promises');
+  const dir=await mkdtemp(join(tmpdir(),'tg-materia-'));
+  const put=async path=>{await mkdir(join(dir,path,'..'),{recursive:true});await writeFile(join(dir,path),'x');};
+  await put('01 SIMULACRO PENAL/02. PENAL Y PROCESAL PENAL/(28. 01.25) SIMULACRO PENAL.mp4');
+  await put('01 SIMULACRO PENAL/02. PENAL Y PROCESAL PENAL/(28.01.25) Simulacro (Sin marcar).pdf');
+  await put('02 SIMULACRO CIVIL/02. CIVIL Y PROCESAL CIVIL/(30.01.25) Simulacro.mp4');
+  await put('02 SIMULACRO CIVIL/02. CIVIL Y PROCESAL CIVIL/(30.01.25) Simulacro (Sin marcar).pdf');
+  await put('03 TEMAS GENERALES/02. D° CONSTITUCIONAL - GAG/(01.02.25) SIMULACRO Constitucional.mp4');
+  await put('03 TEMAS GENERALES/02. D° CONSTITUCIONAL - GAG/(01.02.25) Simulacro (Sin marcar).pdf');
+  await put('03 TEMAS GENERALES/03. ACTO Y PROCEDIMIENTOS ADM - CAG/(08.02.25) SIMULACRO TEMAS GENERALES.mp4');
+  await put('03 TEMAS GENERALES/03. ACTO Y PROCEDIMIENTOS ADM - CAG/(08.02.25) Resolución Simulacro Penal y PPenal.pdf');
+  const {packages}=await packagesIn(dir);
+  assert.deepEqual(packages.map(pack=>[pack.date,pack.subject]),
+    [['2025-01-28','Penal'],['2025-01-30','Civil'],['2025-02-01','Constitucional'],['2025-02-08','Temas Generales']]);
+  assert.equal(simulacroName(2,'2025-01-30',subjectLabel('Resolucion Simulacro Penal','Civil')),'2) Resolucion Simulacro Civil (30-1-25)');
+  assert.equal(subjectLabel('Resolucion Simulacro Penal',null),'Resolucion Simulacro Penal');
+});

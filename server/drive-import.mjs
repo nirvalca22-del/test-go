@@ -12,7 +12,7 @@ import {readJson,atomicJson} from './repository.mjs';
 import {normalizeMeta} from './review.mjs';
 import {probe,joinAudio} from './media.mjs';
 import {readPdf,questionsFromPdf} from './documents.mjs';
-import {extractArchive,packagesIn,simulacroName,orderedNames,wanted} from './drive-archive.mjs';
+import {extractArchive,packagesIn,simulacroName,subjectLabel,orderedNames,wanted} from './drive-archive.mjs';
 import {extractRemoteEntry,safePath} from './zip.mjs';
 
 export const STATE_FILE='drive-importacion.json';
@@ -180,9 +180,9 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
           continue;
         }
         for(const pack of pending){
-          const {date,files:inside,documents,...paths}=pack;
+          const {date,files:inside,documents,subject,...paths}=pack;
           (documents||[]).forEach((path,index)=>{paths['document'+index]=path;});
-          units.push({key:archive.id+':'+date,date,group:'diario',origin:archive.name,local:paths,
+          units.push({key:archive.id+':'+date,date,subject,group:'diario',origin:archive.name,local:paths,
             originals:inside.map(file=>file.name),archive:archive.id,localFiles:inside.map(file=>file.path)});
         }
       }catch(error){
@@ -207,7 +207,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
     for(const unit of units.slice(0,limit)){
       signal?.throwIfAborted();
       if(now().getTime()>deadline){log('Se acabó el tiempo de esta pasada; lo demás sigue en la próxima.');break;}
-      const title=label?simulacroName(state.numbers[unit.key],unit.date,label):unit.fallbackTitle;
+      const title=label?simulacroName(state.numbers[unit.key],unit.date,subjectLabel(label,unit.subject)):unit.fallbackTitle;
       const staging=await mkdtemp(join(work,'clase-'));
       try{
         let paths={...unit.local};

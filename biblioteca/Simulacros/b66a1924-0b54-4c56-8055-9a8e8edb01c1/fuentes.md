@@ -1,4 +1,4 @@
-# Fuentes · 3) Resolucion Simulacro Penal (1-2-25)
+# Fuentes · 3) Resolucion Simulacro Constitucional (1-2-25)
 
 ## Clase transcrita
 

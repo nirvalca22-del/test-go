@@ -14,26 +14,26 @@
   },
   {
     "numero": 2,
-    "nombre": "2) Resolucion Simulacro Penal (30-1-25)",
+    "nombre": "2) Resolucion Simulacro Civil (30-1-25)",
     "fecha": "2025-01-30",
     "origen": "OneDrive_1_14-12-2026.zip",
     "simulacro": "64fe7cd1-3fcb-4279-abfd-480e25c73e7f",
     "archivos": {
-      "(30.01.25) Simulacro (Sin marcar).pdf": "2) Resolucion Simulacro Penal (30-1-25) PREG.pdf",
-      "(30.01.25) Simulacro.mp4": "2) Resolucion Simulacro Penal (30-1-25).mp4"
+      "(30.01.25) Simulacro (Sin marcar).pdf": "2) Resolucion Simulacro Civil (30-1-25) PREG.pdf",
+      "(30.01.25) Simulacro.mp4": "2) Resolucion Simulacro Civil (30-1-25).mp4"
     },
     "preguntas": 20
   },
   {
     "numero": 3,
-    "nombre": "3) Resolucion Simulacro Penal (1-2-25)",
+    "nombre": "3) Resolucion Simulacro Constitucional (1-2-25)",
     "fecha": "2025-02-01",
     "origen": "OneDrive_1_14-12-2026.zip",
     "simulacro": "b66a1924-0b54-4c56-8055-9a8e8edb01c1",
     "archivos": {
-      "(01.02.25) SIMULACRO Constitucional.mp4": "3) Resolucion Simulacro Penal (1-2-25).mp4",
-      "(01.02.25) SIMULACRO Constitucional.pdf": "3) Resolucion Simulacro Penal (1-2-25) PPT.pdf",
-      "(01.02.25) Simulacro (Sin marcar).pdf": "3) Resolucion Simulacro Penal (1-2-25) PREG.pdf"
+      "(01.02.25) SIMULACRO Constitucional.mp4": "3) Resolucion Simulacro Constitucional (1-2-25).mp4",
+      "(01.02.25) SIMULACRO Constitucional.pdf": "3) Resolucion Simulacro Constitucional (1-2-25) PPT.pdf",
+      "(01.02.25) Simulacro (Sin marcar).pdf": "3) Resolucion Simulacro Constitucional (1-2-25) PREG.pdf"
     },
     "preguntas": 30
   },
