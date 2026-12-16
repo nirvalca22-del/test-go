@@ -86,10 +86,17 @@ test('el botón de la PC importa la videoteca con el permiso de Drive ya dado',a
   const zip=await makeZip({'OneDrive/Simulacro 29-5-25/clase.mp4':'v1','OneDrive/Simulacro 29-5-25/preguntas.pdf':'q1','OneDrive/Simulacro 29-5-25/ppt.pdf':'s1',
     'OneDrive/Resolucion 12.06.2025.mp4':'v2','OneDrive/Resolucion 12.06.2025 preguntas.pdf':'q2'});
   const data=await readFile(zip);
+  let served=0;
   const request=async(url,options={})=>{
     assert.equal(options.headers.authorization,'Bearer token-del-creador');
     const parsed=new URL(url),q=parsed.searchParams.get('q');
-    if(url.includes('alt=media')) return new Response(data);
+    if(url.includes('alt=media')){
+      const match=String(options.headers.range||'').match(/bytes=(\d+)-(\d*)/);
+      assert.ok(match,'el ZIP no se descarga entero');
+      const start=Number(match[1]),end=match[2]?Number(match[2])+1:data.length;
+      served+=end-start;
+      return new Response(data.subarray(start,end),{status:206});
+    }
     if(url.includes('fields=size')) return Response.json({size:String(data.length)});
     if(q) return Response.json({files:[{id:'zipA',name:'OneDrive_1_14-12-2026.zip',mimeType:'application/zip',size:String(data.length)}]});
     return Response.json({id:'carpeta',name:'VIDEOTECA PARA TEST-GO',mimeType:FOLDER});
@@ -97,7 +104,8 @@ test('el botón de la PC importa la videoteca con el permiso de Drive ya dado',a
   const root=await mkdtemp(join(tmpdir(),'tg-vid-'));
   const env={GROQ_API_KEY:'gsk_x',TESTGO_DRIVE_CARPETA:'carpetaVideoteca1'};
   const titles=[];let imported=0;
-  const processVideo=async args=>{titles.push(args.title);return {exam:{titulo_simulacro:'x',preguntas:[]},duration:60};};
+  const contents=[];
+  const processVideo=async args=>{titles.push(args.title);contents.push(await readFile(args.source,'utf8'));return {exam:{titulo_simulacro:'x',preguntas:[]},duration:60};};
   const drive={status:async()=>({connected:true,role:'creador',email:'creador@gmail.com'}),accessToken:async()=>'token-del-creador'};
   const videoteca=createVideoteca({env,drive,root,repository:createRepository(root),providers:()=>({transcriptionReady:true,analysisReady:false}),
     processVideo,maxDuration:9000,engine:async()=>true,request,onImported:()=>{imported++;},spaceCheck:async()=>({bavail:1e9,bsize:4096})});
@@ -109,6 +117,7 @@ test('el botón de la PC importa la videoteca con el permiso de Drive ya dado',a
   assert.equal(done.error,'');
   assert.deepEqual(titles,['1) Resolucion Simulacro Penal (29-5-25)','2) Resolucion Simulacro Penal (12-6-25)']);
   assert.equal(done.imported,2);
+  assert.deepEqual(contents,['v1','v2'],'cada simulacro recibe su propio video completo');
   assert.ok(imported>=2);
   assert.ok(done.lines.some(line=>line.includes('Terminó: 2')));
   assert.deepEqual(JSON.parse(await readFile(join(root,'videoteca-tarea.json'),'utf8')),{running:false});
@@ -124,4 +133,30 @@ test('sin clave de Groq ni Drive vinculado, el botón dice qué falta',async()=>
   const withDrive=createVideoteca({env:{},drive:{status:async()=>({connected:true,role:'creador',email:'c@gmail.com'})},root,repository:createRepository(root),
     providers:()=>({transcriptionReady:false}),processVideo:async()=>{},engine:async()=>true});
   await assert.rejects(withDrive.start(),/clave de Groq/);
+});
+
+test('con poco disco se detiene antes del siguiente simulacro y lo dice claro',async()=>{
+  const zip=await makeZip({'OneDrive/Simulacro 29-5-25/clase.mp4':'v1','OneDrive/Simulacro 29-5-25/preguntas.pdf':'q1'});
+  const data=await readFile(zip);
+  const request=async(url,options={})=>{
+    const q=new URL(url).searchParams.get('q');
+    if(url.includes('alt=media')){
+      const [,a,b]=options.headers.range.match(/bytes=(\d+)-(\d+)/);
+      return new Response(data.subarray(Number(a),Number(b)+1),{status:206});
+    }
+    if(url.includes('fields=size')) return Response.json({size:String(data.length)});
+    if(q) return Response.json({files:[{id:'zipA',name:'OneDrive.zip',mimeType:'application/zip',size:String(data.length)}]});
+    return Response.json({id:'carpeta',name:'VIDEOTECA PARA TEST-GO',mimeType:FOLDER});
+  };
+  const root=await mkdtemp(join(tmpdir(),'tg-vid3-'));
+  let called=0;
+  const videoteca=createVideoteca({env:{GROQ_API_KEY:'gsk_x'},drive:{status:async()=>({connected:true,role:'creador',email:'c@gmail.com'}),accessToken:async()=>'t'},
+    root,repository:createRepository(root),providers:()=>({transcriptionReady:true}),processVideo:async()=>{called++;},engine:async()=>true,request,
+    spaceCheck:async()=>({bavail:1024,bsize:1024**2})});
+  await videoteca.start();await videoteca.wait();
+  const done=await videoteca.status();
+  assert.match(done.error,/espacio en el disco para el siguiente simulacro/);
+  assert.equal(called,0);
+  const state=JSON.parse(await readFile(join(root,'drive-importacion.json'),'utf8'));
+  assert.deepEqual(state.failed,{},'la falta de espacio no cuenta como intento fallido');
 });

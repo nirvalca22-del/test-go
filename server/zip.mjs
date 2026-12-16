@@ -2,7 +2,7 @@
 // Lee el directorio central (también ZIP64, para archivos de más de 4 GB) y extrae cada entrada
 // con su nombre; solo «guardado» (0) y «deflate» (8), que es lo que usan OneDrive y Windows.
 import {createReadStream,createWriteStream} from 'node:fs';
-import {mkdir,open,rm} from 'node:fs/promises';
+import {mkdir,open,rename,rm,stat} from 'node:fs/promises';
 import {dirname,isAbsolute,join,normalize,sep} from 'node:path';
 import {pipeline} from 'node:stream/promises';
 import {createInflateRaw} from 'node:zlib';
@@ -27,8 +27,16 @@ export async function zipEntries(file){
   const handle=await open(file,'r');
   try{
     const {size}=await handle.stat();
+    return await parseEntries((position,length)=>readAt(handle,position,length),size);
+  }finally{await handle.close();}
+}
+
+// read(posición,largo) → Buffer: sirve para un archivo en disco o para uno en Drive leído por partes,
+// sin bajarlo entero (solo el final del ZIP, donde está su índice).
+export async function parseEntries(read,size){
+  {
     const tailLength=Math.min(size,65557);
-    const tail=await readAt(handle,size-tailLength,tailLength);
+    const tail=await read(size-tailLength,tailLength);
     let at=-1;
     for(let index=tail.length-22;index>=0;index--) if(tail.readUInt32LE(index)===EOCD){at=index;break;}
     if(at<0) throw new Error('El archivo no es un ZIP válido o está incompleto.');
@@ -36,13 +44,13 @@ export async function zipEntries(file){
     if(count===0xffff||centralSize===0xffffffff||centralOffset===0xffffffff){
       const locator=at-20;
       if(locator<0||tail.readUInt32LE(locator)!==LOCATOR64) throw new Error('El ZIP64 no trae su localizador.');
-      const record=await readAt(handle,Number(tail.readBigUInt64LE(locator+8)),56);
+      const record=await read(Number(tail.readBigUInt64LE(locator+8)),56);
       if(record.readUInt32LE(0)!==EOCD64) throw new Error('El ZIP64 está dañado.');
       count=Number(record.readBigUInt64LE(32));
       centralSize=Number(record.readBigUInt64LE(40));
       centralOffset=Number(record.readBigUInt64LE(48));
     }
-    const central=await readAt(handle,centralOffset,centralSize);
+    const central=await read(centralOffset,centralSize);
     const entries=[];
     let position=0;
     for(let index=0;index<count;index++){
@@ -69,7 +77,7 @@ export async function zipEntries(file){
       position=extraEnd+commentLength;
     }
     return entries;
-  }finally{await handle.close();}
+  }
 }
 
 // Ruta segura dentro de la carpeta de destino (rechaza «..» y rutas absolutas).
@@ -107,4 +115,28 @@ export async function extractZip(file,dir,{keep=()=>true,signal}={}){
     }
   }finally{await handle.close();}
   return written;
+}
+
+// Saca una sola entrada de un ZIP que está en otro lado (Drive): read lee la cabecera local y
+// stream(inicio,fin) entrega los bytes comprimidos de esa entrada. Solo baja lo de esa entrada.
+export async function extractRemoteEntry({read,stream},entry,target,{signal}={}){
+  if(entry.flags&1) throw new Error('El ZIP está protegido con contraseña: «'+entry.name+'».');
+  if(entry.method!==0&&entry.method!==8) throw new Error('Formato de compresión no admitido en «'+entry.name+'».');
+  const local=await read(entry.offset,30);
+  if(local.length<30||local.readUInt32LE(0)!==LOCAL) throw new Error('El ZIP está dañado en «'+entry.name+'».');
+  const start=entry.offset+30+local.readUInt16LE(26)+local.readUInt16LE(28);
+  await mkdir(dirname(target),{recursive:true});
+  const part=target+'.part';
+  try{
+    if(!entry.compressed) await (await open(part,'w')).close();
+    else{
+      const source=await stream(start,start+entry.compressed-1,signal);
+      if(entry.method===0) await pipeline(source,createWriteStream(part),{signal});
+      else await pipeline(source,createInflateRaw(),createWriteStream(part),{signal});
+    }
+    const {size}=await stat(part);
+    if(size!==entry.size) throw new Error('La descarga de «'+entry.name+'» se cortó; vuelve a pulsar Importar para seguir.');
+    await rename(part,target);
+  }catch(error){await rm(part,{force:true});throw error;}
+  return target;
 }

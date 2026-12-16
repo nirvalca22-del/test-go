@@ -5,14 +5,15 @@
 import {mkdir,mkdtemp,readdir,rm,stat,writeFile} from 'node:fs/promises';
 import {randomUUID} from 'node:crypto';
 import {tmpdir} from 'node:os';
-import {extname,join} from 'node:path';
+import {dirname,extname,join} from 'node:path';
 import {categories} from '../public/categories.js';
 import {pairFiles,pairTitle} from './inbox.mjs';
 import {readJson,atomicJson} from './repository.mjs';
 import {normalizeMeta} from './review.mjs';
 import {probe,joinAudio} from './media.mjs';
 import {readPdf,questionsFromPdf} from './documents.mjs';
-import {extractArchive,packagesIn,simulacroName,orderedNames} from './drive-archive.mjs';
+import {extractArchive,packagesIn,simulacroName,orderedNames,wanted} from './drive-archive.mjs';
+import {extractRemoteEntry,safePath} from './zip.mjs';
 
 export const STATE_FILE='drive-importacion.json';
 const ROLES=['media','questionnaire','presentation','transcript','extraAudio'];
@@ -99,6 +100,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
   try{
     // 1 · Unidades: paquetes de cada ZIP pendiente y clases sueltas.
     const units=[];
+    const remote=new Map();
     // Fechas ya tomadas (importadas o en cola) por cada ZIP: el mismo simulacro en dos ZIP se importa una sola vez,
     // aunque los dos ZIP se llamen igual (cada uno se reconoce por su ID de Drive, no por su nombre).
     const claimed=new Map();
@@ -112,8 +114,29 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
       try{
         const dir=keep?join(keep,archive.id):join(work,archive.id);
         const marker=keep?join(keep,archive.id+'.extraido'):null;
-        if(marker&&await exists(marker)) log('Se usa lo ya extraído de «'+archive.name+'» en una pasada anterior.');
-        else{
+        const indexPath=join(keep||work,archive.id+'.indice.json');
+        if(marker&&await exists(marker)){
+          log('Se usa lo ya extraído de «'+archive.name+'» en una pasada anterior.');
+          if(await exists(indexPath)) remote.set(archive.id,{index:await readJson(indexPath,{}),open:null});
+        }else if(drive.zip){
+          // Sin bajar el ZIP entero: se lee su índice y se deja una marca vacía por archivo; cada simulacro
+          // se descarga recién cuando le toca y se borra al terminar.
+          await rm(dir,{recursive:true,force:true});
+          await mkdir(dir,{recursive:true});
+          log('Leyendo el índice de «'+archive.name+'» sin descargarlo entero.');
+          const opened=await drive.zip(archive.id);
+          const index={};
+          for(const entry of opened.entries){
+            if(entry.directory||!wanted(entry.name)) continue;
+            const target=safePath(dir,entry.name);
+            if(!target) continue;
+            await mkdir(dirname(target),{recursive:true});
+            await writeFile(target,'');
+            index[target]={name:entry.name,method:entry.method,compressed:entry.compressed,size:entry.size,offset:entry.offset,flags:entry.flags};
+          }
+          await atomicJson(indexPath,index);
+          remote.set(archive.id,{index,open:opened});
+        }else{
           await rm(dir,{recursive:true,force:true});
           await mkdir(dir,{recursive:true});
           log('Descargando el archivo comprimido «'+archive.name+'».');
@@ -138,7 +161,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         }
         if(!pending.length){
           state.done[archive.id]={name:archive.name,at:now().toISOString()};
-          if(keep){await rm(dir,{recursive:true,force:true});await rm(marker,{force:true});}
+          if(keep){await rm(dir,{recursive:true,force:true});await rm(marker,{force:true});await rm(indexPath,{force:true});}
           continue;
         }
         for(const pack of pending){
@@ -173,6 +196,23 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
       const staging=await mkdtemp(join(work,'clase-'));
       try{
         let paths={...unit.local};
+        const zipped=remote.get(unit.archive);
+        if(zipped){
+          // Solo los archivos de este simulacro, y solo si no se bajaron completos en una pasada anterior.
+          const missing=[];
+          for(const path of unit.localFiles||[]){
+            const entry=zipped.index[path]??Object.entries(zipped.index).find(([key])=>key.toLowerCase()===path.toLowerCase())?.[1];
+            if(entry&&(await stat(path).catch(()=>null))?.size!==entry.size) missing.push([path,entry]);
+          }
+          if(missing.length){
+            await tools.ensureSpace?.(missing.reduce((sum,[,entry])=>sum+entry.size,0));
+            zipped.open||=await drive.zip(unit.archive);
+            for(const [path,entry] of missing){
+              log('Descargando «'+entry.name+'» ('+Math.max(1,Math.round(entry.size/1024**2))+' MB).');
+              await extractRemoteEntry(zipped.open,entry,path,{signal});
+            }
+          }
+        }
         for(const file of unit.remote||[]){
           log('Descargando «'+file.name+'».');
           paths[file.role]=await drive.download(file.id,join(staging,file.role+extname(file.name).toLowerCase()),signal);
@@ -206,7 +246,7 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         if(keep) for(const path of unit.localFiles||[]) await rm(path,{force:true});
         log('Listo: «'+title+'» ('+(result.exam?.preguntas?.length||0)+' preguntas).');
       }catch(error){
-        if(signal?.aborted) throw error;
+        if(signal?.aborted||error?.status===507) throw error;
         const keys=new Set([unit.key,...(unit.remote||[]).map(file=>file.id)]);
         for(const key of keys){
           const row=state.failed[key]||{attempts:0};
@@ -225,7 +265,11 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
       const left=units.some(unit=>unit.archive===archive.id&&!state.done[unit.key]&&(state.failed[unit.key]?.attempts||0)<MAX_ATTEMPTS);
       if(!left&&units.some(unit=>unit.archive===archive.id)){
         state.done[archive.id]={name:archive.name,at:now().toISOString()};
-        if(keep){await rm(join(keep,archive.id),{recursive:true,force:true});await rm(join(keep,archive.id+'.extraido'),{force:true});}
+        if(keep){
+          await rm(join(keep,archive.id),{recursive:true,force:true});
+          await rm(join(keep,archive.id+'.extraido'),{force:true});
+          await rm(join(keep,archive.id+'.indice.json'),{force:true});
+        }
       }
     }
     await save();

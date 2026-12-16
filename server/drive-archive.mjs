@@ -13,10 +13,13 @@ const KINDS={'.mp4':'video','.mp3':'audio','.pdf':'pdf','.md':'transcript'};
 const PREG=/preg|cuestionario|sin\s*marcar|en blanco|examen/i;
 const PPT=/ppt|diapositiva|presentaci|slides|power\s*point/i;
 
+// Lo que sirve para un simulacro (MP4, MP3, PDF y Markdown); lo demás del ZIP no se saca.
+export const wanted=name=>Boolean(KINDS[extname(name).toLowerCase()]);
+
 // En Windows (y si faltan unzip y Python) se usa el descompresor propio en Node, que solo saca
 // lo que sirve para un simulacro (MP4, MP3, PDF y Markdown) para no gastar disco.
 export async function extractArchive(file,dir,{runner=run,platform=process.platform,signal}={}){
-  const own=()=>extractZip(file,dir,{keep:name=>Boolean(KINDS[extname(name).toLowerCase()]),signal});
+  const own=()=>extractZip(file,dir,{keep:wanted,signal});
   if(platform==='win32'){await own();return dir;}
   try{await runner('unzip',['-qq','-o',file,'-d',dir],{maxBuffer:8*1024*1024});}
   catch(error){

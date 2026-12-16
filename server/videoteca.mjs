@@ -4,7 +4,7 @@
 // al más reciente y los importa uno por uno. Lo hecho queda anotado: si se corta, sigue donde quedó.
 import {execFile} from 'node:child_process';
 import {existsSync} from 'node:fs';
-import {appendFile,readFile,statfs,writeFile} from 'node:fs/promises';
+import {appendFile,readFile,rm,statfs,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {promisify} from 'node:util';
@@ -93,21 +93,23 @@ export function createVideoteca({env,drive,root,repository,providers,processVide
     const reader=createDriveFolder({token:()=>drive.accessToken(),email:needs.driveEmail,partials:join(root,'videoteca-descargas'),request});
     running={controller,promise:(async()=>{
       try{
-        // Disco libre: el ZIP más grande y lo que se extrae de él (más un margen).
+        // Disco libre: ya no se baja el ZIP entero, solo un simulacro a la vez (su video, sus PDF y el audio
+        // que se extrae para transcribir), así que basta con unos pocos GB. Se revisa antes de cada simulacro.
         const files=await reader.list(folder);
-        const finished=(await readJson(join(root,'drive-importacion.json'),{done:{}})).done||{};
-        const zips=files.filter(file=>/\.zip$/i.test(file.name)&&!finished[file.id]).map(file=>Number(file.size)||0);
-        const need=Math.max(0,...zips)*2.1+2*1024**3;
-        const free=await spaceCheck(root).then(info=>info.bavail*info.bsize).catch(()=>Infinity);
-        if(zips.length&&free<need) throw new JobError('Falta espacio en el disco: se necesitan unos '+Math.ceil(need/1024**3)+' GB libres y hay '+
-          Math.floor(free/1024**3)+' GB. Libera espacio y vuelve a pulsar Importar.',507);
+        await rm(join(root,'videoteca-descargas'),{recursive:true,force:true}).catch(()=>{});
+        const freeSpace=()=>spaceCheck(root).then(info=>info.bavail*info.bsize).catch(()=>Infinity);
+        const ensureSpace=async bytes=>{
+          const need=bytes+1.5*1024**3,free=await freeSpace();
+          if(free<need) throw new JobError('Falta espacio en el disco para el siguiente simulacro: necesita unos '+Math.ceil(need/1024**3)+
+            ' GB libres y hay '+Math.floor(free/1024**3)+' GB. Libera espacio y vuelve a pulsar Importar; sigue donde quedó.',507);
+        };
         let total=0;
         // Varias pasadas cortas: cada simulacro queda guardado apenas termina.
         for(let round=0;round<200;round++){
           controller.signal.throwIfAborted();
           stage='Importando…';
           const summary=await importFromDrive({drive:{...reader,list:async()=>files},folder,root,repository,providers:{...providers(),failOnLimit:true},processVideo,
-            maxDuration,limit:1,log,signal:controller.signal,now,label,keep:join(root,'videoteca-cache'),tools});
+            maxDuration,limit:1,log,signal:controller.signal,now,label,keep:join(root,'videoteca-cache'),tools:{ensureSpace,...tools}});
           total+=summary.imported.length;
           const limited=summary.failed.find(row=>/l[ií]mite de uso/.test(row.error));
           if(limited){

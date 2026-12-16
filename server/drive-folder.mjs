@@ -7,6 +7,7 @@ import {mkdir,rename,rm,stat} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
 import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
+import {parseEntries} from './zip.mjs';
 
 const FOLDER='application/vnd.google-apps.folder';
 const SCOPE='https://www.googleapis.com/auth/drive.readonly';
@@ -121,5 +122,27 @@ export function createDriveFolder({serviceAccount,token:userToken,email:userEmai
     await rename(part,done);
     return done;
   }
-  return {email:account.client_email,folder,list,download};
+  // ZIP leído por partes, sin bajarlo entero: el índice sale del final del archivo y cada simulacro
+  // se descarga aparte, solo cuando le toca. Así basta el espacio de un simulacro, no el del ZIP completo.
+  async function zip(id){
+    const media=API+'/'+encodeURIComponent(id)+'?alt=media&supportsAllDrives=true';
+    const info=await (await call(API+'/'+encodeURIComponent(id)+'?fields=size&supportsAllDrives=true')).json();
+    const size=Number(info.size);
+    if(!(size>0)) throw new Error('Drive no informó el tamaño del ZIP.');
+    async function ranged(start,end){
+      const response=await call(media,{range:'bytes='+start+'-'+end});
+      if(response.status!==206){await response.body?.cancel?.();throw new Error('Drive no permitió leer el ZIP por partes.');}
+      return response;
+    }
+    async function read(position,length){
+      if(length<=0) return Buffer.alloc(0);
+      for(let attempt=1;;attempt++){
+        try{return Buffer.from(await (await ranged(position,Math.min(size,position+length)-1)).arrayBuffer());}
+        catch(error){if(attempt>=3||/por partes/.test(error.message)) throw error;}
+      }
+    }
+    const stream=async(start,end)=>Readable.fromWeb((await ranged(start,end)).body);
+    return {size,entries:await parseEntries(read,size),read,stream};
+  }
+  return {email:account.client_email,folder,list,download,zip};
 }
