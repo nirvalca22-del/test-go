@@ -87,7 +87,7 @@ export async function mainAudio(paths,dir,{duration=probe,join:joinFiles=joinAud
 // Cada simulacro recibe su número (1 = el más antiguo) y su nombre: «1) Resolucion Simulacro Penal (29-5-25)».
 // keep: carpeta que se conserva entre pasadas (la acción de GitHub la guarda) con lo ya extraído y aún sin importar,
 // para no volver a bajar un ZIP grande en cada pasada. Lo importado se borra de ahí enseguida.
-export async function importFromDrive({drive,folder,root,repository,providers,processVideo,maxDuration=150*60,limit=4,
+export async function importFromDrive({drive,folder,root,repository,providers,processVideo,maxDuration=360*60,limit=4,
   log=()=>{},signal,now=()=>new Date(),tools={},label='Resolucion Simulacro Penal',deadline=Infinity,keep=null}){
   const stateFile=join(root,STATE_FILE),indexFile=join(root,'videoteca.json');
   const state=await readJson(stateFile,{done:{},failed:{}});
@@ -118,7 +118,17 @@ export async function importFromDrive({drive,folder,root,repository,providers,pr
         let zipOpened=null;
         if(marker&&await exists(marker)){
           log('Se usa lo ya extraído de «'+archive.name+'» en una pasada anterior.');
-          if(await exists(indexPath)) remote.set(archive.id,{index:await readJson(indexPath,{}),open:null});
+          if(await exists(indexPath)){
+            const index=await readJson(indexPath,{});
+            // Si un archivo se borró sin quedar importado (por ejemplo, una pasada que no llegó a guardarse),
+            // vuelve su marca vacía: así el simulacro se reconoce otra vez y se baja de nuevo cuando le toca.
+            for(const target of Object.keys(index)){
+              if(await exists(target)) continue;
+              await mkdir(dirname(target),{recursive:true});
+              await writeFile(target,'');
+            }
+            remote.set(archive.id,{index,open:null});
+          }
         }else if(drive.zip&&await drive.zip(archive.id).then(opened=>{zipOpened=opened;return true;},error=>{
           if(!error?.noRange) throw error;
           log('No se pudo leer «'+archive.name+'» por partes ('+error.message+'); se descarga entero.');

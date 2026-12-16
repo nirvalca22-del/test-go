@@ -5,7 +5,7 @@
 // no hace falta nada más; GOOGLE_SERVICE_ACCOUNT (JSON de una cuenta de servicio) es opcional, para una carpeta privada.
 // DATA_DIR (carpeta de la biblioteca), TESTGO_DRIVE_POR_PASADA (simulacros por pasada, 4 por omisión),
 // TESTGO_NOMBRE_SIMULACRO (nombre base, «Resolucion Simulacro Penal» por omisión) y TESTGO_MINUTOS_POR_PASADA
-// (tiempo máximo de una pasada antes de dejar el resto para la siguiente, 300 por omisión) y TESTGO_DRIVE_CACHE
+// (tiempo tras el cual una pasada ya no empieza otro simulacro, 200 por omisión, para que el último termine antes del tope de GitHub) y TESTGO_DRIVE_CACHE
 // (carpeta que se conserva entre pasadas con lo extraído de los ZIP y aún no importado).
 import {join,resolve} from 'node:path';
 import {createDriveFolder,folderId} from '../server/drive-folder.mjs';
@@ -26,7 +26,7 @@ const providers=createProviders(env);
 if(!(providers.transcriptionReady??providers.ready)&&env.TESTGO_SIN_TRANSCRIPCION!=='1')
   fail('No hay motor de transcripción: falta Whisper (WHISPER_CLI y WHISPER_MODEL) o una clave GROQ_API_KEY. No se importa nada para no dejar simulacros sin claves.');
 const started=Date.now();
-const minutes=Math.max(10,Math.min(330,Number(env.TESTGO_MINUTOS_POR_PASADA)||300));
+const minutes=Math.max(10,Math.min(300,Number(env.TESTGO_MINUTOS_POR_PASADA)||200));
 let drive;
 try{drive=env.GOOGLE_SERVICE_ACCOUNT?createDriveFolder({serviceAccount:env.GOOGLE_SERVICE_ACCOUNT}):createPublicDriveFolder({python:env.PYTHON||'python3'});}
 catch(error){fail(error.message);}
@@ -35,7 +35,7 @@ let summary;
 try{
   summary=await importFromDrive({drive,folder,root,repository:createRepository(root),providers:{...providers,failOnLimit:true},
   processVideo:processClass,limit:Math.max(1,Math.min(20,Number(env.TESTGO_DRIVE_POR_PASADA)||4)),
-  maxDuration:Math.max(60,Math.min(180,Number(env.MAX_VIDEO_MINUTES)||150))*60,log:text=>console.log(text),
+  maxDuration:Math.max(60,Math.min(480,Number(env.MAX_VIDEO_MINUTES)||360))*60,log:text=>console.log(text),
   label:env.TESTGO_NOMBRE_SIMULACRO??'Resolucion Simulacro Penal',deadline:started+minutes*60000,keep:env.TESTGO_DRIVE_CACHE?resolve(env.TESTGO_DRIVE_CACHE):null});
 }catch(error){fail(error.message);}
 // El límite del plan de Groq no es un error del simulacro: lo transcrito queda en la caché y la próxima pasada sigue.

@@ -58,7 +58,15 @@ export function createPublicDriveFolder({python='python3',run=runHelper,request=
       }
     }
     const stream=async(start,end)=>Readable.fromWeb((await ranged(start,end)).body);
-    return {size,entries:await parseEntries(read,size),read,stream};
+    let entries;
+    try{entries=await parseEntries(read,size);}
+    catch(error){
+      // Para saber por qué: si el final del archivo no es el de un ZIP, Drive guarda un archivo cortado o distinto.
+      const tail=await read(Math.max(0,size-24),24).catch(()=>Buffer.alloc(0));
+      error.message+=' (Drive informa '+size+' bytes; termina en '+(tail.toString('hex')||'?')+').';
+      throw error;
+    }
+    return {size,entries,read,stream};
   }
   return {email:'el enlace público de la carpeta',folder,list,download,zip};
 }

@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: '23 * * * *'
   workflow_dispatch:
+    inputs:
+      solo_revisar:
+        description: 'Solo revisar los ZIP de Drive, sin importar'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -18,7 +23,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  revisar:
+    if: ${{ inputs.solo_revisar == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TESTGO_DRIVE_CARPETA: ${{ vars.TESTGO_DRIVE_CARPETA || 'https://drive.google.com/drive/folders/1ggCVhjfAXqET55W7vUTJA05Hs6WGlhpv' }}
+      PYTHON: python
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q gdown==6.5.2
+      - name: Revisar los ZIP de la carpeta
+        run: node scripts/revisar-zip-drive.mjs
+
   importar:
+    if: ${{ inputs.solo_revisar != true }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
@@ -41,8 +68,11 @@ jobs:
             echo "listo=si" >> "$GITHUB_OUTPUT"
           fi
 
+      # Siempre lo último de main: una pasada que esperó en cola no debe partir de una biblioteca vieja.
       - uses: actions/checkout@v4
         if: steps.config.outputs.listo == 'si'
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         if: steps.config.outputs.listo == 'si'

@@ -103,7 +103,7 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
   folder=createFolderSync({repo:repository,env,locate:()=>env.SAA_INSTANCE||env.TESTGO_SYNC_DIR?findDriveFolder(env):'',
     interval:limits(env.TESTGO_SYNC_SECONDS,120,10,3600)*1000})}={}){
   const maxMB=limits(env.MAX_UPLOAD_MB,600,1,1024),maxDocs=80;
-  const maxDuration=limits(env.MAX_VIDEO_MINUTES,150,1,180)*60;
+  const maxDuration=limits(env.MAX_VIDEO_MINUTES,360,1,480)*60;
   function fileSpec(role,description){
         const extension=typeof description?.name==='string'?extname(description.name).toLowerCase():'';
         if(!Object.hasOwn(formats,role)||!formats[role].includes(extension)) throw new JobError('Formato no admitido para '+role+'.',415);

@@ -155,7 +155,7 @@ La PC y el celular necesitan la misma red privada y el servidor de la PC debe se
 
 | Fuente | Formato | Función |
 | --- | --- | --- |
-| Clase | MP4 o MP3, hasta 600 MB y 150 minutos de forma predeterminada | Usa el selector del formato para conservar la voz y recortar el desarrollo. El MP3 se procesa directamente. |
+| Clase | MP4 o MP3, hasta 600 MB y 360 minutos de forma predeterminada | Usa el selector del formato para conservar la voz y recortar el desarrollo. El MP3 se procesa directamente. |
 | Transcripción | Markdown (.md), hasta 80 MB | Complementa la grabación. Admite intervalos como `[12:05–12:11] Texto de la clase`. Para texto sin tiempos, usa encabezados como `## Pregunta 19`. |
 | Cuestionario sin marcar | PDF, hasta 80 MB | Conserva el texto, numeración y alternativas del PDF. Un PDF sin fuentes de solución funciona como práctica con claves pendientes. |
 | Diapositivas | PPT, PPTX o PDF, hasta 80 MB | Aportan claves y sustento si se pueden vincular a la pregunta. |

@@ -19,32 +19,9 @@
       "name": "4) Resolucion Simulacro Penal (4-2-25)",
       "at": "2026-12-16T18:25:39.659Z",
       "exam": "50aad61b-e935-41fb-be01-b7c41340c3ec"
-    },
-    "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu": {
-      "name": "OneDrive_1_14-12-2026.zip",
-      "at": "2026-12-16T21:58:30.376Z"
     }
   },
-  "failed": {
-    "1MYBmxl5nBmxO6YEQqxFfWeVXayG2jZqS": {
-      "name": "OneDrive_1_14-12-2026.zip",
-      "attempts": 3,
-      "error": "El archivo no es un ZIP válido o está incompleto.",
-      "at": "2026-12-16T20:58:28.215Z"
-    },
-    "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-02-08": {
-      "name": "6) Resolucion Simulacro Penal (8-2-25)",
-      "attempts": 3,
-      "error": "La clase supera el máximo de 150 minutos.",
-      "at": "2026-12-16T21:58:29.900Z"
-    },
-    "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-02-13": {
-      "name": "8) Resolucion Simulacro Penal (13-2-25)",
-      "attempts": 3,
-      "error": "La clase supera el máximo de 150 minutos.",
-      "at": "2026-12-16T21:58:30.374Z"
-    }
-  },
+  "failed": {},
   "numbers": {
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-01-28": 1,
     "1tolxQ-huiaSP2IM8h3foCV2xL74hhdvu:2025-01-30": 2,
