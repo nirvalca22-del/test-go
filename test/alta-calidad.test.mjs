@@ -141,3 +141,24 @@ test('la IA ubica las preguntas que el docente no numera, solo en líneas que ex
   assert.equal(questions[1].respuesta_correcta,'B');
   assert.equal(questions[2].audio_inicio_segundos,undefined);
 });
+
+test('si la pregunta anterior se tragó la explicación, la IA busca dentro de ella y la recorta',async()=>{
+  const {locateWithAI}=await import('../server/second-pass.mjs');
+  const alt=letters=>letters.map(letra=>({letra,texto:'opción '+letra}));
+  const questions=[
+    {id:1,enunciado:'Sobre la prescripción adquisitiva de dominio',alternativas:alt(['A','B']),respuesta_correcta:'A',audio_inicio_segundos:0,audio_fin_segundos:395},
+    {id:2,enunciado:'Sobre el contrato de arrendamiento y la cesión de posición contractual',alternativas:alt(['A','B']),respuesta_correcta:'',audio_inicio_segundos:395,audio_fin_segundos:400},
+    {id:3,enunciado:'Sobre la rebeldía procesal',alternativas:alt(['A','B']),respuesta_correcta:'B',audio_inicio_segundos:400,audio_fin_segundos:500}];
+  const transcript=[
+    {start:0,end:100,text:'La prescripción adquisitiva de dominio exige posesión continua.'},
+    {start:100,end:110,text:'Siguiente. Arrendamiento y cesión de posición contractual, el arrendatario sale.'},
+    {start:110,end:390,text:'En la cesión de posición contractual ingresa otro arrendamiento, la respuesta es la B.'},
+    {start:390,end:400,text:'Pregunta dos, ya la vimos.'}];
+  const sources={1:{transcript:'x',origin:'recording',audioRange:{start:0,end:395}},2:{transcript:'z',audioRange:{start:395,end:400}},3:{transcript:'y'}};
+  const ask=async()=>({preguntas:[{id:2,inicio:100,cita:'Siguiente. Arrendamiento y cesión de posición',clave:'B'}]});
+  await locateWithAI({questions,sources,transcript,duration:600,providers:{groqKeys:ask}});
+  assert.deepEqual([questions[1].audio_inicio_segundos,questions[1].audio_fin_segundos],[100,400]);
+  assert.equal(questions[0].audio_fin_segundos,100);
+  assert.equal(sources[1].transcript,'La prescripción adquisitiva de dominio exige posesión continua.');
+  assert.match(sources[2].transcript,/cesión de posición/);
+});

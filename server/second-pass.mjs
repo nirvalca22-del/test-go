@@ -148,15 +148,21 @@ export async function locateWithAI({questions,sources,transcript,existing=null,c
   if(typeof ask!=='function'||providers?.locateWithAI===false||!transcript.length) return done;
   const oldById=new Map(existing?.preguntas?.map(q=>[q.id,q])||[]);
   const limit=Math.min(closingStart,duration||Infinity,transcript.at(-1).end);
-  const ranges=questions.map(q=>rangeOf(q,sources[q.id],oldById.get(q.id)));
+  // Un corte de menos de 30 s no es un ancla fiable (suele ser una mención suelta del número): se vuelve a
+  // ubicar junto con las preguntas sin corte. La pregunta anterior suele haberse tragado la explicación de
+  // las que faltan, así que la búsqueda empieza un minuto después de su inicio, no en su final.
+  const ranges=questions.map(q=>{const range=rangeOf(q,sources[q.id],oldById.get(q.id));
+    return range&&(range.end-range.start>=30||oldById.get(q.id))?range:null;});
   const gaps=[];
   for(let i=0;i<questions.length;){
     if(ranges[i]){i++;continue;}
     let j=i;
     while(j<questions.length&&!ranges[j]) j++;
-    const from=ranges.slice(0,i).findLast(Boolean)?.end??0;
+    const prevIndex=ranges.slice(0,i).findLastIndex(Boolean);
+    const prev=prevIndex>=0?{q:questions[prevIndex],range:ranges[prevIndex]}:null;
+    const from=prev?Math.min(prev.range.start+60,prev.range.end):0;
     const to=Math.min(ranges.slice(j).find(Boolean)?.start??limit,limit);
-    if(to-from>=30) gaps.push({run:questions.slice(i,j),from,to});
+    if(to-from>=30) gaps.push({run:questions.slice(i,j),from,to,prev:prev&&!oldById.get(prev.q.id)?prev:null});
     i=j;
   }
   for(const gap of gaps){
@@ -192,6 +198,8 @@ export async function locateWithAI({questions,sources,transcript,existing=null,c
       const found=starts.get(q.id);
       if(found&&(!ordered.length||found.start>ordered.at(-1).start)) ordered.push({q,...found});
     }
+    // La anterior termina donde empieza la primera ubicada (si la primera pasa la validación).
+    let trimmed=false;
     for(const [index,item] of ordered.entries()){
       const {q,start,letter}=item;
       const end=Math.min(ordered[index+1]?.start??gap.to,gap.to,start+25*60);
@@ -199,13 +207,23 @@ export async function locateWithAI({questions,sources,transcript,existing=null,c
       const passage=at(transcript,start,end);
       if(!passage.length||coverage(q,joined(passage))<.12) continue;
       note('  Groq ubicó la pregunta '+q.id+' en '+start.toFixed(1)+'–'+end.toFixed(1)+' s'+(letter?' (clave dicha: '+letter+')':''));
+      if(!trimmed&&gap.prev&&gap.prev.range.end>start&&start-gap.prev.range.start>=30){
+        const p=gap.prev.q,prevSource={...(sources[p.id]||{})},range={start:gap.prev.range.start,end:start};
+        p.audio_inicio_segundos=range.start;p.audio_fin_segundos=range.end;prevSource.audioRange=range;
+        const kept=at(transcript,range.start,range.end);
+        if(kept.length&&prevSource.origin==='recording') prevSource.transcript=joined(kept);
+        sources[p.id]=prevSource;
+        note('  La pregunta '+p.id+' ahora termina en '+start.toFixed(1)+' s');
+      }
+      trimmed=true;
+      const hadRange=Boolean(sources[q.id]?.audioRange);
       const source={...(sources[q.id]||{})};
       const fields=[];
       if(Number.isFinite(duration)&&duration>0){
         q.audio_inicio_segundos=start;q.audio_fin_segundos=end;
         source.audioRange={start,end};fields.push('audio');done.audio.push(q.id);
       }
-      if(!source.transcript){
+      if(!source.transcript||hadRange){
         source.transcript=joined(passage);source.origin='recording';source.kind='explanation';
         fields.push('text');done.text.push(q.id);
       }
