@@ -48,6 +48,7 @@ jobs:
           sparse-checkout: |
             /server/
             /scripts/
+            /public/*.js
             /package.json
             /biblioteca/drive-alta-calidad.json
       - uses: actions/setup-node@v4
@@ -114,6 +115,7 @@ jobs:
           sparse-checkout: |
             /server/
             /scripts/
+            /public/*.js
             /package.json
       - uses: actions/setup-node@v4
         with:
@@ -157,6 +159,7 @@ jobs:
           sparse-checkout: |
             /server/
             /scripts/
+            /public/*.js
             /package.json
       - uses: actions/setup-node@v4
         with:
@@ -190,6 +193,7 @@ jobs:
           sparse-checkout: |
             /server/
             /scripts/
+            /public/*.js
             /package.json
       - uses: actions/setup-node@v4
         with:
@@ -241,6 +245,7 @@ jobs:
           sparse-checkout: |
             /server/
             /scripts/
+            /public/*.js
             /package.json
             /biblioteca/drive-alta-calidad.json
       - uses: actions/setup-node@v4
