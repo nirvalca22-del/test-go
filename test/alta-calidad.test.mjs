@@ -117,3 +117,27 @@ test('se quitan las frases que Whisper inventa en los silencios',async()=>{
   assert.deepEqual(merged.segments.map(s=>s.text),['Gracias, doctores.']);
   assert.equal(merged.words.length,1);
 });
+
+test('la IA ubica las preguntas que el docente no numera, solo en líneas que existen y en orden',async()=>{
+  const {locateWithAI}=await import('../server/second-pass.mjs');
+  const alt=letters=>letters.map(letra=>({letra,texto:'opción '+letra}));
+  const questions=[
+    {id:1,enunciado:'Sobre la prescripción adquisitiva de dominio',alternativas:alt(['A','B']),respuesta_correcta:'A',audio_inicio_segundos:0,audio_fin_segundos:100},
+    {id:2,enunciado:'Sobre el contrato de arrendamiento y la cesión de posición contractual',alternativas:alt(['A','B']),respuesta_correcta:''},
+    {id:3,enunciado:'Sobre la nulidad del acto jurídico por simulación absoluta',alternativas:alt(['A','B']),respuesta_correcta:''},
+    {id:4,enunciado:'Sobre la rebeldía procesal',alternativas:alt(['A','B']),respuesta_correcta:'B',audio_inicio_segundos:400,audio_fin_segundos:500}];
+  const transcript=[
+    {start:100,end:110,text:'Siguiente. Arrendamiento y cesión de posición contractual, el arrendatario sale.'},
+    {start:110,end:200,text:'En la cesión de posición contractual ingresa otro arrendamiento, la respuesta es la B.'},
+    {start:200,end:210,text:'Siguiente caso, simulación absoluta y nulidad del acto jurídico.'},
+    {start:210,end:390,text:'La simulación absoluta es causal de nulidad del acto jurídico.'}];
+  const sources={1:{transcript:'x'},4:{transcript:'y'}};
+  const ask=async()=>({preguntas:[
+    {id:2,inicio:100,cita:'Siguiente. Arrendamiento y cesión de posición',clave:'B'},
+    {id:3,inicio:999,cita:'inventada',clave:'A'}]});
+  const done=await locateWithAI({questions,sources,transcript,duration:600,providers:{groqKeys:ask}});
+  assert.deepEqual(done.audio,[2]);
+  assert.deepEqual([questions[1].audio_inicio_segundos,questions[1].audio_fin_segundos],[100,390]);
+  assert.equal(questions[1].respuesta_correcta,'B');
+  assert.equal(questions[2].audio_inicio_segundos,undefined);
+});
