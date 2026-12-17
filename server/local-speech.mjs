@@ -85,13 +85,15 @@ export function localTranscriber(env){
     await download;
     signal?.throwIfAborted();
   }
+  // El tiempo límite debe ser un número entero de milisegundos: con decimales Node rechazaba el tramo final de
+  // cada clase (más corto que los demás) sin llegar a abrir Whisper.
   async function speech(path,signal,{retry=false,seconds=90}={}){
     const output=path+'.whisper';
     try{
       await run(cli,['-m',model,'-f',path,'-l',env.TRANSCRIPTION_LANGUAGE||'es','-t',
         String(threads),'-ng','-np','-ojf','-ml','96','-sow',
         ...(retry?['-bo','2','-bs','2']:['-bo','1','-bs','1','-nf']),'-of',output],
-        {signal,windowsHide:true,timeout:Math.max(6*60,seconds*4)*1000,maxBuffer:8*1024*1024});
+        {signal,windowsHide:true,timeout:Math.ceil(Math.max(6*60,seconds*4))*1000,maxBuffer:8*1024*1024});
       return readWhisperJson(JSON.parse(await readFile(output+'.json','utf8')));
     }catch(error){
       if(signal?.aborted) throw signal.reason;

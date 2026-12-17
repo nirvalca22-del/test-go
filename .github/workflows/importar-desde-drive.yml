@@ -87,7 +87,8 @@ jobs:
       TESTGO_DRIVE_CARPETA: ${{ vars.TESTGO_DRIVE_CARPETA || 'https://drive.google.com/drive/folders/1ggCVhjfAXqET55W7vUTJA05Hs6WGlhpv' }}
       TESTGO_DRIVE_CACHE: ${{ github.workspace }}/.drive-cache
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      # La clave de Groq solo sugiere claves (pregunta por pregunta, plan gratis); el audio lo transcribe Whisper aquí.
+      GROQ_ANALYSIS_KEY: ${{ secrets.GROQ_API_KEY }}
       DATA_DIR: biblioteca
       WHISPER_VERSION: v1.9.6
       WHISPER_MODEL: ${{ github.workspace }}/.modelos/ggml-small-q5_1.bin

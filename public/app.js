@@ -1001,7 +1001,7 @@ function evidencePanel(q){
       ${!text&&summary?`<p class="explanation">${escapeText(summary)}</p>`:''}
       ${text?`<blockquote>${escapeText(text)}</blockquote>`:source?.quote?`<blockquote>${escapeText(source.quote)}</blockquote>`:''}
     </details>`:'<p class="muted">Texto de la clase pendiente de vincular.</p>'}
-    ${source?.keySource==='analisis'?'<p class="notice">Clave sugerida por análisis jurídico: la docente no la dijo con claridad en la clase.</p>':''}
+    ${source?.keySource==='analisis'?'<p class="notice">Clave sugerida por análisis jurídico'+(source.aiKey?.proveedor==='groq'?' (IA gratuita Groq, confianza '+(source.aiKey.confianza||'media')+')':'')+': la docente no la dijo con claridad en la clase. Revísala.</p>':''}
     ${source?.estimated?.filter(part=>!(part==='key'&&source.keySource==='analisis')).length?`<p class="muted">Completado automáticamente por la segunda revisión (${source.estimated.filter(part=>!(part==='key'&&source.keySource==='analisis')).map(part=>({key:'clave',text:'texto',audio:'audio'})[part]).join(', ')}).</p>`:''}
     ${source?.pdfNote?`<details><summary>Leer sustento de la diapositiva</summary><blockquote>${escapeText(source.pdfNote)}</blockquote></details>`:''}
     ${source?.keySlide?`<p class="muted">Tabla de claves · Diapositiva ${source.keySlide}</p>`:''}

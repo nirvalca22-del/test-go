@@ -153,6 +153,33 @@ export function createProviders(env=process.env,fetcher=fetch){
     try{return JSON.parse(content);}
     catch{throw new JobError('El proveedor devolvió un examen sin formato válido.',502);}
   }
+  // TEST-GO: Groq gratis solo para sugerir claves, una pregunta por consulta. El plan gratis admite unas
+  // 8000 fichas por minuto y 30 consultas por minuto, así que las consultas se espacian; si Groq pide calma,
+  // send() espera lo que indique. GROQ_ANALYSIS_KEY (en la nube) o GROQ_API_KEY (en la PC).
+  const groqKey=(env.GROQ_ANALYSIS_KEY||env.GROQ_API_KEY||'').trim();
+  const groqPace=Math.max(0,Number(env.TESTGO_GROQ_FICHAS_MINUTO)||7000);
+  const sent=[];
+  async function askGroq(system,user,signal){
+    const estimate=Math.ceil((system.length+user.length)/3.2)+1500;
+    for(;;){
+      const now=Date.now();
+      while(sent.length&&now-sent[0].at>60000) sent.shift();
+      const used=sent.reduce((total,row)=>total+row.tokens,0),last=sent.at(-1)?.at||0;
+      if((!sent.length||used+estimate<=groqPace)&&now-last>=7000) break;
+      await pause(Math.max(1000,sent.length&&used+estimate>groqPace?sent[0].at+60000-now:last+7000-now),signal);
+    }
+    sent.push({at:Date.now(),tokens:estimate});
+    const result=await send('Groq','https://api.groq.com/openai/v1/chat/completions',{
+      method:'POST',headers:{Authorization:'Bearer '+groqKey,'Content-Type':'application/json'},
+      body:JSON.stringify({model:env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',max_completion_tokens:2500,
+        reasoning_effort:'medium',temperature:0.2,response_format:{type:'json_object'},
+        messages:[{role:'system',content:system},{role:'user',content:user}]})
+    },signal,fetcher,patience);
+    const content=result.choices?.[0]?.finish_reason==='stop'?result.choices[0].message?.content:null;
+    if(!content) throw new JobError('Groq no terminó de responder esta pregunta.',502);
+    try{return JSON.parse(content);}
+    catch{throw new JobError('Groq devolvió una respuesta sin formato válido.',502);}
+  }
   // Agente de la segunda revisión: un turno de conversación con herramientas (el bucle está en second-pass.mjs).
   const agentReady=Boolean(env.ANTHROPIC_API_KEY?.trim())&&env.TESTGO_AGENT!=='off';
   async function converse({system,tools,messages},signal){
@@ -169,5 +196,6 @@ export function createProviders(env=process.env,fetcher=fetch){
     localAudio:Boolean(local),prepare:local?.prepare,speech:local?.speech||speech,structure,
     // Tramos simultáneos: en la nube varios a la vez; en la PC según los núcleos.
     agentOnImport:env.TESTGO_AGENT_ON_IMPORT!=='off',suggestKeys:env.TESTGO_CLAVE_SUGERIDA!=='off',
+    groqKeys:groqKey&&env.TESTGO_CLAVE_GROQ!=='off'?askGroq:null,
     concurrency:local?local.concurrency:Math.max(1,Math.min(8,Number(env.TRANSCRIPTION_CONCURRENCY)||4))};
 }
