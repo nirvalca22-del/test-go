@@ -12,5 +12,114 @@
     },
     "preguntas": 20,
     "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 2,
+    "nombre": "2) Simulacro Penal (28-01-25)",
+    "fecha": "2025-01-28",
+    "origen": "Drive",
+    "simulacro": "5042c352-5062-4596-8130-74ba7344a4d6",
+    "archivos": {
+      "2) SIMULACRO PENAL (28. 01.25).mp4": "2) SIMULACRO PENAL (28. 01.25).mp4",
+      "2) SIMULACRO PENAL PPT (28. 01.25) (2).pdf": "2) SIMULACRO PENAL PPT (28. 01.25) (2).pdf",
+      "2) SIMULACRO PENAL PREGUNTAS (28. 01.25).pdf": "2) SIMULACRO PENAL PREGUNTAS (28. 01.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 3,
+    "nombre": "3) Simulacro Penal (04-02-25)",
+    "fecha": "2025-02-04",
+    "origen": "Drive",
+    "simulacro": "d0d3d699-4c84-4f88-869f-bb097267d91d",
+    "archivos": {
+      "3) SIMULACRO PENAL (04.02.25).mp4": "3) SIMULACRO PENAL (04.02.25).mp4",
+      "3) SIMULACRO PENAL PPT (04.02.25).pdf": "3) SIMULACRO PENAL PPT (04.02.25).pdf",
+      "3) SIMULACRO PENAL PREGUNTAS (04.02.25).pdf": "3) SIMULACRO PENAL PREGUNTAS (04.02.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 4,
+    "nombre": "4) Simulacro Penal (11-02-25)",
+    "fecha": "2025-02-11",
+    "origen": "Drive",
+    "simulacro": "d097fbd0-3e95-421a-a4a4-090b583ea9cd",
+    "archivos": {
+      "4) SIMULACRO PENAL (11.02.25).mp4": "4) SIMULACRO PENAL (11.02.25).mp4",
+      "4) SIMULACRO PENAL (PREGUNTAS 11.02.25).pdf": "4) SIMULACRO PENAL (PREGUNTAS 11.02.25).pdf",
+      "4) SIMULACRO PENAL PPT (11.02.25).pdf": "4) SIMULACRO PENAL PPT (11.02.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 5,
+    "nombre": "5) Simulacro Civil (23-01-25)",
+    "fecha": "2025-01-23",
+    "origen": "Drive",
+    "simulacro": "0d856338-8321-40c3-975c-5c22a0378fdd",
+    "archivos": {
+      "5) SIMULACRO CIIVIL (23-01-25).mp4": "5) SIMULACRO CIIVIL (23-01-25).mp4",
+      "5) SIMULACRO CIIVIL PREGUNTAS (23-01-25).pdf": "5) SIMULACRO CIIVIL PREGUNTAS (23-01-25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 6,
+    "nombre": "6) Simulacro Civil (30-01-25)",
+    "fecha": "2025-01-30",
+    "origen": "Drive",
+    "simulacro": "6200dd46-43fd-42f7-a5f3-f8b94d104ac9",
+    "archivos": {
+      "6) SIMULACRO CIIVIL (30.01.25).mp4": "6) SIMULACRO CIIVIL (30.01.25).mp4",
+      "6) SIMULACRO CIIVIL PREGUNTAS (30.01.25).pdf": "6) SIMULACRO CIIVIL PREGUNTAS (30.01.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 7,
+    "nombre": "7) Simulacro Civil (06-02-25)",
+    "fecha": "2025-02-06",
+    "origen": "Drive",
+    "simulacro": "42cef9e9-ff00-4534-8b3c-f786cef7278e",
+    "archivos": {
+      "7) SIMULACRO CIIVIL  (06.02.25).mp4": "7) SIMULACRO CIIVIL  (06.02.25).mp4",
+      "7) SIMULACRO CIIVIL PREGUNTAS (06.02.25).pdf": "7) SIMULACRO CIIVIL PREGUNTAS (06.02.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 8,
+    "nombre": "8) Simulacro Civil (13-02-25)",
+    "fecha": "2025-02-13",
+    "origen": "Drive",
+    "simulacro": "42ab6e70-2784-4335-bfc7-756d62de4271",
+    "archivos": {
+      "8) SIMULACRO CIIVIL (13.02.25).mp4": "8) SIMULACRO CIIVIL (13.02.25).mp4",
+      "8) SIMULACRO CIIVIL PREGUNTAS (13.02.25).pdf": "8) SIMULACRO CIIVIL PREGUNTAS (13.02.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 9,
+    "nombre": "9) Simulacro Temas Generales (25-01-25)",
+    "fecha": "2025-01-25",
+    "origen": "Drive",
+    "simulacro": "2dd2d69b-1282-413c-bb2f-72b19cfdfae6",
+    "archivos": {
+      "9) SIMULACRO TEMAS GENERALES (25.1.25).mp4": "9) SIMULACRO TEMAS GENERALES (25.1.25).mp4",
+      "9) SIMULACRO TEMAS GENERALES PPT (25.1.25).pdf": "9) SIMULACRO TEMAS GENERALES PPT (25.1.25).pdf",
+      "9) SIMULACRO TEMAS GENERALES PPT 2 (25.1.25).pdf": "9) SIMULACRO TEMAS GENERALES PPT 2 (25.1.25).pdf",
+      "9) SIMULACRO TEMAS GENERALES PREGUNTAS (25.1.25).pdf": "9) SIMULACRO TEMAS GENERALES PREGUNTAS (25.1.25).pdf"
+    },
+    "preguntas": 30,
+    "calidad": "whisper-large-v3"
   }
 ]

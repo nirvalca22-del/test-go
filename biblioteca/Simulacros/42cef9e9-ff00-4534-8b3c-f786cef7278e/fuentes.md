@@ -1,0 +1,1498 @@
+# Fuentes · 7) Simulacro Civil (06-02-25)
+
+## Clase transcrita
+
+- **0.00–9.28 s** Buenas noches, doctoras. Vamos a iniciar la sesión programada para el día de hoy. Vamos a
+- **9.28–18.50 s** comenzar el desarrollo del simulacro sin mayor preámbulo. Comenzamos, Lucho. Muy bien.
+- **21.50–36.02 s** Bueno, la primera dice, Carlos pretende transferir la propiedad de un bien. Para tal efecto, otorga
+- **36.02–44.06 s** un poder en escritura pública para actos de disposición a Luis para que celebre el contrato.
+- **44.06–50.18 s** Por su parte, César desea adquirir el bien de Carlos.
+- **51.50–58.68 s** Llegado el momento, se celebra el contrato de compraventa con la particularidad que Luis interviene
+- **58.68–64.74 s** como representante de Carlos y como representante de César.
+- **66.74–77.89 s** Entonces, aquí lo peculiar de este caso es que Luis es representante del demandante, perdón,
+- **77.89–80.54 s** del vendedor, que es de Carlos,
+- **81.50–86.22 s** y, a su vez, es representante de César, que es el comprador.
+- **87.66–94.94 s** Entonces, esto está regulado en el Código Civil, esta posibilidad,
+- **96.22–103.74 s** específicamente en el artículo, y lo voy a buscar aquí,
+- **105.14–112.22 s** específicamente en el artículo 166 del Código Civil.
+- **114.06–116.26 s** Y el Código Civil señala
+- **117.98–122.10 s** el acto jurídico celebrado en esta situación
+- **123.06–128.58 s** es anulable, en principio es anulable.
+- **129.78–135.06 s** En consecuencia, no es nulo, es anulable,
+- **135.14–141.58 s** y hay que recordar que es anulable lo que la ley dice expresamente que es.
+- **142.14–145.92 s** Y la ley señala en el artículo 166, comienza,
+- **147.32–154.61 s** es anulable el acto jurídico que el representante concluya consigo mismo en nombre propio o
+- **154.61–156.44 s** como representante de otro.
+- **157.78–162.44 s** Esta figura que está regulada en el artículo 166,
+- **163.38–169.14 s** es lo que llaman en la doctrina el contrato consigo mismo.
+- **171.06–176.22 s** Y el contrato consigo mismo tiene dos modalidades,
+- **176.82–181.78 s** y una de ellas es esta, en el caso de la doble representación,
+- **183.10–188.18 s** en el cual el representante es, valga la redundancia,
+- **188.18–191.62 s** representante del vendedor y a su vez es
+- **191.62–195.22 s** representante del comprador. Por lo tanto,
+- **195.22–200.02 s** en el contrato de compraventa, Luis firmará dos veces. Firmará como
+- **200.02–205.70 s** representante del vendedor y firmará como representante del comprador.
+- **205.70–211.46 s** Ese acto jurídico consigo mismo denominado doble representación. Pero
+- **211.46–220.58 s** también existe la otra figura en la cual, pongo el supuesto, Carlos
+- **220.58–228.70 s** otorga un poder a Luis para vender la propiedad de una casa y quien lo compra es el propio Luis.
+- **228.70–236.98 s** El propio Luis interviene por derecho propio y el propio Luis compra la casa.
+- **236.98–242.91 s** Entonces Luis firma el contrato dos veces también, firmará como representante del vendedor y
+- **242.91–243.34 s** firmará
+- **243.34–251.98 s** como comprador directo. Entonces, esa es otra modalidad, bien, de acto jurídico consigo mismo
+- **251.98–262.90 s** que está en el 166. Y el 166 señala que esos casos, acto es anulable, en principio es anulable,
+- **262.90–272.98 s** ¿ok? Y como hemos visto en unas sesiones anteriores respecto de una pregunta vinculada a anulabilidad,
+- **273.34–284.14 s** acordémonos que los contratos anulables desde su celebración producen efectos normales,
+- **284.14–294.04 s** como si no tuvieran ningún problema, generan efectos y la única posibilidad de eliminar
+- **294.04–305.00 s** Todo efecto jurídico que produzca este contrato será planteando la demanda de anulabilidad para
+- **305.00–311.74 s** que finalmente se declare nulo el contrato. Pero el único que podría presentar la demanda,
+- **311.74–321.04 s** obviamente, sería la parte representada. En ese sentido, Carlos podría plantear la demanda.
+- **321.04–332.73 s** Pero, en ese sentido, doctores, la ley sanciona, en casos así, anulable, es anulable, a menos
+- **332.73–339.22 s** que, la misma ley dice, a menos que, que los representados hayan autorizado expresamente la
+- **339.22–341.04 s** celebración de esto.
+- **341.04–349.91 s** Entonces, dicho esto, conforme al artículo 166 del Código Civil, al respecto, dice, según el Código
+- **349.91–350.04 s** Civil,
+- **350.04–361.20 s** el contrato es anulable. La respuesta sería B, debe de. Bien. Y la número dos, en relación al
+- **361.20–361.46 s** mismo
+- **361.46–371.14 s** caso, estamos ante la figura de, bueno, ya lo dije, contrato consigo mismo, contrato consigo
+- **371.14–371.52 s** mismo,
+- **371.96–377.54 s** que es la B. La primera, uno diría, la primera, contrato celebrado mediante representación, sí,
+- **377.54–385.54 s** pero, decir eso, marcar eso, es muy genérico, es absolutamente, obviamente hay representación.
+- **386.54–392.04 s** Obviamente estamos hablando de una situación vinculada a la representación como tema,
+- **393.44–402.04 s** pero acá lo peculiar de la situación es que el representante actúa a nombre del vendedor
+- **402.04–407.44 s** y también actúa a nombre del comprador, entonces es doble representación.
+- **407.54–416.41 s** Entonces, es un caso muy específico, muy especial que está regulado en el 166, por eso la A no
+- **416.41–424.24 s** sería, porque la A es, marcar eso es muy general, contrato consigo mismo, eso es, digamos, lo
+- **424.24–430.72 s** que está regulado en el 166, en la modalidad de doble representación, porque también la otra
+- **430.72–437.52 s** modalidad es cuando Luis interviene a título personal, al nombre propio, pues es la otra modalidad.
+- **437.54–444.50 s** ¿Contrato a favor de terceros? No, esto no es una figura que tenga que ver contrato a favor de
+- **444.50–449.81 s** terceros. Entonces, un contrato a favor de terceros tendríamos que establecer a un tercero y lo
+- **449.81–452.52 s** que celebremos es en favor de él.
+- **452.52–460.95 s** Por ejemplo, yo celebro un contrato con Luis, ¿no?, de arrendamiento, un contrato de arrendamiento,
+- **460.95–465.30 s** ¿no? Yo soy el arrendador, Luis es el arrendatario,
+- **465.30–475.26 s** y yo en el contrato le digo, pues, la renta, Luis, a quien le vas a pagar va a ser a mi hermana,
+- **475.26–482.58 s** que es Lucía, a ella le vas a pagar la renta. Eso es un contrato a favor de terceros. Yo no
+- **482.58–489.04 s** tengo que explicar en el contrato por qué a Lucía le tenemos que dar la renta. El contrato de
+- **489.04–494.49 s** arrendamiento no tiene que decir eso. El contrato de arrendamiento dice que la renta le va a
+- **494.49–494.52 s** pagar
+- **494.52–501.60 s** a tal persona, un tercero ajeno al contrato. Eso es un contrato a favor de terceros.
+- **503.28–509.48 s** En este caso, el contrato es válido, en principio es anulable, como ya hemos, perdón, eso ya lo
+- **509.48–509.64 s** hemos
+- **509.64–514.50 s** señalado, en la número dos, ¿no? Y contrato de mandato, no, acá no hay mandato, acá es una
+- **514.50–523.74 s** representación, es un poder. Mandato es la figura de mandato aprovechando la ocasión. El mandato,
+- **523.74–529.62 s** a diferencia del poder, es la gran pregunta, ¿cuál diferencia entre poder y mandato? Bueno,
+- **529.62–537.72 s** la diferencia básica es que el mandato es un contrato, el poder no. El poder es un acto
+- **537.72–545.80 s** jurídico unilateral, en principio. El mandato sí es un contrato. Para yo otorgar poder,
+- **545.80–552.96 s** por ejemplo, al doctor Carlos le otorgo un poder, al ser un acto jurídico unilateral,
+- **552.96–559.68 s** basta mi manifestación de voluntad para que surten efectos. Por lo tanto, no necesito que él
+- **559.68–567.42 s** esté presente en la constitución del poder, no necesito, porque es un acto unilateral, caso del
+- **567.42–567.96 s** poder.
+- **567.96–573.90 s** El mandato no, el mandato es un contrato, por lo tanto, al ser mandato un contrato, necesita
+- **573.90–579.39 s** manifestación inicial de voluntad de mandante y mandatario. Entonces, esa es la diferencia
+- **579.39–579.96 s** inicial.
+- **579.96–588.82 s** Aparte de que, en el poder, por ejemplo, yo le otorgo al doctor Carlos la facultad de vender mi
+- **588.82–588.96 s** casa.
+- **588.96–593.96 s** Entonces, le otorgo el poder para que venda mi casa.
+- **593.96–600.39 s** Él no tiene ninguna responsabilidad si no hace nada, o sea, si no vende, no hay ninguna
+- **600.39–600.96 s** responsabilidad.
+- **600.96–605.96 s** Porque es la facultad, entonces, tiene la facultad de celebrar el contrato.
+- **605.96–608.96 s** Entonces, ¿qué pasa si al final no vende la casa?
+- **608.96–612.96 s** ¿Asumirá alguna responsabilidad él por no vender la casa?
+- **612.96–616.96 s** No, no está obligado, tiene la facultad de hacerlo.
+- **616.96–621.96 s** Pero si no lo vende, no tendría ninguna responsabilidad en principio.
+- **621.96–628.95 s** Entonces, si fuera un mandato, es decir, si yo, mandante, le ordeno al doctor Carlos, mandatario,
+- **628.95–630.96 s** venda mi casa, hacer un contrato,
+- **630.96–636.48 s** si no vende la casa, ahí sí hay responsabilidad, porque estaría incumpliendo el contrato de
+- **636.48–636.96 s** mandato.
+- **636.96–643.95 s** Hay una obligación. Al ser el mandato un contrato, el mandante le ordena al mandatario la
+- **643.95–644.96 s** celebración de un acto jurídico.
+- **644.96–651.35 s** Ahí sí el mandatario tiene la obligación de celebrar. En el poder no. En el poder hay la facultad
+- **651.35–653.96 s** de celebrar, pero no hay la obligación de celebrar.
+- **653.96–659.96 s** Entonces, ese es un punto importante también en cuanto al mandato.
+- **659.96–665.42 s** Entonces, no estamos aquí ante una figura de mandato. Es una representación, pero con la
+- **665.42–665.96 s** peculiaridad.
+- **665.96–669.96 s** que el representante actúa a nombre de las dos partes, ¿no?
+- **669.96–674.96 s** Entonces, el Código Civil dice, eso es anulable, eso se llama en teoría, ¿cómo se llama eso?
+- **674.96–677.96 s** Acto jurídico consigo mismo, contrato consigo mismo.
+- **677.96–684.05 s** Es decir, que la persona interviene dos veces en el contrato, como firme como parte del vendedor,
+- **684.05–686.96 s** en nombre del vendedor, y firme también en nombre del comprador.
+- **686.96–694.25 s** Entonces, dicho eso, en relación al caso planteado, estamos ante la figura de contrato consigo
+- **694.25–694.96 s** mismo.
+- **694.96–699.96 s** Contrato consigo mismo.
+- **699.96–703.96 s** En ese caso.
+- **703.96–706.96 s** Muy bien.
+- **706.96–715.96 s** En relación al régimen patrimonial en el matrimonio, señale la afirmación incorrecta.
+- **715.96–722.49 s** Antes de la celebración del matrimonio, y ahí las voy a ir explicando conforme vamos desarrollando
+- **722.49–723.96 s** las alternativas, ¿ok?
+- **723.96–729.73 s** Este es otro tipo de preguntas. Obviamente no basen en un caso, pero sí pasen en un ámbito
+- **729.73–730.96 s** mucho más puntual, ¿no?
+- **730.96–740.96 s** Antes de la celebración del matrimonio, los futuros cónyuges pueden optar libremente por el régimen
+- **740.96–744.96 s** de sociedad de gananciales o por el de separación de patrimonios cortos.
+- **744.96–752.96 s** Antes de la celebración pueden optar. Es la libertad de optar, ¿no?
+- **752.96–756.62 s** Si los futuros cónyuges optan por el régimen de sociedad de gananciales o un régimen de separación
+- **756.62–760.96 s** de patrimonios. Eso es verdad. Es correcto. Muy bien, entonces, por lo tanto, es correcto.
+- **760.96–768.18 s** Dice B. Si los futuros cónyuges optan por el régimen de sociedad de gananciales, ¿deben otorgar
+- **768.18–771.96 s** escritura pública bajo sanción de nulidad?
+- **771.96–781.96 s** Eso no es correcto, porque si los futuros cónyuges optan por el régimen de separación de patrimonios,
+- **781.96–789.16 s** ahí sí deben otorgar escritura pública bajo sanción de nulidad, pero en este caso,
+- **789.16–795.88 s** al ser régimen de sociedad de gananciales, no, no hay que otorgar nada, no hay que otorgar nada
+- **795.88–800.14 s** cuando se trata de régimen de sociedad de gananciales, porque entiendo que es la regla
+- **800.14–805.14 s** el régimen de sociedad de gananciales, porque si los cónyuges no dicen nada,
+- **805.14–810.96 s** se entiende que están asumiendo régimen de sociedad de gananciales, si los contrayentes,
+- **810.96–818.52 s** los novios, no señalan qué régimen está uno optando, se entiende que están optando régimen
+- **818.52–825.06 s** de sociedad de gananciales. En tanto que, si deciden optar por el régimen de separación de
+- **825.06–825.72 s** patrimonios,
+- **825.72–832.02 s** ahí sí deben otorgar la escritura pública bajo sanción de entidad. En consecuencia,
+- **832.02–840.78 s** B no es correcto, no es correcto. Encontramos la respuesta, pero descartemos la otra. Lo optado
+- **840.78–847.20 s** los futuros cónyuges comenzará a regir al celebrarse el casamiento? Sí, bueno, ese es un
+- **847.20–855.78 s** tema en la que puede ser un acto jurídico. Imagínate que optas, siendo contrayente, novio,
+- **856.72–864.00 s** optas con tu pareja el régimen de separación de bienes. Optamos por eso. Por lo tanto, otorgamos
+- **864.00–870.60 s** escritura pública bajo sanción de nulidad antes de casarse. Todo ese acto jurídico es
+- **870.60–878.10 s** válido, válido. Pero ese acto jurídico válidamente celebrado, recién producirá
+- **878.10–885.82 s** efectos una vez con el casamiento. Con el casamiento producirá efectos. Entonces, ahí
+- **885.82–893.42 s** estamos también ante un ejemplo de un acto válido pero ineficaz,
+- **893.42–900.42 s** porque será eficaz recién con el casamiento. Entonces, ¿qué pasa si, habiendo otorgado
+- **902.94–909.24 s** optado por un régimen de separación de bienes antes de contraer matrimonio, lo cual es válido,
+- **909.24–914.98 s** y luego no se casan, no se contrae el matrimonio?
+- **915.00–922.80 s** Entonces, ¿cómo catalogamos a ese acto jurídico de constitución de separación de bienes?
+- **922.80–928.34 s** ¿Un acto nul? No. ¿Anulable? Tampoco. ¿Inválido? Nada.
+- **928.34–936.02 s** ¿Cómo catalogaríamos un acto válido pero ineficaz? Lo catalogaríamos como un acto ineficaz, no
+- **936.02–938.00 s** surte efecto jurídico.
+- **938.00–944.00 s** Entonces, en ese sentido, para que surte efecto, tiene que haber casamiento.
+- **944.00–949.00 s** Por eso dice, lo optado por los cúnyuges comenzará a regir al celebrarse el casamiento.
+- **949.00–951.00 s** Es correcto.
+- **951.00–957.17 s** A falta de escritura pública, se presume que los interesados han optado por el régimen de
+- **957.17–959.00 s** sociedad de gananciales.
+- **959.00–963.50 s** A falta de escritura pública, se presume que los interesados han optado por el régimen de
+- **963.50–965.00 s** sociedad de gananciales.
+- **965.00–967.00 s** Eso es correcto.
+- **967.00–973.00 s** Por eso es que, normalmente, ese es el régimen que la mayoría adopta.
+- **973.00–979.50 s** Porque no necesita una formalidad inicial anterior al casamiento, ¿no?
+- **979.50–982.00 s** Por lo tanto, eso es correcto.
+- **982.00–989.00 s** Pero aquí, en la número tres, me están pidiendo, señale la afirmación incorrecta.
+- **989.00–993.00 s** Entonces, incorrecta es la B de BB.
+- **993.00–994.00 s** Bien.
+- **994.00–996.00 s** Incorrecta es la B.
+- **996.00–998.00 s** En ese sentido.
+- **998.00–999.00 s** Bien.
+- **999.00–1002.00 s** B es incorrecto acá.
+- **1002.00–1017.00 s** En relación a los contratos por adhesión, recordemos que los contratos por adhesión
+- **1017.00–1024.00 s** es una modalidad de contrato que consiste, es una forma de contratación en realidad.
+- **1024.00–1031.00 s** No es un tipo de contrato como una compraventa, un arrendamiento y hay contrato por adhesión.
+- **1031.00–1035.76 s** El contrato por adhesión, no, no, no, no, no, no, no, no entiendan que el contrato por adhesión
+- **1035.76–1037.00 s** es un tipo de contrato.
+- **1037.00–1043.00 s** Es una modalidad de contratación, es una manera de contratar modernamente.
+- **1043.00–1050.50 s** No, es tan así que esta es la figura de contrato por adhesión, no, no está regulado en la parte
+- **1050.50–1051.00 s** especial de contratos.
+- **1051.00–1058.66 s** Acuérdense que el derecho de contratos, el marco normativo, tiene usted una parte general donde
+- **1058.66–1060.00 s** están los principios,
+- **1060.00–1066.56 s** donde está la definición del contrato, donde está el consentimiento, donde está el tema de las
+- **1066.56–1072.00 s** reglas generales de contratación y dentro de esas reglas está contrato por adhesión.
+- **1072.00–1080.00 s** Entonces, y la parte especial de contratos está ahí compraventa, arrendamiento, comodato, donación,
+- **1080.00–1082.00 s** cada contrato en especial.
+- **1082.00–1088.56 s** Entonces, si este contrato por adhesión fuera un tipo más de contrato, estaría regulado en la
+- **1088.56–1089.00 s** parte especial,
+- **1089.00–1093.00 s** pero no está regulado en la parte especial, está regulado en la parte general.
+- **1093.00–1097.00 s** Y en la parte general, ¿por qué? Porque esto es una modalidad de contratación,
+- **1097.00–1104.00 s** es una manera de contratar que actualmente se tiene en la contratación moderna, ¿no?
+- **1104.00–1114.00 s** Es decir, le permite que una parte, una parte, es quien se encarga de establecer el contenido
+- **1114.00–1116.00 s** del contrato.
+- **1116.00–1121.00 s** Estipula, establece las cláusulas, lo que el contrato debe tener.
+- **1121.00–1127.00 s** Y la otra parte simplemente está en la posición de aceptar todo.
+- **1127.00–1131.00 s** Todo lo que está previamente establecido por el otro.
+- **1131.00–1134.00 s** Ese es contrato por adhesión.
+- **1134.00–1143.00 s** Entonces, dicho esto, dice, ¿se reduce la capacidad de negociación de una de las partes? Sí.
+- **1143.00–1145.00 s** El mío se reduce.
+- **1145.00–1149.00 s** O sea, la otra parte puso todo lo que consideró poner.
+- **1149.00–1151.00 s** Establece las cláusulas.
+- **1151.00–1157.00 s** Yo simplemente me adhiero a todo lo que el otro ya señaló previamente.
+- **1157.00–1161.00 s** ¿Reduce mi capacidad de negociación? Sí.
+- **1161.00–1165.00 s** Yo no tengo la capacidad de negociar el contenido del contrato.
+- **1165.00–1171.14 s** Yo no puedo negociar y decir, sabe qué, estas cláusulas no me gustan, estas hay que sacarlas,
+- **1171.14–1174.00 s** estas de aquí hay que mantenerlas, estas de acá hay que cambiarlas.
+- **1174.00–1178.00 s** No, eso no tengo, esa capacidad de negociación no tengo.
+- **1178.00–1183.00 s** Bien, solo me adhiero a lo que ya está establecido previamente.
+- **1183.00–1185.00 s** Por eso, A, es correcto.
+- **1185.00–1189.00 s** B, se reduce la libertad contractual, también es correcto.
+- **1189.00–1194.00 s** Libertad contractual es aquella que tengo para establecer el contenido del contrato.
+- **1194.00–1199.00 s** La libertad para decidir lo que el contrato debe tener, debe llevar.
+- **1199.00–1203.00 s** Entonces, ¿esa libertad contractual se reduce? Sí, se reduce.
+- **1203.00–1207.00 s** Entonces, no tengo en realidad esa libertad contractual.
+- **1207.00–1215.31 s** En consecuencia, tengamos en cuenta que aquí es una manera de contratar, tal vez favorable para
+- **1215.31–1218.00 s** una parte y no tanto para la otra parte.
+- **1218.00–1219.00 s** Sí.
+- **1219.00–1223.89 s** Las cláusulas son predispuestas unilateralmente. Es correcto. Las cláusulas son predispuestas
+- **1223.89–1232.00 s** unilateralmente. Eso de ahí es correcto.
+- **1232.00–1235.00 s** Bien, en ese sentido.
+- **1235.00–1240.00 s** ¿Constituyen una excepción a la contratación moderna?
+- **1240.00–1242.00 s** No.
+- **1242.00–1247.00 s** Actualmente en la contratación moderna es la regla.
+- **1247.00–1254.00 s** Miles, miles de contratos por adhesión se celebran todos los días.
+- **1254.00–1258.00 s** Ahora es la regla, ya no es la excepción.
+- **1258.00–1266.00 s** Ahora, al contrario, la excepción es ese contrato paritario en el cual negociamos todo.
+- **1266.00–1268.00 s** Eso es la excepción ahora.
+- **1268.00–1272.00 s** Ahora no, ahora la mayoría de los contratos son por adhesión.
+- **1272.00–1279.33 s** Cuando tú compras un celular, vas a la empresa de telefonía, simplemente buscas el modelo y el
+- **1279.33–1283.00 s** precio, y lo demás está predispuesto.
+- **1283.00–1287.00 s** ¿Puedes negociar el contrato? No, no, nada.
+- **1287.00–1289.00 s** Ya está establecido.
+- **1289.00–1291.00 s** Ya está predispuesto.
+- **1291.00–1293.00 s** Es contrato por adhesión.
+- **1293.00–1300.12 s** Cuando tú vas a una empresa financiera, una empresa bancaria, te dan una tarjeta de crédito, un
+- **1300.12–1302.00 s** contrato de tarjeta de crédito.
+- **1302.00–1306.00 s** ¿Tú negocias el contenido del contrato? No, nada.
+- **1306.00–1309.00 s** Ahí es un contrato por adhesión.
+- **1309.00–1315.56 s** Cuando tienes un contrato de seguro, SOAT, por ejemplo, tienes un auto y tienes que contratar
+- **1315.56–1316.00 s** un SOAT.
+- **1316.00–1319.00 s** Ahí tienes un contrato por adhesión.
+- **1319.00–1326.35 s** Cuando tú contratas un, quieres viajar al extranjero, compras un pasaje aéreo, ya está, contrato
+- **1326.35–1327.00 s** por adhesión.
+- **1327.00–1330.00 s** Entonces, ¿qué quiere decir eso?
+- **1330.00–1336.54 s** Que los contratos que hemos mencionado hace un momento, contrato de tarjeta de crédito, contrato
+- **1336.54–1343.00 s** de seguro, contrato de compraventa de pasaje aéreo, contrato de, incluso de hospedaje.
+- **1343.00–1345.00 s** Entonces, ¿son qué? Contratos por adhesión.
+- **1345.00–1358.00 s** La forma de contratación es mediante esta forma, este mecanismo donde una parte establece unilateralmente
+- **1358.00–1365.00 s** las cláusulas y el contenido y la otra parte se adhiere a lo que ya está preestablecido.
+- **1365.00–1367.00 s** Es el contrato por adhesión.
+- **1367.00–1370.00 s** Ahora, uno dice, pero ¿por qué se permite eso?
+- **1370.00–1372.00 s** ¿Por qué hay ese desequilibrio?
+- **1372.00–1376.00 s** ¿Por qué una parte está ahí con esas ventajas y el otro no?
+- **1376.00–1379.00 s** ¿Por qué permiten eso?
+- **1379.00–1382.00 s** Bueno, aquí hay una cuestión económica.
+- **1382.00–1385.00 s** Costos de transacción.
+- **1385.00–1392.57 s** Es decir, la idea de los contratos por adhesión es que se celebre la mayor cantidad de contratos
+- **1392.57–1398.00 s** posibles y, por lo tanto, los costos de transacción se reducen.
+- **1398.00–1408.00 s** No, porque imagínese que Telefónica o que Claro o que un banco comience a negociar con cada uno
+- **1408.00–1414.05 s** de sus clientes el contenido de cada una de sus cláusulas, el contenido de cada una de las
+- **1414.05–1420.78 s** disposiciones que regularán ese contrato, si estás de acuerdo o no estás de acuerdo en esta cláusula
+- **1420.78–1422.00 s** o en esta otra.
+- **1422.00–1426.00 s** Entonces, el tiempo que demoraría celebrar un contrato.
+- **1426.00–1433.86 s** Por lo tanto, sería muy oneroso, oneroso no solamente en el sentido económico, sino también en
+- **1433.86–1435.00 s** cuestión de tiempo.
+- **1435.00–1442.00 s** Entonces, ese tema de costos de transacción es lo que hace que se busca esta forma de contratar.
+- **1442.00–1449.05 s** Pero es aquí también, en esta manera de contratación, donde el Estado tiene que poner su voz,
+- **1449.05–1453.00 s** donde el Estado incluso en cierta manera interviene.
+- **1453.00–1460.66 s** ¿Por qué? Porque el Estado dice, muy bien esta empresa, empresas privadas, ¿cierto? Ustedes
+- **1460.66–1467.51 s** tienen ese privilegio, ese privilegio que se le otorga legalmente para que ustedes puedan
+- **1467.51–1475.00 s** establecer sus cláusulas o establecer de manera predeterminada el contenido del contrato.
+- **1475.00–1477.00 s** Ese privilegio no tienen, perfecto.
+- **1477.00–1484.05 s** Pero el día que ustedes abusen de ese privilegio, abusen, se excedan en esas situaciones, se
+- **1484.05–1490.00 s** aprovechan de la otra parte, le generen cláusulas abusivas, por ejemplo, ahí el Estado ingresa.
+- **1490.00–1495.64 s** Y el Estado ingresa a través de su regulación, a través de sus órganos reguladores, a través,
+- **1495.64–1501.00 s** por ejemplo, de INDICOPI, Defensa del Consumidor, CIPTEL, CINER,
+- **1501.00–1509.40 s** o a través también del Poder Judicial, mediante la posibilidad de solicitar la revisión de
+- **1509.40–1509.62 s** estos
+- **1509.62–1517.44 s** contratos. Entonces, el hecho es que es ahí donde se busca esto, de alguna manera,
+- **1517.44–1525.10 s** establecer ese equilibrio inicial, porque aquí hay una asimetría en la información. Existe una
+- **1525.10–1530.54 s** asimetría en la información. Hay una parte que conoce lo que está en el contrato y la otra
+- **1530.54–1530.88 s** parte
+- **1530.88–1537.78 s** que somos la mayoría de nosotros no la conocemos o la conocemos muy entonces es
+- **1537.78–1542.16 s** la razón de esa asimetría en la información es lo que el estado busca
+- **1542.16–1547.88 s** restablecerlo de algún modo a través de es la posibilidad de poder este
+- **1547.88–1553.44 s** intervenir mediante los organismos reguladores que tenemos o el propio
+- **1553.44–1558.12 s** estado a través del poder judicial entonces tengamos en cuenta en los
+- **1558.12–1563.28 s** contratos por adhesión actualmente por eso que se dice señal de la formación
+- **1563.28–1567.44 s** incorrecta dice constituyen una excepción a la contratación moderna no ahora
+- **1567.44–1572.52 s** realmente constituye la regla ya no es una excepción entonces hoy en día
+- **1572.52–1577.00 s** celebramos miles miles de contratos por adhesión
+- **1577.00–1583.24 s** en consecuencia 4 la respuesta es de de dedo
+- **1588.12–1602.62 s** roberto trabajaba para una empresa eléctrica como ayudante mecánico de planta y fallece como
+- **1602.62–1609.14 s** consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido
+- **1609.14–1616.10 s** contratado pero que las realizó por órdenes de su supervisor
+- **1616.10–1628.12 s** losa y carlos interponen una demanda de indemnización por
+- **1628.12–1638.76 s** daños y perjuicios a la empresa por concepto de daño moral bien en relación al caso planteado
+- **1638.76–1645.54 s** hay una pregunta más tiene que ver con esto vamos a ir explicando en relación al caso
+- **1645.54–1649.42 s** planteado se trata de un caso de
+- **1650.36–1654.02 s** miren este es un caso
+- **1656.88–1660.56 s** que se ha dado en la realidad
+- **1661.10–1666.04 s** y aquí si viene una cuestión que hay que evaluarlo
+- **1666.70–1675.28 s** en ese caso en concreto un juez dijo y aquí si descarto completamente la
+- **1675.28–1685.36 s** c no porque una de las resoluciones dijo es irrelevante determinar si es contractual o
+- **1685.36–1688.28 s** extra contractual dado que lo importante es reparar el daño
+- **1688.28–1703.14 s** hay que advertir en nuestro sistema legal código civil todavía mantenemos la dualidad
+- **1703.14–1711.40 s** entre responsabilidad civil contractual y responsabilidad civil extracontractual, todavía
+- **1711.40–1721.14 s** lo mantenemos. Es verdad que hay una tendencia doctrinaria a tratar de unificar la responsabilidad
+- **1721.14–1731.34 s** civil en un sola. Bueno, sería interesante que esa doctrina prospere, pero si en el eventual
+- **1731.34–1737.64 s** caso que prospere, también tendría que haber una reforma legal, porque tendrían que haber que
+- **1737.64–1744.20 s** establecer un capítulo específico en el Código Civil de Responsabilidad Civil, que involucra
+- **1744.20–1744.48 s** todo.
+- **1745.74–1754.10 s** Pero no, todavía no lo tenemos, porque el marco normativo de la responsabilidad civil contractual
+- **1754.10–1761.83 s** está en el libro de obligaciones, en el libro 6 del código civil, específicamente en el libro
+- **1761.83–1762.68 s** fuentes,
+- **1762.68–1770.56 s** perdón, en el capítulo de inejecución de obligaciones. Ahí se encuentra el marco
+- **1770.56–1777.44 s** normativo, 1314 en adelante. Y el marco normativo en la responsabilidad civil
+- **1777.44–1784.49 s** extracontractual está en el libro Fuentes de las Obligaciones, libro 7, a partir del artículo
+- **1786.02–1794.84 s** en adelante. Entonces, no es que es irrelevante, creo que es esa forma de razonar de algunos
+- **1794.52–1806.50 s** algunos magistrados, creo que es equivocado, equivocado, más aún porque incluso el plazo prescriptorio
+- **1806.50–1813.32 s** es distinto, mientras que en el ámbito contractual de inejecución de obligaciones,
+- **1815.00–1820.01 s** para plantear una demanda de indemnización por daños y perjuicios por inejecución de obligaciones,
+- **1820.01–1822.56 s** tenemos un plazo de 10 años.
+- **1822.56–1826.24 s** En cambio, para plantear una demanda por indemnización por el caso de responsabilidad civil
+- **1826.24–1829.44 s** extracontractual, es dos años.
+- **1829.44–1832.48 s** Entonces, el plazo prescriptorio es diferente.
+- **1832.48–1842.06 s** Entonces, siendo o teniendo ciertas reglas distintas, un marco normativo distinto, plazo prescriptorio
+- **1842.06–1843.08 s** distinto,
+- **1843.08–1848.36 s** no puede, pues, un juez afirmar que es irrelevante determinar.
+- **1848.36–1851.80 s** No, no, no. Creo que ese es un completo error.
+- **1851.80–1854.76 s** Muy bien. Ahora.
+- **1854.76–1861.96 s** La D también lo descarto, porque dice, no se puede determinar si es un caso de responsabilidad
+- **1861.96–1863.16 s** contractual o extracontractual.
+- **1863.16–1870.60 s** No se puede determinar. No, yo sé que hay autores, por ejemplo, Espinosa, Espinosa,
+- **1870.60–1881.67 s** señala, pues, que puede existir situaciones, lo que él llama, ¿no?, la zona gris de la
+- **1881.67–1882.68 s** responsabilidad civil,
+- **1882.68–1888.28 s** donde uno no puede advertir con claridad si estamos ante contractual o extracontractual.
+- **1888.28–1895.31 s** Y si no adviertes con claridad si es contractual o extracontractual, la doctrina, él, entre
+- **1895.31–1897.28 s** ellos él, dice,
+- **1897.28–1902.78 s** debería permitírsele al demandante ejercer su derecho de optar, del derecho de opción,
+- **1904.20–1911.24 s** la teoría de la opción de poder elegir contractual o extracontractual, pero aún así, aplicando
+- **1911.24–1911.36 s** esa
+- **1911.36–1917.85 s** teoría, buscas elegir un o la otra. Pero por aquí, en este caso en concreto, sí se puede
+- **1917.85–1918.04 s** establecer.
+- **1918.04–1923.10 s** Ahora, el tema si es contractual o extracontractual, contractual o extracontractual.
+- **1925.04–1933.44 s** Acá hay un detalle importante que a veces los jueces no, no, porque este es un caso donde para
+- **1933.44–1936.28 s** unos jueces es contractual y para otros es extracontractual.
+- **1938.00–1946.34 s** Y para quienes afirman que es contractual dicen, no es que hay un contrato, es que es trabajador
+- **1946.34–1951.52 s** de la empresa y esa es la razón para vincularlo por el ámbito contractual.
+- **1952.80–1964.47 s** Pero aquí olvidan algo, me parece, por eso creo que es extracontractual, porque en el tema, en
+- **1964.47–1970.98 s** el tema es, ¿quién demanda? ¿quién demanda?
+- **1970.98–1979.97 s** No demanda Roberto, Roberto está muerto, Roberto ya no es sujeto de derecho, olvídese de
+- **1979.97–1980.44 s** Roberto.
+- **1982.80–1984.58 s** Quien demanda es Rosa y Carlos.
+- **1987.00–1992.02 s** Y Rosa y Carlos no tienen aquí ninguna relación contractual con la empresa.
+- **1993.98–2002.04 s** Rosa y Carlos, el argumento no está diciendo, oye, solicito que la empresa respete el contrato
+- **2002.04–2003.18 s** celebrado con mi padre.
+- **2005.12–2007.96 s** No tienen sentido, no tendrían por qué pedir eso.
+- **2009.10–2012.12 s** No tendrían que decir, solicito, señor juez, que
+- **2012.80–2017.06 s** la empresa ha incumplido el contrato y por ese incumplimiento de contrato quiero que nos
+- **2017.06–2027.14 s** indemnicen. No. A Carlos y Carlos a eso menos le importa. A Carlos y Carlos dicen, este hecho,
+- **2027.14–2033.74 s** señor, esta irregularidad que se cometió nos ha generado daños a nosotros. La pena, la aflicción,
+- **2033.74–2041.48 s** el dolor que nos han causado. Es lo que quiero que nos indemnicen. Si el contrato se cumplió en
+- **2041.48–2041.56 s** las
+- **2041.56–2046.68 s** obligaciones pactadas, si el, si la empresa entre este cumplió, no, aquí nos interesa
+- **2046.68–2052.50 s** que ha una situación que ha producido y por lo tanto quiero que me indemnicen por el dolor,
+- **2052.50–2057.56 s** por el sufrimiento causado. Entonces, eso es lo que hay que tener a evaluar también,
+- **2057.56–2064.02 s** ¿qué impide la indemnización? ¿Y por qué daño? El daño está pidiendo acá por una
+- **2064.02–2070.32 s** indemnización por daño moral. El daño moral es el sufrimiento que le han causado a estas
+- **2070.32–2080.16 s** personas. Entonces, por eso creo, en ese sentido, lo veo más por extracontractual, ¿no? Y creo
+- **2080.16–2080.26 s** que
+- **2080.26–2087.90 s** ahí es el sentido que se tiene quedando en este caso, ¿bien? Por lo tanto, ahí hay que tener en
+- **2087.90–2097.28 s** cuenta. Por lo tanto, hay que ver eso, ¿no? Porque aquí, aquí Rosa y Carlos no están pidiendo,
+- **2097.28–2103.70 s** señor, quiero que cumpla el contrato de mi padre, o quiero que, este, señores, este, las obligaciones
+- **2103.70–2108.44 s** pactadas por la empresa a favor de mi papá, quiero que se ejecute, quiero que se cumpla, no, no,
+- **2108.44–2108.62 s** no.
+- **2108.62–2114.52 s** Se están pidiendo a Rosa y Carlos, señores, nos han producido un profundo dolor y sufrimiento a
+- **2114.52–2121.60 s** consecuencia de este hecho, señor. Eso es lo que, eso es lo que nosotros pedimos que nos indemnicen,
+- **2121.60–2127.24 s** señor. Eso es lo que yo, nosotros queremos. Es el dolor que nos han causado por esta situación.
+- **2127.28–2133.06 s** Para nosotros, señor juez, es irrelevante determinar si hay obligaciones que se han
+- **2133.06–2137.66 s** cumplido o no. La cuestión está en que el daño que nos han causado es un daño inmoral.
+- **2139.16–2142.52 s** Desde ese punto de vista, se enfoca más por el ámbito extracontractual.
+- **2143.96–2148.90 s** Por eso es que tener mucho cuidado a veces en este tipo de situaciones,
+- **2149.96–2156.88 s** porque ahí, cuando esto es algo que no se define desde un principio, yo creo que los jueces
+- **2156.88–2163.40 s** deberían definirlo desde un principio, para evitar llegar al final y no saber por dónde
+- **2163.40–2169.20 s** ir, y llegar incluso hasta un argumento, como dice, es irrelevante, como para el juez está
+- **2169.20–2174.20 s** confundido, no sabe por dónde ir, es irrelevante determinar, tal vez es una solución que ha
+- **2174.20–2180.44 s** pensado en ese momento, pero de ese irrelevante determinar, creo que no es correcto, porque
+- **2180.44–2186.48 s** lamentablemente, obviamente para la víctima, tal vez, todavía mantenemos una dualidad
+- **2186.48–2191.88 s** en ese sentido. Por lo tanto, dicho eso, cinco se trataría de un caso de responsabilidad
+- **2191.88–2211.68 s** extracontractual. En relación al mismo caso, si consideramos al daño moral como la afectación
+- **2211.68–2216.08 s** a los sentimientos de una persona que produce un grado de aflicción, digamos que el daño moral
+- **2216.08–2224.08 s** actualmente se está considerando así. Yo sé que hay mucha, mucha literatura en función
+- **2224.08–2231.14 s** al daño moral. Hay autores que hablan sobre el daño moral y el daño de la persona como
+- **2231.14–2238.20 s** si fuera básicamente lo mismo. Yo sé que hay literatura, pero la tendencia actual y
+- **2238.20–2244.10 s** incluso la doctrina, no solo doctrina, sino jurisprudencia, está llevando a entender
+- **2244.10–2245.68 s** que el daño moral constituye la autoridad.
+- **2245.68–2248.48 s** Que el daño moral constituye la afectación a los sentimientos de la persona.
+- **2248.48–2254.50 s** Es un daño subjetivo, es un daño interno, que produce un grado de aflicción, un sufrimiento,
+- **2254.50–2255.86 s** dolor, pena, ¿no?
+- **2255.98–2262.80 s** Eso, en ese sentido va el daño moral, en ese caso, ¿no?
+- **2264.30–2275.28 s** Por ende, por ende hay que tener en consideración que el asunto es, el asunto es,
+- **2275.28–2287.58 s** La jurisprudencia, por ejemplo, está señalando que el daño moral no es patológico. A diferencia
+- **2287.58–2294.90 s** de un daño psicológico, donde sí puede haber trastornos, hay problemas psiquiátricos, ¿no?
+- **2294.90–2300.42 s** Problemas de alteraciones mentales, ese tipo de situación de diagnóstico de la persona. En el
+- **2300.42–2304.88 s** caso del daño moral, no, no, no, no es patológico, ¿no? El sufrir o el tener una vida, ¿no? Es
+- **2304.88–2311.88 s** Tener una pena no significa que estés mal de la cabeza, no, no es que de una, si por ejemplo,
+- **2311.88–2316.81 s** mi papá tiene un accidente, fallece y yo declamo por daño inmoral, no significa que estoy mal
+- **2316.81–2323.57 s** de la cabeza, hay un sufrimiento, hay un daño inmoral, pero no significa que esté, que sea patológico,
+- **2323.57–2328.48 s** por eso la jurisprudencia dice, no es patológico.
+- **2328.48–2334.48 s** No se relaciona con el dolor o sufrimiento de la persona, sí se relaciona, sí se relaciona.
+- **2334.48–2339.48 s** Eso es la tendencia. En eso está encaminado.
+- **2339.48–2344.72 s** ¿La intensidad y duración dependerá de cada persona? Por supuesto. Cada persona tiene su propio
+- **2344.72–2345.48 s** dolor.
+- **2347.48–2351.92 s** Por ejemplo, si dos personas piden indemnización por daño moral, ¿usted como juez le daría a
+- **2351.92–2353.48 s** los dos igual?
+- **2353.48–2357.48 s** ¿Usted como juez analizaría uno y, por lo tanto, si hay en uno, también hay en el otro?
+- **2357.48–2364.08 s** ¿O tendría que ser analizado individualmente, respecto a cada uno? Eso es lo que hay que ver,
+- **2364.08–2370.76 s** respecto a cada uno. Porque puede pasar situaciones como, por ejemplo, dos hijos presentan una
+- **2370.76–2380.10 s** indemnización por daño moral y ocurre que uno de los hijos, el padre, en vida le pegaba
+- **2380.10–2386.76 s** físicamente, lo maltrataba. El otro no, el otro al contrario, siempre cuidaba de él.
+- **2386.76–2393.68 s** La pregunta es, ¿acaso podría a los dos decir hay un daño moral en la misma intensidad,
+- **2393.68–2400.40 s** en uno de ellos habrá en otros no todos los hijos van a sufrir de la misma manera en caso
+- **2400.40–2406.29 s** muerto padre no digo que pueda no existir también esa posibilidad que todos sufran de la misma
+- **2406.34–2411.86 s** tengan la misma intensidad supuesto pero no siempre va a ser así por lo tanto hay que evaluarlo
+- **2411.86–2412.04 s** en
+- **2412.04–2422.92 s** función de cada caso no no requiere de prueba no falso todo daño tiene que probarse todo daño
+- **2422.92–2423.12 s** se
+- **2423.28–2430.36 s** es verdad que hay daños cuya prueba es más fácil los daños patrimoniales es más fácil
+- **2430.36–2435.70 s** de probar el daño emergente lucro cesante es más fácil probarlos por supuesto es más
+- **2435.70–2443.90 s** fácil demostrarlos bien pero pero el daño moral es más difícil por supuesto más difícil
+- **2443.90–2448.44 s** pero no por ser difícil decimos que no hay que probar hay que probar y además hay que
+- **2448.44–2452.88 s** tener en consideración que cuando no hay prueba directa porque normalmente en el daño
+- **2452.88–2457.20 s** moral no hay prueba directa como como demuestra usted el sufrimiento como demuestra usted el
+- **2457.20–2462.76 s** pero como usted como juez llega el convencimiento de que esa persona éste tiene un pro este
+- **2462.76–2469.20 s** emocionalmente fue afectado por esto como llega a esa conclusión claro entonces no hay prueba
+- **2469.20–2475.82 s** directa pero ustedes se acordarán el código procesal civil establece que cuando no hay
+- **2475.82–2481.75 s** prueba directa se utiliza de manera indirecta los sucedáneos de los medios probatorios los
+- **2481.75–2482.48 s** indicios
+- **2482.48–2490.40 s** las presunciones existe la presunción judicial en base a ciertos ciertos parámetros a ciertos
+- **2490.40–2491.74 s** factores
+- **2491.74–2498.20 s** en ciertas situaciones que se producen en el caso en concreto el juez pueda presumir la existencia
+- **2498.20–2504.32 s** de un daño moral entonces en ese sentido no es que no haya prueba tiene que haber un elemento
+- **2504.32–2504.50 s** que
+- **2504.50–2511.43 s** credite de alguna manera ya sea directa o indirecta que el juez llegue el convencimiento que
+- **2511.43–2512.08 s** hay daño
+- **2512.08–2517.50 s** moral entonces decir que no requiere prueba no es no es verdad no es verdad
+- **2517.50–2522.58 s** que sea difícil probar sí que sea difícil probar sí que no haya tal vez
+- **2522.58–2526.96 s** pruebas directas sí pero de manera indirecta si se podría y le hacemos
+- **2526.96–2530.44 s** indicios las presunciones que son sucedáneos de los medios probatorios
+- **2530.44–2534.88 s** entonces en ese sentido cuando dice no requiere prueba no falso todo daño se
+- **2534.88–2541.68 s** tiene que probar entonces señale la afirmación correcta correcta sería
+- **2541.68–2550.06 s** la intensidad y duración dependerá de cada persona eso es la ley eso es el daño moral vamos a
+- **2550.06–2550.20 s** ver
+- **2551.92–2557.32 s** en relación al mismo caso mismo señale la afirmación correcta
+- **2559.18–2564.88 s** 12 carlos pueden solicitar un monto global por indemnización por daño moral no monto
+- **2564.88–2571.28 s** global no cada uno su daño moral cada uno tendrá que establecer el
+- **2571.28–2576.50 s** juez analizar respecto a cada uno rosy carlos tienen que pedir en la demanda
+- **2576.50–2581.60 s** un monto relación a cada uno por daño moral es verdad creo que lo correcto en
+- **2581.60–2587.74 s** ese sentido cada uno por daño moral yo pregunto un caso
+- **2587.74–2593.52 s** como usted analizaría el daño moral si la demanda lo interpone que por ejemplo
+- **2593.52–2600.88 s** muere muere el papá muere y los hijos vamos a suponer rosa tiene
+- **2600.88–2607.60 s** este 15 años es un adolescente y carlos tiene
+- **2609.38–2610.34 s** 10 años
+- **2612.44–2618.06 s** no como a como harías los analizaría respecto a cada uno o establecería montos iguales para
+- **2618.06–2625.10 s** los dos o consideraría que hay dueño moral igual evidentemente al final como usted pueda
+- **2625.10–2630.48 s** considerar incluso establecer montos iguales para ambos el análisis tiene
+- **2630.48–2636.36 s** que ser individualmente ahora qué pasaría si si rosa tuviera 15 carlos tuviera 30
+- **2636.36–2641.14 s** digamos que tienen 15 años de diferencia carlos es el mayor de edad y rosa es
+- **2641.14–2646.28 s** menor los padres tuvieron los hijos muy muy muy alejados no no tuvieron hijos
+- **2646.28–2653.08 s** cercanos sino uno mayor por ejemplo yo yo tengo 50 y por ejemplo en la realidad yo
+- **2653.08–2658.16 s** tengo 50 y mi hermana la segunda que mi hermana tiene 35 o sea una 15 años de
+- **2658.16–2663.36 s** diferencia la pregunta equipo pedimos daño moral
+- **2663.60–2668.64 s** entonces todos los detalles importan acá entonces
+- **2668.64–2674.80 s** monto global no por cada uno el daño moral es personal no es no es
+- **2674.80–2678.56 s** colectivo no es colectivo daño moral para todos no
+- **2678.56–2682.24 s** no no daño moral respecto a cada uno
+- **2682.56–2685.84 s** el monto por indemnización por daño moral no tiene que ser evaluado
+- **2685.84–2690.04 s** equitativamente falsos tiene que ser evaluado equitativamente que significa
+- **2690.04–2697.14 s** ser evaluado equitativamente como es difícil poder cuantificarlo a
+- **2697.14–2701.36 s** diferencia de los daños patrimoniales lucro cesante daño emergente donde es la
+- **2699.40–2704.52 s** lucro cesante, daño emergente, donde la cuantificación del daño es más fácil.
+- **2704.72–2708.44 s** En el tema del daño moral, cuantificarlo, ¿cómo cuantificas?
+- **2708.64–2711.60 s** Daño moral, veinte mil, cincuenta mil, cien mil.
+- **2711.80–2713.72 s** Es difícil cuantificar.
+- **2713.92–2715.56 s** Entonces hay que evaluarlo. ¿Cómo?
+- **2715.76–2717.96 s** Equitativamente. ¿Y qué significa equitativamente?
+- **2718.16–2720.36 s** Ver el caso concreto.
+- **2721.28–2726.36 s** Establecer, ser justos en función del caso concreto.
+- **2726.84–2728.76 s** Hay que evaluar.
+- **2730.28–2733.36 s** La situación, el contexto.
+- **2733.96–2737.36 s** Eso es evaluado equitativamente.
+- **2737.56–2740.64 s** Por eso aquí la responsabilidad del juez es importante.
+- **2740.84–2742.64 s** La intervención del juez es importante.
+- **2742.84–2746.08 s** Su razonamiento, su inteligencia, su capacidad.
+- **2746.28–2748.36 s** Todo eso importa.
+- **2748.56–2754.96 s** Para poder analizar y establecer un monto equitativamente.
+- **2755.16–2757.48 s** Porque tal vez la parte te pedirá un millón.
+- **2757.68–2761.04 s** La pregunta es, ¿le darás el millón?
+- **2761.80–2766.60 s** Entonces, eso es lo que uno tiene que valorar, equitativamente.
+- **2766.80–2771.76 s** Es más, en el Código Civil hay un artículo, 1332, que dice
+- **2771.76–2779.10 s** cuando no se pueda establecer el monto de manera precisa el juez establecerá el
+- **2779.10–2782.84 s** monto prudencialmente de acuerdo a la equidad.
+- **2782.84–2788.00 s** ¿Y eso qué significa? Que el juez establecerá el monto de acuerdo al caso
+- **2788.00–2794.58 s** concreto, evaluando el caso concreto, viendo el contexto, viendo la situación y
+- **2794.58–2799.22 s** establecerá el monto prudencial basado en ciertos criterios.
+- **2801.76–2810.98 s** En ese sentido, el daño moral es un tipo de daño patrimonial, eso sí, descartadísimo, ¿no? La D
+- **2810.98–2816.40 s** sí es descartado totalmente, porque el daño moral es un tipo de daño extrapatrimonial, entonces,
+- **2816.40–2823.68 s** porque es un daño al sujeto, es el daño subjetivo, es un daño que tiene que ver con el dolor
+- **2823.68–2827.16 s** que le causa a una persona, ¿no? En ese sentido.
+- **2827.16–2840.06 s** Muy bien. En ese sentido, claro, ahora, miren, las pruebas psicológicas, por ejemplo, me dice
+- **2840.06–2844.47 s** acá, ¿no? La prueba en que suele aceptarse, son informes psicológicos, indican sufrir depresión,
+- **2844.47–2848.84 s** eso es, tener un informe de un médico que me dedicas, que, por ejemplo, ¿no?
+- **2848.84–2857.60 s** una persona que sufre normalmente está triste, hay una tristeza, incluso hay personas que
+- **2857.60–2859.42 s** pueden sufrir de depresión.
+- **2859.42–2868.39 s** Si eso tengo cómo ampararlo o sustentarlo, por ejemplo, con un médico, un informe en la cual me
+- **2868.39–2874.06 s** ha recomendado medicamento para la depresión,
+- **2874.06–2880.81 s** en cierta manera será un elemento a tener en cuenta por el juez para decir esta persona tiene
+- **2880.81–2883.10 s** daño moral y has causado un daño moral.
+- **2883.10–2889.66 s** Entonces, sí, claro, todos esos elementos sirven, por supuesto, todas esas pruebas, en ese
+- **2889.66–2896.18 s** sentido, por ejemplo, un informe psicológico, sí, sin decir que es psicológico, por supuesto,
+- **2896.18–2901.56 s** no, no necesita que el informe diga que yo tengo problemas mentales o que tengo problemas, este,
+- **2901.56–2908.24 s** que, ya, trastornos, trastornos emocionales, sin que diga eso, simplemente el hecho de,
+- **2908.24–2914.64 s** habiendo evaluado los hechos, le ha generado un problema, ya es un elemento a tener en cuenta
+- **2914.64–2921.32 s** para decir que hay un daño moral, ¿no? Entonces, todo eso sirve, sirve, por supuesto, ¿no? Pero
+- **2921.32–2928.08 s** ninguno de manera directa te dice, hay daño moral, pues, ¿no? O hay sufrimiento, ¿no? Puede ser
+- **2928.08–2928.16 s** que el
+- **2928.16–2933.74 s** informe me diga otra cosa, pero que el juez, analizando todo ello, determine en conjunto
+- **2933.74–2939.22 s** que hay daño moral, ¿no? Que hay un sufrimiento, que hay una pena, hay una aflicción, entonces,
+- **2939.22–2946.12 s** eso es el asunto del daño moral. Entonces, en eso radica importante, doctor Flores, ¿bien?
+- **2946.12–2953.80 s** El doctor Alex dice, sí, es verdad, doctor Alex, digamos, el caso tiene que ver con que al muchacho
+- **2953.80–2959.16 s** le mandaron a un trabajo por el cual no estaba capacitado, ¿no?
+- **2959.16–2965.52 s** Pero claro, pero como se lo había ordenado su supervisor, pues, bueno, dijo que sí, pero al
+- **2965.52–2967.72 s** final le generó un gran problema, ¿no?
+- **2967.72–2972.66 s** Entonces, claro, desde un punto de vista, ahí hay un contrato, pero acá lo que hay que evaluar,
+- **2972.66–2976.08 s** doctor Alex, en una situación como esta, es quién demanda, doctor.
+- **2976.08–2985.58 s** Acá no demanda él, quien demanda son sus hijas. Y las hijas, ¿qué piden? Eso es importante,
+- **2985.58–2993.92 s** porque a veces no lo dejamos de lado, quién demanda y qué pide. Y en un proceso judicial, lo
+- **2993.92–2999.66 s** importante, al inicio hay que ver quién demanda y qué pide. Eso es importante, porque de ahí
+- **2999.66–3001.74 s** nos va a ver el horizonte más claro.
+- **3001.74–3007.04 s** Porque si solamente vemos que había un contrato, había un contrato, había un contrato, siempre
+- **3007.04–3012.18 s** vamos a pensar que es contractual, por supuesto. Pero no. Aquí hay que evaluar quién demanda y
+- **3012.18–3012.30 s** qué
+- **3012.30–3018.90 s** pide. Aquí demandan las hijas y lo que piden es daño moral. Y nada más. Entonces, esa es la
+- **3018.90–3026.74 s** cuestión y es lo que hace el cambio. Muy bien. Entonces, siete, señale la afirmación correcta,
+- **3026.74–3031.48 s** Rosa y Carlos tienen que pedir en la demanda un monto en relación a cada uno por daño moral.
+- **3031.74–3036.74 s** Creo que eso es lo que, lo que debe ser cada uno por daño moral, en ese caso.
+- **3046.74–3053.40 s** Me acuerdo de una, de un caso hace unos años atrás, realmente no, no tengo, no, no, no tengo el
+- **3053.40–3055.74 s** número expediente, me hubiera gustado tenerlo.
+- **3055.74–3060.74 s** Pero yo me acuerdo hace un tiempo, estoy hablando hace más de 15 años,
+- **3060.74–3070.80 s** donde vi un caso de, este, era, por poner un nombre, ya, no me acuerdo tampoco los nombres,
+- **3070.80–3072.00 s** pero por poner un nombre,
+- **3072.00–3082.24 s** este, Rosa y Juan, ya, Rosa y Juan. Rosa, son, son cónyuges, es un matrimonio, ¿ok?, un matrimonio.
+- **3082.24–3089.74 s** Pero, este, pero ya estaban separados de hecho hace más de 10 años.
+- **3089.74–3093.74 s** Estaban separados de hecho hace más de 10 años.
+- **3093.74–3097.74 s** Pero por alguna razón no se han divorciado.
+- **3097.74–3100.74 s** A veces pasa eso, ¿no?
+- **3100.74–3108.19 s** Hay gente que está separada de hecho de su esposa o de su esposo, pero no se divorcian, están
+- **3108.19–3108.74 s** ahí.
+- **3108.74–3118.74 s** Allá cada uno incluso hace vida separado, cada uno tiene su propia vida.
+- **3118.74–3124.74 s** Pero legalmente siguen casados, legalmente siguen casados.
+- **3124.74–3131.74 s** Entonces, y a veces uno se pregunta, ¿y por qué pasa eso?
+- **3131.74–3136.74 s** Bueno, eso es un tema de cada uno, las razones pueden ser múltiples, ¿no?
+- **3136.74–3147.74 s** Ahora, el tema es que Juan muere en un accidente, ya, casi un accidente similar,
+- **3147.74–3158.74 s** también, trabajo, ¿no? Y la esposa, formalmente cónyuge, mide indemnización por daños morales,
+- **3160.74–3165.74 s** el sufrimiento que le ha causado, el argumento, ¿no? La demanda dramatizaba mucho, ¿no?
+- **3166.74–3176.74 s** Mi cónyuge estamos casados tantos años. Y en el proceso, se logra probar, ¿no?, en el proceso,
+- **3176.74–3189.86 s** que estaban separados, hace más de 10 años, entonces el juez, díselo, señor, mira, señora,
+- **3189.86–3196.66 s** es cierto que usted es cónyuge, es cierto que están casados, pero no advierto un daño
+- **3196.66–3201.62 s** moral, porque no me va a decir porque hay sufrimiento de su lado cuando está separado
+- **3201.62–3205.74 s** más de 10 años y no se mide en común, o sea, usted sufre de su cónyuge por la muerte,
+- **3205.74–3211.74 s** estando separado más de diez años, no hace vida en común con él hace más de diez años.
+- **3211.74–3220.74 s** Bueno, a eso no le creo, no le creo, para nada. Usted me dice que sufre por la muerte de su cónyuge.
+- **3220.74–3231.09 s** Bueno, entonces, mire usted, el tema es que el sufrimiento tiene que ser evaluado en una
+- **3231.09–3231.74 s** situación,
+- **3231.74–3234.74 s** una situación concreta, basada en un caso concreto, un caso real.
+- **3234.74–3244.13 s** Y efectivamente no le dieron, no le dieron, no le dieron por daño moral, porque la afirmación
+- **3244.13–3249.74 s** basándose en el ser cónyuge, por la sola relación, no es suficiente.
+- **3249.74–3257.78 s** Aquí lo que se analiza es la afectación que te produce ese hecho, y la afectación parece que no
+- **3257.78–3259.74 s** es tan así, ¿no?
+- **3259.74–3263.74 s** Hay un cierto grado de cinismo también, ¿no?
+- **3264.74–3269.74 s** Porque uno puede decir, yo sufro, sí, pues, claro, uno puede mentir también.
+- **3271.74–3273.74 s** Y es lo que se tiene que valorar.
+- **3276.74–3284.74 s** Juan y María contraen matrimonio y no señalan qué régimen patrimonial adoptan.
+- **3284.74–3288.74 s** Ya lo dijimos, ¿ah? Contraen matrimonio y no señalan qué régimen patrimonial adoptan.
+- **3288.74–3293.74 s** ¿Qué régimen están adoptando? Régimen de sociedades gananciales, ¿ok?
+- **3294.74–3300.74 s** Juan, durante el matrimonio, adquiere, vía donación, un terreno.
+- **3300.74–3308.74 s** Ojo, estando casado, adquiere, vía donación, a título gratuito, un terreno.
+- **3308.74–3314.74 s** Ustedes saben que, cuando estamos en un régimen de sociedades gananciales,
+- **3314.74–3322.74 s** en ese régimen existen bienes propios y existen bienes sociales.
+- **3322.74–3331.38 s** En este caso, ¿el terreno que adquiere Juan estando casado es un bien propio o es un bien
+- **3331.38–3331.74 s** social?
+- **3331.74–3341.74 s** Según el Código Civil, sería un bien propio. ¿Por qué? Porque está adquiriendo a título gratuito
+- **3341.74–3343.74 s** un terreno.
+- **3343.74–3350.50 s** Entonces, lo que adquieras a título gratuito durante la vigencia del matrimonio, teniendo un
+- **3350.50–3352.74 s** régimen de sociedades gananciales,
+- **3352.74–3357.74 s** constituye un bien propio, hasta ahí bien propio.
+- **3357.74–3363.74 s** Tiempo después, Juan decide vender el terreno al precio de cincuenta mil soles.
+- **3363.74–3366.74 s** Vende el terreno, cincuenta mil soles.
+- **3366.74–3372.74 s** Y con ese dinero, adquiere mediante un contrato de compraventa un vehículo.
+- **3372.74–3375.74 s** O sea, a título oneroso, un vehículo.
+- **3375.74–3377.74 s** Pero acá hay un tema.
+- **3377.74–3381.74 s** El fondo que se emplea,
+- **3382.74–3385.74 s** es un fondo propio.
+- **3385.74–3388.74 s** Porque acuérdese que el terreno es propio.
+- **3388.74–3391.74 s** La venta del terreno le dio cincuenta mil soles.
+- **3391.74–3394.74 s** Y con ese dinero no me dice nada más.
+- **3394.74–3397.74 s** Yo no puedo ir a otro monto, no, no, no.
+- **3397.74–3399.74 s** El caso me plantean así.
+- **3399.74–3402.74 s** Y yo no puedo entrar en hipótesis en un caso, ya.
+- **3402.74–3403.74 s** La idea es esa.
+- **3403.74–3405.74 s** Entonces, y con ese dinero,
+- **3405.74–3408.74 s** adquiere un...
+- **3408.74–3410.74 s** ...el vehículo.
+- **3410.74–3412.74 s** Mediante un contrato oneroso.
+- **3412.74–3416.74 s** Claro, el compraventa es oneroso, por cierto, pues tengo que pagar por eso.
+- **3416.74–3419.74 s** Entonces, ese es el caso.
+- **3419.74–3424.74 s** La pregunta es, ¿el vehículo es un bien propio o es un bien social?
+- **3424.74–3427.74 s** Mucha gente considera que es un bien social, ¿por qué?
+- **3427.74–3434.91 s** Porque el bien social, el bien social, cuando adquiere durante la vigencia del matrimonio un
+- **3434.91–3436.74 s** bien a título oneroso.
+- **3436.74–3440.74 s** Claro, si nosotros nos quedamos solamente con la compraventa,
+- **3440.74–3445.74 s** y que al ser un acto oneroso, dentro del matrimonio,
+- **3445.74–3448.74 s** en un régimen de sociedad de gananciales,
+- **3448.74–3452.74 s** pues voy a decir, la conclusión cuál es, que es un bien social, pues.
+- **3452.74–3454.74 s** Pero acá hay un detalle.
+- **3454.74–3457.74 s** El detalle es el fondo que empleas.
+- **3457.74–3460.74 s** Y el fondo que emplea es el fondo propio.
+- **3460.74–3464.74 s** Y el fondo propio es lo que hace la adquisición de ese vehículo.
+- **3464.74–3467.74 s** Por lo tanto, el vehículo sigue siendo propio.
+- **3467.74–3469.74 s** Sigue siendo propio.
+- **3469.74–3473.74 s** En ese sentido, en ese caso, ¿no?
+- **3473.74–3479.81 s** La autora Miriam dice, ¿cómo puedo acreditar que el dinero con el que compré el vehículo fue
+- **3479.81–3480.74 s** con el dinero de la venta del bien propio?
+- **3480.74–3483.74 s** No, el caso lo dice, doctor, ya está acreditado.
+- **3483.74–3485.74 s** El caso lo dice, ¿no?
+- **3485.74–3490.74 s** Ahora, si usted me pone en la realidad, en un caso real, doctor, ya esa es otra cosa.
+- **3490.74–3492.74 s** Pero en el caso lo dice, doctor, ¿ya?
+- **3492.74–3494.74 s** O sea, yo no puedo entrar, ¿cómo que no?
+- **3494.74–3497.74 s** El caso me dice que con ese dinero adquiere, ya está.
+- **3497.74–3498.74 s** El caso me está diciendo.
+- **3498.74–3505.74 s** Ahora, en la realidad, efectivamente, puede haber problemas.
+- **3505.74–3512.74 s** Entonces, a veces hay la discusión entre los cónyuges.
+- **3512.74–3516.74 s** Y a veces, ¿qué pasa en un caso, doctor?
+- **3516.74–3520.74 s** Le pregunto, un caso que llegó al Tribunal Registral.
+- **3520.74–3527.74 s** En el Tribunal Registral, en el Tribunal Registral, un caso así, parecido, parecido,
+- **3528.74–3537.33 s** El vehículo se inscribió a nombre de la sociedad conyugal, de la sociedad conyugal, porque se
+- **3537.33–3539.74 s** adquirió a título oneroso durante la vigencia del matrimonio.
+- **3543.74–3551.75 s** El esposo, Juan, cuestiona la inscripción. Dice, no, no, no, no, no, por si acaso el bien es
+- **3551.75–3557.74 s** propio, señor. Quiero que se inscriba como bien propio. No es un bien social.
+- **3558.74–3564.74 s** Y dice, pero ¿por qué dice usted que es de propio? Porque los fondos que empleé son fondos propios.
+- **3564.74–3571.58 s** Bueno, acreditan. Aquí está, señor. Aquí está el día en que yo adquirí el terreno. Aquí está.
+- **3571.58–3576.74 s** Le presento la donación del terreno. Perfecto.
+- **3576.74–3582.03 s** Aquí está el documento que acredita la compraventa del terreno a 50 mil soles por la cual lo
+- **3582.03–3584.74 s** vendí. Aquí está, celebrado.
+- **3584.74–3588.63 s** Aquí está que me pagaron y el depósito que me hicieron respecto del terreno, que está a 50.000
+- **3588.63–3589.74 s** soles.
+- **3589.74–3593.74 s** Y obviamente el valor del vehículo está prácticamente al mismo precio.
+- **3593.74–3601.74 s** El vehículo me vale en soles, me cobraron en dólares, pero en soles sale como 48.000 soles.
+- **3601.76–3603.56 s** O sea, ni siquiera supera los 50 mil soles.
+- **3604.40–3609.74 s** Entonces, el registrador dice, bueno, señor, a ver, usted me ha acreditado, hay una donación,
+- **3609.74–3610.96 s** me ha acreditado tal cosa.
+- **3611.08–3617.00 s** Por lo tanto, como no se prueba lo contrario, es decir, que usted haya dispuesto esos 50 mil soles
+- **3617.00–3622.79 s** en otro bien, como no se ha acreditado que usted ha dispuesto ese dinero en otro bien, se entiende
+- **3622.79–3629.89 s** por una coherencia, razonamiento lógico de que hay un terreno así, que usted lo vendió a 50 mil
+- **3629.89–3635.77 s** y que el valor del vehículo es por ese monto, entonces, por lo tanto, se entiende que el vehículo
+- **3635.77–3637.92 s** lo adquirió con el dinero que usted.
+- **3638.76–3639.32 s** Es más.
+- **3640.36–3644.16 s** Hay un artículo, aprovechando la pregunta de la doctora Miriam,
+- **3645.32–3651.76 s** hay un artículo en Familia que dice, ¿no?, en el régimen patrimonial,
+- **3653.08–3656.64 s** las reglas para determinar cuándo es un bien propio social.
+- **3656.64–3662.92 s** No, el 311, el 311, el numeral 3, la doctora Miriam dice,
+- **3666.28–3669.64 s** si vendidos algunos bienes, por ejemplo, el terreno,
+- **3669.64–3674.36 s** cuyo opción no consta haberse invertido,
+- **3674.36–3676.60 s** no, no se invirtió en otra cosa,
+- **3676.60–3678.60 s** se compran después,
+- **3678.60–3684.60 s** se compra otro bien equivalente al precio, un automóvil que valga por ahí, que valga por ahí,
+- **3684.60–3689.32 s** se presumen, mientras no se pruebe lo contrario,
+- **3689.32–3695.00 s** que la adquisición posterior es hecha con el producto de la enajenación anterior.
+- **3695.00–3697.88 s** Entonces, incluso hay una norma a favor de Juan,
+- **3697.88–3698.92 s** porque dice, no,
+- **3698.92–3701.80 s** se presume, mientras no se apruebe lo contrario,
+- **3701.80–3707.00 s** que la adquisición posterior es hecha con el producto de la enajenación anterior.
+- **3707.00–3710.96 s** Entonces, me favorece.
+- **3710.96–3714.80 s** Entonces, dicho eso, esto es un bien propio.
+- **3714.80–3719.72 s** Entonces, en relación al caso planteado, señale la definición correcta.
+- **3719.72–3723.16 s** Como no señalan el régimen patrimonial,
+- **3723.16–3726.48 s** ¿los bienes adquiridos en el matrimonio será una copropiedad?
+- **3726.48–3728.20 s** No, no, no, no.
+- **3728.20–3733.48 s** Si bien no señala el régimen patrimonial, se entiende que hay régimen de sociedades
+- **3733.48–3737.20 s** gananciales, porque hay que recordar que el régimen de sociedades gananciales no hay que
+- **3737.20–3738.68 s** señalarlo expresamente.
+- **3738.68–3743.72 s** Se entiende que están adoptando régimen de sociedades gananciales, bien, y sabemos también
+- **3743.72–3747.96 s** que en un régimen de sociedades gananciales hay bienes propios y bienes sociales y los
+- **3747.96–3753.58 s** bienes no son copropiedad, no existen copropiedad.
+- **3753.58–3757.48 s** No hay copropiedad, no hay 50 por ciento, 50 por ciento, porque si así fuera, mira, esta
+- **3757.48–3763.66 s** casa, si hubiera copropiedad entre mi esposa y yo, sería 50 por ciento para ella, 50 por
+- **3763.66–3768.40 s** ciento para ella, y eso no existe, porque bajo esa lógica yo podría vender mi 50 por
+- **3768.40–3773.20 s** ciento a un tercero, o ella vender su 50 por ciento a un tercero, no, no hay, el bien social
+- **3773.20–3776.86 s** le pertenece a la sociedad conyugal, es un patrimonio autónomo.
+- **3776.86–3783.28 s** Ve, como no señalan el régimen patrimonial, ¿se entiende que se trata de régimen de
+- **3783.28–3788.24 s** separación de bienes? No. Régimen de separación de bienes tiene que ser expreso, escritura
+- **3788.24–3788.74 s** pública,
+- **3788.74–3793.48 s** bajo sanción de nulidad. Como no señala en el régimen patrimonial, ¿se entiende que se trata
+- **3793.48–3799.68 s** del régimen de sociedad de gananciales? Correcto. Sé correcto. Como no señala en el régimen
+- **3799.68–3803.56 s** patrimonial, ¿el matrimonio celebrado es nulo porque no cumplieron con señalar un elemento
+- **3803.56–3809.44 s** esencial? Falso. El matrimonio es completamente válido. ¿Por qué? Porque si no señalo qué
+- **3809.44–3812.26 s** régimen, se entiende que es un régimen de sociedad de gananciales.
+- **3813.28–3831.84 s** En consecuencia, 8 señala la afirmación correcta sí, sí, según el caso anterior, el bien adquirido
+- **3831.84–3837.08 s** durante el matrimonio es un bien social, es un bien propio, es un bien propio, es un bien en
+- **3837.08–3843.26 s** copropiedad, no, es un bien común, no, decir bien común, no, ese es el término que en el matrimonio
+- **3843.28–3852.82 s** En el régimen patrimonial no se habla, eso se podría hablar en copropiedad, el bien común en
+- **3852.82–3859.42 s** los copropietarios, ahí sí se puede hablar, pero en el caso de la sociedad de gananciales, por
+- **3859.42–3865.36 s** ejemplo, el caso de los bienes sociales, no se puede hablar de bien común, se habla de un bien
+- **3865.36–3872.86 s** social, y porque le pertenece a la sociedad conyugal formada por marido y mujer.
+- **3873.28–3880.66 s** Se refiere a eso, es un bien social, pero en el caso, el vehículo adquirido durante el matrimonio
+- **3880.66–3884.72 s** es un bien propio, es un bien propio.
+- **3889.16–3890.60 s** 9B de BB.
+- **3897.60–3898.68 s** Siguiente.
+- **3903.28–3910.84 s** Pedro contrata a Luis para realizar un trabajo en el baño de su casa.
+- **3911.84–3919.32 s** Luis, para cumplir el contrato celebrado, se vale de otra persona, quien es Alex.
+- **3920.24–3927.60 s** Sin embargo, en la ejecución del contrato, existe cierta falta de diligencia por parte de Alex.
+- **3928.44–3929.52 s** Ante ello.
+- **3931.16–3932.24 s** Ante ello.
+- **3932.64–3933.24 s** ¿No?
+- **3933.52–3934.38 s** En ese sentido.
+- **3940.08–3948.05 s** Este es un caso que está regulado en el artículo, a ver, vamos a buscar un artículo de obligaciones,
+- **3948.05–3949.76 s** ahí está.
+- **3951.04–3958.28 s** Ya, en artículo de obligaciones, artículo 1300, por aquí va.
+- **3963.28–3980.90 s** 1325, el 1325 dice, el deudor, el deudor, en este caso sería Luis, el deudor, el deudor que
+- **3980.90–3987.59 s** para ejecutar la obligación, para ejecutar la obligación, se vale de terceros, se vale de
+- **3987.59–3991.04 s** terceros, en este caso el tercero es Alex, bien.
+- **3991.60–3998.90 s** El deudor que para ejecutar la obligación se vale de terceros, responde de los hechos dolosos o
+- **3998.90–4005.84 s** culposos de éstos, responde de los hechos dolosos o culposos de éstos, esto significa que Luis
+- **4005.84–4013.21 s** responde por los hechos dolosos o culposos de Alex, es un tema de contratos, obligaciones,
+- **4013.21–4019.27 s** entonces lógicamente en este caso Pedro dice, Luis, indemnízame, no, pero aquí el responsable
+- **4019.27–4019.92 s** es Alex, no,
+- **4019.92–4026.85 s** el contrato es contigo, Luis, tú eres el que asume la obligación, tú me tienes que indemnizar a
+- **4026.85–4027.12 s** mí.
+- **4028.16–4034.16 s** Entonces, ya tú puedes repetir contra Alex posteriormente, exigirle a Alex lo que quieras,
+- **4034.64–4041.04 s** pero tú me indemnizas, es lo que puede pasar. Muy bien, y la última parte del artículo dice,
+- **4041.84–4046.98 s** salvo pacto en contrario, bueno, salvo que el contrato diga algo distinto,
+- **4048.00–4051.78 s** Pero acá no me ponen algo distinto al que establece, ¿no?
+- **4051.90–4056.40 s** No es que me dice se ha pactado, que se asumirá las consecuencias.
+- **4056.46–4060.14 s** No, no se ha pactado, salvo que el contrato diga algo distinto.
+- **4060.14–4066.84 s** Pero como no lo dice, entonces aplicando el artículo 1325, decimos lo siguiente.
+- **4067.76–4070.20 s** ¿Luis y Alex son responsables solidarios? No.
+- **4070.72–4074.72 s** Porque aquí la solidaridad, vuelvo a repetir, lo dijimos en una sesión anterior,
+- **4075.16–4081.28 s** solidaridad no se presume, tiene que ser expresa. Por lo tanto, aquí no hay solidaridad.
+- **4082.28–4085.72 s** Álex es el único responsable porque es quien tiene culpa.
+- **4086.64–4089.84 s** En este caso hay un contrato. Pedro contrata a Luis.
+- **4090.12–4092.52 s** Por lo tanto, Luis es el que responde aquí.
+- **4093.16–4096.76 s** Pedro puede interponer la demanda contra Luis porque es quien es el responsable civil.
+- **4096.76–4102.52 s** Correcto, conforme el artículo 325 es así, salvo pacto en contrario.
+- **4103.44–4108.52 s** ¿Pedro debe interponer la demanda contra Alex? No, aquí imperativo, debe, no.
+- **4108.52–4116.81 s** Pues tal, Luis es responsable, por ende, la respuesta en la número 10 es C, bien, C es la
+- **4116.81–4117.40 s** respuesta.
+- **4118.56–4123.45 s** El doctor John me dice, si el vehículo no fuera consecuencia de la venta de un bien de donación,
+- **4123.45–4124.12 s** sería un bien común.
+- **4125.12–4131.72 s** Bueno, si el vehículo, por ejemplo, lo hubiera comprado con el sueldo, Juan lo hubiera comprado
+- **4131.72–4133.08 s** con su sueldo,
+- **4133.44–4138.92 s** ahí sí sería un bien social, no es bien común, yo la palabra de bien común no la empleo en
+- **4138.92–4139.98 s** familia,
+- **4139.98–4148.86 s** yo prefiero decir bien social, bien social, entonces sí sería un bien social, no si fuera
+- **4148.86–4157.30 s** con otro fondo, pero aquí el fondo fue propio, por lo tanto es bien propio. Respecto a la
+- **4157.30–4157.70 s** pregunta
+- **4157.70–4162.04 s** sobre el bien propio, según el artículo 310, la actora Ingrid me dice, la venta no constituiría
+- **4162.04–4166.22 s** un fruto o producto o, por ende, estaríamos ante un bien social, lo cual sería la diferencia.
+- **4166.22–4173.88 s** No, no, no, aquí la venta es un acto jurídico, doctora. Es un acto jurídico,
+- **4173.88–4180.50 s** es un contrato autónomo, no deriva de la donación. La donación es un acto jurídico,
+- **4180.50–4185.66 s** se produjo en un primer momento. Luego de la donación, hubo una primera venta del terreno,
+- **4185.66–4191.68 s** por el cual se obtuvo 50 mil soles, y luego de ese contrato hay otra compraventa sobre el
+- **4191.68–4197.42 s** vehículo. Son actos autónomos, independientes, cada uno en su momento. Lo que aquí hay que ver
+- **4197.42–4204.00 s** es el fondo de donde nace el fondo para adquirir el vehículo. Entonces, cuando habla de fruto,
+- **4204.00–4211.86 s** el artículo 310 al que usted hace mención, los frutos se está refiriendo a lo que se deriva de
+- **4211.86–4220.82 s** un acto jurídico. Por ejemplo, qué pasa si ese terreno, siendo propio, es un terreno me han donado,
+- **4221.32–4228.54 s** cuando estoy cansado, entonces es un bien propio el terreno, pero qué pasa si ese
+- **4228.54–4237.48 s** terreno lo alquilo a otra persona para que haga ciertas
+- **4237.48–4245.90 s** actividades temporales, lo alquilo, lo alquilo y obtengo una renta,
+- **4245.90–4250.96 s** eso sí es un fruto, la renta es un fruto,
+- **4250.96–4259.44 s** del bien propio, y el fruto del bien propio, ese es un bien social, o sea, el terreno no es
+- **4259.44–4265.18 s** social, es propio, pero el fruto es a renta, es lo que cojo, mil dólares, por ejemplo, esos mil
+- **4265.18–4272.38 s** dólares, ese es el bien social, eso es bien social, ya, entonces, ahí habla de frutos, ¿eh?
+- **4274.38–4274.90 s** Bien.
+- **4280.60–4308.91 s** Dice, Pedro tiene un matrimonio de cien, tiene dos hijas, Rosa y Sandra, Rosa y Sandra, y a su
+- **4308.91–4310.24 s** vez,
+- **4310.24–4318.34 s** Sandra tiene tres hijos, Carlos, Luis y María. Bien, Carlos, Luis y María.
+- **4321.46–4330.34 s** Sandra, de manera reiterada, ha injuriado a su padre, motivo por el cual Pedro realiza
+- **4330.34–4339.64 s** una desheredación respecto a ella. Bueno, sí, pues no, el injuriar reiteradamente al padre es
+- **4339.88–4347.68 s** causal de desheredación, sí, por lo tanto, un padre podría desheredar a su hija por eso.
+- **4350.38–4352.72 s** Lo deshereda a Sandra, ¿no?
+- **4354.18–4362.28 s** Una vez fallecido, Pedro, corresponde determinar los derechos sucesorios, los derechos sucesorios.
+- **4363.28–4368.88 s** Entonces, hay que tener en cuenta cómo va a entrar la herencia, partiendo del patrimonio de Cielo.
+- **4369.52–4373.52 s** Para tener con fin didáctico Cielo.
+- **4373.52–4377.52 s** Entonces.
+- **4377.52–4381.52 s** Esta es una figura.
+- **4381.52–4391.52 s** Cuando una hija es desheredada, como en el caso Sandra.
+- **4391.52–4397.52 s** Sandra es excluida de la herencia.
+- **4397.52–4399.16 s** Pero Sandra tiene tres hijas.
+- **4399.16–4413.88 s** Entonces, los hijos de Sandra pueden ingresar en el lugar de Sandra, y los hijos de Sandra
+- **4413.88–4420.72 s** pueden decir, señor juez, si es que se judicializa este tema, ¿no?, mediante un tema de petición
+- **4420.72–4428.80 s** de herencia, por ejemplo, señor juez, nosotros podemos ingresar en el lugar de Sandra.
+- **4428.80–4438.46 s** Hijos de Sandra, queremos heredar en la parte que a nuestra madre le hubiera correspondido y es
+- **4438.46–4441.36 s** que no hubiera sido desheredada.
+- **4441.36–4450.41 s** Por lo tanto, señor, a nosotros nos corresponde la parte que le hubiera correspondido a nuestra
+- **4450.41–4450.98 s** madre.
+- **4450.98–4458.44 s** Esa es una figura que se llama representación sucesoria.
+- **4458.44–4474.24 s** Y en ese caso, representación sucesoria, los hijos, los descendientes, solamente ellos.
+- **4474.24–4484.82 s** Porque si Sandra no tuviera hijos y a Sandra los deshereda, la única heredera es Rosa.
+- **4484.82–4488.08 s** Rosa se quedará con todo.
+- **4488.08–4490.12 s** Rosa se queda con todo.
+- **4490.12–4498.38 s** Pero como Sandra tiene hijos, Rosa no se va a poder quedar con todo.
+- **4499.00–4506.54 s** En la herencia va a ingresar Rosa, por cierto, por ser hija, y va a heredar conjuntamente con
+- **4506.54–4511.00 s** sus sobrinos, que son hijos de Sandra.
+- **4511.00–4514.00 s** Por lo tanto, eso es representación sucesórica.
+- **4515.00–4527.00 s** Dicho esto, dice, ah, ¿Rosa tiene derecho de acrecer su parte que le corresponde legalmente?
+- **4527.00–4530.00 s** No, en este caso no. ¿Por qué?
+- **4530.00–4537.21 s** Porque existe una figura que se llama representación sucesoria y es una figura establecida por
+- **4537.21–4538.00 s** ley.
+- **4538.00–4542.00 s** Acá no hay que pactar, es la ley la que te dice.
+- **4542.00–4549.08 s** Entonces le guste o no le guste, Rosa tiene que aceptar esa situación, porque Rosa no puede
+- **4549.08–4555.94 s** decir, señor juez, como quiera que mi hermana Sandra fue desheredada, por lo tanto, mi parte de
+- **4555.94–4566.84 s** la herencia crece, mi parte de la herencia crece, porque inicialmente, al ser Sandra y yo hijos,
+- **4566.84–4569.94 s** a cada uno le pertenece 50,
+- **4569.94–4579.24 s** pero como Sandra fue desheredada, ese 50 de Sandra incrementa mi parte y, por ende, adquiero
+- **4579.24–4579.58 s** todo.
+- **4579.58–4586.72 s** Ese argumento no va a prosperar. Ese derecho de acrecer su parte no prospera. ¿Por qué?
+- **4586.72–4592.42 s** Porque Sandra tiene hijos. Vuelvo a repetir, si no tuviera hijos, ahí sí.
+- **4592.42–4599.54 s** La parte que inicialmente tenía Rosa, 50, va a crecer a 100 y Rosa va a heredar todo.
+- **4599.54–4606.45 s** Pero como Sandra tiene hijos, Rosa, para ella, lamentablemente para ella, no va a heredar todo,
+- **4606.45–4609.24 s** va a heredar conjuntamente con sus sobrinos.
+- **4609.24–4615.34 s** Entonces, ahí es el tema, ¿no? Por eso A no es correcto.
+- **4615.34–4621.34 s** ¿Desheredaciones de Sandra también son desheredaciones de los hijos? No.
+- **4621.34–4629.14 s** ¿Por qué? Porque la desheredación es personal, es un castigo a la persona, no a los descendientes.
+- **4629.14–4636.58 s** A menos que también los descendientes le hubieran injuriado, también Pedro puede desheredar
+- **4636.58–4642.84 s** a sus nietos, también puede hacerlo, pero no, acá no nos ponen nada de eso, por lo
+- **4642.84–4650.80 s** tanto es personal, solo afecta a quien se le hereda, nada más. Entonces no se transmite
+- **4650.80–4658.74 s** la desheredación a los hijos. Muy bien, eso no es correcto. Los hijos de Sandra heredan
+- **4658.74–4665.68 s** de manera igual a su tía Rosa. ¿De manera igual a su tía Rosa? ¿Cuánto hereda Rosa? Rosa hereda
+- **4665.68–4666.30 s** cincuenta.
+- **4666.30–4674.92 s** ¿Los hijos de Sandra heredan igual a la tía Rosa? No, no heredan igual. No heredan igual. ¿Por
+- **4674.92–4675.18 s** qué?
+- **4677.10–4683.14 s** Porque los hijos van a heredar la parte que le correspondía a Sandra,
+- **4683.14–4688.34 s** que es el otro cincuenta. Y ese cincuenta que le hubiera correspondido a Sandra se va
+- **4688.34–4694.18 s** a dividir entre los tres, entre Carlos, Luis y María, cincuenta entre tres, a cada uno
+- **4694.18–4702.24 s** le corresponderá dieciséis punto seis por ciento. Al final, cada uno, Rosa tendrá sus
+- **4702.24–4709.66 s** cincuenta, que lo pertenece, y Carlos, Luis y María, cada uno tendrá dieciséis por ciento,
+- **4709.66–4717.94 s** dieciséis punto seis por ciento, porque se está repartiendo el cincuenta que le pertenece
+- **4717.94–4725.54 s** le hubiera pertenecido a Sandra. Entonces, no es que es igual. Ya, no es igual. ¿Rosa
+- **4725.54–4730.74 s** y sus sobrinos son los herederos de Pedro? Eso sí. Rosa y sus sobrinos son los herederos
+- **4730.74–4735.34 s** de Pedro. Eso sí es correcto. Porque queda claro que son los herederos de Pedro, Rosa
+- **4735.34–4747.54 s** y los sobrinos. En ese caso sí. La ICID, alguien podría decir, pero también puede ser, porque
+- **4747.54–4751.86 s** dice, los hijos de Sandra heredan de manera igual a su tía Rosa, claro, alguien podría
+- **4751.86–4756.24 s** decir, heredan en el sentido, claro, porque la parte que le corresponde a esa cincuenta,
+- **4756.24–4760.98 s** pero no, hay que pensar en función de cada uno, doctores, no en función de bloques,
+- **4760.98–4766.86 s** en función de cada, heredan igual, cincuenta igual que la tía, cincuenta, no, no heredan
+- **4766.86–4777.14 s** igual, heredan cada uno diferente, Rosa hereda cincuenta, y los hijos de Sandra, heredarán
+- **4777.14–4786.04 s** en un caso cinco hermanos en calidad de sobrinos fueron declarados herederos del causante por
+- **4786.04–4794.92 s** acta notarial. Cinco hermanos en calidad de sobrinos. Ya. Al ser dichos sobrinos hijos
+- **4794.92–4798.74 s** de la media hermana en materia del causante, una prima hermana del causante puede formar
+- **4798.74–4806.74 s** herencia en vez de sobrinos. Primero hay que establecer en un caso cinco hermanos en calidad
+- **4806.74–4818.08 s** de heredero del causante, ya. Entiendo que esos hermanos son sobrinos del causante, son
+- **4818.08–4831.74 s** sobrinos, sobrinos, ok, sobrinos, sobrinos del causante. Una prima hermana del causante
+- **4831.74–4836.34 s** puede reclamar herencia, hay que ver la prima, qué grado está, qué orden está.
+- **4836.34–4846.84 s** Hay que recordar los órdenes. A ver, primer orden sucesorio, los hijos y demás descendientes.
+- **4846.84–4855.54 s** Segundo orden sucesorio, los padres y demás ascendientes.
+- **4855.54–4865.94 s** Tercer orden sucesorio, el cónyuge y el sobreviviente en una unión de hecho debidamente reconocida.
+- **4865.94–4869.94 s** Cuarto orden sucesorio, los hermanos.
+- **4869.94–4873.94 s** Quinto orden sucesorio, tíos y sobrinos.
+- **4873.94–4876.94 s** Sexto orden sucesorio, primos.
+- **4876.94–4881.95 s** Por lo tanto, en este caso que usted me plantea, los sobrinos que están en quinto orden sucesorio
+- **4881.95–4883.94 s** son quienes heredan.
+- **4883.94–4886.94 s** La pregunta que usted me hace es si la prima puede heredar. No.
+- **4886.94–4892.37 s** ¿Por qué? Porque los sobrinos están en quinto, la prima está sexto. Los sobrinos excluyen a la
+- **4892.37–4892.94 s** prima.
+- **4895.54–4897.54 s** Muy bien.
+- **4897.54–4901.54 s** Un once dede dedo.
+- **4901.54–4903.54 s** Once dede dedo.
+- **4911.54–4913.54 s** En relación al mismo caso.
+- **4913.54–4915.54 s** ¿No se hereda cien? No, pues.
+- **4915.54–4917.54 s** Porque están los hijos de Sandra.
+- **4917.54–4919.54 s** Rosa, Carlos, Luis y María.
+- **4919.54–4921.54 s** ¿Heredan veinticinco cada uno? No.
+- **4921.54–4923.54 s** No, no, no heredan veinticinco cada uno.
+- **4923.54–4925.14 s** No heredan igual por cabeza. No.
+- **4925.14–4928.90 s** Los hijos de Sandra heredan por estirpe, es decir, heredan en la parte que le hubiera
+- **4928.90–4931.74 s** correspondido a su mamá.
+- **4931.74–4935.74 s** ¿Ruz hereda 50 y los otros 50 lo heredan los hijos de Sandra?
+- **4935.74–4937.14 s** Eso sí es correcto.
+- **4937.14–4940.14 s** Y los otros 50 lo heredan los hijos de Sandra, que son tres.
+- **4940.14–4943.54 s** Por lo tanto, esos 50 se dividirían entre tres.
+- **4943.54–4946.34 s** ¿Ruz hereda 50 y Sandra y sus hijos heredan los otros 50?
+- **4946.34–4948.54 s** Sandra no, pues porque Sandra fue desheredada.
+- **4948.54–4950.14 s** Sandra no.
+- **4950.14–4954.74 s** Entonces, la respuesta en la número 12 es C.
+- **4954.74–4971.94 s** Marco y Paula celebran un contrato de compraventa mediante un documento privado el 15 de enero
+- **4971.94–4975.94 s** del año 2025, 15 de enero, ¿ok?
+- **4975.94–4984.34 s** En el mencionado contrato se estipuló que surtirá efectos a los seis meses de celebrado.
+- **4984.34–4990.64 s** El contrato con un plazo suspensivo, porque dice, surtirá efectos recién a los seis meses de
+- **4990.64–4991.26 s** celebrado.
+- **4993.18–4998.74 s** El 15 de marzo del 2025, un par de meses después de celebrar el contrato.
+- **4999.94–5003.98 s** Paula decide interponer una demanda de otorgamiento de escritura pública.
+- **5005.86–5013.94 s** Bien, y aquí la demanda de otorgamiento de escritura pública lo está imponiendo antes que el plazo
+- **5013.94–5022.04 s** venza, porque dice el contrato surtirá efectos a los seis meses de celebrado.
+- **5023.64–5026.04 s** El contrato es válido. Bien.
+- **5027.84–5031.64 s** El noveno. No, el noveno.
+- **5031.64–5038.70 s** Sí, el noveno pleno casatorio civil ha desarrollado la figura del otorgamiento de escritura
+- **5038.70–5039.14 s** pública.
+- **5040.80–5043.54 s** Y ha establecido que
+- **5043.54–5047.64 s** el juez, antes de evaluar
+- **5048.54–5051.08 s** si la parte demandada
+- **5051.08–5055.82 s** está obligada o no a otorgar escritura pública,
+- **5057.18–5062.10 s** lo primero es que tiene que hacer un control de validez
+- **5062.10–5067.16 s** y un control de eficacia del contrato que se pretende formalizar.
+- **5068.46–5073.14 s** En este caso, hablando del control de validez, en el sentido de que
+- **5073.14–5080.16 s** el juez evaluará si el contrato se advierte del contrato algún vicio manifiesto de nulidad.
+- **5080.16–5080.80 s** Bueno,
+- **5080.80–5085.80 s** en el caso en concreto no hay ningún vicio manifiesto de nulidad. Por lo tanto, el control
+- **5085.80–5094.62 s** de validez pasamos. Ahora vamos al control de eficacia. ¿El contrato surte efectos o no? El
+- **5094.62–5101.82 s** juez ve el contrato y dice, cuando fue celebrado 15 de enero, que se estipuló que surtirá efectos
+- **5101.82–5107.28 s** a los seis meses de celebrado. ¿Cuándo fue la demanda? 15 de marzo. El juez dice, bajo
+- **5107.28–5113.32 s** el noveno pleno casatorio, haciendo control de eficacia, el contrato todavía no surte
+- **5113.32–5120.72 s** efectos, por lo tanto, la demanda es improcedente, por lo que tiene la fuerza de interés para
+- **5120.72–5131.80 s** ordenar el noveno pleno casatorio civil. Antes del noveno pleno, cuando presentaron
+- **5131.80–5138.98 s** en situaciones así, los jueces, el argumento era, bueno, no hay problema porque, ¿qué busca el
+- **5138.98–5145.98 s** otorgamiento de escritura pública? Simplemente otorgar una formalidad del acto y nada más, ¿no?
+- **5145.98–5151.94 s** Por lo tanto, no hay ningún inconveniente para otorgarle la formalidad. Y declaraban fundada la
+- **5151.94–5161.78 s** demanda. Ahora no. Ahora el juez haciendo control de eficacia va a decir, no, improcedente va a
+- **5161.78–5167.92 s** en la número 13, la demanda es improcedente por manifiesta falta de interés para obrar.
+- **5168.06–5174.72 s** En otras palabras, te están diciendo, no puedes interponer tu demanda porque hay un
+- **5174.72–5181.24 s** plazo que tiene que vencer para recién poder exigir. De otra manera, entonces, eso es lo
+- **5181.24–5187.96 s** que ha establecido el noveno pleno casatorio. Bien, en ese sentido.
+- **5191.76–5203.30 s** La legitimidad para obrar tiene que ver con la afirmación de la titularidad de un derecho.
+- **5203.30–5209.14 s** Yo afirmo ser parte contratante, por lo tanto, al afirmar ser parte contratante, tengo el
+- **5209.14–5215.42 s** derecho de solicitar el otorgamiento de escritura pública en base a la afirmación de la titularidad
+- **5215.42–5220.74 s** de un derecho y legitimidad para obrar. No es un problema de legitimidad para obrar.
+- **5220.74–5221.74 s** ¿Por qué?
+- **5221.74–5224.70 s** Porque es gran parte del contrato que se ha celebrado.
+- **5224.70–5229.28 s** No hay ningún problema en cuanto a la legitimidad, que es un tema de falta de interés para obrar,
+- **5229.28–5236.42 s** es decir, el interés para obrar es un concepto que se refiere a la utilidad del proceso,
+- **5236.42–5242.82 s** que el proceso sea útil y que además hay que esperar y agotar lo necesario previamente
+- **5242.82–5248.60 s** para luego interponer la demanda, no interponer la demanda inmediatamente, sino hay que esperar
+- **5248.60–5250.90 s** el momento para hacerlo.
+- **5250.90–5251.72 s** Por eso.
+- **5251.72–5257.04 s** Tiene vinculación con los plazos que uno tiene para interponer que todavía no vence,
+- **5257.04–5263.34 s** por ejemplo, en este caso, o no haber desarrollado los actos necesarios que tienes que
+- **5263.34–5264.10 s** desarrollarlo
+- **5264.10–5269.42 s** antes de interponer la demanda, como en el caso de la conciliación extrajudicial, que también
+- **5269.42–5269.48 s** es
+- **5269.48–5275.96 s** un tema de interés para obrer. Recuérdese que la ley de conciliación extrajudicial está señalando
+- **5275.96–5281.70 s** en aquellos casos donde es obligatoria la conciliación extrajudicial y no acude
+- **5281.70–5288.02 s** interpones a ello e interpones la demanda directamente al juez, será declarada improcedente por
+- **5288.02–5289.92 s** manifiesta falta de interés para obrar.
+- **5290.68–5295.99 s** Entonces, no te están diciendo careces de derecho, no te están diciendo que usted no tiene
+- **5295.99–5301.35 s** derecho, no, te están diciendo que todavía no puedes interponer la demanda, todavía no es el
+- **5301.35–5307.99 s** momento, no, eso es lo que está diciendo el tema en cuanto a la falta de interés para obrar, ya,
+- **5307.99–5311.68 s** porque acá no es un tema de legitimidad, porque queda claro que
+- **5311.68–5316.66 s** la parte, la persona que demanda es parte de la relación material, es parte del
+- **5316.66–5320.94 s** contrato, está afirmando ser titular de un derecho, es la afirmación de la
+- **5320.94–5326.98 s** titularidad de un derecho, eso, eso está claro, ahí no hay problema, no, ahí no hay
+- **5326.98–5329.40 s** problema.
+- **5341.66–5371.64 s** Bien, vamos a siguiente. De nuevo le respondo después, bien, respondo después su pregunta. Bien,
+- **5371.64–5379.30 s** el Perú, le llamamos invalidez. ¿Y por qué? Porque el defecto es en la estructura, el defecto
+- **5379.30–5385.26 s** está en la formación del acto jurídico, el defecto está en el origen, el que no cumple
+- **5385.26–5390.72 s** algún elemento, algún requisito del acto jurídico. Entonces, esa es la ineficacia
+- **5390.72–5401.14 s** estructural. Entonces, a esta ineficacia estructural, nosotros, en la práctica, le llamamos más
+- **5403.00–5413.00 s** Algunos autores le llaman ineficacia por causa intrínseca, otros le dicen ineficacia originaria.
+- **5413.00–5416.00 s** Ineficacia estructural.
+- **5416.00–5425.00 s** Y un ejemplo de ineficacia estructural es la nulidad.
+- **5425.00–5430.00 s** La nulidad es un ejemplo, es un supuesto de ineficacia estructural.
+- **5430.00–5436.00 s** Porque cuando uno plantea la nulidad, está diciendo que hay un elemento que no se cumple.
+- **5436.00–5439.00 s** Que el fin es ilícito.
+- **5439.00–5442.00 s** Estructuralmente está dañado.
+- **5443.00–5448.00 s** Eso es ineficacia estructural, ineficacia por causa intrínseca.
+- **5448.00–5456.14 s** En cambio, la doctrina también habla de una ineficacia funcional, una ineficacia donde el
+- **5456.14–5463.00 s** problema es sobreviniente, el problema es posterior, el problema es extrínseco.
+- **5463.00–5469.17 s** El problema no tiene que ver con los elementos del acto jurídico, tiene que ver por otras razones
+- **5469.17–5472.00 s** ajenas, externas al acto jurídico.
+- **5472.00–5479.53 s** El ejemplo clásico de esa ineficacia funcional, o por causa sobreviniente, o por causa extrínseca,
+- **5479.53–5485.00 s** o ineficacia en sentido estricto, también que le llaman, es la resolución de contrato.
+- **5485.00–5492.00 s** La resolución de contrato es un ejemplo clásico, claro, de lo que es la ineficacia funcional,
+- **5492.00–5497.00 s** la ineficacia en sentido estricto, la ineficacia por causa extrínseca, la ineficacia sobreviniente,
+- **5497.00–5503.24 s** Porque es la solución, el impulso que lo motiva. El incumplimiento, por ejemplo, es una causa
+- **5503.24–5507.00 s** ajena, que no tiene nada que ver con la estructura del acto jurídico.
+- **5507.00–5511.00 s** Yo no resuelvo un contrato porque el fin es ilícito, porque el objeto es jurídicamente imposible,
+- **5511.00–5514.00 s** por la complicidad del gente, no.
+- **5514.00–5520.00 s** Entonces, en este caso, sí, si fuera un problema de complicidad, si fuera un problema de finalidad,
+- **5520.00–5526.00 s** si fuera un problema de objeto en el acto jurídico, sería un caso de ineficacia estructural.
+- **5526.00–5529.00 s** O ineficacia por causa intrínseca.
+- **5529.00–5538.23 s** Entonces, en la doctrina civil, a la ineficacia estructural, también se le conoce como ineficacia
+- **5538.23–5540.00 s** en sentido estricto. Perdón.
+- **5540.00–5543.00 s** Ineficacia por causa intrínseca.
+- **5543.00–5549.00 s** Ineficacia por causa intrínseca u originaria también. No, se le llama así.
+- **5549.00–5552.00 s** Muy bien. Siguiente caso.
+- **5552.00–5557.00 s** A ver, me dice Lenovo. En el contrato de compraventa que la escritura pública se otorgaría
+- **5557.00–5561.97 s** luego que se realice la sucesión del vendedor, ¿hasta cuándo podría esperarse, ya que no se ha
+- **5561.97–5568.00 s** fijado plazo, sólo que se realice la sucesión intestada?
+- **5568.00–5576.21 s** Bueno, si en el contrato se puso algo así, sin plazo, sin plazo, la idea es que hay que ponerle
+- **5576.21–5580.00 s** plazo. Yo le recomendaría ponerle plazo.
+- **5580.00–5586.70 s** Cómo se puede poner un plazo convencionalmente, pero si no estamos, si estamos de acuerdo bien,
+- **5586.70–5590.00 s** si no, tenemos que ir judicialmente.
+- **5590.00–5597.32 s** Hay un artículo, acto jurídico, y eso lo recomiendo para en aquellas situaciones donde usted
+- **5597.32–5599.00 s** celebra un acto jurídico y no le ponen plazo.
+- **5599.00–5603.00 s** ¿Y en qué momento no ponen plazo? Bueno, a veces se olvida.
+- **5603.00–5609.00 s** Entonces, yo le sugeriría el artículo vinculado a plazo.
+- **5609.00–5614.00 s** Plazo judicial.
+- **5614.00–5619.00 s** Bien, el 182.
+- **5619.00–5625.45 s** Si el acto no señala plazo, pero de su naturaleza y circunstancias se dedujere que ha querido
+- **5625.45–5628.00 s** concederse al deudor, el juez fijará su duración.
+- **5628.00–5632.00 s** Última parte, la demanda se tramita como proceso sumarísimo.
+- **5632.00–5638.00 s** Creo que sería algo a hacer, ¿no?
+- **5638.00–5648.00 s** Juan y Carlos, con fecha 6 de enero del año 2025, celebran un contrato preparatorio de compromiso
+- **5648.00–5656.32 s** de contratar, por el cual ambos se obligan a celebrar en el plazo de seis meses el contrato
+- **5656.32–5663.31 s** definitivo de compraventa, el cual se firmará en la notaría Peralta. Sin embargo, llegado el
+- **5663.31–5667.00 s** momento, Juan no acude a la notaría.
+- **5667.00–5678.41 s** Entonces, cuando no hay cumplimiento en respecto a celebrar el contrato definitivo, porque el
+- **5678.41–5685.32 s** contrato preparatorio, por alguna razón, hoy día firman el acuerdo para celebrar en un plazo el
+- **5685.32–5692.24 s** contrato definitivo, pero no se cumple con celebrar el contrato definitivo, por lo tanto, estás
+- **5692.24–5695.00 s** incumpliendo el contrato preparatorio.
+- **5696.00–5700.00 s** Entonces, al no celebrar el contrato definitivo, estás incumpliendo el contrato preparatorio.
+- **5700.00–5705.00 s** El contrato preparatorio en sí es un contrato y es obligatorio.
+- **5705.00–5708.00 s** Hay obligaciones que nacen de ese contrato.
+- **5708.00–5713.00 s** Y entonces, si no se celebra el contrato definitivo, estás incumpliendo el preparatorio.
+- **5713.00–5718.00 s** Y si incumples, ¿qué pasa? ¿Cuáles son las consecuencias legales?
+- **5718.00–5725.00 s** La ley, en ese caso, establece que la parte afectada puede solicitar que se deje sin efecto
+- **5725.00–5727.00 s** el compromiso de contratar.
+- **5727.00–5731.00 s** Sí, se puede pedir dejar sin efecto el compromiso de contratar.
+- **5731.00–5735.00 s** Es correcto A. Es una posibilidad.
+- **5735.00–5739.00 s** No puede interponer nada debido a que se trata de un contrato preparatorio.
+- **5739.00–5744.00 s** No, aún siendo contrato preparatorio existe obligación que enjece de ese contrato.
+- **5744.00–5748.00 s** Y qué obligación es celebrar en el futuro un contrato definitivo.
+- **5748.00–5752.00 s** Es una obligación con prestación de celebrar.
+- **5752.00–5757.00 s** Por lo tanto, hay acciones legales que se pueden hacer.
+- **5757.00–5761.00 s** Cuando nos dicen que no se puede interponer nada, no, eso no es correcto.
+- **5761.00–5764.00 s** Sólo puede exigir el cumplimiento del contrato.
+- **5764.00–5768.00 s** Podemos exigir el cumplimiento del contrato, pero no sólo eso.
+- **5768.00–5771.00 s** Podemos solicitar dejar sin efecto el contrato.
+- **5771.00–5775.00 s** Y además podemos exigir una indemnización por daños y perjuicios también.
+- **5775.00–5779.00 s** Pasa, por ejemplo, si llegado el momento,
+- **5779.00–5784.00 s** este, Juan es el que, el que, el futuro vendedor,
+- **5784.00–5788.00 s** y Carlos es el futuro comprador.
+- **5788.00–5792.00 s** Y llegado el momento, Carlos,
+- **5792.00–5797.00 s** ha pedido seis meses para celebrar el contrato de, para celebrar el contrato definitivo,
+- **5797.00–5801.00 s** y en esos seis meses se ha preocupado por conseguir el dinero.
+- **5801.00–5804.00 s** Entonces se ha hecho préstamos.
+- **5804.00–5808.00 s** Y llegado el momento, tengo el dinero, y el otro ya no quiere.
+- **5808.00–5815.44 s** No, pues, eso me puede a mí generar daños, y eso puede ser pasible de una indemnización por daños
+- **5815.44–5817.00 s** y perjuicios también.
+- **5817.00–5824.78 s** Entonces, el Código Civil establece ante la negativa injustificada, porque acá no hay ninguna
+- **5824.78–5826.00 s** justificación, ¿no?
+- **5826.00–5831.00 s** Ante la negativa injustificada, la parte contraria puede pedir ¿qué cosa?
+- **5831.00–5836.00 s** Dejar sin efecto el contrato preparatorio, solicitar el cumplimiento del contrato, la celebración,
+- **5836.00–5837.00 s** el cumplimiento del contrato,
+- **5837.00–5841.00 s** e, incluso, una indemnización por daños y perjuicios en esa situación.
+- **5841.00–5844.00 s** Entonces, acciones legales sí se pueden.
+- **5844.00–5848.00 s** Entonces, ante ello, Carlos puede.
+- **5848.00–5850.00 s** La respuesta es A.
+- **5856.00–5858.00 s** La respuesta es A.
+- **5868.00–5877.00 s** Lucho, pasamos a la 15, pasamos a la 15 A.
+- **5880.00–5882.00 s** Marca la 15, que es A.
+- **5894.00–5895.00 s** Vamos.
+- **5897.00–5909.67 s** Con fecha 2 de febrero del año 2025, César le prestó 5.000 soles a Claudia para ser devueltos
+- **5909.67–5912.00 s** al 31 de marzo del mismo año.
+- **5913.00–5923.84 s** A fines de febrero, Claudia le dice a César que tiene que viajar fuera del país y quien va a asumir
+- **5923.84–5926.00 s** la deuda será Sandra.
+- **5927.00–5930.00 s** Quien es su amiga desde la infancia.
+- **5930.00–5938.50 s** Ante ello César está de acuerdo y le pide que Sandra le señale expresamente que está asumiendo
+- **5938.50–5946.00 s** la obligación y por ello firman un documento en la que señala que Sandra le pagará los 5000 soles
+- **5946.00–5953.05 s** al vencimiento del plazo y que por ende Claudia deja de ser deudora en esta relación jurídica
+- **5953.05–5954.00 s** obligacional.
+- **5954.00–5962.16 s** Lo que está existiendo en este caso es una novación. Me queda claro que es una novación. Novación
+- **5962.16–5969.00 s** es extinguir una obligación creando otra obligación.
+- **5969.00–5980.00 s** O dicho también de esta manera, constituir una obligación que deja sin efecto la anterior obligación.
+- **5980.00–5991.10 s** Novar es nueva obligación, pero esa nueva obligación deja sin efecto la anterior obligación.
+- **5991.10–5999.50 s** Entonces, aquí existe una obligación primigenia, una obligación inicial entre César y Claudia,
+- **5999.50–6001.10 s** por cinco mil soles.
+- **6001.10–6009.10 s** Esa obligación inicial entre César y Claudia es sustituída, cambiada, novada,
+- **6009.10–6018.38 s** por la obligación de César con Sandra y la obligación nueva César con Sandra distingue
+- **6018.38–6025.90 s** la anterior obligación César con Claudia. Esa es novación. Aquí es una
+- **6025.90–6033.78 s** novación subjetiva. ¿Por qué subjetiva? Por cambio de sujeto. No es objetiva, porque
+- **6033.78–6038.20 s** acá no cambia la prestación. La prestación sigue siendo
+- **6038.20–6047.34 s** 5.000 soles. Por lo tanto, no hay innovación objetiva. No cambia el objeto. No cambia la
+- **6047.34–6056.24 s** prestación. La obligación inicial, primigenia, 5.000 soles, obligación de dar suma de dinero.
+- **6056.24–6063.80 s** La obligación nueva sigue siendo 5.000 soles, obligación de dar suma de dinero.
+- **6063.80–6071.16 s** Lo que cambia, ¿qué es? El sujeto. Es una anovación subjetiva, ¿por cambio de quién?
+- **6071.16–6078.40 s** Aquí es por cambio de deudor. El acreedor sigue siendo el mismo. César interviene como
+- **6078.40–6084.64 s** acreedor en la obligación primigenia. César sigue siendo acreedor en la obligación novada.
+- **6084.64–6092.48 s** Entonces, cambia. ¿Quién? El acreedor no, cambia el deudor. Claudia es deudor en la
+- **6092.48–6099.52 s** obligación primigenia, Sandra es deudor en la obligación nueva. Entonces, pero la nueva
+- **6099.52–6107.60 s** obligación deja sin efecto la anterior. En consecuencia, en ese sentido, se establece
+- **6107.60–6115.18 s** una anovación subjetiva por cambio de deudor. Ya, es un ejemplo. Podría haber por cambio
+- **6115.18–6121.16 s** de deudor, bien, posible, si en lugar de Claudia, podemos imaginar que Claudia se mantiene y
+- **6121.16–6128.24 s** y César es el que le dice, ¿sabes qué, Claudia? Yo no voy a estar aquí en marzo, me voy a estar
+- **6128.24–6134.25 s** afuera del país durante un par de meses, pero a quien le vas a pagar es a Carlos, ¿ya? Carlos
+- **6134.25–6138.48 s** va a asumir esto como acreedor y le vas a pagar de un ciento.
+- **6138.48–6144.64 s** También puede haber una ovación subjetiva por cambio de acreedor, ¿bien? Entonces, la idea es
+- **6144.64–6149.84 s** que una ovación lo que hace es dejar sin efecto la anterior creando una nueva obligación.
+- **6149.84–6157.42 s** En ese sentido, en este caso, ¿ok? Entonces, en una anovación es un acuerdo de voluntades,
+- **6157.42–6163.44 s** en este caso un acuerdo de, un acuerdo de tres, porque César está de acuerdo, obviamente,
+- **6163.44–6168.38 s** porque es la que sale en lugar de Sandra, Sandra está de acuerdo también, porque sume
+- **6168.38–6174.56 s** Sandra, ¿no? Así funciona la anovación, ¿bien?
+- **6174.56–6179.68 s** Es una figura similar a una, a la figura de cesión de posición contractual, pero
+- **6179.68–6187.16 s** acá, acá en la innovación, a diferencia de la cesión de posición contractual, donde
+- **6187.16–6192.88 s** sale una parte e ingresa otro en el contrato, en la cesión de posición contractual no extingues
+- **6192.88–6198.78 s** nada, en la cesión de posición contractual solamente dices que uno ingresa en el lugar
+- **6198.78–6204.68 s** del otro, nada más, en el contrato primitivio, en el contrato original, ahí no extingues
+- **6204.68–6210.74 s** nada. Lógicamente, ahí también es acuerdo de tres, pero hay nada de extinguir en una
+- **6210.74–6218.40 s** sesión de posición contractual. Casi es importante que con la nueva obligación dejas sin efecto
+- **6218.40–6223.72 s** la anterior. Casi es importante porque es extinción de obligación. Por eso que la innovación
+- **6223.72–6233.56 s** está regulada dentro de extinción de obligaciones. Mecanismo es una forma de extinción, en ese
+- **6233.56–6236.36 s** sentido, ¿bien?
+- **6240.76–6245.80 s** Ahora, un tercero puede pagar, es decir, vamos a suponer que no necesitan hacer
+- **6245.80–6251.72 s** ningún acuerdo de esta naturaleza. Ingresa sandra a pagar la deuda de
+- **6251.72–6257.56 s** Claudia. Sí, claro, puede hacerlo. Eso se llama pago con subrogación. Un tercero
+- **6257.56–6261.74 s** paga la deuda. No hay problema, pero para hacer pago con subrogación no necesitas
+- **6261.74–6267.56 s** hacer esto, no necesitas hacer toda esta figura, porque la anovación sí necesita hacer esto,
+- **6267.56–6274.13 s** la anovación sí debe estar clara en las figuras de anovación, que con una nueva obligación
+- **6274.13–6274.42 s** estoy
+- **6274.42–6279.64 s** dejando sin efecto la anterior. Aquí sí es importante, la subrogación no es un tercero
+- **6279.64–6285.10 s** que paga la deuda de otro y punto, ahí es subrogación. El garante paga la deuda del
+- **6285.10–6289.54 s** deudor, ahí pago con subrogación. Entonces hay figuras que pueden parecerles afines,
+- **6289.54–6296.48 s** pero en realidad ya depende de las partes de la persona qué es lo que utilizas,
+- **6296.48–6301.46 s** cuál es lo que más te convenga. El derecho te da la posibilidad de poder utilizar ciertas figuras,
+- **6302.17–6305.70 s** sentido, esa es una de ellas, ¿no? Esa es una de ellas.
+- **6312.86–6316.83 s** En el ejemplo dice texto, no me queda claro qué se produce en la extinción de la obligación, no
+- **6316.83–6323.29 s** lo dice textualmente, pero sí lo dice, porque aquí dice en la parte final, dice Claudia deja de
+- **6323.29–6330.03 s** ser, dice no, ellos firman un documento en el que se señala que Sandra le pagará los 5 mil soles
+- **6330.03–6335.21 s** al vencimiento del plazo y que por ende Claudia deja de ser deudora en la relación jurídica
+- **6335.21–6336.58 s** obligacional.
+- **6336.58–6341.75 s** Entonces, es una forma, esa es la manera también de redactar. A veces no te dice, estoy extinguiendo
+- **6341.75–6346.03 s** la obligación primigenia, no te va a decir primigenia, a veces no. No se puede decir de esa
+- **6346.03–6352.84 s** manera también, ¿no? Pero acá está dejando sin efecto. Entonces, eso es una innovación subjetiva
+- **6352.84–6355.76 s** por cambio de deudor, ya, en ese caso.
+- **6366.58–6374.74 s** Doctor Leo me dice, doctor, un notario que ha recibido un oficio donde el juez ordena protocolizar
+- **6374.74–6378.02 s** el otorgamiento de lectura pública al ver la parte resolutiva de la sentencia donde invoca la
+- **6378.02–6378.66 s** partida registral
+- **6378.66–6383.00 s** distinta, área distinta, puesta en la minuta que fue objeto del proceso, el notario puede devolver.
+- **6383.74–6387.76 s** Yo considero que un notario podría pedir al juez una aclaración, ¿no?
+- **6388.24–6393.82 s** Yo creo que sí, porque creo que sería lo más recomendable una aclaración, no sería lógico eso,
+- **6393.82–6394.02 s** ¿no?
+- **6394.56–6397.56 s** porque tiene que ver en función de la minuta, ¿no?
+- **6398.24–6400.48 s** Debe ser así, debe ser así.
+- **6401.70–6401.94 s** ¿Bien?
+- **6413.84–6418.12 s** A ver, a la doctora Consuelo le respondo al final, ¿ok?
+- **6418.34–6423.32 s** A ver, con fecha 2 de febrero del año 2026, ya eso ya lo dijimos, 16.
+- **6424.56–6430.76 s** ¿Cuál es la respuesta? Innovación subjetiva por cambio de deudor. Innovación subjetiva por
+- **6430.76–6432.54 s** cambio de deudor.
+- **6442.54–6444.12 s** Dieciséis C. Lucho.
+- **6455.34–6460.32 s** Ana otorga un poder a Luis, Carlos y Marco.
+- **6461.34–6466.90 s** Ana señala en el poder que Luis se encargará de celebrar actos jurídicos que impliquen la
+- **6466.90–6472.02 s** transferencia de propiedad a título oneroso, detallando dichos actos.
+- **6473.38–6477.42 s** Carlos se encargará de celebrar actos jurídicos que impliquen la constitución de gravámenes,
+- **6477.42–6479.28 s** detallando dichos actos.
+- **6479.28–6485.70 s** Y Marcos se encargará de realizar actos jurídicos de carácter gratuito, detallando dichos actos.
+- **6485.70–6491.84 s** En tal sentido, cada uno de los representantes están específicamente designados para practicar
+- **6491.84–6493.28 s** actos diferentes.
+- **6493.28–6502.26 s** A esto se le conoce como, esto es lo que se llama representación autónoma. Bien, es una
+- **6502.26–6509.38 s** representación plural, pero autónoma, es decir, cada representante celebra determinados actos
+- **6509.38–6516.28 s** jurídicos que están específicamente establecidos en el poder. Eso es representación autónoma.
+- **6516.28–6524.45 s** Bien, representación plural, sí, varios representantes, pero en la modalidad de representación
+- **6524.45–6532.52 s** autónoma. Indistinta es cuando otorga poder a varios representantes y digo, cualquiera de
+- **6532.52–6540.22 s** ustedes puede actuar, cualquiera puede celebrar el acto. Eso es indistinto.
+- **6541.12–6549.54 s** Conjunta es todos tienen que intervenir en la celebración del acto jurídico. Todos tienen que
+- **6549.54–6552.82 s** intervenir. Eso es conjunta.
+- **6554.40–6562.58 s** Sucesiva es uno intervendrá en la fase de negociación, el otro intervendrá en la fase de celebración
+- **6562.58–6566.08 s** y el otro en la fase de ejecución.
+- **6567.22–6574.44 s** Entonces, hay momentos para intervenir, momentos, sucesivo, ¿bien? Respecto de un mismo acto
+- **6574.44–6576.12 s** jurídico, sucesivo.
+- **6577.54–6585.12 s** Autónomo, cada uno tiene sus actos, cada uno tiene los actos que debe hacer. Eso es autónomo.
+- **6586.96–6593.52 s** La característica en común, lo que asemeja a todas estas figuras, que todos son representaciones
+- **6593.52–6600.74 s** plural, es decir, representación plural, varios representantes. En eso se caracteriza.
+- **6601.30–6610.75 s** El Código Civil regula las culturas. Si no se establece en el poder nada, si es autónoma, si es
+- **6610.75–6621.03 s** sucesiva, si es conjunta, si no se establece, ¿se presume qué? Se presume la indistinta. La indistinta
+- **6621.03–6622.16 s** se presume.
+- **6622.16–6629.44 s** Cuando usted otorga un poder a varias personas, sin especificar si es conjunta, asusiva o autónoma,
+- **6629.44–6631.04 s** se presume que indistinta.
+- **6631.62–6637.04 s** ¿Indistinta qué significa? Cualquiera puede intervenir en la celebración del acto jurídico.
+- **6637.96–6644.10 s** Entonces, eso se presume. Lo demás tiene que estar expresamente establecido en el poder.
+- **6644.10–6660.51 s** Bien, en consecuencia 17 es de dedo, de dedo en ese caso, muy bien, en el poder se presume indistinto,
+- **6660.51–6666.95 s** muy bien, doctora Lourdes, no me quedó claro el 15, bueno doctora Lourdes, a ver, retrocede el
+- **6666.95–6672.38 s** 15 Lucho, a ver, no le quedó claro el 15, retrocede el 15.
+- **6674.10–6689.88 s** Favor. Ahí dice. Compromiso de contratar, doctora. ¿Qué significa eso? Significa que usted y yo
+- **6689.88–6696.03 s** por alguna razón no firmamos compra-venta hoy día, pero hacemos un contrato preparatorio, un
+- **6696.03–6698.42 s** compromiso para el contrato.
+- **6698.42–6701.86 s** que ponemos un plazo para celebrar un
+- **6701.86–6704.60 s** contrato definitivo pero llegado el
+- **6704.60–6707.10 s** momento usted no cumple entonces que me
+- **6707.10–6710.66 s** queda a mí tengo acciones legales y la
+- **6710.66–6712.70 s** ley me dice a mí que ante la negativa
+- **6712.70–6715.74 s** injustificada de la otra parte yo puedo
+- **6715.74–6717.76 s** solicitar dejar sin efecto el contrato
+- **6717.76–6721.38 s** preparatorio o solicitar la resolución
+- **6721.38–6724.32 s** del contrato o no dejar sin efecto el
+- **6724.32–6725.50 s** contrato preparatorio que es propiamente
+- **6725.50–6728.38 s** una resolución o exigir el cumplimiento
+- **6728.38–6731.08 s** del contrato o en una indemnización por
+- **6731.08–6733.28 s** daños y perjuicios. Entonces, digamos que
+- **6733.28–6735.88 s** tengo acciones para poder ejercer en ese
+- **6735.88–6737.80 s** escenario, ¿no? Si es que eventualmente se
+- **6737.80–6738.80 s** presenta un caso así.
+- **6740.52–6740.96 s** Bien.
+- **6742.78–6745.08 s** Por eso es que acá dice solicitar que se
+- **6745.08–6746.86 s** deje sin efecto el compromiso. Sí, es una
+- **6746.86–6747.92 s** posibilidad que tengo.
+- **6749.08–6750.86 s** La B dice, ¿no puede interponer nada? No,
+- **6750.96–6752.96 s** eso no es correcto. Sí, podemos interponer
+- **6752.96–6755.66 s** algo. C dice, ¿sólo puede exigir el
+- **6755.66–6757.76 s** cumplimiento? No, puede exigir el
+- **6757.76–6759.70 s** cumplimiento, pero solo el cumplimiento, eso
+- **6759.70–6761.86 s** no. Solo puede exigir
+- **6761.86–6763.80 s** una indemnización, no, puede exigir
+- **6763.80–6765.88 s** indemnización, pero solo eso, no puede
+- **6765.88–6767.90 s** ser solo eso, no. Por eso
+- **6767.90–6769.78 s** que en ese sentido creo que por el
+- **6769.78–6772.08 s** solo, la C y la D descartadas
+- **6772.08–6773.72 s** y la A sería la respuesta.
+- **6775.00–6775.80 s** Ahora sí vamos
+- **6775.80–6777.10 s** a la que faltaba, Lucho.
+- **6778.16–6778.72 s** Vamos a la 18.
+- **6787.28–6794.94 s** Dice, Rosa contrae matrimonio con Esteban en la noche de bodas.
+- **6796.02–6802.94 s** Ella comprobó que su esposo era homosexual, lo que él ocultó durante el noviazgo.
+- **6804.32–6807.62 s** La pregunta es, ¿cómo afecta a este hecho la vigencia del matrimonio?
+- **6809.42–6814.62 s** En principio, esta es una causal de anulabilidad de matrimonio.
+- **6815.98–6823.07 s** No es una causal de nulidad. Por lo tanto, la ha descartado. ¿Es causal de nulidad absoluta,
+- **6823.07–6830.54 s** que es propiamente la nulidad? No. No es causal. Es causal de anulabilidad. Y acuérdense de anulable.
+- **6830.54–6836.46 s** Un acto anulable produce efectos. Un matrimonio anulable produce efectos.
+- **6836.46–6844.63 s** El matrimonio fue anulado y la única manera de eliminar los efectos de ese matrimonio es con
+- **6844.63–6851.09 s** una sentencia judicial que lo declara nulo. No hay otra. Por eso se mantiene vigente mientras
+- **6851.09–6860.34 s** no se declare su anulación correcto. La B es correcto. Por eso está como causal de anulabilidad.
+- **6860.34–6870.06 s** Bien. ¿No genera ningún efecto matrimonio? Sí, sí genera. Porque mientras no se declare su anulación,
+- **6870.06–6874.82 s** el matrimonio va a generar efectos. Los bienes van a ser adquiridos, se aplica el régimen de
+- **6874.82–6877.32 s** sociedad de ganancias y produce efectos.
+- **6877.32–6883.67 s** El matrimonio anulable es como si no tuviera problemas. Es verdad que hay un vicio ahí. Es
+- **6883.67–6889.18 s** verdad que ahí está como causal de anulabilidad. Pero el matrimonio anulable es como si no tuviera
+- **6889.18–6895.34 s** ningún problema. Entonces, la idea es eliminar hasta con una sentencia.
+- **6896.08–6901.66 s** no genera obligación de indemnizar porque Esteban no tiene la culpa de su homosexualidad, no
+- **6901.66–6908.32 s** tiene la culpa de su homosexualidad, eso queda claro, pero sí tiene culpa en no decirlo, en no
+- **6908.32–6915.38 s** decirlo, o sea, yo creo que ahí sí hay responsabilidad en no decirlo, en ocultarlo,
+- **6915.38–6922.64 s** O sea, no puede culpar a que sea homosexual. Aquí el problema es que él sabía perfectamente esa
+- **6922.64–6928.48 s** situación y no lo dijo. Entonces, ahí puede haber una indemnización por parte de la otra, del
+- **6928.48–6929.24 s** cónyuge.
+- **6930.06–6937.73 s** Entonces, en ese sentido, sólo en eso, 18b, se mantiene vigente o no se le queda su anulación.
+- **6937.73–6943.76 s** ¿Por qué se usa anulación? ¿Prevista en qué artículo? A ver, veamos el artículo específicamente.
+- **6943.76–6951.44 s** 277, ¿número al qué? Número al 5. Número al 5 dice, de quien lo contrae por error sobre la
+- **6951.44–6954.80 s** identidad física del otro contrayente. Eso no es.
+- **6954.80–6961.06 s** o por ignorar un defecto sustancial del mismo que habla insoportable de vida en común.
+- **6962.08–6968.18 s** Se reputan defectos sustanciales, dos puntos, en la vida deshonrosa, en la vida de la sexualidad.
+- **6968.38–6970.96 s** Ahí está. Y ahí está el tema.
+- **6972.20–6976.22 s** Entonces, la cuestión está en que discípulos vean.
+- **6976.86–6977.72 s** Siguiente lucho.
+- **6981.04–6986.00 s** En relación al mismo caso anterior, señale la afirmación que corresponda.
+- **6986.62–6991.85 s** ¿Es un caso de anulabilidad de matrimonio? Bueno, ya quedó claro que sí lo es. Ahí queda claro.
+- **6991.85–6993.30 s** Entonces ya está. Pero descartemos.
+- **6993.88–6998.98 s** ¿Es un caso de divorcio remedio? No. No, no, no. Este es un tema de anulabilidad.
+- **6999.84–7007.18 s** Ya, divorcio remedio en el Perú es el caso de la separación de hecho. La separación de hecho.
+- **7007.96–7016.68 s** Porque se entiende que en los hechos no hay matrimonio, porque no hacen vida en común, porque
+- **7016.68–7024.04 s** la esencia del matrimonio ya se perdió, porque la esencia del matrimonio es hacer vida en común.
+- **7026.00–7034.02 s** ¿No? Pero vida en común no significa, pues, físicamente vivir siempre en la misma casa. No,
+- **7034.02–7038.96 s** podría hacer vida en común. Uno en provincia, el otro estando acá, tranquilamente, pero
+- **7038.96–7045.34 s** obviamente el proyecto, entendiendo que hay un proyecto familiar. Entonces, ahí está el divorcio
+- **7045.34–7047.96 s** remedio. Acá no es un tema de divorcio remedio.
+- **7048.60–7052.86 s** Si se plantea la invalidez del matrimonio, ¿no se puede pedir una indemnización? Sí se puede
+- **7052.86–7059.45 s** pedir una indemnización. Sí se puede. Entonces, en ese sentido, si se ve afectado el cónyuge,
+- **7059.45–7062.80 s** puede pedir una indemnización si se ve afectado.
+- **7063.52–7068.04 s** ¿Es un caso de anulidad de matrimonio? No, es un caso de anulabilidad de matrimonio. Y como
+- **7068.04–7073.97 s** vuelvo a repetir, un matrimonio anulable va a producir efectos normales como si no tuviera
+- **7073.97–7080.24 s** ningún problema hasta que se declare su anulación, ¿no? Entonces, eso es lo que hay que tener
+- **7080.24–7080.96 s** en cuenta.
+- **7082.22–7084.22 s** Diecinueve, la respuesta es A.
+- **7084.22–7088.22 s** Diecinueve.
+- **7093.52–7101.12 s** Dice que Rosa y Pablo se conocen y llegan a ser enamorados.
+- **7101.98–7104.90 s** Después de un par de meses deciden contraer matrimonio.
+- **7106.04–7108.86 s** Ambos muchachos vienen de familias conservadoras,
+- **7109.50–7113.57 s** de aquellas que les dicen a sus hijos que las relaciones sexuales recién se mantienen durante
+- **7113.57–7114.30 s** el matrimonio.
+- **7115.48–7117.16 s** Así, llegado la noche de bodas,
+- **7118.46–7122.36 s** Rosa se da cuenta que Pablo no puede realizar la cópula sexual.
+- **7123.52–7128.72 s** Al día siguiente, deciden ir a consultar a un médico especialista respecto a dicha situación.
+- **7129.90–7134.90 s** Realizados los exámenes, se estableció que Pablo adolece de impotencia absoluta.
+- **7135.76–7144.06 s** Ante ello, bueno, hay que señalar que la impotencia absoluta también está como causal de anulabilidad.
+- **7145.30–7147.32 s** Por lo tanto, el matrimonio es anulable.
+- **7148.54–7154.34 s** El matrimonio produce efectos hasta que se declare judicialmente lo contrario.
+- **7155.94–7159.88 s** Entonces, ¿y eso depende de quién? Depende de los propios cónyuges.
+- **7160.28–7163.06 s** Esta es una acción que le corresponde a cualquiera de ellos.
+- **7164.52–7170.23 s** Ahora, si ellos quieren vivir así, con ese matrimonio, sabiendo de esa situación, pueden
+- **7170.23–7170.66 s** hacerlo.
+- **7171.46–7176.06 s** No hay problema. Pero claro, evidentemente la acción está.
+- **7176.66–7183.74 s** ¿Es una causal de anulidad de matrimonio? No, es de anulabilidad de matrimonio. 277, numeral 7.
+- **7183.74–7190.31 s** ¿Es una causal de anulabilidad de matrimonio? Sí. ¿Por lo que la acción le corresponde solo al
+- **7190.31–7196.67 s** cónyuge afectado? No, acá la acción le corresponde a cualquiera de los dos. Bien, ambos cónyuges
+- **7197.55–7205.00 s** pueden ejercer, cualquiera de los dos, ¿bien? No sólo el afectado, en ese sentido, no.
+- **7205.00–7211.05 s** ¿Es una causal de anulabilidad de matrimonio por lo que tiene un plazo de dos años por interponerse?
+- **7211.05–7212.00 s** No.
+- **7212.00–7218.50 s** En el caso, la ley, en este caso dice la acción está expedita mientras subsista la impotencia.
+- **7219.96–7223.00 s** Mientras subsista, no hay un plazo específico legalmente establecido.
+- **7223.00–7225.16 s** Mientras subsista la impotencia, la acción está expedita.
+- **7229.70–7236.53 s** Porque, claro, inicialmente pueden buscar un examen, pueden tratar de buscar soluciones de otra
+- **7236.53–7237.00 s** manera.
+- **7237.00–7242.40 s** Bueno, ya es una cuestión, siendo una causal de anulabilidad de matrimonio correspondiendo a la
+- **7242.40–7246.60 s** acción a ambos cónyuges, bueno, es correcto, es una causal de anulabilidad y la acción
+- **7246.60–7256.00 s** corresponde a ambos cónyuges, entonces, en ese aspecto, la respuesta sería de dedo, de dedo.
+- **7260.00–7264.00 s** La autora Consuelo me dice, en la pregunta 5,
+- **7265.00–7280.00 s** se acuerdan del caso del daño moral que piden los hijos que fallecen en el trabajo.
+- **7280.00–7287.00 s** Dice, ¿los hijos de Roberto como herederos pueden iniciar demanda de indemnización?
+- **7287.00–7290.00 s** Sí, claro. Ahí el problema es qué daño, ¿cierto?
+- **7290.00–7293.00 s** Daño emergente, daño a la persona. En el caso, el daño moral.
+- **7293.00–7298.00 s** Por lo tanto, es daño a la persona, está dentro de lo que es daño a la persona, daño moral.
+- **7298.00–7306.00 s** Actualmente, la jurisprudencia y la doctrina está en la tendencia de considerar el daño moral
+- **7306.00–7309.00 s** como un subtipo de daño a la persona.
+- **7309.00–7319.12 s** Porque decir daño a la persona involucra aspectos como daños físicos, somáticos, daño incluso
+- **7319.12–7322.00 s** al proyecto de vida, daño moral.
+- **7322.00–7328.83 s** Entonces, en ese aspecto, el daño moral es un subtipo, y ahí pidió un daño moral, ¿no?,
+- **7328.83–7330.00 s** específicamente.
+- **7330.00–7337.00 s** Sí pueden hacer. Ahora, hay una medida que se tramita, derechos y obligaciones.
+- **7337.00–7345.00 s** Bueno, si la demanda fuera en función a decir, ¿no?, que el contrato de mi padre generaba tales
+- **7345.00–7351.00 s** derechos, y esos derechos que se originan de ese contrato nosotros lo adquirimos por ser herederos
+- **7351.00–7358.80 s** ahí lo veo desde un ámbito contractual, pero en este caso en concreto ellos están planteando daño
+- **7358.80–7366.20 s** moral en el sentido de la afectación subjetiva a ellos, directamente, por derecho propio, no
+- **7366.20–7373.00 s** como herederos de él, sino por derecho propio, es un daño causado a ellos, es un daño, cierto,
+- **7373.00–7380.00 s** que le causan a ellos, a título personal, entonces ahí no necesita usted invocar el hecho
+- **7380.00–7386.66 s** de que nosotros siendo herederos de él no es un daño que nos que nos causa a mí en
+- **7386.66–7391.40 s** calidad de hijo del fallecido por lo tanto lo veo un poco más un
+- **7391.40–7399.14 s** ámbito extra contractual no por eso va la idea por ahí va bien entonces voy a
+- **7399.14–7407.80 s** repetir las respuestas para que para quedar claro a ver mucho contigo en la
+- **7407.80–7425.50 s** número uno este la número uno dice este la respuesta es de bebé ya la número uno es de bebé
+- **7427.44–7435.84 s** la número dos también es de bebé número 3 de bebé
+- **7437.02–7444.22 s** número 4 de dedo número 5
+- **7444.22–7449.44 s** bebé bebé número 6
+- **7449.44–7453.28 s** sí número 7
+- **7453.28–7458.32 s** bebé bebé número 8
+- **7458.52–7462.18 s** sí número 9
+- **7462.18–7466.24 s** bebé bebé número 10
+- **7466.24–7471.90 s** sí número 11
+- **7473.68–7478.34 s** de dedo número 12
+- **7479.22–7482.48 s** sí número 13
+- **7482.48–7488.30 s** sí número 14
+- **7489.08–7493.70 s** sí número 15
+- **7493.70–7495.46 s** ah número 15
+- **7495.46–7497.92 s** número 16
+- **7497.92–7499.92 s** sí
+- **7499.92–7501.92 s** número 16
+- **7501.92–7503.92 s** número 17
+- **7505.92–7507.92 s** d de dedo
+- **7507.92–7509.92 s** número 18
+- **7509.92–7511.92 s** b de bebé
+- **7511.92–7513.92 s** número 19
+- **7513.92–7515.92 s** número 20
+- **7515.92–7517.92 s** d de dedo
+- **7517.92–7519.92 s** número 20
+- **7519.92–7521.92 s** d de dedo
+- **7521.92–7523.92 s** muy bien
+- **7525.46–7529.04 s** gracias por la atención
+- **7529.04–7533.06 s** creo que me faltaba responder una pregunta por acá
+- **7533.06–7536.84 s** creo que ya contesté esto
+- **7536.84–7541.56 s** bien
+- **7541.56–7544.56 s** muy bien
+- **7544.56–7546.82 s** gracias doctores
+- **7546.82–7555.16 s** por la paciencia y por la intervención el día de hoy
+- **7555.46–7560.96 s** muy bien gracias a lucho por el apoyo
+- **7563.30–7567.56 s** creo que si el absuelto
+- **7569.34–7575.82 s** sí creo que están todas perfecto muy bien muy bien doctores muchísimas gracias por
+- **7575.82–7584.02 s** su gentil participación en la clase de hoy muchas gracias que me dice aquí
+- **7585.46–7599.70 s** en en la número 18 en la número 18
+- **7599.70–7605.48 s** ahí estamos hablando de la causal de la homosexualidad no
+- **7605.48–7611.04 s** y evidentemente entre los cónyuges hay uno que oculta la situación y el otro lo
+- **7611.04–7614.74 s** celebran entonces ahí el que plantea
+- **7614.74–7617.86 s** indemnización el que va el que va a
+- **7617.86–7619.62 s** demandar ahí
+- **7619.62–7623.90 s** este ahí más allá de qué
+- **7623.90–7626.10 s** la indemnización lo plantea el cónyuge
+- **7626.10–7628.40 s** que se ve afectado por la situación hay
+- **7628.40–7630.80 s** una afectación uno pide indemnización
+- **7630.80–7633.78 s** cuando entiende que hay una afectación
+- **7633.78–7636.08 s** una afectación porque si no pues
+- **7636.08–7639.44 s** imagínense no entonces como diría en la
+- **7639.44–7641.70 s** persona la persona que oculta la
+- **7641.70–7644.02 s** homosexualidad
+- **7644.02–7646.90 s** y pide indemnización no sería razonable
+- **7646.90–7650.10 s** no cuando ella esa persona es la que da
+- **7650.10–7652.42 s** origen a la causal
+- **7652.42–7655.06 s** muy distinto no muy distinto
+- **7655.06–7657.38 s** no entonces ahí creo que no creo que la
+- **7657.38–7659.46 s** indemnización lo pide la persona que
+- **7659.46–7661.46 s** normalmente va a pedir la anulación del
+- **7661.46–7663.46 s** contrato probablemente sea la cónyuge
+- **7663.46–7665.78 s** que se entera de esa situación y que va
+- **7665.78–7667.38 s** a pedir la demanda de anula de
+- **7667.38–7669.30 s** anulabilidad de matrimonio y que a su
+- **7669.30–7671.38 s** vez puede pedir una indemnización si se
+- **7671.38–7673.30 s** considera que se ha afectado y que la
+- **7673.30–7676.26 s** ha causado algún tipo de daño, ahí puede
+- **7676.26–7678.66 s** faltar. En la número 20, que habla sobre
+- **7678.66–7680.74 s** impotencia absoluta, la ley permite que
+- **7680.74–7683.70 s** cualquiera de ellos puede plantear.
+- **7683.70–7686.26 s** Ahora, el tema es que, en caso de
+- **7686.26–7687.78 s** indemnización, se entenderá en la medida
+- **7687.78–7690.26 s** que hay una afectación, no simplemente
+- **7690.26–7692.82 s** porque hay una causa. Por eso yo entiendo
+- **7692.82–7694.82 s** que, en el caso de la
+- **7694.82–7697.38 s** homosexualidad, el afectado es el cónyuge
+- **7697.38–7699.06 s** que no sabía.
+- **7699.06–7700.58 s** Entonces, yo entiendo que ahí está la
+- **7700.58–7702.58 s** indemnización para ella,
+- **7702.58–7707.86 s** pero no para el que lo oculta, no sería razonable para él,
+- **7707.86–7713.94 s** y lo mismo pasa en el otro caso, en la medida que hay una afectación se puede pedir, si no, no.
+- **7720.26–7726.26 s** Muy bien, muchísimas gracias, ya le están pisando las notas seguramente, muchas
+- **7726.26–7729.42 s** gracias doctores, hasta pronto, nos estamos viendo,
+- **7729.42–7732.42 s** cuídense mucho.
+- **7732.58–7747.20 s** muy bien, Lucho, creo que así vamos a utilizar el micrófono, el audífono, no, porque con esto
+- **7747.20–7754.42 s** creo que no ha tenido, no hemos tenido problema hoy día de hoy, ¿no? bien, perfecto, muy bien,
+- **7754.42–7757.10 s** muy bien, nos estamos viendo, gracias.
+
+## Tramos sin texto reconocido
+
+- 5329.40–5341.66 s
+
+## Solución por pregunta
+
+### Pregunta 1 · A
+
+Texto de la clase
+
+una desheredación respecto a ella. Bueno, sí, pues no, el injuriar reiteradamente al padre es causal de desheredación, sí, por lo tanto, un padre podría desheredar a su hija por eso. Lo deshereda a Sandra, ¿no? Una vez fallecido, Pedro, corresponde determinar los derechos sucesorios, los derechos sucesorios. Entonces, hay que tener en cuenta cómo va a entrar la herencia, partiendo del patrimonio de Cielo. Para tener con fin didáctico Cielo. Entonces. Esta es una figura. Cuando una hija es desheredada, como en el caso Sandra. Sandra es excluida de la herencia. Pero Sandra tiene tres hijas. Entonces, los hijos de Sandra pueden ingresar en el lugar de Sandra, y los hijos de Sandra pueden decir, señor juez, si es que se judicializa este tema, ¿no?, mediante un tema de petición de herencia, por ejemplo, señor juez, nosotros podemos ingresar en el lugar de Sandra. Hijos de Sandra, queremos heredar en la parte que a nuestra madre le hubiera correspondido y es que no hubiera sido desheredada. Por lo tanto, señor, a nosotros nos corresponde la parte que le hubiera correspondido a nuestra madre. Esa es una figura que se llama representación sucesoria. Y en ese caso, representación sucesoria, los hijos, los descendientes, solamente ellos. Porque si Sandra no tuviera hijos y a Sandra los deshereda, la única heredera es Rosa. Rosa se quedará con todo. Rosa se queda con todo. Pero como Sandra tiene hijos, Rosa no se va a poder quedar con todo. En la herencia va a ingresar Rosa, por cierto, por ser hija, y va a heredar conjuntamente con sus sobrinos, que son hijos de Sandra. Por lo tanto, eso es representación sucesórica. Dicho esto, dice, ah, ¿Rosa tiene derecho de acrecer su parte que le corresponde legalmente? No, en este caso no. ¿Por qué? Porque existe una figura que se llama representación sucesoria y es una figura establecida por ley. Acá no hay que pactar, es la ley la que te dice. Entonces le guste o no le guste, Rosa tiene que aceptar esa situación, porque Rosa no puede decir, señor juez, como quiera que mi hermana Sandra fue desheredada, por lo tanto, mi parte de la herencia crece, mi parte de la herencia crece, porque inicialmente, al ser Sandra y yo hijos, a cada uno le pertenece 50, pero como Sandra fue desheredada, ese 50 de Sandra incrementa mi parte y, por ende, adquiero todo. Ese argumento no va a prosperar. Ese derecho de acrecer su parte no prospera. ¿Por qué? Porque Sandra tiene hijos. Vuelvo a repetir, si no tuviera hijos, ahí sí. La parte que inicialmente tenía Rosa, 50, va a crecer a 100 y Rosa va a heredar todo. Pero como Sandra tiene hijos, Rosa, para ella, lamentablemente para ella, no va a heredar todo, va a heredar conjuntamente con sus sobrinos. Entonces, ahí es el tema, ¿no? Por eso A no es correcto. ¿Desheredaciones de Sandra también son desheredaciones de los hijos? No. ¿Por qué? Porque la desheredación es personal, es un castigo a la persona, no a los descendientes. A menos que también los descendientes le hubieran injuriado, también Pedro puede desheredar a sus nietos, también puede hacerlo, pero no, acá no nos ponen nada de eso, por lo tanto es personal, solo afecta a quien se le hereda, nada más. Entonces no se transmite la desheredación a los hijos. Muy bien, eso no es correcto. Los hijos de Sandra heredan de manera igual a su tía Rosa. ¿De manera igual a su tía Rosa? ¿Cuánto hereda Rosa? Rosa hereda cincuenta. ¿Los hijos de Sandra heredan igual a la tía Rosa? No, no heredan igual. No heredan igual. ¿Por qué? Porque los hijos van a heredar la parte que le correspondía a Sandra, que es el otro cincuenta. Y ese cincuenta que le hubiera correspondido a Sandra se va a dividir entre los tres, entre Carlos, Luis y María, cincuenta entre tres, a cada uno le corresponderá dieciséis punto seis por ciento. Al final, cada uno, Rosa tendrá sus cincuenta, que lo pertenece, y Carlos, Luis y María, cada uno tendrá dieciséis por ciento, dieciséis punto seis por ciento, porque se está repartiendo el cincuenta que le pertenece le hubiera pertenecido a Sandra. Entonces, no es que es igual. Ya, no es igual. ¿Rosa y sus sobrinos son los herederos de Pedro? Eso sí. Rosa y sus sobrinos son los herederos de Pedro. Eso sí es correcto. Porque queda claro que son los herederos de Pedro, Rosa y los sobrinos. En ese caso sí. La ICID, alguien podría decir, pero también puede ser, porque dice, los hijos de Sandra heredan de manera igual a su tía Rosa, claro, alguien podría decir, heredan en el sentido, claro, porque la parte que le corresponde a esa cincuenta, pero no, hay que pensar en función de cada uno, doctores, no en función de bloques, en función de cada, heredan igual, cincuenta igual que la tía, cincuenta, no, no heredan igual, heredan cada uno diferente, Rosa hereda cincuenta, y los hijos de Sandra, heredarán en un caso cinco hermanos en calidad de sobrinos fueron declarados herederos del causante por acta notarial. Cinco hermanos en calidad de sobrinos. Ya. Al ser dichos sobrinos hijos de la media hermana en materia del causante, una prima hermana del causante puede formar herencia en vez de sobrinos. Primero hay que establecer en un caso cinco hermanos en calidad de heredero del causante, ya. Entiendo que esos hermanos son sobrinos del causante, son sobrinos, sobrinos, ok, sobrinos, sobrinos del causante. Una prima hermana del causante puede reclamar herencia, hay que ver la prima, qué grado está, qué orden está. Hay que recordar los órdenes. A ver, primer orden sucesorio, los hijos y demás descendientes. Segundo orden sucesorio, los padres y demás ascendientes. Tercer orden sucesorio, el cónyuge y el sobreviviente en una unión de hecho debidamente reconocida. Cuarto orden sucesorio, los hermanos. Quinto orden sucesorio, tíos y sobrinos. Sexto orden sucesorio, primos. Por lo tanto, en este caso que usted me plantea, los sobrinos que están en quinto orden sucesorio son quienes heredan. La pregunta que usted me hace es si la prima puede heredar. No. ¿Por qué? Porque los sobrinos están en quinto, la prima está sexto. Los sobrinos excluyen a la prima. Muy bien. Un once dede dedo. Once dede dedo. En relación al mismo caso. ¿No se hereda cien? No, pues. Porque están los hijos de Sandra. Rosa, Carlos, Luis y María. ¿Heredan veinticinco cada uno? No. No, no, no heredan veinticinco cada uno. No heredan igual por cabeza. No. Los hijos de Sandra heredan por estirpe, es decir, heredan en la parte que le hubiera correspondido a su mamá. ¿Ruz hereda 50 y los otros 50 lo heredan los hijos de Sandra? Eso sí es correcto. Y los otros 50 lo heredan los hijos de Sandra, que son tres. Por lo tanto, esos 50 se dividirían entre tres. ¿Ruz hereda 50 y Sandra y sus hijos heredan los otros 50? Sandra no, pues porque Sandra fue desheredada. Sandra no. Entonces, la respuesta en la número 12 es C. Marco y Paula celebran un contrato de compraventa mediante un documento privado el 15 de enero del año 2025, 15 de enero, ¿ok? En el mencionado contrato se estipuló que surtirá efectos a los seis meses de celebrado. El contrato con un plazo suspensivo, porque dice, surtirá efectos recién a los seis meses de celebrado. El 15 de marzo del 2025, un par de meses después de celebrar el contrato. Paula decide interponer una demanda de otorgamiento de escritura pública. Bien, y aquí la demanda de otorgamiento de escritura pública lo está imponiendo antes que el plazo venza, porque dice el contrato surtirá efectos a los seis meses de celebrado. El contrato es válido. Bien. El noveno. No, el noveno. Sí, el noveno pleno casatorio civil ha desarrollado la figura del otorgamiento de escritura pública. Y ha establecido que el juez, antes de evaluar si la parte demandada está obligada o no a otorgar escritura pública, lo primero es que tiene que hacer un control de validez y un control de eficacia del contrato que se pretende formalizar. En este caso, hablando del control de validez, en el sentido de que el juez evaluará si el contrato se advierte del contrato algún vicio manifiesto de nulidad. Bueno, en el caso en concreto no hay ningún vicio manifiesto de nulidad. Por lo tanto, el control de validez pasamos. Ahora vamos al control de eficacia. ¿El contrato surte efectos o no? El juez ve el contrato y dice, cuando fue celebrado 15 de enero, que se estipuló que surtirá efectos a los seis meses de celebrado. ¿Cuándo fue la demanda? 15 de marzo. El juez dice, bajo el noveno pleno casatorio, haciendo control de eficacia, el contrato todavía no surte efectos, por lo tanto, la demanda es improcedente, por lo que tiene la fuerza de interés para ordenar el noveno pleno casatorio civil. Antes del noveno pleno, cuando presentaron en situaciones así, los jueces, el argumento era, bueno, no hay problema porque, ¿qué busca el otorgamiento de escritura pública? Simplemente otorgar una formalidad del acto y nada más, ¿no? Por lo tanto, no hay ningún inconveniente para otorgarle la formalidad. Y declaraban fundada la demanda. Ahora no. Ahora el juez haciendo control de eficacia va a decir, no, improcedente va a en la número 13, la demanda es improcedente por manifiesta falta de interés para obrar. En otras palabras, te están diciendo, no puedes interponer tu demanda porque hay un plazo que tiene que vencer para recién poder exigir. De otra manera, entonces, eso es lo que ha establecido el noveno pleno casatorio. Bien, en ese sentido. La legitimidad para obrar tiene que ver con la afirmación de la titularidad de un derecho. Yo afirmo ser parte contratante, por lo tanto, al afirmar ser parte contratante, tengo el derecho de solicitar el otorgamiento de escritura pública en base a la afirmación de la titularidad de un derecho y legitimidad para obrar. No es un problema de legitimidad para obrar. ¿Por qué? Porque es gran parte del contrato que se ha celebrado. No hay ningún problema en cuanto a la legitimidad, que es un tema de falta de interés para obrar, es decir, el interés para obrar es un concepto que se refiere a la utilidad del proceso, que el proceso sea útil y que además hay que esperar y agotar lo necesario previamente para luego interponer la demanda, no interponer la demanda inmediatamente, sino hay que esperar el momento para hacerlo. Por eso. Tiene vinculación con los plazos que uno tiene para interponer que todavía no vence, por ejemplo, en este caso, o no haber desarrollado los actos necesarios que tienes que desarrollarlo antes de interponer la demanda, como en el caso de la conciliación extrajudicial, que también es un tema de interés para obrer. Recuérdese que la ley de conciliación extrajudicial está señalando en aquellos casos donde es obligatoria la conciliación extrajudicial y no acude interpones a ello e interpones la demanda directamente al juez, será declarada improcedente por manifiesta falta de interés para obrar. Entonces, no te están diciendo careces de derecho, no te están diciendo que usted no tiene derecho, no, te están diciendo que todavía no puedes interponer la demanda, todavía no es el momento, no, eso es lo que está diciendo el tema en cuanto a la falta de interés para obrar, ya, porque acá no es un tema de legitimidad, porque queda claro que la parte, la persona que demanda es parte de la relación material, es parte del contrato, está afirmando ser titular de un derecho, es la afirmación de la titularidad de un derecho, eso, eso está claro, ahí no hay problema, no, ahí no hay problema. Bien, vamos a siguiente. De nuevo le respondo después, bien, respondo después su pregunta. Bien, el Perú, le llamamos invalidez. ¿Y por qué? Porque el defecto es en la estructura, el defecto está en la formación del acto jurídico, el defecto está en el origen, el que no cumple algún elemento, algún requisito del acto jurídico. Entonces, esa es la ineficacia estructural. Entonces, a esta ineficacia estructural, nosotros, en la práctica, le llamamos más Algunos autores le llaman ineficacia por causa intrínseca, otros le dicen ineficacia originaria. Ineficacia estructural. Y un ejemplo de ineficacia estructural es la nulidad. La nulidad es un ejemplo, es un supuesto de ineficacia estructural. Porque cuando uno plantea la nulidad, está diciendo que hay un elemento que no se cumple. Que el fin es ilícito. Estructuralmente está dañado. Eso es ineficacia estructural, ineficacia por causa intrínseca. En cambio, la doctrina también habla de una ineficacia funcional, una ineficacia donde el problema es sobreviniente, el problema es posterior, el problema es extrínseco. El problema no tiene que ver con los elementos del acto jurídico, tiene que ver por otras razones ajenas, externas al acto jurídico. El ejemplo clásico de esa ineficacia funcional, o por causa sobreviniente, o por causa extrínseca, o ineficacia en sentido estricto, también que le llaman, es la resolución de contrato. La resolución de contrato es un ejemplo clásico, claro, de lo que es la ineficacia funcional, la ineficacia en sentido estricto, la ineficacia por causa extrínseca, la ineficacia sobreviniente, Porque es la solución, el impulso que lo motiva. El incumplimiento, por ejemplo, es una causa ajena, que no tiene nada que ver con la estructura del acto jurídico. Yo no resuelvo un contrato porque el fin es ilícito, porque el objeto es jurídicamente imposible, por la complicidad del gente, no. Entonces, en este caso, sí, si fuera un problema de complicidad, si fuera un problema de finalidad, si fuera un problema de objeto en el acto jurídico, sería un caso de ineficacia estructural. O ineficacia por causa intrínseca. Entonces, en la doctrina civil, a la ineficacia estructural, también se le conoce como ineficacia en sentido estricto. Perdón. Ineficacia por causa intrínseca. Ineficacia por causa intrínseca u originaria también. No, se le llama así. Muy bien. Siguiente caso. A ver, me dice Lenovo. En el contrato de compraventa que la escritura pública se otorgaría luego que se realice la sucesión del vendedor, ¿hasta cuándo podría esperarse, ya que no se ha fijado plazo, sólo que se realice la sucesión intestada? Bueno, si en el contrato se puso algo así, sin plazo, sin plazo, la idea es que hay que ponerle plazo. Yo le recomendaría ponerle plazo. Cómo se puede poner un plazo convencionalmente, pero si no estamos, si estamos de acuerdo bien, si no, tenemos que ir judicialmente. Hay un artículo, acto jurídico, y eso lo recomiendo para en aquellas situaciones donde usted celebra un acto jurídico y no le ponen plazo. ¿Y en qué momento no ponen plazo? Bueno, a veces se olvida. Entonces, yo le sugeriría el artículo vinculado a plazo. Plazo judicial. Bien, el 182. Si el acto no señala plazo, pero de su naturaleza y circunstancias se dedujere que ha querido concederse al deudor, el juez fijará su duración. Última parte, la demanda se tramita como proceso sumarísimo. Creo que sería algo a hacer, ¿no? Juan y Carlos, con fecha 6 de enero del año 2025, celebran un contrato preparatorio de compromiso de contratar, por el cual ambos se obligan a celebrar en el plazo de seis meses el contrato definitivo de compraventa, el cual se firmará en la notaría Peralta. Sin embargo, llegado el momento, Juan no acude a la notaría. Entonces, cuando no hay cumplimiento en respecto a celebrar el contrato definitivo, porque el contrato preparatorio, por alguna razón, hoy día firman el acuerdo para celebrar en un plazo el contrato definitivo, pero no se cumple con celebrar el contrato definitivo, por lo tanto, estás incumpliendo el contrato preparatorio. Entonces, al no celebrar el contrato definitivo, estás incumpliendo el contrato preparatorio. El contrato preparatorio en sí es un contrato y es obligatorio. Hay obligaciones que nacen de ese contrato. Y entonces, si no se celebra el contrato definitivo, estás incumpliendo el preparatorio. Y si incumples, ¿qué pasa? ¿Cuáles son las consecuencias legales? La ley, en ese caso, establece que la parte afectada puede solicitar que se deje sin efecto el compromiso de contratar. Sí, se puede pedir dejar sin efecto el compromiso de contratar. Es correcto A. Es una posibilidad. No puede interponer nada debido a que se trata de un contrato preparatorio. No, aún siendo contrato preparatorio existe obligación que enjece de ese contrato. Y qué obligación es celebrar en el futuro un contrato definitivo. Es una obligación con prestación de celebrar. Por lo tanto, hay acciones legales que se pueden hacer. Cuando nos dicen que no se puede interponer nada, no, eso no es correcto. Sólo puede exigir el cumplimiento del contrato. Podemos exigir el cumplimiento del contrato, pero no sólo eso. Podemos solicitar dejar sin efecto el contrato. Y además podemos exigir una indemnización por daños y perjuicios también. Pasa, por ejemplo, si llegado el momento, este, Juan es el que, el que, el futuro vendedor, y Carlos es el futuro comprador. Y llegado el momento, Carlos, ha pedido seis meses para celebrar el contrato de, para celebrar el contrato definitivo, y en esos seis meses se ha preocupado por conseguir el dinero. Entonces se ha hecho préstamos. Y llegado el momento, tengo el dinero, y el otro ya no quiere. No, pues, eso me puede a mí generar daños, y eso puede ser pasible de una indemnización por daños y perjuicios también. Entonces, el Código Civil establece ante la negativa injustificada, porque acá no hay ninguna justificación, ¿no? Ante la negativa injustificada, la parte contraria puede pedir ¿qué cosa? Dejar sin efecto el contrato preparatorio, solicitar el cumplimiento del contrato, la celebración, el cumplimiento del contrato, e, incluso, una indemnización por daños y perjuicios en esa situación. Entonces, acciones legales sí se pueden. Entonces, ante ello, Carlos puede. La respuesta es A. La respuesta es A. Lucho, pasamos a la 15, pasamos a la 15 A. Marca la 15, que es A. Vamos. Con fecha 2 de febrero del año 2025, César le prestó 5.000 soles a Claudia para ser devueltos al 31 de marzo del mismo año. A fines de febrero, Claudia le dice a César que tiene que viajar fuera del país y quien va a asumir la deuda será Sandra. Quien es su amiga desde la infancia. Ante ello César está de acuerdo y le pide que Sandra le señale expresamente que está asumiendo la obligación y por ello firman un documento en la que señala que Sandra le pagará los 5000 soles al vencimiento del plazo y que por ende Claudia deja de ser deudora en esta relación jurídica obligacional. Lo que está existiendo en este caso es una novación. Me queda claro que es una novación. Novación es extinguir una obligación creando otra obligación. O dicho también de esta manera, constituir una obligación que deja sin efecto la anterior obligación. Novar es nueva obligación, pero esa nueva obligación deja sin efecto la anterior obligación. Entonces, aquí existe una obligación primigenia, una obligación inicial entre César y Claudia, por cinco mil soles. Esa obligación inicial entre César y Claudia es sustituída, cambiada, novada, por la obligación de César con Sandra y la obligación nueva César con Sandra distingue la anterior obligación César con Claudia. Esa es novación. Aquí es una novación subjetiva. ¿Por qué subjetiva? Por cambio de sujeto. No es objetiva, porque acá no cambia la prestación. La prestación sigue siendo
+
+### Pregunta 2 · C
+
+Texto de la clase
+
+a tal persona, un tercero ajeno al contrato. Eso es un contrato a favor de terceros. En este caso, el contrato es válido, en principio es anulable, como ya hemos, perdón, eso ya lo hemos señalado, en la número dos, ¿no? Y contrato de mandato, no, acá no hay mandato, acá es una representación, es un poder. Mandato es la figura de mandato aprovechando la ocasión. El mandato, a diferencia del poder, es la gran pregunta, ¿cuál diferencia entre poder y mandato? Bueno,
+
+### Pregunta 3 · B
+
+### Pregunta 4 · D
+
+### Pregunta 5 · A
+
+Texto de la clase
+
+5.000 soles. Por lo tanto, no hay innovación objetiva. No cambia el objeto. No cambia la prestación. La obligación inicial, primigenia, 5.000 soles, obligación de dar suma de dinero. La obligación nueva sigue siendo 5.000 soles, obligación de dar suma de dinero. Lo que cambia, ¿qué es? El sujeto. Es una anovación subjetiva, ¿por cambio de quién? Aquí es por cambio de deudor. El acreedor sigue siendo el mismo. César interviene como acreedor en la obligación primigenia. César sigue siendo acreedor en la obligación novada. Entonces, cambia. ¿Quién? El acreedor no, cambia el deudor. Claudia es deudor en la obligación primigenia, Sandra es deudor en la obligación nueva. Entonces, pero la nueva obligación deja sin efecto la anterior. En consecuencia, en ese sentido, se establece una anovación subjetiva por cambio de deudor. Ya, es un ejemplo. Podría haber por cambio de deudor, bien, posible, si en lugar de Claudia, podemos imaginar que Claudia se mantiene y y César es el que le dice, ¿sabes qué, Claudia? Yo no voy a estar aquí en marzo, me voy a estar afuera del país durante un par de meses, pero a quien le vas a pagar es a Carlos, ¿ya? Carlos va a asumir esto como acreedor y le vas a pagar de un ciento. También puede haber una ovación subjetiva por cambio de acreedor, ¿bien? Entonces, la idea es que una ovación lo que hace es dejar sin efecto la anterior creando una nueva obligación. En ese sentido, en este caso, ¿ok? Entonces, en una anovación es un acuerdo de voluntades, en este caso un acuerdo de, un acuerdo de tres, porque César está de acuerdo, obviamente, porque es la que sale en lugar de Sandra, Sandra está de acuerdo también, porque sume Sandra, ¿no? Así funciona la anovación, ¿bien? Es una figura similar a una, a la figura de cesión de posición contractual, pero acá, acá en la innovación, a diferencia de la cesión de posición contractual, donde sale una parte e ingresa otro en el contrato, en la cesión de posición contractual no extingues nada, en la cesión de posición contractual solamente dices que uno ingresa en el lugar del otro, nada más, en el contrato primitivio, en el contrato original, ahí no extingues nada. Lógicamente, ahí también es acuerdo de tres, pero hay nada de extinguir en una sesión de posición contractual. Casi es importante que con la nueva obligación dejas sin efecto la anterior. Casi es importante porque es extinción de obligación. Por eso que la innovación está regulada dentro de extinción de obligaciones. Mecanismo es una forma de extinción, en ese sentido, ¿bien? Ahora, un tercero puede pagar, es decir, vamos a suponer que no necesitan hacer ningún acuerdo de esta naturaleza. Ingresa sandra a pagar la deuda de Claudia. Sí, claro, puede hacerlo. Eso se llama pago con subrogación. Un tercero paga la deuda. No hay problema, pero para hacer pago con subrogación no necesitas hacer esto, no necesitas hacer toda esta figura, porque la anovación sí necesita hacer esto, la anovación sí debe estar clara en las figuras de anovación, que con una nueva obligación estoy dejando sin efecto la anterior. Aquí sí es importante, la subrogación no es un tercero que paga la deuda de otro y punto, ahí es subrogación. El garante paga la deuda del deudor, ahí pago con subrogación. Entonces hay figuras que pueden parecerles afines, pero en realidad ya depende de las partes de la persona qué es lo que utilizas, cuál es lo que más te convenga. El derecho te da la posibilidad de poder utilizar ciertas figuras, sentido, esa es una de ellas, ¿no? Esa es una de ellas. En el ejemplo dice texto, no me queda claro qué se produce en la extinción de la obligación, no lo dice textualmente, pero sí lo dice, porque aquí dice en la parte final, dice Claudia deja de ser, dice no, ellos firman un documento en el que se señala que Sandra le pagará los 5 mil soles al vencimiento del plazo y que por ende Claudia deja de ser deudora en la relación jurídica obligacional. Entonces, es una forma, esa es la manera también de redactar. A veces no te dice, estoy extinguiendo la obligación primigenia, no te va a decir primigenia, a veces no. No se puede decir de esa manera también, ¿no? Pero acá está dejando sin efecto. Entonces, eso es una innovación subjetiva por cambio de deudor, ya, en ese caso. Doctor Leo me dice, doctor, un notario que ha recibido un oficio donde el juez ordena protocolizar el otorgamiento de lectura pública al ver la parte resolutiva de la sentencia donde invoca la partida registral distinta, área distinta, puesta en la minuta que fue objeto del proceso, el notario puede devolver. Yo considero que un notario podría pedir al juez una aclaración, ¿no? Yo creo que sí, porque creo que sería lo más recomendable una aclaración, no sería lógico eso, ¿no? porque tiene que ver en función de la minuta, ¿no? Debe ser así, debe ser así. ¿Bien? A ver, a la doctora Consuelo le respondo al final, ¿ok? A ver, con fecha 2 de febrero del año 2026, ya eso ya lo dijimos, 16. ¿Cuál es la respuesta? Innovación subjetiva por cambio de deudor. Innovación subjetiva por cambio de deudor. Dieciséis C. Lucho. Ana otorga un poder a Luis, Carlos y Marco. Ana señala en el poder que Luis se encargará de celebrar actos jurídicos que impliquen la transferencia de propiedad a título oneroso, detallando dichos actos. Carlos se encargará de celebrar actos jurídicos que impliquen la constitución de gravámenes, detallando dichos actos. Y Marcos se encargará de realizar actos jurídicos de carácter gratuito, detallando dichos actos. En tal sentido, cada uno de los representantes están específicamente designados para practicar actos diferentes. A esto se le conoce como, esto es lo que se llama representación autónoma. Bien, es una representación plural, pero autónoma, es decir, cada representante celebra determinados actos jurídicos que están específicamente establecidos en el poder. Eso es representación autónoma. Bien, representación plural, sí, varios representantes, pero en la modalidad de representación autónoma. Indistinta es cuando otorga poder a varios representantes y digo, cualquiera de ustedes puede actuar, cualquiera puede celebrar el acto. Eso es indistinto. Conjunta es todos tienen que intervenir en la celebración del acto jurídico. Todos tienen que intervenir. Eso es conjunta. Sucesiva es uno intervendrá en la fase de negociación, el otro intervendrá en la fase de celebración y el otro en la fase de ejecución. Entonces, hay momentos para intervenir, momentos, sucesivo, ¿bien? Respecto de un mismo acto jurídico, sucesivo. Autónomo, cada uno tiene sus actos, cada uno tiene los actos que debe hacer. Eso es autónomo. La característica en común, lo que asemeja a todas estas figuras, que todos son representaciones plural, es decir, representación plural, varios representantes. En eso se caracteriza. El Código Civil regula las culturas. Si no se establece en el poder nada, si es autónoma, si es sucesiva, si es conjunta, si no se establece, ¿se presume qué? Se presume la indistinta. La indistinta se presume. Cuando usted otorga un poder a varias personas, sin especificar si es conjunta, asusiva o autónoma, se presume que indistinta. ¿Indistinta qué significa? Cualquiera puede intervenir en la celebración del acto jurídico. Entonces, eso se presume. Lo demás tiene que estar expresamente establecido en el poder. Bien, en consecuencia 17 es de dedo, de dedo en ese caso, muy bien, en el poder se presume indistinto, muy bien, doctora Lourdes, no me quedó claro el 15, bueno doctora Lourdes, a ver, retrocede el 15 Lucho, a ver, no le quedó claro el 15, retrocede el 15. Favor. Ahí dice. Compromiso de contratar, doctora. ¿Qué significa eso? Significa que usted y yo por alguna razón no firmamos compra-venta hoy día, pero hacemos un contrato preparatorio, un compromiso para el contrato. que ponemos un plazo para celebrar un contrato definitivo pero llegado el momento usted no cumple entonces que me queda a mí tengo acciones legales y la ley me dice a mí que ante la negativa injustificada de la otra parte yo puedo solicitar dejar sin efecto el contrato preparatorio o solicitar la resolución del contrato o no dejar sin efecto el contrato preparatorio que es propiamente una resolución o exigir el cumplimiento del contrato o en una indemnización por daños y perjuicios. Entonces, digamos que tengo acciones para poder ejercer en ese escenario, ¿no? Si es que eventualmente se presenta un caso así. Bien. Por eso es que acá dice solicitar que se deje sin efecto el compromiso. Sí, es una posibilidad que tengo. La B dice, ¿no puede interponer nada? No, eso no es correcto. Sí, podemos interponer algo. C dice, ¿sólo puede exigir el cumplimiento? No, puede exigir el cumplimiento, pero solo el cumplimiento, eso no. Solo puede exigir una indemnización, no, puede exigir indemnización, pero solo eso, no puede ser solo eso, no. Por eso que en ese sentido creo que por el solo, la C y la D descartadas y la A sería la respuesta. Ahora sí vamos a la que faltaba, Lucho. Vamos a la 18. Dice, Rosa contrae matrimonio con Esteban en la noche de bodas. Ella comprobó que su esposo era homosexual, lo que él ocultó durante el noviazgo. La pregunta es, ¿cómo afecta a este hecho la vigencia del matrimonio? En principio, esta es una causal de anulabilidad de matrimonio. No es una causal de nulidad. Por lo tanto, la ha descartado. ¿Es causal de nulidad absoluta, que es propiamente la nulidad? No. No es causal. Es causal de anulabilidad. Y acuérdense de anulable. Un acto anulable produce efectos. Un matrimonio anulable produce efectos. El matrimonio fue anulado y la única manera de eliminar los efectos de ese matrimonio es con una sentencia judicial que lo declara nulo. No hay otra. Por eso se mantiene vigente mientras no se declare su anulación correcto. La B es correcto. Por eso está como causal de anulabilidad. Bien. ¿No genera ningún efecto matrimonio? Sí, sí genera. Porque mientras no se declare su anulación, el matrimonio va a generar efectos. Los bienes van a ser adquiridos, se aplica el régimen de sociedad de ganancias y produce efectos. El matrimonio anulable es como si no tuviera problemas. Es verdad que hay un vicio ahí. Es verdad que ahí está como causal de anulabilidad. Pero el matrimonio anulable es como si no tuviera ningún problema. Entonces, la idea es eliminar hasta con una sentencia. no genera obligación de indemnizar porque Esteban no tiene la culpa de su homosexualidad, no tiene la culpa de su homosexualidad, eso queda claro, pero sí tiene culpa en no decirlo, en no decirlo, o sea, yo creo que ahí sí hay responsabilidad en no decirlo, en ocultarlo, O sea, no puede culpar a que sea homosexual. Aquí el problema es que él sabía perfectamente esa situación y no lo dijo. Entonces, ahí puede haber una indemnización por parte de la otra, del cónyuge. Entonces, en ese sentido, sólo en eso, 18b, se mantiene vigente o no se le queda su anulación. ¿Por qué se usa anulación? ¿Prevista en qué artículo? A ver, veamos el artículo específicamente. 277, ¿número al qué? Número al 5. Número al 5 dice, de quien lo contrae por error sobre la identidad física del otro contrayente. Eso no es. o por ignorar un defecto sustancial del mismo que habla insoportable de vida en común. Se reputan defectos sustanciales, dos puntos, en la vida deshonrosa, en la vida de la sexualidad. Ahí está. Y ahí está el tema. Entonces, la cuestión está en que discípulos vean. Siguiente lucho. En relación al mismo caso anterior, señale la afirmación que corresponda. ¿Es un caso de anulabilidad de matrimonio? Bueno, ya quedó claro que sí lo es. Ahí queda claro. Entonces ya está. Pero descartemos. ¿Es un caso de divorcio remedio? No. No, no, no. Este es un tema de anulabilidad. Ya, divorcio remedio en el Perú es el caso de la separación de hecho. La separación de hecho. Porque se entiende que en los hechos no hay matrimonio, porque no hacen vida en común, porque la esencia del matrimonio ya se perdió, porque la esencia del matrimonio es hacer vida en común. ¿No? Pero vida en común no significa, pues, físicamente vivir siempre en la misma casa. No, podría hacer vida en común. Uno en provincia, el otro estando acá, tranquilamente, pero obviamente el proyecto, entendiendo que hay un proyecto familiar. Entonces, ahí está el divorcio remedio. Acá no es un tema de divorcio remedio. Si se plantea la invalidez del matrimonio, ¿no se puede pedir una indemnización? Sí se puede pedir una indemnización. Sí se puede. Entonces, en ese sentido, si se ve afectado el cónyuge, puede pedir una indemnización si se ve afectado. ¿Es un caso de anulidad de matrimonio? No, es un caso de anulabilidad de matrimonio. Y como vuelvo a repetir, un matrimonio anulable va a producir efectos normales como si no tuviera ningún problema hasta que se declare su anulación, ¿no? Entonces, eso es lo que hay que tener en cuenta. Diecinueve, la respuesta es A. Diecinueve. Dice que Rosa y Pablo se conocen y llegan a ser enamorados. Después de un par de meses deciden contraer matrimonio. Ambos muchachos vienen de familias conservadoras, de aquellas que les dicen a sus hijos que las relaciones sexuales recién se mantienen durante el matrimonio. Así, llegado la noche de bodas, Rosa se da cuenta que Pablo no puede realizar la cópula sexual. Al día siguiente, deciden ir a consultar a un médico especialista respecto a dicha situación. Realizados los exámenes, se estableció que Pablo adolece de impotencia absoluta. Ante ello, bueno, hay que señalar que la impotencia absoluta también está como causal de anulabilidad. Por lo tanto, el matrimonio es anulable. El matrimonio produce efectos hasta que se declare judicialmente lo contrario. Entonces, ¿y eso depende de quién? Depende de los propios cónyuges. Esta es una acción que le corresponde a cualquiera de ellos. Ahora, si ellos quieren vivir así, con ese matrimonio, sabiendo de esa situación, pueden hacerlo. No hay problema. Pero claro, evidentemente la acción está. ¿Es una causal de anulidad de matrimonio? No, es de anulabilidad de matrimonio. 277, numeral 7. ¿Es una causal de anulabilidad de matrimonio? Sí. ¿Por lo que la acción le corresponde solo al cónyuge afectado? No, acá la acción le corresponde a cualquiera de los dos. Bien, ambos cónyuges pueden ejercer, cualquiera de los dos, ¿bien? No sólo el afectado, en ese sentido, no. ¿Es una causal de anulabilidad de matrimonio por lo que tiene un plazo de dos años por interponerse? No. En el caso, la ley, en este caso dice la acción está expedita mientras subsista la impotencia. Mientras subsista, no hay un plazo específico legalmente establecido. Mientras subsista la impotencia, la acción está expedita. Porque, claro, inicialmente pueden buscar un examen, pueden tratar de buscar soluciones de otra manera. Bueno, ya es una cuestión, siendo una causal de anulabilidad de matrimonio correspondiendo a la acción a ambos cónyuges, bueno, es correcto, es una causal de anulabilidad y la acción corresponde a ambos cónyuges, entonces, en ese aspecto, la respuesta sería de dedo, de dedo. La autora Consuelo me dice, en la pregunta 5,
+
+### Pregunta 6 · C
+
+Texto de la clase
+
+se acuerdan del caso del daño moral que piden los hijos que fallecen en el trabajo. Dice, ¿los hijos de Roberto como herederos pueden iniciar demanda de indemnización? Sí, claro. Ahí el problema es qué daño, ¿cierto? Daño emergente, daño a la persona. En el caso, el daño moral. Por lo tanto, es daño a la persona, está dentro de lo que es daño a la persona, daño moral. Actualmente, la jurisprudencia y la doctrina está en la tendencia de considerar el daño moral como un subtipo de daño a la persona. Porque decir daño a la persona involucra aspectos como daños físicos, somáticos, daño incluso al proyecto de vida, daño moral. Entonces, en ese aspecto, el daño moral es un subtipo, y ahí pidió un daño moral, ¿no?, específicamente. Sí pueden hacer. Ahora, hay una medida que se tramita, derechos y obligaciones. Bueno, si la demanda fuera en función a decir, ¿no?, que el contrato de mi padre generaba tales derechos, y esos derechos que se originan de ese contrato nosotros lo adquirimos por ser herederos ahí lo veo desde un ámbito contractual, pero en este caso en concreto ellos están planteando daño moral en el sentido de la afectación subjetiva a ellos, directamente, por derecho propio, no como herederos de él, sino por derecho propio, es un daño causado a ellos, es un daño, cierto, que le causan a ellos, a título personal, entonces ahí no necesita usted invocar el hecho de que nosotros siendo herederos de él no es un daño que nos que nos causa a mí en calidad de hijo del fallecido por lo tanto lo veo un poco más un ámbito extra contractual no por eso va la idea por ahí va bien entonces voy a repetir las respuestas para que para quedar claro a ver mucho contigo en la número uno este la número uno dice este la respuesta es de bebé ya la número uno es de bebé la número dos también es de bebé número 3 de bebé número 4 de dedo número 5 bebé bebé número 6 sí número 7 bebé bebé número 8 sí número 9 bebé bebé número 10 sí número 11 de dedo número 12 sí número 13 sí número 14 sí número 15 ah número 15 número 16 sí número 16 número 17 d de dedo número 18 b de bebé número 19 número 20 d de dedo número 20 d de dedo muy bien gracias por la atención creo que me faltaba responder una pregunta por acá creo que ya contesté esto bien muy bien gracias doctores por la paciencia y por la intervención el día de hoy muy bien gracias a lucho por el apoyo creo que si el absuelto sí creo que están todas perfecto muy bien muy bien doctores muchísimas gracias por su gentil participación en la clase de hoy muchas gracias que me dice aquí en en la número 18 en la número 18 ahí estamos hablando de la causal de la homosexualidad no y evidentemente entre los cónyuges hay uno que oculta la situación y el otro lo celebran entonces ahí el que plantea indemnización el que va el que va a demandar ahí este ahí más allá de qué la indemnización lo plantea el cónyuge que se ve afectado por la situación hay
+
+### Pregunta 7 · B
+
+### Pregunta 8 · C
+
+### Pregunta 9 · B
+
+### Pregunta 10 · C
+
+### Pregunta 11 · B
+
+Texto de la clase
+
+una afectación uno pide indemnización cuando entiende que hay una afectación una afectación porque si no pues imagínense no entonces como diría en la persona la persona que oculta la homosexualidad y pide indemnización no sería razonable no cuando ella esa persona es la que da origen a la causal muy distinto no muy distinto no entonces ahí creo que no creo que la indemnización lo pide la persona que normalmente va a pedir la anulación del contrato probablemente sea la cónyuge que se entera de esa situación y que va a pedir la demanda de anula de anulabilidad de matrimonio y que a su vez puede pedir una indemnización si se considera que se ha afectado y que la ha causado algún tipo de daño, ahí puede faltar.
+
+### Pregunta 12 · C
+
+### Pregunta 13 · C
+
+### Pregunta 14 · C
+
+### Pregunta 15 · A
+
+### Pregunta 16 · C
+
+### Pregunta 17 · D
+
+Texto de la clase
+
+jurídicos que están específicamente establecidos en el poder. Eso es representación autónoma. Bien, representación plural, sí, varios representantes, pero en la modalidad de representación autónoma. Indistinta es cuando otorga poder a varios representantes y digo, cualquiera de ustedes puede actuar, cualquiera puede celebrar el acto. Eso es indistinto. Conjunta es todos tienen que intervenir en la celebración del acto jurídico. Todos tienen que intervenir. Eso es conjunta.
+
+### Pregunta 18 · B
+
+Texto de la clase
+
+Sucesiva es uno intervendrá en la fase de negociación, el otro intervendrá en la fase de celebración y el otro en la fase de ejecución. Entonces, hay momentos para intervenir, momentos, sucesivo, ¿bien? Respecto de un mismo acto jurídico, sucesivo. Autónomo, cada uno tiene sus actos, cada uno tiene los actos que debe hacer. Eso es autónomo. La característica en común, lo que asemeja a todas estas figuras, que todos son representaciones plural, es decir, representación plural, varios representantes. En eso se caracteriza. El Código Civil regula las culturas. Si no se establece en el poder nada, si es autónoma, si es sucesiva, si es conjunta, si no se establece, ¿se presume qué? Se presume la indistinta. La indistinta se presume. Cuando usted otorga un poder a varias personas, sin especificar si es conjunta, asusiva o autónoma, se presume que indistinta. ¿Indistinta qué significa? Cualquiera puede intervenir en la celebración del acto jurídico. Entonces, eso se presume. Lo demás tiene que estar expresamente establecido en el poder. Bien, en consecuencia 17 es de dedo, de dedo en ese caso, muy bien, en el poder se presume indistinto, muy bien, doctora Lourdes, no me quedó claro el 15, bueno doctora Lourdes, a ver, retrocede el 15 Lucho, a ver, no le quedó claro el 15, retrocede el 15. Favor. Ahí dice. Compromiso de contratar, doctora. ¿Qué significa eso? Significa que usted y yo por alguna razón no firmamos compra-venta hoy día, pero hacemos un contrato preparatorio, un compromiso para el contrato. que ponemos un plazo para celebrar un contrato definitivo pero llegado el momento usted no cumple entonces que me queda a mí tengo acciones legales y la ley me dice a mí que ante la negativa injustificada de la otra parte yo puedo solicitar dejar sin efecto el contrato preparatorio o solicitar la resolución del contrato o no dejar sin efecto el contrato preparatorio que es propiamente una resolución o exigir el cumplimiento del contrato o en una indemnización por daños y perjuicios. Entonces, digamos que tengo acciones para poder ejercer en ese escenario, ¿no? Si es que eventualmente se presenta un caso así. Bien. Por eso es que acá dice solicitar que se deje sin efecto el compromiso. Sí, es una posibilidad que tengo. La B dice, ¿no puede interponer nada? No, eso no es correcto. Sí, podemos interponer algo. C dice, ¿sólo puede exigir el cumplimiento? No, puede exigir el cumplimiento, pero solo el cumplimiento, eso no. Solo puede exigir una indemnización, no, puede exigir indemnización, pero solo eso, no puede ser solo eso, no. Por eso que en ese sentido creo que por el solo, la C y la D descartadas y la A sería la respuesta. Ahora sí vamos a la que faltaba, Lucho. Vamos a la 18. Dice, Rosa contrae matrimonio con Esteban en la noche de bodas. Ella comprobó que su esposo era homosexual, lo que él ocultó durante el noviazgo. La pregunta es, ¿cómo afecta a este hecho la vigencia del matrimonio? En principio, esta es una causal de anulabilidad de matrimonio. No es una causal de nulidad. Por lo tanto, la ha descartado. ¿Es causal de nulidad absoluta, que es propiamente la nulidad? No. No es causal. Es causal de anulabilidad. Y acuérdense de anulable. Un acto anulable produce efectos. Un matrimonio anulable produce efectos. El matrimonio fue anulado y la única manera de eliminar los efectos de ese matrimonio es con una sentencia judicial que lo declara nulo. No hay otra. Por eso se mantiene vigente mientras no se declare su anulación correcto. La B es correcto. Por eso está como causal de anulabilidad. Bien. ¿No genera ningún efecto matrimonio? Sí, sí genera. Porque mientras no se declare su anulación, el matrimonio va a generar efectos. Los bienes van a ser adquiridos, se aplica el régimen de sociedad de ganancias y produce efectos. El matrimonio anulable es como si no tuviera problemas. Es verdad que hay un vicio ahí. Es verdad que ahí está como causal de anulabilidad. Pero el matrimonio anulable es como si no tuviera ningún problema. Entonces, la idea es eliminar hasta con una sentencia. no genera obligación de indemnizar porque Esteban no tiene la culpa de su homosexualidad, no tiene la culpa de su homosexualidad, eso queda claro, pero sí tiene culpa en no decirlo, en no decirlo, o sea, yo creo que ahí sí hay responsabilidad en no decirlo, en ocultarlo, O sea, no puede culpar a que sea homosexual. Aquí el problema es que él sabía perfectamente esa situación y no lo dijo. Entonces, ahí puede haber una indemnización por parte de la otra, del cónyuge. Entonces, en ese sentido, sólo en eso, 18b, se mantiene vigente o no se le queda su anulación. ¿Por qué se usa anulación? ¿Prevista en qué artículo? A ver, veamos el artículo específicamente. 277, ¿número al qué? Número al 5. Número al 5 dice, de quien lo contrae por error sobre la identidad física del otro contrayente. Eso no es. o por ignorar un defecto sustancial del mismo que habla insoportable de vida en común. Se reputan defectos sustanciales, dos puntos, en la vida deshonrosa, en la vida de la sexualidad. Ahí está. Y ahí está el tema.
+
+### Pregunta 19 · A
+
+Texto de la clase
+
+Entonces, la cuestión está en que discípulos vean. Siguiente lucho. En relación al mismo caso anterior, señale la afirmación que corresponda. ¿Es un caso de anulabilidad de matrimonio? Bueno, ya quedó claro que sí lo es. Ahí queda claro. Entonces ya está. Pero descartemos. ¿Es un caso de divorcio remedio? No. No, no, no. Este es un tema de anulabilidad. Ya, divorcio remedio en el Perú es el caso de la separación de hecho. La separación de hecho. Porque se entiende que en los hechos no hay matrimonio, porque no hacen vida en común, porque la esencia del matrimonio ya se perdió, porque la esencia del matrimonio es hacer vida en común. ¿No? Pero vida en común no significa, pues, físicamente vivir siempre en la misma casa. No, podría hacer vida en común. Uno en provincia, el otro estando acá, tranquilamente, pero obviamente el proyecto, entendiendo que hay un proyecto familiar. Entonces, ahí está el divorcio remedio. Acá no es un tema de divorcio remedio. Si se plantea la invalidez del matrimonio, ¿no se puede pedir una indemnización? Sí se puede pedir una indemnización. Sí se puede. Entonces, en ese sentido, si se ve afectado el cónyuge, puede pedir una indemnización si se ve afectado. ¿Es un caso de anulidad de matrimonio? No, es un caso de anulabilidad de matrimonio. Y como vuelvo a repetir, un matrimonio anulable va a producir efectos normales como si no tuviera ningún problema hasta que se declare su anulación, ¿no? Entonces, eso es lo que hay que tener en cuenta. Diecinueve, la respuesta es A. Diecinueve. Dice que Rosa y Pablo se conocen y llegan a ser enamorados. Después de un par de meses deciden contraer matrimonio. Ambos muchachos vienen de familias conservadoras, de aquellas que les dicen a sus hijos que las relaciones sexuales recién se mantienen durante el matrimonio. Así, llegado la noche de bodas, Rosa se da cuenta que Pablo no puede realizar la cópula sexual. Al día siguiente, deciden ir a consultar a un médico especialista respecto a dicha situación. Realizados los exámenes, se estableció que Pablo adolece de impotencia absoluta. Ante ello, bueno, hay que señalar que la impotencia absoluta también está como causal de anulabilidad. Por lo tanto, el matrimonio es anulable. El matrimonio produce efectos hasta que se declare judicialmente lo contrario. Entonces, ¿y eso depende de quién? Depende de los propios cónyuges. Esta es una acción que le corresponde a cualquiera de ellos. Ahora, si ellos quieren vivir así, con ese matrimonio, sabiendo de esa situación, pueden hacerlo. No hay problema. Pero claro, evidentemente la acción está. ¿Es una causal de anulidad de matrimonio? No, es de anulabilidad de matrimonio. 277, numeral 7. ¿Es una causal de anulabilidad de matrimonio? Sí. ¿Por lo que la acción le corresponde solo al cónyuge afectado? No, acá la acción le corresponde a cualquiera de los dos. Bien, ambos cónyuges pueden ejercer, cualquiera de los dos, ¿bien? No sólo el afectado, en ese sentido, no. ¿Es una causal de anulabilidad de matrimonio por lo que tiene un plazo de dos años por interponerse? No. En el caso, la ley, en este caso dice la acción está expedita mientras subsista la impotencia. Mientras subsista, no hay un plazo específico legalmente establecido. Mientras subsista la impotencia, la acción está expedita. Porque, claro, inicialmente pueden buscar un examen, pueden tratar de buscar soluciones de otra manera. Bueno, ya es una cuestión, siendo una causal de anulabilidad de matrimonio correspondiendo a la acción a ambos cónyuges, bueno, es correcto, es una causal de anulabilidad y la acción corresponde a ambos cónyuges, entonces, en ese aspecto, la respuesta sería de dedo, de dedo. La autora Consuelo me dice, en la pregunta 5, se acuerdan del caso del daño moral que piden los hijos que fallecen en el trabajo. Dice, ¿los hijos de Roberto como herederos pueden iniciar demanda de indemnización? Sí, claro. Ahí el problema es qué daño, ¿cierto? Daño emergente, daño a la persona. En el caso, el daño moral. Por lo tanto, es daño a la persona, está dentro de lo que es daño a la persona, daño moral. Actualmente, la jurisprudencia y la doctrina está en la tendencia de considerar el daño moral como un subtipo de daño a la persona. Porque decir daño a la persona involucra aspectos como daños físicos, somáticos, daño incluso al proyecto de vida, daño moral. Entonces, en ese aspecto, el daño moral es un subtipo, y ahí pidió un daño moral, ¿no?, específicamente. Sí pueden hacer. Ahora, hay una medida que se tramita, derechos y obligaciones. Bueno, si la demanda fuera en función a decir, ¿no?, que el contrato de mi padre generaba tales derechos, y esos derechos que se originan de ese contrato nosotros lo adquirimos por ser herederos ahí lo veo desde un ámbito contractual, pero en este caso en concreto ellos están planteando daño moral en el sentido de la afectación subjetiva a ellos, directamente, por derecho propio, no como herederos de él, sino por derecho propio, es un daño causado a ellos, es un daño, cierto, que le causan a ellos, a título personal, entonces ahí no necesita usted invocar el hecho de que nosotros siendo herederos de él no es un daño que nos que nos causa a mí en calidad de hijo del fallecido por lo tanto lo veo un poco más un ámbito extra contractual no por eso va la idea por ahí va bien entonces voy a repetir las respuestas para que para quedar claro a ver mucho contigo en la número uno este la número uno dice este la respuesta es de bebé ya la número uno es de bebé la número dos también es de bebé número 3 de bebé número 4 de dedo número 5 bebé bebé número 6 sí número 7 bebé bebé número 8 sí número 9 bebé bebé número 10 sí número 11 de dedo número 12 sí número 13 sí número 14 sí número 15 ah número 15 número 16 sí número 16 número 17 d de dedo número 18 b de bebé número 19 número 20 d de dedo número 20 d de dedo muy bien gracias por la atención creo que me faltaba responder una pregunta por acá creo que ya contesté esto bien muy bien gracias doctores por la paciencia y por la intervención el día de hoy muy bien gracias a lucho por el apoyo creo que si el absuelto sí creo que están todas perfecto muy bien muy bien doctores muchísimas gracias por su gentil participación en la clase de hoy muchas gracias que me dice aquí en en la número 18 en la número 18 ahí estamos hablando de la causal de la homosexualidad no y evidentemente entre los cónyuges hay uno que oculta la situación y el otro lo celebran entonces ahí el que plantea indemnización el que va el que va a demandar ahí este ahí más allá de qué la indemnización lo plantea el cónyuge que se ve afectado por la situación hay una afectación uno pide indemnización cuando entiende que hay una afectación una afectación porque si no pues imagínense no entonces como diría en la persona la persona que oculta la homosexualidad y pide indemnización no sería razonable no cuando ella esa persona es la que da origen a la causal muy distinto no muy distinto no entonces ahí creo que no creo que la indemnización lo pide la persona que normalmente va a pedir la anulación del contrato probablemente sea la cónyuge que se entera de esa situación y que va a pedir la demanda de anula de anulabilidad de matrimonio y que a su vez puede pedir una indemnización si se considera que se ha afectado y que la ha causado algún tipo de daño, ahí puede faltar. En la número 20, que habla sobre
+
+### Pregunta 20 · D
+
+Texto de la clase
+
+En la número 20, que habla sobre impotencia absoluta, la ley permite que cualquiera de ellos puede plantear. Ahora, el tema es que, en caso de indemnización, se entenderá en la medida que hay una afectación, no simplemente porque hay una causa. Por eso yo entiendo que, en el caso de la homosexualidad, el afectado es el cónyuge que no sabía. Entonces, yo entiendo que ahí está la indemnización para ella, pero no para el que lo oculta, no sería razonable para él, y lo mismo pasa en el otro caso, en la medida que hay una afectación se puede pedir, si no, no. Muy bien, muchísimas gracias, ya le están pisando las notas seguramente, muchas gracias doctores, hasta pronto, nos estamos viendo, cuídense mucho. muy bien, Lucho, creo que así vamos a utilizar el micrófono, el audífono, no, porque con esto creo que no ha tenido, no hemos tenido problema hoy día de hoy, ¿no? bien, perfecto, muy bien, muy bien, nos estamos viendo, gracias.

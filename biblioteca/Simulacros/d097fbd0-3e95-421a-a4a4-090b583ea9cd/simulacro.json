@@ -1,0 +1,881 @@
+{
+  "id": "d097fbd0-3e95-421a-a4a4-090b583ea9cd",
+  "updated": "2026-12-17T10:12:51.196Z",
+  "created": "2026-12-17T10:12:51.196Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-02-11",
+    "tema": "Derecho Penal"
+  },
+  "exam": {
+    "titulo_simulacro": "4) Simulacro Penal (11-02-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "Se considera como el principio que dota de contenido material al tipo penal. Y por este principio la pena requiere la puesta en peligro o la lesión del bien jurídico:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Principio de legalidad."
+          },
+          {
+            "letra": "B",
+            "texto": "Principio de lesividad."
+          },
+          {
+            "letra": "C",
+            "texto": "Principio de culpabilidad."
+          },
+          {
+            "letra": "D",
+            "texto": "Principio de proporcionalidad de las penas."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "el principio de lesividad. En la 1, la respuesta correcta es la B. Muy bien, vámonos a la pregunta número 2, para la pregunta número 2, vamos a leer el caso dice, a Juan se le atribuye el delito de usurpación debido a que fue",
+        "audio_inicio_segundos": 38.74,
+        "audio_fin_segundos": 865.18
+      },
+      {
+        "id": 2,
+        "enunciado": "A Juan se le atribuye el delito de usurpación debido a que fue contratado para realizar el tractoreo de un predio rural. Señala que cumplió con realizar su labor removiendo la tierra del predio que estaba siendo preparado para ser sembrado; sin embargo, luego apareció personal policial indicando que había contribuido en el despojo de la posesión del bien dado que las personas que lo contrataron no eran los poseedores directos. Juan puede alegar desde la imputación objetiva:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Competencia de la víctima."
+          },
+          {
+            "letra": "B",
+            "texto": "Principio de confianza."
+          },
+          {
+            "letra": "C",
+            "texto": "Prohibición de regreso."
+          },
+          {
+            "letra": "D",
+            "texto": "Riesgo permitido."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 864.73,
+        "audio_fin_segundos": 1096.9
+      },
+      {
+        "id": 3,
+        "enunciado": "En el caso anterior, de acuerdo con lo aplicado, NO es correcto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Por su aplicación, no se puede responsabilizar a una persona por un ilícito que causó o favoreció en su comisión mediante un comportamiento gestado como parte de su rol social."
+          },
+          {
+            "letra": "B",
+            "texto": "No se responderá por una conducta neutral a pesar de que otro sujeto emplee esa conducta en su beneficio concediéndole un sentido delictivo."
+          },
+          {
+            "letra": "C",
+            "texto": "La prohibición de regreso es excluyente de la intervención delictiva de quien obra conforme con un rol estereotipado dentro de un contexto de intervención plural de personas."
+          },
+          {
+            "letra": "D",
+            "texto": "Por su aplicación, no se puede responsabilizar a quien actúa conforme a su rol social y con la expectativa que los otros que forman parte del equipo de trabajo también cumplan su labor."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1096.51,
+        "audio_fin_segundos": 1254.34
+      },
+      {
+        "id": 4,
+        "enunciado": "El 28.09.2013, entre las 08:30 y 09:30 horas, los alumnos partieron con destino al centro recreacional “El Ranchito”. Llegaron a las 10:00 horas y se dispersaron por la zona. El docente Adrián a cargo del paseo se reunió con sus colegas en una choza del lugar y bebieron gaseosas. Por su parte, el director del Colegio no concurrió a la excursión. Durante la mañana, los alumnos Nayhely, Yersly y Jorge se dirigieron hacia el río Huallaga, ubicado a 170 metros del recreo. Para ello, atravesaron una acequia de dos metros de profundidad y un metro y medio de ancho. Cuando llegaron, encontraron al estudiante Bryan que estaba nadando en el río Huallaga. Luego, el tercero y cuarto de los mencionados empezaron a jugar lanzando una pelota hacia el río, pero hubo un momento en que esta no retornó. Por ello, la víctima Jorge, con el propósito de recuperar el balón, se dirigió hacia la rivera, dejó de estar a la vista de sus compañeros y, transcurridos diez minutos, ellos comenzaron a buscarlo, pero no lo ubicaron. A las 11:00 horas, en inmediaciones del puente Sancarraga, los menores Antony y Víctor se percataron que en el río Huallaga había un cuerpo atascado en una roca. Se trataba del agraviado Jorge, quien había fallecido. Los hechos descritos pueden atribuidos al docente a cargo de los estudiantes a título de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Omisión propia – dolo."
+          },
+          {
+            "letra": "B",
+            "texto": "Omisión propia – culpa."
+          },
+          {
+            "letra": "C",
+            "texto": "Omisión impropia – culpa."
+          },
+          {
+            "letra": "D",
+            "texto": "Comisión- culpa."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1253.67,
+        "audio_fin_segundos": 1914.7
+      },
+      {
+        "id": 5,
+        "enunciado": "Sobre los delitos imprudentes, no es cierto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Se trata de tipos penales en blanco que requieren que el Juez identifique la norma de cuidado inobservada para completar el tipo penal."
+          },
+          {
+            "letra": "B",
+            "texto": "La esencia de la acción imprudente se encuentra en la infracción del deber de cuidado y el tipo objetivo se configura con la realización de un comportamiento que incremente el riesgo permitido."
+          },
+          {
+            "letra": "C",
+            "texto": "Se produce un resultado socialmente dañoso, mediante una acción evitable que supera el riego permitido."
+          },
+          {
+            "letra": "D",
+            "texto": "La tipicidad se determinará a través de la comparación entre la acción realizada y la que era exigida por el deber de cuidado en la situación concreta."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1913.72,
+        "audio_fin_segundos": 2360.59
+      },
+      {
+        "id": 6,
+        "enunciado": "La posición de garante del docente deriva de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Deber por el vínculo educativo."
+          },
+          {
+            "letra": "B",
+            "texto": "Conducta precedente que pone en peligro el bien protegido."
+          },
+          {
+            "letra": "C",
+            "texto": "De la delegación realizada por los padres de familia."
+          },
+          {
+            "letra": "D",
+            "texto": "De la situación de riesgo que generaba el paseo."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2360.2,
+        "audio_fin_segundos": 2395.04
+      },
+      {
+        "id": 7,
+        "enunciado": "Señale la afirmación incorrecta sobre los delitos especiales propios:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los delitos especiales son los que, desde lo formal o típico, requieren una calidad para el sujeto activo."
+          },
+          {
+            "letra": "B",
+            "texto": "Los delitos especiales propios no tienen correspondencia con ningún delito común."
+          },
+          {
+            "letra": "C",
+            "texto": "Los delitos especiales impropios tienen correspondencia con un delito común, pero que por las características del sujeto activo tiene un tratamiento distinto."
+          },
+          {
+            "letra": "D",
+            "texto": "En los delitos especiales propios la calidad del sujeto activo funciona como razón para agravar la punibilidad."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2394.31,
+        "audio_fin_segundos": 2934.06
+      },
+      {
+        "id": 8,
+        "enunciado": "Sobre los delitos de infracción de deber, alguna de las afirmaciones realizadas no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los delitos de infracción de deber son tomados en cuenta como un criterio importante para delimitar la autoría y participación."
+          },
+          {
+            "letra": "B",
+            "texto": "El que se acuda a la infracción de deber para fundamentar la autoría, no deja de lado la idea del bien jurídico protegido."
+          },
+          {
+            "letra": "C",
+            "texto": "La autoría mediata y la coautoría no son compatibles con los postulados de la teoría de los delitos de infracción de deber."
+          },
+          {
+            "letra": "D",
+            "texto": "La coautoría en los delitos de infracción de deber es claramente posible siempre que concurra un deber especial común, la infracción conjunta de dicho deber y un acuerdo criminal previo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2933.35,
+        "audio_fin_segundos": 3073.32
+      },
+      {
+        "id": 9,
+        "enunciado": "Se tuvo conocimiento por notas de inteligencia que había llegado a la ciudad el sujeto conocido como “Loco Boris”, siendo ubicado en la calle Recoleta, por lo que, ante la posibilidad de que ingrese a algún domicilio, se le intervino. Al registrarlo se encontró que tenía en su poder una mochila color negro, en cuyo interior se halló marihuana y un envoltorio de papel manteca conteniendo alcaloide de cocaína. Acto seguido, se realizó la diligencia de registro de la habitación que ocupaba en el Hotel “Ideal”, con la autorización de su abogado y de Boris, encontrándose marihuana dentro de una caja de cartón abierta y en un maletín que le pertenecía una bolsa de plástico color negro se descubrió clorhidrato de cocaína. También se descubrió en un táper una cuchara metálica, un colador anaranjado y una balanza digital color negro marca “Henkel”, todas con adherencias de cocaína, entre otros artículos personales. Las pericias químicas realizadas al efecto y las actas levantadas así lo demuestran: se trata de un peso bruto de 572.07 gramos de marihuana y 36.1 gramos de clorhidrato de cocaína. Estos hechos deben ser calificados como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Tráfico de drogas en la modalidad de promoción al consumo ilegal"
+          },
+          {
+            "letra": "B",
+            "texto": "Tráfico de drogas en la modalidad de posesión para la comercialización."
+          },
+          {
+            "letra": "C",
+            "texto": "Tráfico de drogas en la modalidad de facilitar para la comercialización."
+          },
+          {
+            "letra": "D",
+            "texto": "Tráfico de drogas en la modalidad de facilitación al consumo ilegal."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3072.86,
+        "audio_fin_segundos": 3692.84
+      },
+      {
+        "id": 10,
+        "enunciado": "En el tipo penal cuando indica: “para usos ilegales” determina la presencia de un delito:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "De resultado."
+          },
+          {
+            "letra": "B",
+            "texto": "De tendencia interna intensificada."
+          },
+          {
+            "letra": "C",
+            "texto": "Doloso."
+          },
+          {
+            "letra": "D",
+            "texto": "De intención."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3692.84,
+        "audio_fin_segundos": 3775.91
+      },
+      {
+        "id": 11,
+        "enunciado": "Jacinto señaló que encontró una bolsita transparente que contenía la droga en una cuneta, ello cuando se dirigía a los servicios higiénicos; que no la abrió y solo la guardó; luego la llevó al quiosco y la puso en la caja de Sibarita aproximadamente por un mes, y se olvidó. En el establecimiento penal mensualmente hacían requisas y cuando sucedieron los hechos indicó que era consumidor, pero no adicto y que dejó de consumir cuando sucedió el problema (lo que no está acreditado), encontrándose arrepentido. Su labor en el quiosco del penal era la de ayudante del propietario del quiosco, el interno Fidel, donde expendían diversa variedad de comidas. Se trataba de un economato, esto es, un establecimiento que vendía a precios reducidos artículos de primera necesidad. Por ello, se entiende que era de alta concurrencia diaria dentro del centro de reclusión. El peso de la sustancia conforme a la pericia forense de droga era de un peso bruto de 2.2 gramos y neto de 1 gramo de pasta básica de cocaína, no se puede dejar de advertir que la cantidad de ketes encontrados era de 37. De acuerdo con los datos señalados se puede calificar lo hechos como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Posesión no punible."
+          },
+          {
+            "letra": "B",
+            "texto": "Tráfico ilícito de drogas en la modalidad de posesión para comercialización."
+          },
+          {
+            "letra": "C",
+            "texto": "Microcomercialización agravada al realizarse al interior de un penal."
+          },
+          {
+            "letra": "D",
+            "texto": "Tráfico Ilícito de drogas agravado al realizarse al interior de un penal."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3775.52,
+        "audio_fin_segundos": 4323.46
+      },
+      {
+        "id": 12,
+        "enunciado": "En febrero de 2020, como a las 3:40 horas, en el kilómetro 16 de la vía Arequipa – Yura personal policial y agentes de SERFOR– intervinieron el vehículo semi tráiler de color rojo, en el que el encausado Carlos transportaba una carga de madera. Ante el requerimiento oficial de sustento de la carga de madera, Carlos presentó una copia de la Guía de Transporte Forestal y Guía de Remisión, y como no contaba con el documento original, la autoridad policial trasladó el vehículo a las instalaciones de SENASA donde quedó inmovilizado para la comprobación de la madera transportada. Al sexto día, se determinó que la madera hallada en el semi tráiler inmovilizado correspondía a la especie forestal maderable cedro (cedrella odorata), en una cantidad de setenta y cuatro piezas (equivalente a seis mil doscientos veintiún metros cúbicos y dos mil seiscientos treinta y ocho pt), la misma que no está sustentada o amparada en la Guía de Transporte Forestal. El cedro (cedrella odorata) es una especie silvestre protegida según el Decreto Supremo 043–2006– AG (Clasificación oficial de especies amenazadas de flora silvestre). Estos hechos deben ser tipificados como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Tala o destrucción de formaciones boscosas."
+          },
+          {
+            "letra": "B",
+            "texto": "Depredación de flora y fauna silvestre."
+          },
+          {
+            "letra": "C",
+            "texto": "Tráfico ilegal de especies de flora y fauna silvestre."
+          },
+          {
+            "letra": "D",
+            "texto": "Tráfico ilegal de productos forestales maderables."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4323.27,
+        "audio_fin_segundos": 4487.98
+      },
+      {
+        "id": 13,
+        "enunciado": "En el caso anterior, se sanciona el comportamiento típico:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Transportar."
+          },
+          {
+            "letra": "B",
+            "texto": "Almacenar."
+          },
+          {
+            "letra": "C",
+            "texto": "Acopiar."
+          },
+          {
+            "letra": "D",
+            "texto": "Adquirir."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 14,
+        "enunciado": "Manuel viene cumpliendo la medida de comparecencia con restricciones que incluye el reportar mensualmente sus actividades al Juzgado y no poder salir de la localidad en la que reside sin autorización judicial. Desde la fecha que se impuso la medida hasta la actualidad tiene 48 meses cumplidos, por lo que corresponde dentro de los alcances de la modificación incorporada por la Ley N° 32130:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Declarar la caducidad de las restricciones."
+          },
+          {
+            "letra": "B",
+            "texto": "Prorrogar las restricciones en forma indefinida."
+          },
+          {
+            "letra": "C",
+            "texto": "Prorrogar la medida por un tiempo razonable."
+          },
+          {
+            "letra": "D",
+            "texto": "Mantener la medida hasta la conclusión definitiva del proceso."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4487.98,
+        "audio_fin_segundos": 4946.93
+      },
+      {
+        "id": 15,
+        "enunciado": "En el caso anterior, si el Juez aplica la Ley N° 32130 apenas salió en vigencia, pese a que Manuel fue notificado de la comparecencia con restricciones en agosto de 2020. El Juez realiza una aplicación temporal bajo la regla de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Tempus delicti comissi."
+          },
+          {
+            "letra": "B",
+            "texto": "Tempus regit actum."
+          },
+          {
+            "letra": "C",
+            "texto": "Retroactividad benigna."
+          },
+          {
+            "letra": "D",
+            "texto": "Ultraactividad."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4946.88,
+        "audio_fin_segundos": 5266.98
+      },
+      {
+        "id": 16,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Si la incautación instrumental o cautelar se realiza en flagrancia o por peligro por la demora por la policía o MP se requiere de la confirmación judicial."
+          },
+          {
+            "letra": "B",
+            "texto": "Solo los autos que dispongan medidas instrumentales restrictivas de derechos pueden ser objeto de reexamen, siempre que existan nuevas circunstancias establecen la necesidad de un cambio de esta."
+          },
+          {
+            "letra": "C",
+            "texto": "Si el auto que autoriza la medida restrictiva no tiene para el afectado sustento legal, tiene tres días para pedir el reexamen."
+          },
+          {
+            "letra": "D",
+            "texto": "Por el principio de variabilidad, las resoluciones coercitivas no causan estado –son reformables, aun de oficio, cuando varíen los supuestos que motivaron su imposición."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5266.26,
+        "audio_fin_segundos": 5375.21
+      },
+      {
+        "id": 17,
+        "enunciado": "Para la procedencia de la excepción de cosa juzgada NO ES necesario:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Sentencia o auto de sobreseimiento firme."
+          },
+          {
+            "letra": "B",
+            "texto": "Identidad subjetiva, esto es, la identidad física del imputado y agraviado."
+          },
+          {
+            "letra": "C",
+            "texto": "Identidad objetiva que refiere a que se trate de los mismos hechos."
+          },
+          {
+            "letra": "D",
+            "texto": "Identidad de la causa de persecución o identidad de fundamento."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5374.82,
+        "audio_fin_segundos": 5673.46
+      },
+      {
+        "id": 18,
+        "enunciado": "En un caso de microcomercialización de drogas se declaró fundada de oficio una excepción de naturaleza de juicio sosteniendo que correspondía tramitarse como proceso inmediato y no común, al haber sido intervenido en flagrancia. Al respecto, es incorrecto señalar:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los medios de defensa pueden ser deducidos por la defensa, en ningún caso es posible declararlos de oficio."
+          },
+          {
+            "letra": "B",
+            "texto": "La adecuación a la vía procesal correcta se puede realizar al deducir la excepción de naturaleza de juicio."
+          },
+          {
+            "letra": "C",
+            "texto": "La decisión está afectada por nulidad puesto que afecta el principio acusatorio pues el proceso inmediato solo puede ser incoado por el Fiscal cuando tenga la suficiencia probatoria, aun en casos de flagrancia."
+          },
+          {
+            "letra": "D",
+            "texto": "La decisión judicial de cambiar a la vía inmediata cuando no se dan las condiciones, afecta el principio acusatorio, especialmente el rol del fiscal como titular de la acción penal y responsable de la carga de la prueba."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "realizar al deducir la excepción de naturaleza del juicio si ese sujeto corregir la vía correcta la decisión está afectada por nulidad, puesto que afecta el principio acusatorio, pues el proceso inmediato solamente puede ser incuado por el fiscal cuando tenga la suficiencia probatoria, aún en casos de flagrancia. Eso es cierto. Cambiar de un inmediato a un común implica una situación de afectación al principio acusatorio que va a traer como consecuencia la nulidad. La decisión de cambiar a la vía inmediata cuando no se dan las condiciones afecta el principio acusatorio, especialmente el rol del fiscal como titular de la acción penal y responsable de la carga de la prueba, efectivamente. Entonces en la 18 la incorrecta es la A. Muy bien, luego vamos a la 19 que tiene que ver con la tutela igual a 20 y recordamos entonces, doctores, que y recordamos entonces que la tutela de derechos es un mecanismo que ha sido creado expresamente reconocido en el artículo 71 del Código Procesal penal para los imputados. Está legitimado el imputado para la defensa",
+        "audio_inicio_segundos": 5672.96,
+        "audio_fin_segundos": 5757
+      },
+      {
+        "id": 19,
+        "enunciado": "Un supuesto en el que sería viable la tutela de derechos en etapa intermedia es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "En el proceso penal común."
+          },
+          {
+            "letra": "B",
+            "texto": "Terminación anticipada del proceso."
+          },
+          {
+            "letra": "C",
+            "texto": "Proceso inmediato."
+          },
+          {
+            "letra": "D",
+            "texto": "Proceso con acusación directa."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5756.49,
+        "audio_fin_segundos": 6139.96
+      },
+      {
+        "id": 20,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es procedente interponer una tutela de derechos por falta de imputación necesaria en la etapa de diligencias preliminares."
+          },
+          {
+            "letra": "B",
+            "texto": "Corresponde dejar sin efecto la disposición de formalización de investigación preparatoria vía tutela de derechos."
+          },
+          {
+            "letra": "C",
+            "texto": "Si no se esperó el plazo para recibir las observaciones a pericia fonética y se dio por concluida la investigación preparatoria se puede amparar la tutela de derechos planteada por el imputado."
+          },
+          {
+            "letra": "D",
+            "texto": "Por el principio de igualdad de armas es posible considerar procedente la tutela de derechos promovida por el agraviado."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6139.24,
+        "audio_fin_segundos": 6255.09
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "keySlide": 45,
+      "transcript": "Cuando vamos a la primera pregunta nos referimos a un principio del derecho penal al que hace referencia esta pregunta. Dice que dota del contenido material al tipo penal. Además, es un principio que determina que para la imposición de la pena se tenga que haber puesto en peligro o lesionado un bien jurídico. Pues bien, estamos hablando, doctores, del principio de lesividad, también conocido como principio de ofensividad, conocido también como principio de protección de los bienes jurídicos. Justamente en el título preliminar del Código Penal se señala que este principio justifica la relevancia del derecho penal, digamos, justifica la intervención punitiva a partir de que se da la lesión o la puesta en peligro de un bien jurídico. En otras palabras, justifica la intervención penal el que se estén protegiendo bienes jurídicos y no cualquier tipo de bienes, sino aquellos más relevantes para la sociedad, que tomando la posición constitucional sobre este tema serían los bienes que constitucionalmente se consideran de mayor importancia. Pues de acuerdo al Tribunal Constitucional este principio de lesividad u ofensividad determina a su vez una manifestación implícita del respeto a la dignidad humana, del reconocimiento de una serie de derechos que no están explícitamente reconocidos en la Constitución y el deber que tenemos todos de respetar a la constitución y también de algún modo hacer efectivos y respetar los derechos fundamentales. Bajo este principio de lesividad que justifica la intervención punitiva cuando hay una lesión o puesta en peligro de un bien jurídico es que surge la clasificación de delitos de peligro abstracto, de peligro concreto y también de lesión. Los delitos de lesión pues ya no requieren mayor explicación, son aquellos donde hay un daño efectivo, una destrucción, un menoscabo al bien jurídico, mientras que los delitos de peligro concreto y los delitos de peligro abstracto son, digamos, los que nos llevan a una mayor discusión, puesto que en la fórmula más extrema, que son las fórmulas de peligro abstracto puro, digamos, es donde se flexibiliza este principio de lesividad. ¿Por qué? Porque propiamente no existe un daño, porque tampoco es un peligro inminente, es un peligro abstracto. Tal es así que la doctrina actual se habla de una tercera categoría de la que vamos a, de algún modo, referir en el siguiente cuadro, que es el llamado o son los llamados delitos de peligro hipotético o peligro potencial. Bien, todas estas fórmulas, digamos, de peligro abstracto y en peligro hipotético, ¿cómo que ponen un poco en cuestión la lesividad? Porque en esos casos no se exige un daño efectivo al bien jurídico y ni siquiera en algunos casos podríamos hablar de un peligro inminente. En el peligro abstracto, pues, se habla de un peligro general, declarado, digamos, ex-ante por los legisladores bajo una presunción jure de jure. Por otro lado, el principio de lesividad se relaciona con el de intervención mínima. Justamente se justifica y se legitima la intervención punitiva por la protección de bienes jurídicos, pero no es que el derecho penal proteja todos los bienes jurídicos y sea, digamos, el único mecanismo para proteger. Entiéndase que es la última ratio, que es el mecanismo más severo, por lo tanto su intervención debe quedar reducida a aquellos bienes más importantes, aquellos comportamientos más gravosos, a eso refiere la intervención mínima. Y el principio de lesividad, de algún modo, también se relaciona con el principio de fragmentariedad, porque, conforme se observa, no es que se protegen todos los bienes jurídicos, sino que es cierta selectividad del derecho penal que va tomando los bienes más importantes y dejando de lado aquellos bienes que tal vez no son relevantes o que tienen protección a través de otros mecanismos. Gracias al principio de lesividad u ofensividad, pues no se queda el derecho penal en un aspecto estrictamente formal. El tipo penal adquiere un contenido sustancial, material, es más, como que le da una legitimidad a la intervención punitiva en cada comportamiento típico, el que esté de por medio un bien jurídico que está siendo afectado o que está siendo puesto en riesgo. Y dependiendo del bien puesto en riesgo, también se verá la relevancia de la intervención punitiva. Hay situaciones que no ameritan, digamos, una intervención punitiva muy severa, que incluso no conllevaría ni siquiera la presencia de un delito, sino de una falta, o hay casos en donde la intervención punitiva es tan grave o es tan gravosa, es porque de repente lo que se está afectando es de mucha valía, Cómo pasa con la vida, cómo pasa con la dignidad humana, lo que sucede con la indemnidad y la libertad sexual, donde lógicamente cuando uno ve la respuesta punitiva de cadena perpetua de delitos con penas de 20 a 35 años, uno dice, bueno, ¿qué es lo que está detrás? La relevancia en la respuesta punitiva radica justamente en el bien que está siendo comprometido y que justamente también determina cierto nivel de gravosidad o de gravedad del comportamiento que va a ser castigado. Pues bien, todo ello implica el principio de lesividad, pero justamente de este principio surge esta división de los delitos de lesión y los delitos de peligro. Los delitos de lesión, como les dije, significan un menoscabo, una destrucción, un daño al bien protegido. Entonces, tenemos a lo largo del Código Penal una serie de figuras que van a demostrar esta situación de responder a un daño efectivo, como es, por ejemplo, un homicidio, un robo, una violación sexual, unas lesiones. Pero si hablamos de las fórmulas de peligro, vamos a ver que estas se dividen clásicamente en dos, el peligro concreto y el peligro abstracto. Sin embargo, doctores, en la actualidad esta división ya está en discusión. La dogmática penal habla hasta de tres categorías, de peligro concreto, de peligro potencial o hipotético y de peligro abstracto puro. Digamos que esa es una nueva visión que es bastante interesante. A mí me parece que creo que está mejor, es alguna construcción mucho más completa de la que teníamos, porque en algunos delitos, como siempre quedaba la duda, doctores, de dónde acomodarlos. Y creo que con esta creación de la categoría de peligro hipotético o peligro potencial, algunas figuras van a encajar mejor. Bueno, cuando hablamos del peligro concreto, estamos hablando de situaciones donde el bien jurídico no es dañado, es puesto en riesgo, pero el peligro está expresamente señalado dentro del tipo penal. El peligro concreto ustedes lo van a encontrar positivizado en la parte especial, señalado como parte de la descripción típica, el que pone en peligro, entonces el que abandona a una mujer embarazada en estado crítico, el que omite prestar auxilio, pues son situaciones en donde el peligro está incorporado dentro de la descripción típica. Y son propiamente delitos de resultado porque estos delitos de peligro concreto van a consumarse con el peligro que tiene que acreditarse. El peligro concreto no es algo que se suponga o que esté bajo una presunción. El peligro concreto tiene que demostrarse. La mujer embarazada en estado crítico tiene que probarse que ha estado en una situación de peligro, que realmente se ha dado una situación donde estaba en riesgo su vida, su integridad, como la del concebido. Lo mismo sucede en la omisión de auxilio. Tiene que darse la acreditación concreta de que la persona estaba en una situación de riesgo. Desde ese enfoque, las fórmulas de peligro concreto son delitos de resultado y justamente como se tiene que probar el peligro, la presunción que surge es una presunción juristante, no es un peligro declarado ex ante bajo una presunción jure de jure, sino es un peligro que tiene que probarse ex pos a posteriori, tiene que demostrarse el peligro porque hay una sí presunción juristante. Se supone que una mujer embarazada en estado crítico está en peligro, pero en un momento podemos demostrar que estaba bien atendida, que estaba medicada, que estaba acompañada frecuentemente por una enfermera. Entonces, la presunción de peligro se destruye. Y en el caso del peligro concreto, el bien protegido, el bien puesto en riesgo, es identificado o identificable. ¿Quién está en riesgo? La mujer embarazada. ¿Quién está en riesgo? La vida o la integridad de la mujer embarazada o el concebido. O está en riesgo aquella persona que estaba en la situación de peligro, de repente es una persona con alguna discapacidad física o mental, o una persona a la que colocamos en una situación de riesgo, una persona que atropellamos, por ejemplo. Entonces sabemos qué es lo que está en riesgo, la vida, la integridad de alguien en particular que está debidamente identificado. Entonces el peligro es una situación real, una situación concreta, distinto al peligro abstracto. El peligro abstracto puro es aquel donde se declara una situación peligrosa, pero no se enuncia de manera expresa. Cuando ustedes ven la tenencia ilegal de armas, el tráfico de drogas, que son fórmulas de peligro abstracto, no van a encontrar en ninguna parte de los artículos que se haga referencia a un peligro, digamos, como elemento del tipo. Se supone que así es porque se establece por parte del legislador que es así bajo una presunción jure et de jure, es una presunción a priori establecida para superar, digamos, cualquier inconveniente probatorio y donde por política criminal se considera X y Y comportamientos como peligrosos. Bueno, pues tener un arma sin licencia indiscutiblemente peligroso porque así lo declara el legislador, aunque la persona no sepa manejar el arma o aunque el arma nunca haya sido usada, pero ya se declara como tal. Bien, porque hay una presunción absoluta en torno a determinados comportamientos. Lo mismo pasa con la posesión de la droga para el consumo o el favorecimiento para el tráfico de drogas. Un momento, pero si ni siquiera se ha comercializado la droga, ¿pero por qué vamos a considerar ello peligroso? Ah, porque así lo declara el legislador dentro del marco de una política criminal de lucha contra el tráfico de estupefacientes porque se considera en términos generales que afecta a la salud pública. Pues estos delitos no son de resultados, son delitos de mera actividad. Lo que castiga es el mero comportamiento de tener el alma sin licencia, de poseer la droga para la comercialización, y esto se tiene ya como un comportamiento peligroso, porque así lo declara el legislador, y lo que está comprometiendo es un bien supraindividual, abstracto, colectivo, que no es de nadie, es la salud pública, es de todos, es la seguridad pública, es de todos. entonces se habla de un peligro que no es real, que no es concreto, sino es un peligro que se considera potencial. La doctrina ha creado una categoría intermedia, doctores, que es el peligro hipotético o el peligro potencial, que es como una postura entre una y el otro, que dice que sí, hay situaciones en donde hay comportamientos que generan un peligro, pero que éste debe ser idóneo para infringir o para afectar el bien jurídico. Por ejemplo, la colusión simple, doctores. La colusión simple hace referencia, doctores, a que haya un pacto, un concierto entre el funcionario servidor y el empresario interesado, pero que haya una potencial posibilidad de causar un perjuicio al Estado. pues esa evaluación de la idoneidad de causar perjuicio no es algo secundario es algo fundamental que hay que establecer en el proceso penal y lo mismo pasa por ejemplo con una fórmula de cohecho hace poco la Corte Suprema ha emitido una casación donde ha señalado que no basta con que se haya ofrecido la dádiva o que el funcionario la haya aceptado sino que hay que ver que esto sea idóneo tenga cierta potencialidad para generar un riesgo al cumplimiento de los deberes o al quebramiento de los deberes. Pues ahí hablaríamos de lo que sería el riesgo hipotético o el peligro potencial que sería, digamos, la categoría intermedia entre peligro concreto y peligro abstracto puro. Muy bien, en base a lo señalado, doctores, nos vamos a nuestra pregunta. Se considera como el principio que dota de contenido material al tipo penal. Es lo que le da lo que se llama la antijuridicidad material. ¿Por qué vamos a castigar? No es porque simplemente esté descrito en la ley, sino porque está afectando un bien que el derecho protege. Y además, se presenta la pena, dice, cuando se ha puesto en peligro o se ha lesionado un bien jurídico. Entonces, marcamos el principio de lesividad. En la 1, la respuesta correcta es la B. Muy bien, vámonos a la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 38.74,
+        "end": 865.18
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "keySlide": 45,
+      "transcript": "pregunta número 2, para la pregunta número 2, vamos a leer el caso dice, a Juan se le atribuye el delito de usurpación debido a que fue contratado para realizar el tractoreo, ese señor tenía que realizar, fue contratado para realizar el tractoreo para realizar el tractoreo, dice de un predio rural señala que cumplió con realizar su labor removiendo la tierra del predio que estaba Sin embargo, luego apareció personal policial indicando que había contribuido con el despojo de la posesión del bien, dado de que personas que lo contrataron no eran poseedores directos. Juan puede alegar desde el punto de la imputación objetiva, que es Juan, Juan es una persona que está realizando una tarea, que es la tarea de tractoría del predio, bien, posiblemente estas personas que lo han contratado se han valido de él para realizar el despojo, digamos, destruyendo o moviendo la tierra del lugar. Esto es importante desde el punto de vista de la imputación objetiva. ¿Por qué? Porque hay un principio dentro de la imputación objetiva que se llama prohibición de regreso. También se habla de la conducta neutral, pues cuando hablamos de la prohibición de regreso o de la conducta neutral, estamos ante un criterio de imputación, ante un criterio, perdón, que excluye la imputación. Es posible excluir la imputación penal. ¿Por qué? Porque estamos ante una situación que regularmente es lícita. Que alguien realice una labor de tractoreo, doctores, socialmente es una actividad lícita. Si ese es su trabajo, si esa es su actividad, entonces estamos dentro de un comportamiento o una conducta estereopitipada, una conducta neutra, inocua, que no tiene relevancia para el derecho penal, en la medida que vista por sí sola es prácticamente un trabajo lícito, regular, en la medida que tenga las características de regularidad. Eso significa que mientras haya tenido un contrato, mientras haya realizado solo el tractoreo, haya cobrado lo que regularmente se cobra para el tractoreo, bueno, son elementos que nos van a hacer mostrar o nos van a hacer ver la regularidad del comportamiento y la intrascendencia que tendría, por eso se habla de conducta inocua o conducta neutra para el derecho penal. Lo que a veces sucede es que otras personas se valen de ese comportamiento y se valen de este comportamiento con propósitos ilícitos, que es lo que puede haber sucedido en este caso donde quienes lo contrataron pueden haberse valido de este comportamiento lícito para propósitos ilícitos. Sin embargo, dentro de esta teoría de la imputación objetiva, más allá de la voluntad, más allá de que si el sujeto sabía o no sabía, mientras que haya regulado o realizado, perdón, lo que regularmente era su tarea, pues estaríamos ante esta posibilidad de prohibición de regreso. Miren que incluso cuando estamos frente a casos de coautoría o convivencia de comportamientos, pues este codominio que puede implicar a esta persona no tendrá en relación a ella ninguna relevancia. La podemos excluir en la medida que establezcamos que estamos frente a una conducta estereotipada que estamos ante una conducta neutra. ¿Cómo probamos eso? Viendo que Juan se dedica a este tipo de actividad que es su trabajo y que estuvo dentro del marco de la regularidad. Entonces, doctores, en función de ello vamos a marcar la prohibición de regreso en la 2. Y nos vamos a la pregunta 3.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 864.73,
+        "end": 1096.9
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "keySlide": 45,
+      "transcript": "Y nos vamos a la pregunta 3. En el caso anterior, de acuerdo con lo aplicado no es correcto decir hemos aplicado la prohibición de regreso y nos dicen que no es correcto en relación a la prohibición de regreso. Por su aplicación, estamos hablando de la prohibición de regreso, no se puede responsabilizar a una persona por un ilícito que causó o favoreció en su comisión mediante un comportamiento gestado como parte de su rol social. Así es, no se le puede responsabilizar a alguien por un delito en donde ella se desempeñó dentro del marco de un comportamiento que él regularmente realizaba y que está dentro del marco de las actividades sociales. En este caso, su trabajo de tractoreo. no se responderá por una conducta neutral a pesar de que el otro sujeto emplee esa conducta en su beneficio, concediéndole un sentido delictivo. Efectivamente, la conducta neutral excluye la imputación objetiva aun cuando la persona que lo utilizó haya tenido propósitos y haya querido darle un sentido delictivo, ilícito. La B es verdadera. La prohibición de regreso es excluyente de la intervención delictiva de quien obra conforme con el rol estereotipado, en este caso el señor que se encarga del tractoreo, dentro de un contexto de intervención plural de personas. Pues en este caso son varias personas que están sembrando, hay personas que están ejerciendo la posesión y que, entiéndase, han llevado a una persona para que tractoree este lugar. Pues él está haciendo lo que regularmente realiza, que es un rol estereotipado, que es lo que hacen todos los que se dedican al tractoreo. Pues bien, en esa medida se excluye de responsabilidad. Normalmente a los que desarrollan este tipo de comportamiento se les considera cómplices. Y justamente esta prohibición de regreso lo que hace es excluir la participación delictiva. Y por su aplicación no se puede responsabilizar a quien actúa conforme a un rol social y con la expectativa que nosotros, que forman parte del equipo de trabajo, también cumplan con su labor. Si estamos en un equipo de trabajo y estamos frente a expectativas de que cada uno haga lo que le corresponde, no estamos ante la prohibición de regreso. Si estamos en un equipo de trabajo y estamos frente a esta expectativa de que yo hago lo debido en espera de que los demás lo hagan, en realidad estoy ante otro principio que se conoce como principio de confianza y que no es el que se ha aplicado en este caso. Por lo tanto, no corresponde la ley. Muy bien, ahora me voy a la pregunta número 4.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1096.51,
+        "end": 1254.34
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "keySlide": 45,
+      "transcript": "Muy bien, ahora me voy a la pregunta número 4. En la pregunta número 4, doctores, encontramos el siguiente caso. Dice, el 28 de septiembre del 2013, entre las 8 y media y las 9 y media, alumnos partieron con destino al centro recreacional El Ranchito, llegando a las 10 horas, y se dispersaron por la zona. El docente, Adrián, que estaba a cargo del paseo, se reunió con sus colegas en una choza de lujo y bebieron gaseosas. Por su parte, el director del colegio no concurrió a la expulsión. Durante la mañana, los alumnos Nayli, Yersi y Jorge se dirigieron hacia el río Huallaga, ubicado a 170 metros del recreo. Para ello, atravesaron una acequia de dos metros de profundidad y un metro y medio de ancho. Cuando llegaron, encontraron al estudiante Brian, que estaba nadando en el río Huallaga. Luego, el tercero y cuarto de los mencionados empezaron a jugar lanzando una pelota hacia el río, pero hubo un momento en que no retornó. Por ello, la víctima, Jorge, con el propósito de recuperar el balón, se dirigió hacia la ribera, dejó de estar a la vista de sus compañeros, y transcurrió diez minutos, ellos comenzaron a buscarlo, pero no lo ubicaron. A las once horas, en las inmediaciones del puente San Carraga, los menores Anthony y Víctor se percataron que en el río había un cuerpo atascado en una roca. No se trataba de Jorge, que había fallecido. Entonces, ¿qué tenemos en este caso? Tenemos la muerte de un muchacho que podría atribuirse no a una acción, no es que alguien fue y le disparó, lo atropelló, no, no, no. Más bien estaríamos ante la muerte de Jorge por un descuido producto de una omisión, una falta de cuidado, una falta de control, una falta de vigilancia de quien estaba a cargo del paseo e incluso de un modo inmediato de quien estaba a cargo de la institución, en este caso del colegio. Pero no nos preguntan por el director, nos preguntan por el docente a cargo. Entonces, ¿este docente podrá responder por la muerte de Jorge? La respuesta es sí, por omisión propia, impropia o por comisión. Por comisión no es, porque no hizo este docente nada para acabar con la vida de Jorge. Al contrario, este señor no hizo, dejó de hacer, dejó de cumplir ciertos deberes y como consecuencia de ello se produce la muerte de Jorge, pero no es algo que él haya deseado. Es más bien consecuencia de la negligencia y la inobservancia de sus deberes como docente a cargo del paseo. Pues bien, esto conlleva primero a ubicarnos dentro de los delitos culposos. También llamados delitos negligentes. Algunos le llaman delitos imprudentes. Donde el elemento principal, el elemento central, doctores, es la inobservancia de deberes de Esta inobservancia proviene, pues, de, la inobservancia se refiere a actividades de todo tipo. Que hay ciertos deberes de diligencia que hay que cumplir en las actividades más complejas, más elaboradas, que podría ser la de un médico, que podría ser la de un conductor, hasta las más simples, que puede ser, por ejemplo, la que realiza un ama de casa en su domicilio, o la que tiene que tener un maestro, por ejemplo, con estudiantes en un determinado lugar. Pero, por otro lado, tenemos que esta inobservancia tiene que haber provocado un riesgo desaprobado. ¿Qué quiere decir un riesgo desaprobado? Un riesgo no permitido. Un riesgo que afecta una situación de peligro a bienes como la vida, la integridad. Pero que por este comportamiento, donde ha habido falta de diligencia, donde no se han observado los deberes de cuidado, este riesgo se ha incrementado o se ha creado. Esta inobservancia ha terminado provocando la situación de riesgo o incrementando la situación de riesgo. De hecho, que irse de paseo con unos alumnos a la ribera de un río es de por sí una conducta riesgosa, un comportamiento riesgoso. Pero el hecho de no observar ningún cuidado ni vigilancia pues incrementa el riesgo. En este caso, pareciera que hay un incremento del riesgo a partir de la falta de diligencia y la falta de observancia por parte del docente de sus deberes de cuidar. Cuando hablamos de un delito culposo entonces se da la presencia de esos dos elementos, por un lado la inobservancia de los deberes de cuidado, que pasa a ser una falta de diligencia, sea porque es negligente, por un descuido, sea por la inexperiencia, porque es la primera vez, o sea porque es alguien imprudente, que no le importa, que asume riesgos innecesarios, es justamente este término, imprudencia, la que hoy día se, digamos, se acerca mucho a la presencia de un delito culposo. Y deja de lado la presencia de una culpa consciente. Pues bien, cuando hablamos de estos delitos culposos, adicionalmente estamos hablando de tipos abiertos. ¿Por qué de tipos abiertos? Porque la inmensidad de actividades humanas, la variedad de actividades humanas, conlleva que cada una tenga un marco de actuación con ciertas reglas. La ama de casa, cuando limpia el piso en su casa o cuando cocina, tiene reglas de cuidado. De repente de no utilizar, de no dejar abierto el gas para la cocina, de no dejar prendidas las velas, de no dejar los enchufes abiertos al alcance de una criatura que pueda meter los dedos, cosas de ese tipo que finalmente pueden estar dentro del marco del sentido común de estas reglas de vida que llamamos máximas de experiencia o puede estar normatizado. Como el manejar o el intervenir quirúrgicamente tiene sus protocolos, tiene sus reglamentos, pero como hay tal variedad de comportamientos y tal cantidad de reglas de cuidado, no se remite a una normativa si no se remite esta responsabilidad de identificar el deber de cuidado infringido al juez. Es por eso que se llama tipos penales abiertos. Los delitos culposos son tipos penales abiertos justamente en este elemento de inobservancia de los deberes de cuidado y justamente esto corresponde al hecho de que es el juez quien tiene que terminar identificando cuál es la fuente de esos deberes de cuidado o qué deberes de cuidado son los que se aplican al caso concreto. Pero por el principio de intervención mínima, justamente, el sistema de los delitos culposos es un sistema a números clausos. ¿Por qué? Justamente por el principio de intervención mínima. El derecho penal no debe estar presente en todos los comportamientos que afecten a bienes jurídicos, sino en aquellos que son más relevantes, en aquellos que tienen mayor trascendencia o mayor, digamos, presencia. Y esto determina que el sistema de delitos culposos sea taxativo. No es que haya muchísimos delitos culposos, tampoco es que cada fórmula dolosa tenga una fórmula culposa. Normalmente se reserva las fórmulas culposas en relación a los bienes más valiosos de un ser humano. Por ejemplo, vamos a encontrar delitos culposos en la vida, en delitos contra la vida, el homicidio culposo, en la integridad personal, las lesiones culposas, en el medio ambiente, la contaminación culposa, en la salud pública, la venta de mercadería o bienes de salud pública, digamos, o de consumo humano, perdón, adulterados, culposo, en patrimonio del Estado con el peculado culposo, pero dejo, digamos, dejo ya de mencionar, porque ya no hay más fórmulas culposas, son muy, muy, muy precisas, son taxativas, son números clausus, y esto justamente por el principio de intervención mínima. Se requiere, desde el punto de vista subjetivo, que el sujeto prevea o tenga la posibilidad de prever, a partir de la inobservancia, el que se pueden producir determinadas consecuencias. La idea es que se castigue, doctores, el que la culpa sea consciente o con representación. Si bien esta clasificación de culpa consciente y culpa inconsciente pertenece a las teorías psicológicas todavía, y es un aspecto bastante, digamos, desarrollado en ese ámbito, porque la mayor parte de los demás componentes han sido abordados por el normativismo penal, pues en el caso de la culpa consciente y la culpa inconsciente, nos lleva a un plano subjetivo. En tanto, culpa consciente, el sujeto capaz de prever, de darse cuenta del peligro que va a darse o que se va a partir de su comportamiento, mientras que la culpa inconsciente o sin representación que supone la imposibilidad de representarse, la imposibilidad de prever, normalmente porque el sujeto desconoce muchas de las circunstancias. que involucre el caso concreto. Lo que nos interesa para efectos de represión penal justamente es la culpa consciente o culpa con representación. El único supuesto de culpa inconsciente o culpa sin representación la encontramos en las lesiones con resultado fortuito. Es el único supuesto. De ahí el resto siempre va a ser culpa consciente y ustedes lo van a poder identificar porque dentro de la descripción típica dice y que el sujeto pudo prever y que el sujeto pudo prever esa es claramente la manifestación de la presencia de la culpa consciente o culpa con representación pues bien en base a lo desarrollado nos vamos a la pregunta número 4 y vemos que este señor del colegio lo que hizo fue no cumplir con sus deberes especiales de encargado de los paseos y entonces no es por comisión sino por omisión pero infringió el deber de evitar un resultado prohibido evitar que haya lesionados evitar que haya muertos y entonces no es una omisión propia no es un deber general sino es un deber que le correspondía a él porque en el momento que era el encargado del paseo tenía la posición de garante y tenía un deber especial de evitar cualquier resultado prohibido pues estamos ante una omisión impropia pero donde no hay dolo sino lo que hay es negligencia o culpa entonces marcamos como respuesta correcta la c bien la c sería la respuesta correcta en la 4 en la 5 respecto a los delitos imprudentes o culposos no es cierto",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1253.67,
+        "end": 1914.7
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "keySlide": 45,
+      "transcript": "respuesta correcta en la 4 en la 5 respecto a los delitos imprudentes o culposos no es cierto decía buscamos la que no es cierto se trata de tipos penales en blanco que requieren que el juez la norma de cuidado inobservada para completar el tipo no son tipos penales en blanco no es que dependen de una ley extra penal no son tipos penales abiertos dependen del juez para identificar la norma de cuidado o la regla de cuidado que no necesariamente está positivizada puede ser una máxima de experiencia básicamente es el juez quien va a completar no va a completar otra norma sino es el juez quien va a terminar de cerrar el tipo por lo tanto que estaríamos ante la incorrecta no es un tipo penal en blanco es un tipo penal abierto pero bueno repasamos la a la b la c la d la esencia de la acción imprudente se encuentra en la infracción del deber de cuidado y el tipo objetivo se configura con la realización de un comportamiento que incremente el riesgo permitido así es la inobservancia del deber de cuidado trae consigo la creación de un riesgo desaprobado o el incremento del riesgo permitido efectivamente la se se produce un resultado socialmente dañoso mediante una acción evitable que supera el riesgo permitido efectivamente el resultado es dañoso el niño muere el niño se ahoga es un resultado dañoso pero que tenía que ver con un comportamiento que podía evitarse si se hubieran observado las reglas de cuidado y de la tipicidad se determina a través de la comparación entre la acción realizada, en este caso la omisión, el docente se cruzó de brazos, y la que era exigida justamente para evitar la situación concreta, que era que realizaran una labor de control y de vigilancia y que los niños no se acercaran a la ribera del río. Muy bien, entonces, doctores, en la 5 la que no corresponde es la A. Bien, nos preguntan si el docente tiene una posición de garante. ¿De dónde deriva la posición de garante? Y estamos hablando, doctores, de los delitos de omisión impropia o comisión por omisión. Estos delitos de omisión impropia o comisión por omisión nacen de esta clasificación tradicional básica de delitos de comisivos y delitos omisivos. Los comisivos son aquellos que implican hacer algo que está prohibido. Los comisivos implican hacer algo que, infringiendo normas prohibitivas, matas, robas, son acciones, sentido positivo, que infringen prohibiciones, no matar, no robar. En cambio, la omisión implica dejar de hacer. Y dentro de la omisión hay la omisión simple u omisión propia, que es cuando uno deja de hacer o deja de cumplir deberes generales, omitir dar los alimentos, omitir reportar operaciones sospechosas, omitir prestar auxilio, son omisiones basadas en deberes generales que a cualquier persona le podrían alcanzar. Tal es así que esos delitos de omisión a la asistencia familiar, de omisión de prestar auxilio o de socorro, la omisión de reportar operaciones sospechosas, tienen como fuente del deber normas generales, el Código Civil, la Ley de Prevención del lavado de activos, mientras que la omisión impropia o comisión surge, doctores, de un deber de impedir una realización, de impedir la realización o de evitar la realización de un hecho punible, de un delito de resultado. O sea, lo que se busca en un delito de omisión impropia es que el sujeto impida o tenía el deber de impedir o de evitar un resultado prohibido, la muerte, la lesión, y esta persona no hace o hace algo que estaba distinto a lo que tenía o debía hacer. El omitente tendrá que responder en la medida que a él le correspondía o le era exigible a él realizar determinado tipo de comportamiento. Y esto significa que este omitente no es cualquier sujeto que tiene un deber general, sino es alguien que tiene esa obligación particular y eso lo ubica dentro de un deber de garantía. No todos tienen deberes de garantía. Tienen deberes de garantía en función a determinado tipo de competencias aquellos donde la ley les otorga ese deber. Por ejemplo, hay deberes que derivan del Código Civil para los padres, las madres. Hay deberes que derivan del reglamento de cada colegio, de la ley de educación, en este caso, por ejemplo, para el director y para el docente. Entonces, cuando hablo de deberes legales, hablo de la posibilidad de deber, de obligaciones o deberes que surjan de aquellas normas más generales del sistema hasta aquellas más específicas. Por eso puede ser desde la Constitución hasta un contrato. Y la otra posibilidad es la injerencia, es decir, que la persona haya provocado un peligro, se haya convertido en fuente de peligro, y desde el momento que genere el peligro se convierte en garante de los bienes de aquella persona que está en esa situación de peligro. Pues hay garante inmediato, que es lo que regularmente hemos conocido, pero se ha incorporado dentro de la jurisprudencia nacional el garante inmediato, aquel que por alguna razón delegó a otro pero que no estaba desprendido de su labor de vigilancia, de su labor de supervisión, de control. Lo que a veces pasa con un gerente que delega a otra persona un trabajo, pero eso no implica que se desentienda, se entiende que cumple una competencia de vigilancia, de supervisión, de control y desde ese punto de vista podría llegar a ser un garante inmediato. La omisión impropio, comisión por omisión, puede presentarse tanto en fórmulas dolosas como culposas. Cuando son dolosas, el sujeto que tiene el deber de garantía conoce la situación de peligro, sabe que está ante la omisión provocando un peligro, tiene un conocimiento cierto. En cambio, cuando es culposo, el omitente tiene una posibilidad de que exista un riesgo, no hay una certeza, hay una previsión de que puede pasar, pero no hay una certeza. En realidad es muy fina la la línea o la frontera entre identificar una fórmula dolosa de omisión impropia y una fórmula culposa de omisión impropia, porque como verán ustedes, se maneja dentro del marco de la subjetividad. Sin embargo, con las posiciones normativistas que tenemos hoy, tendríamos que evaluar el comportamiento concreto para ver hasta qué punto conocía o hasta qué punto sólo se planteó una posibilidad. Muy bien, eso está muy bien desarrollado en esta casación que tenemos en la libertad 1563-2019, la libertad. Entonces, en base a ello, vamos a la pregunta número 6, la posición de garante del docente, de qué",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1913.72,
+        "end": 2360.59
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "keySlide": 45,
+      "transcript": "a ello, vamos a la pregunta número 6, la posición de garante del docente, de qué deriva, de una situación de riesgo que generó el paseo, de la delegación realizada por los padres de familia, de una conducta precedente que puso en peligro el bien jurídico, o del deber por el vínculo educativo. Pues básicamente el deber que surge por el vínculo entre docente y estudiante, que es un vínculo particular, una relación del que van a surgir una serie de competencias. Bien, entonces marcamos como respuesta correcta la A. La 6, la A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2360.2,
+        "end": 2395.04
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "keySlide": 45,
+      "transcript": "7, vamos a entrar una categoría de delitos que tiene que ver con los delitos especiales y los delitos de infracción de deber. Esto es muy importante doctores, primero porque está dentro del marco de la evaluación que ustedes van a dar, los delitos de infracción de deber, pero no podemos ver los delitos de infracción de deber sin ver los delitos especiales, porque son dos categorías que suelen confundirse. Los delitos especiales pertenecen al ámbito de la tipicidad, se evalúan desde un punto de vista estrictamente formal. ¿Qué quiere decir? Cuando estoy ante un delito especial estoy ante un delito en donde el tipo penal prevé algún tipo de descripción o calidad para el sujeto activo. Los delitos especiales impropios van a ser diferentes a los especiales impropios, pero en ambos casos la categoría de delitos especiales tiene que ver doctores con el tipo penal. El tipo penal cuando hace referencia al sujeto activo exige que el sujeto activo tenga cierta calidad. Entonces no puede ser cualquiera, sino con cierta calidad, pero los especiales pueden ser especiales propios donde la calidad es parte de la definición del delito sin esa calidad el delito no existiría por lo tanto no tiene una figura común paralela no no es que digamos el prevaricato tenga en los delitos comunes una fórmula semejante no no la hay justamente porque hace al prevaricato el que esté de por medio un juez o un fiscal pues bien estos delitos además tienen esta calidad que es termina siendo el fundamento de la punibilidad el que se castigue con determinada pena tiene que ver con esa calidad por ejemplo no en el parricidio el hecho de que se trate de un ascendiente un descendiente hace digamos a la sanción pero bueno en el caso del parricidio de una discusión porque si tiene una fórmula paralela que es justamente el homicidio a diferencia de los impropios en los impropios la calidad no es parte de la definición del delito la calidad se constituye solamente en un agravante eso quiere decir que existe una fórmula común paralela es lo que pasa con el parricidio bueno el que sea el padre o el que sea la madre hace el parricidio pero un momento si está a esta situación no existiera tranquilamente sería un homicidio bien y lo que hace la calidad es fundamental una agravante para la punibilidad entonces por ejemplo en el primer caso el abuso de autoridad es una fórmula especial propia no hay abuso de autoridad sin un funcionario la condición de funcionario que además es el único que detenta autoridad hacia la definición de este delito y es el sustento de la punición en cambio y no hay una fórmula semejante o digamos que pueda verse de modo igual en el ámbito común distinto por ejemplo a la figura del tráfico agravado porque es un docente en este caso la calidad de docente funciona como agravante si es que no hubiera docente no había problema porque hay una fórmula paralela que es el tráfico en su fórmula básica o simple y lo que hace realmente la calidad es agravar el hecho fundamentar una punibilidad agravada no hay que confundir esta categoría que acabamos de ver que es son los delitos especiales con los delitos de infracción de deber los delitos de infracción de deber no tienen que ver con la tipicidad sino con el reproche penal y es que mientras que el reproche en algunos delitos reside en el dominio porque te reprochan porque tú mismo ejecutaste la acción porque mandaste a otro que ejecutará por ti o porque lo hiciste con otros el dominio del hecho cuando hablamos de los delitos de infracción de deber el reproche no reside en el dominio del hecho sino en la competencia que se tenía y en el quebramiento de los deberes entonces aquí ya no hablamos de tipicidad sino hablamos de reproche penal o sea de Y el reproche va a ser diferente para quienes tienen ciertas competencias y quiebran ciertos deberes. Es a partir de ello que se puede delimitar quiénes son autores y quiénes son partícipes. Los autores solamente podrán ser en estos delitos de infracción de deber, podrán solamente recibir el reproche penal quienes hayan quebrado sus deberes. No cualquiera responde o no cualquiera es reprochado por el delito de peculado, sólo aquel funcionario vinculado con los caudales del Estado. Porque él ha quebrado sus deberes, está dentro del marco de sus competencias y él es el único que podría ser autor del peculado. A él le llamamos intranay. Y si algún otro funcionario tuvo que ver con esta conducta, que no tenía la vinculación con los bienes, o un particular, pues ese señor nunca va a poder ser autor. Ese señor solamente va a ser un partícipe extranay. Entonces, gracias a los delitos de infracción de deber, es posible trabajar de una manera diferenciada el tema de la autoría y la participación. Sin embargo, es importante señalar que dentro del marco de este desarrollo en nuestro país ha habido dos teorías, la teoría de la unidad de título de imputación, que ya está positivizada gracias a la modificación que hiciera el decreto legislativo 1351, que dice que tanto el sujeto que tiene la competencia, el que infringe los deberes, como aquel que no, responden por el mismo delito, uno como autor y el otro como partícipe extranel, pero finalmente, en relación al mismo hecho, teoría de la unidad de título de imputación, distinta a la teoría de la ruptura del título de imputación, que ya no usamos, donde cada uno de ellos tenía que responder por delitos distintos. El intranel por el delito en el que está infringiendo el deber y el extranel por otro delito común. Eso ya no se da. Nosotros asumimos la teoría de la unidad de título de imputación. Pues bien, en base a ello vamos a responder las preguntas que tenemos en la 7 y la 8. señale la afirmación incorrecta sobre los delitos especiales propios. O sea, no se está ciñendo solamente a los especiales propios, es decir, aquellos que dentro del tipo penal tienen una calidad, pero esa calidad hace a la definición de ese delito y es el fundamento de la punición. Los delitos especiales son los que desde lo formal, o sea, lo típico, requieren una calidad para el sujeto activo verdadero. Los delitos especiales propios no tienen correspondencia con ningún delito común, así es, los delitos especiales propios son especiales, exclusivos, tienen un círculo cerrado de autores y no tienen una fórmula adicional paralela que pueda suplir, no hay, justamente porque la condición que ellos tienen hace al delito, eso es verdadero. Los delitos especiales impropios tienen correspondencia con un delito común, tráfico, simplicidad, o tráfico agravado porque es docente. Pero, por la característica del sujeto activo, tiene un tratamiento distinto. Es lógico. Si es cualquier persona quien trafica, es un delito común y tiene una pena. Pero si es un docente quien trafica, hay un tratamiento distinto, agravado por la calidad. Eso es propio de los, o esa es característica de los delitos especiales impropios. Eso es verdadero. En los delitos especiales propios, la calidad del sujeto activo funciona como una razón para agravar la punibilidad. No. En los delitos especiales propios, la calidad del sujeto fundamenta la punibilidad, pero no lo agrava. ¿En dónde lo agrava? En los impropios. Bien, entonces, en la 7, la incorrecta es la D.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2394.31,
+        "end": 2934.06
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "keySlide": 45,
+      "transcript": "Muy bien, vámonos a la 8. Sobre los delitos e infracción de deber, señale la que no corresponde, señale la que no corresponde. Los delitos e infracción de deber son tomados en cuenta con un criterio importante para delimitar la autoría y la participación, si permiten, en función de las competencias, saber quién es autor y quién no lo va a ser, quién es intraney y quién es extraney, eso es verdadero. El que actúa, el que se acuda a la infracción de deber para fundamentar la autoría no deja de lado la idea del bien jurídico, no, el que yo acuda a determinar la autoría o la participación en función de que quién infringió o no infringió nada tiene que ver con el bien jurídico, no afecta el bien jurídico, eso es cierto. La autoría y la coautoría no son compatibles con los delitos de infracción de deber, eso es falso. ¿Por qué? Porque hay delitos de infracción de deber, por ejemplo las colusiones o los peculados, donde incluso por ejemplo el alcalde ha dicho yo no tengo por qué responder y se ha dicho un momento usted va a tener que responder porque usted si bien es cierto no tuvo una intervención directa si tuvo una intervención indirecta a través de otro no hay ningún problema lo que sí interesa es ver el marco de sus competencias en una coautoría tendríamos que ver que tengan un marco de competencias semejante o sea o que los permita considerar que ambos tenían el deber pero no podemos hablar de que es incompatible si es posible lo que pasa que no vamos a encontrar muchísimos casos pero de existir si no hay ninguna incompatibilidad la coautoría de los delitos de infracción de deber es claramente posible siempre que concurre el deber especial común ambos tienen el deber la infracción conjunta es decir ambos se ponen de acuerdo para dejar de lado el deber o quebrarlo y hay un acuerdo criminal previo es absolutamente posible no es que se dé siempre pero si se puede presentar entonces la que no correspondería es la seco muy bien no vamos al derecho penal especial no vamos al derecho penal es decir doctores tenemos en la pregunta número",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2933.35,
+        "end": 3073.32
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "keySlide": 45,
+      "transcript": "9 y en la pregunta número 10 el delito de tráfico ilícito de drogas recordamos que el tráfico doctores tiene la fórmula básica del 296 la fórmula agravante del 297 y la fórmula del micro comercialización del 298 a partir de además de el 299 que es la posesión no punible bien cuando hablamos de las fórmulas agravadas vamos a encontrar diversas agravantes pero las que merecen digamos cierta atención son por ejemplo el que exista el tráfico agravado 297 del código penal por el inciso 6 por el concurso no que no es de dos a casi nos hemos equivocado es de tres o más agentes o en organización criminal sobre y ha habido bastantes pronunciamientos jurisprudenciales que nos indican hasta un acuerdo plenario que no bastará la pluralidad de sujetos ni que hablemos de que existe una organización por una pluralidad de sujetos sino que para la para establecer el concierto de tres o más agentes debemos acreditar la presencia de una coautoría una decisión criminal conjunta y una ejecución conjunta y para establecer que es por una organización criminal tendríamos que acreditar los elementos de una organización criminal una estructura criminal una estructura desarrollada un una digamos un respaldo operativo una permanencia y una estabilidad en el tiempo pues son elementos que tendrían que acreditarse fehacientemente para estar dentro de esta agravante por la calidad de la gente tenemos abusando de la condición de funcionario para lo cual hay que remitirse doctores al artículo 425 del código penal que equipara funcionario con servidor público en el caso del tráfico tendría que tener la condición de funcionario servidor que en una posición amplia que asume el artículo 425 del código penal supone alguien de elección política alguien de cargo de confianza alguien que sigue la carrera administrativa miembro de las fuerzas armadas policiales o también hablamos de quien tenga un contrato con el estado o cualquier tipo de vínculo permanente transitorio remunerado no remunerado privado o público es decir es el sistema el sistema para considerar la función pública en el derecho penal es amplio se refieren a cualquier persona trabajando para el estado en cambio cuando hacemos mención al educador las jurisprudencias se ha inclinado por decir que puede ser cualquier persona que cumpla la función de educador no que no se necesita que esté como ante una persona con título y colegiado sino que cumple la función de educador y en el sentido más amplio de educador puede ser el profesor puede ser el auxiliar puede ser personal administrativo puede ser el entrenador el tutor bien todo digamos aquel que está dentro del marco de la actividad educativa y el personal de salud si nos remite a la ley general de salud y nos hace referencia a todos aquellos que podrían estar dentro de la categoría de personal de salud enfermeras obstetricas de anestesistas médicos y hasta obstetricas odontólogos pero tienen que ser titulados y registrados miren que a nivel de personal de salud se asume una posición restrictiva por el lugar de comisión puede ser en el interior o en inmediaciones de establecimientos de enseñanzas centros de asistencia de salud sin recintos deportivos lugares de detención o de retención o de reclusión por el modo de ejecución cuando usan personas inimputables el destinatario cuando va dirigido a menores de edad menores de 18 entiéndase y por el peso de la droga que la corte suprema se pronuncia en esta casación de tacna que el sujeto debe saber que tiene una cantidad excesiva de droga eso es algo que a mí me causa cierta preocupación porque no sé hasta qué punto alguien pueda tal vez tener idea de cuánto está cargando pero dentro de la idea de la responsabilidad subjetiva y la proscripción de la responsabilidad objetiva se dice que tiene que saberse exactamente no exactamente perdón debe saber el sujeto por lo menos presumir que tiene una cantidad de droga considerable y eso tiene que de algún modo acreditarse muy bien en cuanto a la conducta base cuando nosotros vamos al artículo 296 vamos a encontrar en la fórmula básica diversos criterios como promover el consumo que ha explotado la corte suprema de definir cada uno de estos aspectos en la casación de lambayeque del año 2019 señalando que el que promueve el consumo es aquel que crea las condiciones que sienta las bases para iniciar el consumo ojo esto es importante para iniciar el consumo para facilitar hablamos de aquel que apoya la extensión del negocio y se ha considerado como apoyo a la extensión del negocio los actos de transporte los los correos de droga estarían dentro de la facilitación así lo estableció el acuerdo plenario 3 y en 2008 y se ha seguido esa línea como lo podrán ver en la casación 253 en 2020 tumbes que aquel que traslada la droga de un lugar a otro pues básicamente lo que hace es facilitar en la medida que extiende o ayuda a extender el negocio la fabricación que supone preparar elaborar manufacturar componer convertir la sustancia fiscalizada o las sustancias en drogas y traficar o comercializar que implica realizar actos propios de el comercio o del tráfico como es ofrecer detener expender perdón distribuir importar exportar la droga bueno todo ello dentro del marco de las conductas básicas sin embargo además de estos verbos en el 296 está el verbo poseer que tiene que ser para fines ilícitos entiéndase para comercialización porque hoy día por ejemplo hay la marihuana que se puede poseer para fines médicos pero también para fines de consumo directo que estaría en el 299 que no es punible que no solamente depende hoy día de la cantidad de la droga sino de la ausencia de elementos que puedan inducir a pensar o que nos permitan deducir vía indiciaria de que está dedicado a la comercialización o a la micro comercialización y además también en el 296 está la conspiración para el tráfico que no es otra cosa que una coautoría anticipada ponerse de acuerdo de modo serio para una situación futura cierta que implique pues actos de tráfico actos de fabricación de comercialización de drogas bien se habla de una coautoría anticipada cuando es una conspiración porque lógicamente la barrera punitiva se ha corrido hasta un nivel muy cercano a la ideación y decisión criminal pues estamos en el momento en donde la gente se reúne siempre una conspiración va a ser plural para acordar un futuro hecho no un hecho cierto futuro de tráfico de comercialización de promoción del tráfico de drogas muy bien en relación a los señalados nos vamos al caso 9 dice se tuvo conocimiento por notas de inteligencia que había llegado a la ciudad de la ciudad el sujeto conocido como loco boris siendo ubicado en la calle rencoleta por lo que ante la posibilidad de que ingrese algún domicilio se le intervino al registrarlo se le encontró en su poder una mochila de color negro en cuyo interior se dio marihuana y un envoltorio de papel manteca conteniendo alcalá y de cocaína dice acto seguido se realizó el registro en la habitación del que ocupaba en el hotel ideal con la ayuda del abogado con la autorización por don del abogado y de boris se encontró marihuana dentro de una caja de cartón abierta y en un valetín que le pertenecía que le pertenecía una bolsa de plástico color negro se descubrió clorhidrato de cocaína también se descubrió en un tupper una cucharita una cuchara metálica un colador anaranjado una balanza digital de color negro marca gente de cocaína, entre otros artículos personales. Las pericias químicas realizadas al efecto y las actas levantadas, así lo demuestran, dice que se trata de un peso bruto de 572 gramos de marihuana y 36.1 gramos de clorhidrato. Muy bien, nos vamos un momento hasta nuestra tabla. Miren, marihuana para efectos de microcomercialización hasta 100 y para efectos de gramos y para efectos de tráfico ilícito agravado más de 500 kilogramos. Entonces, acá hablamos de 500 gramos, 500 gramos acá está en medio, tráfico en su fórmula básica, no es ni micro ni tráfico agravado. Y en el caso del clorhidrato de cocaina, hablamos de 36 gramos, acá se habla de hasta 25 para micro y de 10 kilogramos a más en tiendas de tráfico agravado. Igual, está en medio. Entonces, estamos claramente entre una fórmula de tráfico en su fórmula básica. Pero, ¿cuál de sus modalidades? Porque el tráfico tiene varias modalidades. Estaríamos ante una situación de posesión para fines de comercialización. Estaríamos ante tráfico de drogas en la modalidad de posesión para comercialización. Bien, la B sería la respuesta correcta.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3072.86,
+        "end": 3692.84
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "keySlide": 45,
+      "transcript": "Ahora, el tipo penal fue modificado en el año 2015, si no me equivoco, y se dejó de lado para fines de comercialización o para fines de tráfico o de comercialización, y se habló de usos ilegales, para usos ilegales. Este elemento, dentro del tipo penal, perdón, esto fue en el 2023, con el decreto legislativo no para fines de comercialización o tráfico, sino para usos ilegales, porque acuérdense que la marihuana hoy día tiene un uso legal, que es medicinal, y entonces usos ilegales, entiéndase, para efectos de comercializar, para el consumo, y no fines médicos, estaríamos ante una situación que está dentro del tipo penal y que mostraría qué aspecto, si es para usos ilegales, lo que muestra es el propósito o la intención final de la gente, lo que convierte al delito de tráfico de drogas en un delito de tendencia interna trascendente, como también podríamos conocerlo como un delito de propósito o como un delito de intención. Marcamos como correcta la D. La 10, la D. Muy bien, seguimos avanzando, doctores, y nos vamos a la 11.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3692.84,
+        "end": 3775.91
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 45,
+      "transcript": "En la pregunta 11 tenemos, doctores, el caso de Jacinto. Este caso tiene que ver con una casación que me pareció súper interesante. Lea la, doctores, es la casación 2652-2022, 2652-2022 San Martín. ¿Por qué? Porque nos saca, doctores, del clásico trabajo o trato que se hace al tráfico en la fórmula de microcomercialización para excluir la posesión no punible. Cuando se crea el 299 se dice no es punible aquel que tiene para su inmediato consumo droga que no supere ciertas cantidades y solamente se considera un tipo de droga. Entonces, dentro del cuadro que vimos, la posesión no punible significaría hasta 5 gramos de pvc, hasta 2 gramos de carbohidratos de cocaína, hasta un gramo de látex de opio, hasta 200 miligramos de derivados de látex de opio, hasta 8 gramos de marihuana, hasta 2 gramos de derivados de marihuana, hasta 250 miligramos de mentafetaminas o éxtasis. Y bueno, el fentanilo, que lo han introducido hace poco, no tiene, no hay forma de que pueda ingresar dentro de posesión no punible, porque es una de las drogas más peligrosas que hay. Es la droga zombi, doctores, que hace que ustedes vean en algunas ciudades de Estados Unidos, por ejemplo, en Los Ángeles o en Filadelfia, gente que está totalmente agachada, prácticamente encorvada, algunos de ellos caminando así, como que encorvados, estirados y sin ningún tipo de voluntad. Este ya llegó al Perú, por cierto, y se ha incorporado en la represión, porque ya en algunos operativos que ha realizado la policía han encontrado la venta de fentanilo, que es una droga terrible, doctores. La gente que consume este tipo de droga no solamente es un alto nivel de adicción, muy difícil de abandonar, sino también el hecho de que la persona prácticamente se vuelve un ser sin ningún tipo de voluntad. Por eso le llaman la droga zombie. Pues miren, no está para efectos de la no posesión no punible. Hasta un gramo ya es microcomercialización. Bien, y más de tres gramos, ya hablamos de tráfico ilícito agravado. Si estuvieran entre uno a tres gramos, tráfico en su fórmula básica. Pues bien, la posesión no punible es el que tú tengas la droga para tu directo consumo, inmediato consumo, pero un momento, si tienes más de estas cantidades o tienes más de una droga, tendríamos que presumir que microcomercializas. Y la Corte Suprema ha dejado claro en varias jurisprudencias y en este caso en particular que no basta con que tengamos un tipo de droga o que tengamos más de un tipo de droga, sino que además hay otros elementos que nos pueden indicar que la persona está dedicada a la comercialización y que si así fuera, si hay elementos que indican que no es para su consumo y es para la micro comercialización, aun cuando fuera poca la cantidad debe ir por micro comercialización. Es lo que se ha establecido en esta casación 2652-2022 San Martín y lo vemos en este caso que tenemos en la 11. Dice Jacinto señaló que se encontró una bolsita transparente que contenía la droga en una cuneta, ello cuando se dirigía a los servicios higiénicos, que no la abrió y sólo la guardó. Luego la llevó al kiosco y la puso en la caja de cibarita aproximadamente por un mes y se olvidó. En el establecimiento penal mensualmente hacían requisas y cuando sucedieron los hechos, él indicó que era consumidor pero no adicto y que dejó de consumir cuando sucedió el problema, lo que no está acreditado. O sea, ahí es dudoso si era consumidor o no. Pero además, dijo que estaba arrepentido. Su labor en el kiosco, o sea, donde se encontró en el kiosco del Penal, en un centro de reclusión, donde era ayudante del propietario, donde se expedían diversas variedades de comidas. Se trataba de un economato. Esto es un establecimiento que vendía a precios reducidos artículos de primera necesidad. Por ello se entiende que era de alta concurrencia dentro del centro de reclusión este lugar. El peso de la sustancia conforme la pericia era de dos gramos en peso bruto 2.2 y en peso neto un gramo de pasta básica, o sea, en realidad es una cantidad mínima como para decir para el consumo, pero se encontraron en quetes, pero hay que advertir que fueron encontrados en quetes, 37 quetes, en un lugar, dentro de un penal, entiéndase, donde la persona que supuestamente lo expende no es consumidor, o hay duda que sea consumidor, donde la explicación que él da no es inicialmente de que es para mi consumo, sino dice que lo encontró y lo guardó allí, pues bien, estaríamos ante una situación de microcomercialización agravada al darse dentro de, interior de un establecimiento penitenciario. Es decir, con esta posición que ha marcado la Corte Suprema, doctores, lo que se estaría diciendo es que no es suficiente considerar para un tema de microcomercialización o posesión no punible la cantidad nada más, o si se trata sólo de un tipo de droga, sino que hay que ver que hayan otras condiciones que puedan indicar indicios que puedan permitirnos deducir o concluir que estamos ante una situación de microcomercialización, que se están dando ciertas condiciones para no creer que es para el consumo directo o inmediato y más bien considerar que es para efectos de la comercialización. Muy bien, ahora pasamos a otro tipo de delitos. Dentro de los delitos medioambientales están los delitos de contaminación, la contaminación propiamente dicha, la minería ilegal. Luego están los delitos contra los recursos naturales. Ahí vamos a encontrar diversas fórmulas que afectan a la flora, a la fauna silvestre, y también a las formaciones boscosas. Y por otro lado vamos a encontrar aquellas que tienen que ver con la administración pública en relación a los deberes que deben cumplir los funcionarios para la protección de ciertas áreas protegidas o que tienen determinado tipo de finalidad, tal vez de actividad agrícola o de rústica y que no deban cambiarse a otro tipo de finalidad, por ejemplo, urbanizar estos ámbitos. Pues bien, dentro de estas figuras se contempla, doctores, una nueva, que es la que prevé el artículo 310 A del Código Penal, que es el tráfico de productos forestales maderables. Estos productos forestales maderables pueden confundirse con la fauna silvestre en el sentido de que podríamos considerar que es tráfico de fauna silvestre, perdón, de flora silvestre o podríamos considerar que es la destrucción de, digamos, de formaciones boscosas. Pues no, porque esto es mucho más específico, el objeto de este delito son productos maderables o especímenes maderables, es decir, aquellas especies que producen madera y que van a permitir digamos, objetos, no sé, cajones, lápices, mondadientes, cajas de embalaje, habas, parquet, no sé, productos que tengan como, que tenga la madera como insumo y que lo que se castiga no es propiamente la destrucción, no es la tala, tampoco es el destruir, o sea, quemar estos, estas especies, sino adquirirlas, almacenarlas, transportarlas, desembarcarlas, importarlas, exportarlas, pese a que tienen un origen ilícito, es decir, que son especímenes que han sido cortados, que han sido, digamos, de alguna manera se ha afectado esos especímenes maderables, cuando de repente eran protegidos, o cuando no era la época, o no estaban en el nivel de desarrollo para ser, digamos, objeto de esta actividad. Se requiere, por parte del sujeto activo, el dolo directo que conozca el origen ilícito, que no haya autorización, que estaba prohibido, o que pudiera presumir por la falta de documentación, por la falta de los documentos que regularmente implica esta actividad madeleina. Muy bien, a eso se refiere el artículo 310A del Código Penal y a ello se refiere la pregunta",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3775.52,
+        "end": 4323.46
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "12": {
+      "keySlide": 45,
+      "transcript": "Muy bien, a eso se refiere el artículo 310A del Código Penal y a ello se refiere la pregunta número 12, dice. En febrero del 2020, como a las tres y cuarenta horas, en el kilómetro dieciséis de la vía Arequipa-Yura, personal policial y agentes de CERFOT, intervinieron el vehículo semi-trailer color rojo en el que el incausado Carlos transportaba una carga de madera, ahí está, Carlos transportaba una carga de madera, ante el requerimiento del oficial de sustento de la carga de madera, Carlos presentó una copia de la guía de transporte y de la guía de remisión, y como no contaba con el documento original, la autoridad policial trasladó el vehículo a las instalaciones de Senasa, donde quedó inmovilizado para la comprobación de qué madera era transportada. Al sexto día se determinó que la madera hallada en el semi-trailer inmovilizado correspondía a la especie forestal maderables de cedro, cedrilla o dorata, una cantidad de 74 piezos, equivalente a 6,221 metros cúbicos y 2,738 pies, la misma que no está sustentada o amparada en una guía de transporte forestal. El cedro es una especie silvestre protegida dentro del decreto supremo 043-2006, clasificación oficial de especies amenazadas de flora silvestre. Estos hechos deben ser certificados como si fuera flora nada más y no tuviera esta función de producto maderable, o sea, no generada madera, sería pues tráfico de flora y fauna, en este caso de flora silvestre, pero como se trata de que específicamente de este producto obtenemos madera, productos madereros, entonces estamos ante tráfico ilegal de productos forestales maderables. La respuesta correcta es la D. ¿Y cuál es el comportamiento que se sanciona? Como todos los delitos de tráfico, los delitos de tráfico siempre son delitos de proceso. Es decir, el legislador lo que hace es prever un conjunto de acciones que forman parte de todo el camino que se puede seguir para ese delito. Y en este caso en concreto, pues lo que es el que estaría castigando es el transporte. Entonces, en la 13 la respuesta correcta es la A. Muy bien, pasamos entonces ahora a derecho procesal. En la parte de derecho procesal tenemos que Manuel viene cumpliendo, dice, la medida de comparecencia con restricciones que incluye reportar mensualmente sus actividades al juzgado",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4323.27,
+        "end": 4487.98
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "13": {
+      "keySlide": 45,
+      "crosscheck": {
+        "key": true
+      }
+    },
+    "14": {
+      "keySlide": 45,
+      "transcript": "que incluye reportar mensualmente sus actividades al juzgado y no poder salir de la localidad sin autorización judicial. Esas son las restricciones que le han que le han impuesto, sería una comparecencia con restricciones. Desde la fecha que se impuso la medida hasta la actualidad han pasado 48 meses, o sea, estamos hablando de cuatro años, por lo que corresponde, dentro de los alcances de la modificación de la Ley 32.130, pues, no solamente esto fue materia de una ley, ya la Corte Suprema se había pronunciado antes, en esta apelación 108-2023, la Corte Suprema dijo que la comparecencia que implicaba restricción de algunos derechos, aunque no de una manera tan gravosa como una prisión preventiva, debía tener un plazo razonable. Esto es recogido en la modificación que hace la Ley 32.130 en la comparecencia simple y en la comparecencia con restricciones. La comparecencia simple, que es esta medida de carácter personal de que debe la persona presentarse ante cualquier requerimiento de la autoridad, pues se dice que debe observarse en la vigencia de esta comparecencia un plazo razonable. Lo cual me parece inapropiado, doctores, porque de todas las medidas de coerción personal, la comparecencia simple es la que menos carga, le suscita un imputado, en realidad no le afecta ningún derecho. Simplemente preséntese a la autoridad cuando lo cite. Por lo tanto, me parece que no debería tener ningún tipo de plazo, porque no hay ninguna afectación severa a ningún derecho fundamental. Sin embargo, en la comparecencia con restricciones sí, porque puede haber una mínima afectación a la libertad de tránsito, por ejemplo, con el hecho de no poder salir de la localidad, un poco la afectación a la libertad en general, por ejemplo, cuando se le impone obligaciones de reportar mensualmente sus actividades. Y entonces, con la modificatoria se ha dicho de que se le imponen los mismos plazos del artículo 272, es decir, los plazos de la prisión preventiva. No más de nueve meses en casos simples, no más de 18 en casos complejos, no más de 36 en casos de organización criminal. Y si ya se han excedido esos plazos, pues las medidas caducan, se pierden. Si es que adicionalmente hay una prohibición de salir de cierto espacio, desplazarse en una localidad, pues la persona podría solicitar permisos de desplazamiento, y lo señala esta ley, ante el juez, no ante la fiscalía, sino ante el juez, con una solicitud escrita, especificando los motivos por los cuales va a realizar el desplazamiento, especificando a qué lugar va a desplazarse, por cuánto tiempo va a desplazarse, y esto deberá resolverse dentro del plazo de tres días. Además, la policía será la encargada de realizar la vigilancia en el desplazamiento. Adicionalmente, se han incorporado, respecto a la caución, el que se tenga en cuenta al momento de fijar la caución, que es una de las restricciones que está dentro de la comparecencia, que no solamente el sujeto tiene un ingreso mensual, sino también su condición socioeconómica, el costo de su defensa, si es que tiene defensa privada, por ejemplo, o el hecho de que tenga obligaciones de naturaleza alimentaria que no se pueden poner en riesgo. Son esos los elementos que se han incorporado con la modificación de la comparecencia simple y la comparecencia con restricciones de la Ley 32.130. Por lo tanto, si este señor tiene ya 48 meses cumplidos, lo máximo es 36 y no hay una periodo de prórroga ni nada de ello, pues entiéndase que debe declararse la caducidad de las restricciones, y se quedará pues con la comparecencia simple, es decir, que concurra cada vez que la autoridad lo cite. Bien, y viene la pregunta siguiente, que es, en el caso anterior, si el juez aplica la ley 32.130, apenas salió en vigencia, pese a que Manuel fue notificado de la comparecencia hace cuatro años atrás, o sea, en el año 2020, el juez, ¿qué clase de aplicación temporal está realizando? Para lo cual, hay que recordar, doctores, que la ley procesal penal, primero, a nivel espacial o a nivel territorial, es una ley territorial, es una ley del fuero, es una ley, digamos, que se aplica dentro del ámbito territorial. No hay forma de que la ley procesal pueda aplicarse fuera del territorio nacional, porque tiene que ver con la soberanía del Estado. Entonces, no es como la ley penal, que tiene aplicación territorial y extraterritorial. La ley procesal solamente tiene aplicación territorial. Eso en cuanto al espacio. En cuanto al tiempo, la regla en el tiempo es el tempus rei en actum, que quiere decir que la ley procesal se aplica de manera inmediata. La ley que surja en el ámbito procesal tiene una aplicación inmediata. No es inicialmente retroactiva, no es inicialmente ultraactiva. Lo que guía la aplicación de la ley procesal es la irretroactividad y sus efectos son inmediatos. Pero hay excepciones. Puede aplicarse retroactivamente si es que hablamos de normas procesales materiales. Normas procesales materiales son aquellas que tienen directa relación con derechos fundamentales, con derechos que son afectados por las medidas de carácter procesal, por ejemplo la prisión preventiva, el impedimento de salida. En esos casos si se modificara aplicaríamos la ley más favorable, que es lo que ha pasado, doctores, con la modificación del plazo del tiempo para la prisión preventiva. Cuando se modifica el artículo de la prisión preventiva en diciembre del 2023 de la prognosis de pena superior a 4 a la prognosis de pena superior de 5 y los hechos o a los casos donde ya se había dictado prisión preventiva con 4 4 y meses digamos 4 y 2 meses van a invocar la aplicación de esta nueva ley si no me equivoco el decreto legislativo 1585 y este decreto legislativo se va a aplicar a hechos que ya fueron resueltos por los efectos beneficiosos que tiene y justamente porque se trata de normas procesales la prisión preventiva tiene que ver con una norma procesal pero de contenido material porque afecta un derecho fundamental como la libertad de tránsito y la ultraactividad que es posible en los casos que expresamente señala este código el código procesal penal del año 2004 permite la aplicación ultraactiva de la ley procesal es decir que la ley procesal se siga aplicando a pesar de haber sido derogada si es que se trata de plazos que ya están corriendo si se trata de actos procesales que ya están en ejecución o si se trata de medios impugnatorios que ya han sido interpuestos entonces si estamos con una nueva ley pero ya hay un plazo que está corriendo estamos con una nueva ley y hay un recurso que ya se está tramitando pues ese plazo y ese recurso terminarán con la ley que fue derogada esta tendrá una aplicación ultra activa y en esos casos todavía no se aplicará la nueva ley bien eso por excepción porque la regla más bien es el tempus regim acto en base a ello respondemos la pregunta 15 en el caso anterior el juez",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4487.98,
+        "end": 4946.93
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "15": {
+      "keySlide": 45,
+      "transcript": "es el tempus regim acto en base a ello respondemos la pregunta 15 en el caso anterior el juez aplica la ley 32.130 apenas salió en vigencia pese a que manuel había sido notificado de su comparecencia en el año 2020 o sea y habían pasado cuatro años con esa medida que está haciendo el juez el juez si esta ley salió y la tiene en la mano y le está aplicando de modo directo e inmediato está aplicando el tempus reging actum bueno ya lo teníamos marcado se le pasó tempus reging actum bien entonces marcamos en la 15 la b muy bien pasamos ahora a la siguiente que tiene que ver con una figura procesal de carácter real una medida de coerción de carácter real que es la incautación que la corte suprema nos ha señalado ya en diversos jurisprudencias que estamos ante una medida de naturaleza dual si bien es real porque recae sobre bienes tiene doble naturaleza cautela porque sirve para garantizar medidas futuras específicamente la incautación de bienes sirve para garantizar en el futuro los decomisos es decir que los bienes pasen a ser de propiedad del estado y de carácter instrumental porque dichos objetos pueden tener valor probatorio y sirve para conservar esa prueba para la etapa de juzgamiento pues bien se puede incautar con fines cautelares es decir pensando en que pueda más adelante aplicarse medidas definitivas de carácter penal a estos bienes por ejemplo los decomisos o se puede incautar con fines instrumentales es decir con el afán de que esos bienes sean utilizados como prueba en la etapa de juición que viene se pueden incautar los instrumentos del delito el arma el cuchillo que eso pueden ser los medios con los que se comete el delito los instrumentos sería más bien por ejemplo los sellos para falsificar por ejemplo yo estaba viendo un caso doctores donde un grupo de policías falsifican las autorizaciones de lunas polarizadas y utilizan un programa y entonces se incauta las computadoras ahí están los instrumentos para el delito los medios el arma de fuego el arma blanca los efectos las ganancias el inmueble los vehículos las joyas y el objeto del delito si es que el objeto del delito no tiene que devolverse por ejemplo los delitos patrimoniales el objeto sustraído tiene que ser devuelto a la parte agraviada se acredita la preexistencia ahí no se levanta un acta de incautación sino un acta de hallazgo o por ejemplo un homicidio el objeto del delito es el cadáver no se incauta si no se hace el levantamiento del cadáver no siempre no entonces el objeto del delito dependiendo de la naturaleza ahora si estamos en una situación de flagrancia o de urgencia pues la fiscalía y la policía incauta y lo que habrá que realizar luego en la confirmatoria judicial de la incautación donde el juez revisará que esta incautación se haya hecho conforme a ley y confirmará la medida bien y cuando no hubiera flagrancia cuando no hubiera flagrancia y hubiera el tiempo suficiente pues el ministerio público acudirá ante el juez y pedirá la autorización para que se incaute uno u otro doctores confirmatoria y la autorización tiene que ir debidamente sustentada tiene que claramente establecerse cuál es el propósito de la incautación qué es lo que se busca incautar dónde está la necesidad de la incautación qué nivel de vinculación tiene esto con el delito que tan razonables que se incaute y debe ir debidamente motivada si es que no estoy de acuerdo con estas decisiones porque me parecen injustas porque me parece que no se han observado los presupuestos apenas pero si existe nuevos elementos nuevos elementos no considerados para estas medidas pues lo que pediremos el reexamen por ejemplo un nuevo elemento es que estos bienes no le pertenezcan al imputado sino un tercero ese tercero no apelará porque además no es parte pero puede pedir el reexamen de la medida a partir de esos nuevos elementos ahora no todos los objetos se incautan a veces se decomisan cuando se decomisan regularmente a nivel preliminar se decomisan cuando se trata de bienes intrínsecamente delictivos por ejemplo la droga no se incauta se comisa por ejemplo los objetos adulterados no se incautan sino se decomisan los bienes que son intrínsecamente delictivos pueden ser armas pueden ser drogas pueden ser objetos adulterados moneda falsa la moneda falsa no se incauta si no se decomisa porque el decomiso es una medida definitiva ser bienes que son intrínsecamente delictivos pues entiéndase que el estado los va a destruir y no se van a guardar ni se va a garantizar nada sino que les van a hacer las pruebas las pericias que correspondan y después se tendrá que destruir muy bien a ello se refiere la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4946.88,
+        "end": 5266.98
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 45,
+      "transcript": "pregunta número 16 señale que afirmación no corresponde si la incautación y instrumental dice si la incautación instrumental o cautelar se realiza en flagrancia o por peligro de la demora por la policía o el meme por el ministerio público se requiere la confirmación judicial eso es verdadero se requiere la confirmación judicial sólo los autos que dispongan medidas instrumentales restrictivas de derechos pueden ser objetos de reexamen siempre que existan nuevas circunstancias que establezcan la necesidad de cambio de la medida eso es cierto las medidas restrictivas de derechos que pueden ser con carácter probatorio para búsqueda o para elementos de convicción si existen nuevos elementos pues determina que se haga el reexamen y se varía la situación eso es verdadero si el auto que autoriza la medida restrictiva no tiene para el afectado sustento legal tiene tres días para el reexamen no doctores si la medida que autoriza la medida perdón si el auto que autoriza la medida no está bien sustentado no es tiene un sustento legal lo que corresponde no es el reexamen sino la apelación esa sería la que no corresponde por el principio de variabilidad las resoluciones coercitivas no causan estado así es las medidas de coerción tanto personales como reales son variables son digamos medidas que pueden ir cambiando su fisonomía agravándose o no de acuerdo a cómo progresa la investigación incluso pueden reformarse de oficio puede cesar la medida y esto hace que no sean pues medidas que causan estado o resoluciones que causan estado eso es verdadero entonces en la 16 la que no corresponde es la c 17 doctores en la 17 hablamos de la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5266.26,
+        "end": 5375.21
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 45,
+      "transcript": "corresponde es la c 17 doctores en la 17 hablamos de la excepción de cosa juzgada dentro de las excepciones perentorias o sea aquellas excepciones que ponen fin al proceso que determinarían el sobreseimiento tenemos la excepción de cosa juzgada la excepción de cosa juzgada se presenta cuando hay una decisión que ya tiene calidad o que produce efectos de cosa Una sentencia condenatoria, absolutoria, firme, un auto de sobreseguimiento firme, una prescripción o amnistía, que si bien no tiene la calidad, produce los efectos de la cosa juzgada, que pueden ser positivos O pueden ser negativos. Los efectos de la cosa juzgada son positivos porque una vez que la cosa juzgada se ha establecido, pues hay que ejecutar lo que se ha decidido y puede servir para otros procesos. Y los efectos negativos es que una vez que hay cosa juzgada ya no se puede volver a revisar, ya no se puede volver a juzgar. Eso queda sellado por un tema de seguridad jurídica. Pues bien, si existe una sentencia condenatoria o absolutoria firme o hay un auto de sobreseguimiento firme y hay una triple identidad objetiva se trata de los mismos hechos subjetiva se trata del mismo imputado y causal el mismo fundamento para la persecución pues entonces se puede plantear esta excepción que como se declara fundada se sobre será la causa porque es una excepción perentoria es una excepción fatal la cosa juzgada civil puede ser Para lo penal, cuando en el ámbito civil se declara lícito un hecho, tranquilamente ese carácter lícito se traslada al ámbito penal y va a tener que respetarse en el ámbito penal lo que en el ámbito civil se diga. Por ejemplo, en este caso de ICA, en el ámbito civil se declara que el documento es verdadero, es auténtico, y en el ámbito penal pues no podrían decir lo contrario. Y entiéndase que se va a tener que respetar que en el ámbito civil, ya con calidad de cosa juzgada, se ha establecido que el documento es verdadero, es auténtico. Muy bien, vamos a la pregunta, es la 17, dice, para la procedencia de la excepción de cosa juzgada no es necesario. ¿Es necesaria una sentencia o auto de sobreseguimiento firme? Sí. ¿La identidad subjetiva, esto es la identidad física del imputado y el agraviado? No. La identidad subjetiva solamente es del imputado, no interesa del agraviado. La identidad objetiva, que se refiere a los mismos hechos, sí. Y la identidad de causa de persecución o identidad de fundamento, sí. La B no sería la correcta, ¿no? No es la que se necesita. Solamente implica el imputado y no el agraviado. Muy bien, nos vamos a la siguiente pregunta, que tiene que ver con una excepción, que es la excepción de naturaleza de juicio. La excepción de naturaleza de juicio es una excepción dilatoria. Es una excepción que declara fundada, lo que hace es suspender el proceso y se tendrá que arreglar la vía que corresponde. No pone fin al proceso, sino simplemente lo suspende. Por eso es dilatoria. Y se sustenta en que ha habido un error en la vía procesal. Una cuestión estrictamente procedimental. Pues antes era porque se estaba tramitando en un sumario cuando era ordinario o era un ordinario y debía ser sumario. Y ahora con el nuevo código pues tendría que ver con que si el proceso es común o es un proceso inmediato o es un proceso común o un proceso de seguridad que puede darse de un proceso común inmediato, que puede darse de un proceso de seguridad a un proceso común y de un común a uno de seguridad, pero no se podría dar de ninguna manera de un proceso común a un proceso inmediato. ¿Por qué? Porque conforme ha señalado la Corte Suprema, si se está tramitando el caso como un proceso común, el juez no puede decirle al fiscal que se tramite como un inmediato. ¿Por qué? Porque la incoación de un inmediato es potestar de los fiscales. Hacer una cosa así de oficio y porque al juez se le ocurre, o aun cuando se le hubiera pedido la defensa, implicaría recortar el principio acusatorio. Afectar el derecho a aprobar, porque imagínense si el fiscal no ha incoado un proceso inmediato es porque cree, aun cuando sea flagrante, de que no hay suficientes elementos de cargo. Por lo tanto, el juez no puede imponer este cambio recortando el derecho o la facultad que tiene el Ministerio Público de decidir si incoa o no y de ver si se da la situación probatoria idónea para seguir esto en la vía del proceso inmediato. Cuando se da fundada una excepción de naturaleza del juicio, pues se suspende, por eso es dilatoria hasta que se corrija en la vía que corresponde. Muy bien, a ello se refiere la pregunta número 18.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5374.82,
+        "end": 5673.46
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 45,
+      "transcript": "En un caso de microcomercialización de drogas se declaró fundada de oficio la excepción de naturaleza de juicio, sosteniendo que correspondía tramitarse como un proceso inmediato y no común, se la cambian de un común a un inmediato, al haber sido intervenido en flagrancia. al respecto que es incorrecto señalar que los medios de defensa pueden ser reducidos por la defensa en ningún caso es posible declarar de oficio esto es falso porque los medios de defensa pueden ser reducidos pero también pueden ser declarados de oficio lo dice expresamente el artículo 6 del código procesal penal la adecuación de la vía procesal correcta se puede realizar al deducir la excepción de naturaleza del juicio si ese sujeto corregir la vía correcta la decisión está afectada por nulidad, puesto que afecta el principio acusatorio, pues el proceso inmediato solamente puede ser incuado por el fiscal cuando tenga la suficiencia probatoria, aún en casos de flagrancia. Eso es cierto. Cambiar de un inmediato a un común implica una situación de afectación al principio acusatorio que va a traer como consecuencia la nulidad. La decisión de cambiar a la vía inmediata cuando no se dan las condiciones afecta el principio acusatorio, especialmente el rol del fiscal como titular de la acción penal y responsable de la carga de la prueba, efectivamente. Entonces en la 18 la incorrecta es la A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5672.96,
+        "end": 5757
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 45,
+      "transcript": "Muy bien, luego vamos a la 19 que tiene que ver con la tutela igual a 20 y recordamos entonces, doctores, que y recordamos entonces que la tutela de derechos es un mecanismo que ha sido creado expresamente reconocido en el artículo 71 del Código Procesal penal para los imputados. Está legitimado el imputado para la defensa de sus derechos, básicamente a nivel de diligencias preliminares y bajo ciertas condiciones en la investigación preparatoria. Inicialmente, ¿no? Lo hacemos valer ante el juez de investigación preparatoria, no va a tener un efecto nulificante, no deja sin efecto nada, sino más bien sólo corrige subsana alguna situación que nos está dando de manera apropiada. Se puede plantear por regla general la tutela de derechos por el imputado en la investigación preparatoria. Esas son las características iniciales que se establecieron para la tutela de derechos según el acuerdo plenario 4-2010 dando cuenta de que la tutela se puede plantear por la vulneración de los derechos sumariales inmediatos del artículo 71 del Código Procesal Penal el contar con abogado, el contar con la asistencia consular si es extranjero el contar con intérprete, el pasar por un examen médico, son propios de la tutela. Sin embargo, con el tiempo se ha ido reconociendo que la tutela se puede hacer valer para otras razones. Por ejemplo, cuando se afeita la imputación necesaria, según el Acuerdo Plenario 2-2012, si la imputación fiscal no es clara, precisa, sino que es vaga, podemos plantear una tutela de derechos para la precisión de cargos. Aunque esta también es una situación que podemos hacer valer en control de acusación. donde se exige justamente esta precisión y claridad. Sin embargo, para el ejercicio debido de la defensa, no puede ser que las imputaciones a nivel preliminar o de investigación preparatoria sean vagas o genéricas. Tiene que haber un mínimo que se debe respetar en torno a la imputación principalmente fáctica. Pues bien, también se ha reconocido en el Acuerdo Plenario 4-2010 que podemos pedir vía tutela la exclusión de la prueba prohibida por derivación. Partiendo de que se reconoce en nuestro Código Procesal Penal que no solamente la prueba prohibida que se debe excluir es la directa, aquella que se obtuvo con violación de derechos fundamentales o el debido procedimiento, sino aquella que se pueda derivar de la prueba prohibida formándose el árbol del fruto envenenado o lo que llamamos el efecto reflejo. Pues para evitar que se continúe generando ese árbol, se permite por la Corte Suprema de que yo pueda a pedir la exclusión de la prueba prohibida que se deriva de otra y que puede ir generando una serie de diligencias o actuaciones probatorias que van a estar contaminadas a través de la tutela de derechos. Pues bien, eso es posible y también se ha aceptado, por ejemplo, la tutela para casos donde se ha utilizado el secreto en las investigaciones, pero no dentro del marco establecido por la norma procesal. Ustedes saben que es posible el secreto de las actuaciones durante las investigaciones preliminares o preparatorias, pero tiene que estar debidamente sustentada, debe ser una situación razonable por un tiempo limitado y de determinadas actuaciones que no podrán estar al alcance de la defensa justamente por el peligro que puede significar para la justicia, para la investigación, pero pues a veces no se ha considerado el palazo razonable, no se ha sustentado debidamente, ha considerado el secreto de todas las actuaciones, lo que ha significado un abuso que se puede denunciar vía la tutela de derechos. Hay que ver que una cosa es la reserva, doctores, que alcanza a cualquiera, que sea un tercero dentro de la investigación, que no alcanza las partes, toda investigación es reservada naturalmente y eso está bien justamente para que sean sólo las partes quienes tienen conocimiento y evitar que terceros conozcan y prejuzguen o entorpezcan las investigaciones por ejemplo no está bien que los medios de comunicación accedan a información de casos que están siendo investigados porque esto va a generar un prejuzgamiento y a su vez va a generar pues una distorsión en la actuación de las pruebas puede terminar obstaculizando o generando problemas en las investigaciones. Pero cuando hablamos del secreto, hablamos de una situación excepcionalísima que puede ser dispuesta por el Ministerio Público y que tiene que darse por un tiempo limitado, debidamente sustentado, pero si es que este secreto se realiza de manera ilimitada, irrazonable, injustificada, pues no será constitucional. Por sí es constitucional, cuando se aplica de modo excepcional, debidamente sustentada dentro de los límites, con una debida razonabilidad y justificada la necesidad, pero de no hacerse bajo estos parámetros lógicamente estaremos ante la vulneración del debido proceso. Pues bien, en base a ello vamos a contestar las preguntas. La 19 dice, ¿es viable la tutela de derechos en etapa intermedia? En un caso, excepcionalísima, cuando no ha podido haber no ha podido haber etapa intermedia y no ha podido haber etapa intermedia y por eso podemos plantear la tutela cuando tenemos un proceso con acusación directa justamente en la casación once cuarenta y cinco once cuarenta y cinco guión dos mil veintiuno Arequipa se dijo que era viable justamente cuando hay acusación directa porque ahí no hay etapa intermedia de que pueda darse perdón cuando hay acusación directa no hay etapa de investigación preparatoria, si no directamente nos vamos a la etapa intermedia, y al no haber investigación preparatoria, se justifica que los actos que podían realizarse en esta etapa se realicen en la etapa intermedia, o sea, solamente en ese supuesto se reconoce actualmente esta posibilidad, y conforme les dije, esto está en la casación 1145 guión 2021 Arequipa, y señale cuál no",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5756.49,
+        "end": 6139.96
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 45,
+      "transcript": "corresponde en la 20, es procedente interponer una tutela de derechos por falta de imputación necesaria? Sí, hemos visto que así se prevé en el acuerdo plenario 2-2012 y eso puede implicar diligencias preliminares o investigación preparatoria. La A es verdadera, estamos buscando la que no corresponde. ¿Corresponde dejar sin efecto la disposición de formalización? La tutela no tiene efectos nulificantes, no puede dejarse sin efecto por tutela actos procesales, no es nulificante, por lo tanto la B sería la que no corresponde. Vamos a la C. Si no se esperó el plazo para recibir las observaciones a la pericia fonética y se dio por concluida la investigación preparatoria, ¿se puede amparar la tutela de derechos planteada por el imputado? Sí. Cualquier recorte a los derechos a nivel de la investigación preliminar o investigación preparatoria que no pueda denunciarse por otros medios, pues tendrá como vía la tutela. Es absolutamente posible que esto se dé. Y por ¿El principio de igualdad de armas es posible considerar procedente de la tutela de derechos promovida por el agraviado? Sí, justamente el Tribunal Constitucional, en la sentencia 788-2020, proceso de amparo TC, 788-2020, proceso de amparo TC, dijo que la tutela también le podría alcanzar a los agraviados por igualdad de armas. Y justamente en el caso de Dina Boloarte, sobre estas muertes que se dieron en los levantamientos en Puno, Ayacucho, el procurador pidió la tutela y en virtud de esta sentencia del Tribunal Constitucional le permitieron al procurador la tutela de derechos por igualdad de armas. Entonces, en la 20 la que no corresponde es la B. Hacemos un repaso, doctores, de las respuestas correctas.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6139.24,
+        "end": 6255.09
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    }
+  },
+  "ranking": {
+    "entries": [
+      {
+        "place": 1,
+        "score": null,
+        "points": 16,
+        "name": "Ness",
+        "at": 6339.07
+      },
+      {
+        "place": 2,
+        "score": null,
+        "points": 15,
+        "name": "Alex Mesa y Néstor Zúñiga",
+        "at": 6343.12
+      }
+    ],
+    "at": 6338.13,
+    "end": 6353.5,
+    "basis": "nota",
+    "max": 20,
+    "pointsPerCorrect": null,
+    "origin": "ia"
+  },
+  "duration": 7982.834688,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "Verificación cruzada: 19 claves, 19 textos y 19 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1698 tramos con marcas de tiempo. Texto de clase por vincular: 13. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 13. Tiempos · lectura 0.679 s, extracción 0.325 s, transcripción 0.034 s, análisis 2.963 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T10:12:51.158Z",
+    "timings": {
+      "lectura": 0.679,
+      "extraccion": 0.325,
+      "transcripcion": 0.034,
+      "analisis": 2.963,
+      "total": 4
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 9,
+      "failed": 0,
+      "windows": 9,
+      "total": 1698,
+      "gaps": 0
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}

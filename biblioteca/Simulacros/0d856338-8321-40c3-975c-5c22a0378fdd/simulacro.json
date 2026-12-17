@@ -1,0 +1,757 @@
+{
+  "id": "0d856338-8321-40c3-975c-5c22a0378fdd",
+  "updated": "2026-12-17T10:12:58.889Z",
+  "created": "2026-12-17T10:12:58.889Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-01-23",
+    "tema": "Derecho Civil"
+  },
+  "exam": {
+    "titulo_simulacro": "5) Simulacro Civil (23-01-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "En este caso:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es correcto que el Juez ordene pruebas de oficio aun cuando no se relacionen con los puntos controvertidos, pues lo relevante son sus poderes probatorios."
+          },
+          {
+            "letra": "B",
+            "texto": "Las partes pudieron cuestionar a los medios de prueba que ordenó de oficio el Juez."
+          },
+          {
+            "letra": "C",
+            "texto": "Si la pericia y la declaración testimonial no fueron útiles para resolver la controversia, el Juez debió excluirlos del proceso mediante una resolución previa y anterior a la sentencia."
+          },
+          {
+            "letra": "D",
+            "texto": "Los poderes probatorios del juez no se rigen por los principios del derecho probatorio, sino por los principios relativos a la tutela jurisdiccional efectiva."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 96.86,
+        "audio_fin_segundos": 1142.52
+      },
+      {
+        "id": 2,
+        "enunciado": "Con relación a la prueba de oficio es válido sostener:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los principios del derecho probatorio informan a los poderes probatorios del juez, y por tanto también en uso de estos poderes deben ordenarse medios de prueba pertinente."
+          },
+          {
+            "letra": "B",
+            "texto": "La decisión de ordenar pruebas de oficio es inimpugnable, aun cuando no se hayan respetado los principios del derecho probatorio. ESPECIALIDAD CIVIL"
+          },
+          {
+            "letra": "C",
+            "texto": "Las partes controlan los medios de prueba que ellas ofrecen mediante el derecho de contradicción de la prueba, pero este derecho no es aplicable tratándose de pruebas de oficio."
+          },
+          {
+            "letra": "D",
+            "texto": "Aun cuando las partes no hayan cumplido con su carga de probar, el juez debe ordenar pruebas de oficio, pues lo relevante es que se llegue a la verdad material. CASO Jorge demanda el divorcio por separación de hecho a Julia. Julia no contesta la demanda. En escrito posterior, Julia asegura ser la perjudicada con el divorcio. El Juez declara fundada la demanda y otorga a Julia indemnización por la suma de S/.10,000.00. Apelada la sentencia, la Sala Superior confirmo el fallo y señala que, si bien no hubo reconvención, ni contestación, los escritos posteriores de Julia incorporaban un pedido o petitorio implícito."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1142.14,
+        "audio_fin_segundos": 2026.52
+      },
+      {
+        "id": 3,
+        "enunciado": "Con respecto a la sentencia:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "No existen “pedidos o petitorios implícitos” en los procesos de familia relacionados con el divorcio por separación de hecho. Admitirlo sería vulnerar el principio de congruencia procesal."
+          },
+          {
+            "letra": "B",
+            "texto": "Existen “pedidos o petitorios implícitos” en los procesos de familia, pero solo en asuntos de menores en tanto lo que aquí se protege es el “interés superior del niño”."
+          },
+          {
+            "letra": "C",
+            "texto": "Existen “pedidos o petitorios implícitos” en los procesos de familia, pero ello solo es posible admitirlo siempre que se conteste la demanda y solo si se hace algún tipo de afirmación sobre aquello que el juez va a decidir."
+          },
+          {
+            "letra": "D",
+            "texto": "Existen “pedidos o petitorios implícitos” en los procesos de familia y cabe pronunciamiento judicial, pero debe garantizarse el derecho a la defensa y el derecho a la instancia plural."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2025.8,
+        "audio_fin_segundos": 2602.95
+      },
+      {
+        "id": 4,
+        "enunciado": "En lo que concierne al monto de la indemnización:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los únicos perjuicios que deben tenerse en cuenta son los producidos antes de la demanda."
+          },
+          {
+            "letra": "B",
+            "texto": "No es posible causar perjuicios por la nueva situación jurídica creada por el divorcio, por ejemplo, pérdida de pensiones o beneficios de seguro. Tales hechos no son posibles de indemnizar."
+          },
+          {
+            "letra": "C",
+            "texto": "El menoscabo de la estabilidad económica del cónyuge afectado solo puede provenir del hecho objetivo del apartamiento fáctico."
+          },
+          {
+            "letra": "D",
+            "texto": "El juez siempre debe fijar una indemnización porque debe velar por la estabilidad económica del cónyuge más perjudicado, no importando que no haya alegado hechos configurativos de perjuicios ni exista prueba alguna en el proceso. CASO Pedro es una persona muy alegre y amiguera. Un día le dijo a un vecino que está por recibir una noticia importante. Además, le señaló que si la noticia es positiva le donará su automóvil valorizado en 10 mil dólares. Efectivamente, la noticia fue favorable, tal como lo esperaba. Entonces el vecino, enterado de ello, le solicita la entrega del vehículo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2602.95,
+        "audio_fin_segundos": 3013.6
+      },
+      {
+        "id": 5,
+        "enunciado": "Han pasado algunas semanas y Pedro no ha cumplido con su ofrecimiento de donar su vehículo al vecino. Ante ello:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El contrato de donación es nulo."
+          },
+          {
+            "letra": "B",
+            "texto": "El contrato de donación es anulable."
+          },
+          {
+            "letra": "C",
+            "texto": "El contrato de donación debió estar es escritura pública."
+          },
+          {
+            "letra": "D",
+            "texto": "El contrato de donación es válido."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3013.3,
+        "audio_fin_segundos": 3223.12
+      },
+      {
+        "id": 6,
+        "enunciado": "En relación al caso. Para que la donación sea válida se tiene que hacer por:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Verbal."
+          },
+          {
+            "letra": "B",
+            "texto": "Escrito."
+          },
+          {
+            "letra": "C",
+            "texto": "Escrito y con testigos."
+          },
+          {
+            "letra": "D",
+            "texto": "Escrito de fecha cierta. CASO Luis tiene un vehículo marca Toyota, vehículo que, a Carlos, amigo de Luis, le gusta mucho. Carlos en reiteradas oportunidades le ofrecía comprarlo, y Luis varias veces le decía que no. Hasta que un día, luego de tanta insistencia, Luis y Carlos celebraron un contrato de compraventa sobre el vehículo al precio de 10 mil dólares, pactándose que el contrato surtirá efectos si Perú clasifica al próximo mundial de fútbol 2026."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "sea válida se tiene que hacer por escrito de fecha cierta la respuesta es la D de dedo, en ese sentido. Muy bien. Ahora, hay una pregunta que se vincula con lo que estamos hablando de nulidad. Me pregunta la doctora, invalidez y nulidad. Acuérdense, la invalidez es una categoría genérica. La invalidez involucra dos categorías específicas, la nulidad por un lado y la anulabilidad por",
+        "audio_inicio_segundos": 3222.35,
+        "audio_fin_segundos": 3806.9
+      },
+      {
+        "id": 7,
+        "enunciado": "En el caso se celebró un:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Contrato de compraventa con condición resolutoria."
+          },
+          {
+            "letra": "B",
+            "texto": "Contrato de compraventa con venta a futuro."
+          },
+          {
+            "letra": "C",
+            "texto": "Contrato de compraventa con cargo."
+          },
+          {
+            "letra": "D",
+            "texto": "Contrato de compraventa con condición suspensiva."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 8,
+        "enunciado": "Conforme al caso planteado, si no se cumple la condición:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Se tienen que restituir las prestaciones."
+          },
+          {
+            "letra": "B",
+            "texto": "No tienen que ejecutar las prestaciones."
+          },
+          {
+            "letra": "C",
+            "texto": "El contrato no tendría validez."
+          },
+          {
+            "letra": "D",
+            "texto": "Se tiene que cumplir el contrato. CASO César es un personal de confianza en una empresa textil. La empresa tiene su sede principal en Lima, pero tiene la decisión de expandir su negocio por el sur. En tal sentido, abrirá una sucursal en Arequipa. Para ello, la empresa está diseñando todo el proyecto y necesitará personal de confianza para poder desarrollarlo. En la empresa se corren voces que César será el encargado de dirigir la Sucursal en Arequipa, lo cual entusiasma en demasía a César quien inmediatamente comienza a realizar una búsqueda de inmuebles en Arequipa para poder trasladarse junto a su familia una vez que se oficialice el nombramiento. Tiempo después, César viaja a Arequipa para finiquitar la adquisición de la casa, reuniéndose con el vendedor, sin embargo, en ese momento pensó “que pasaría si no me nombran”. Por ello, además que le pagó el precio al vendedor y éste le hizo entrega del bien inmueble, también se incorporó una cláusula que señala que si el nombramiento no se produce el contrato se dejará sin efecto."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "la respuesta es B de BB. En ese caso. Ahora, me dice la doctora Elena, por qué no es venta a futuro? Si lo relacionamos, por ejemplo, doctora Elena, el tema de que una compraventa de bien futuro, por decirlo, compraventa a futuro, ese término no existe. Lo que existe es compraventa de bien futuro. Entonces, la lógica de una compraventa de bien futuro es que el bien al momento de la celebración del contrato no exista y que llegará a existir",
+        "audio_inicio_segundos": 3806.27,
+        "audio_fin_segundos": 4386.21
+      },
+      {
+        "id": 9,
+        "enunciado": "El contrato celebrado es un:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Contrato de compraventa con condición."
+          },
+          {
+            "letra": "B",
+            "texto": "Contrato de compraventa con condición suspensiva."
+          },
+          {
+            "letra": "C",
+            "texto": "Contrato de compraventa con condición resolutoria."
+          },
+          {
+            "letra": "D",
+            "texto": "Contrato de compraventa con plazo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4385.96,
+        "audio_fin_segundos": 4512.24
+      },
+      {
+        "id": 10,
+        "enunciado": "En relación al caso:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es un supuesto de invalidez."
+          },
+          {
+            "letra": "B",
+            "texto": "Es una resolución de contrato por incumplimiento."
+          },
+          {
+            "letra": "C",
+            "texto": "Es un contrato válido."
+          },
+          {
+            "letra": "D",
+            "texto": "Es un contrato válido, pero ineficaz. CASO Juan y Rosa celebran un matrimonio constituyendo una sociedad conyugal. Dicho matrimonio fue celebrado bajo el régimen patrimonial de sociedad de gananciales. Tiempo después Rosa otorgó un poder a Juan para que se encargue de la gestión del patrimonio social. En razón del poder otorgado, Juan celebra un acto jurídico a nombre de su cónyuge y por derecho propio disponiendo de un bien perteneciente a la sociedad conyugal. Enterado del contrato celebrado por su cónyuge, Rosa señala que su cónyuge Juan se ha excedido de las facultades otorgadas en el poder."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4514.7,
+        "audio_fin_segundos": 6748.4
+      },
+      {
+        "id": 11,
+        "enunciado": "Ante ello, Rosa puede:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Interponer una demanda de nulidad de contrato."
+          },
+          {
+            "letra": "B",
+            "texto": "Interponer una demanda de anulabilidad del contrato."
+          },
+          {
+            "letra": "C",
+            "texto": "Interponer una demanda de ineficacia de contrato."
+          },
+          {
+            "letra": "D",
+            "texto": "Interponer una demanda de invalidez de contrato."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6747.57,
+        "audio_fin_segundos": 6760.5
+      },
+      {
+        "id": 12,
+        "enunciado": "En relación al mismo caso. Marque la respuesta correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Rosa puede confirmar el acto que produce efectos desde su celebración."
+          },
+          {
+            "letra": "B",
+            "texto": "Rosa no puede ratificar el acto porque es un contrato nulo."
+          },
+          {
+            "letra": "C",
+            "texto": "Rosa puede ratificar el acto jurídico si considera conveniente."
+          },
+          {
+            "letra": "D",
+            "texto": "Rosa no necesita ratificar el contrato porque el contrato es válido."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 13,
+        "enunciado": "Señale la afirmación correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La solidaridad se presume, por lo tanto, no era necesario pactarla expresamente."
+          },
+          {
+            "letra": "B",
+            "texto": "Alberto no debió pagar el íntegro porque estaba obligado a una parte proporcional."
+          },
+          {
+            "letra": "C",
+            "texto": "María tiene que dirigirse contra todos los deudores solidarios exigiendo el cumplimiento."
+          },
+          {
+            "letra": "D",
+            "texto": "Alberto tiene derecho a repetir contra los demás deudores solidarios."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 14,
+        "enunciado": "En el caso concreto, se ha producido una:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Subrogación convencional."
+          },
+          {
+            "letra": "B",
+            "texto": "Subrogación legal."
+          },
+          {
+            "letra": "C",
+            "texto": "Dación en pago."
+          },
+          {
+            "letra": "D",
+            "texto": "Pago indebido."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 15,
+        "enunciado": "En relación a la acción pauliana. Señale la afirmación incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Incumbe al acreedor la prueba sobre la existencia del crédito."
+          },
+          {
+            "letra": "B",
+            "texto": "Corresponde al deudor y al tercero la carga de la prueba sobre la inexistencia del perjuicio."
+          },
+          {
+            "letra": "C",
+            "texto": "Corresponde al deudor y al tercero la carga de la prueba sobre la existencia de bienes libres suficientes para garantizar la satisfacción del crédito."
+          },
+          {
+            "letra": "D",
+            "texto": "Si la obligación está sujeta a condición o plazo y todavía no se cumplen no se puede interponer acción pauliana. CASO En un proceso de obligación de dar suma de dinero, el demandante afirma que realizó un préstamo de dinero al demandado y que éste no le paga. Por su parte, el demandado afirma que ya pagó."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 16,
+        "enunciado": "El punto controvertido es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El préstamo realizado por el acreedor."
+          },
+          {
+            "letra": "B",
+            "texto": "El préstamo realizado por el acreedor y el pago realizado por el deudor."
+          },
+          {
+            "letra": "C",
+            "texto": "El pago realizado por el deudor."
+          },
+          {
+            "letra": "D",
+            "texto": "El préstamo y el pago realizado por el acreedor."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 17,
+        "enunciado": "En relación al caso planteado, lo afirmado por el deudor es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Un hecho constitutivo."
+          },
+          {
+            "letra": "B",
+            "texto": "Un hecho invalidativo."
+          },
+          {
+            "letra": "C",
+            "texto": "Un hecho extintivo."
+          },
+          {
+            "letra": "D",
+            "texto": "Un hecho impeditivo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 18,
+        "enunciado": "En relación a la muerte presunta. Señale verdadero o falso: I. Se declara la muerte presunta cuando hayan transcurrido diez años desde las últimas noticias del desaparecido. II. Se declara la muerte presunta cuando hayan transcurrido cinco años desde las últimas noticias del desaparecido, si éste tuviera más de ochenta años. III. Se declara la muerte presunta cuando hayan transcurrido dos años si la desaparición se produjo en circunstancias constitutivas de peligro de muerte IV. Se declara la muerte presunta cuando exista certeza de la muerte, sin que el cadáver sea encontrado o reconocido.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "VFFV."
+          },
+          {
+            "letra": "B",
+            "texto": "VFVV."
+          },
+          {
+            "letra": "C",
+            "texto": "VVVV."
+          },
+          {
+            "letra": "D",
+            "texto": "VVFV."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "una inundación, caso un terremoto, una avalancha, un huaico, en estas circunstancias. Entonces, ahí se produce eso. Y el último, obviamente, si ya las tres son verdaderas, ya la alternativa C es la correcta. Se declara la muerte presunta cuando exista certeza de la muerte sin que el cadáver sea encontrado o reconocido. El ejemplo clásico de ese último número es el caso que pasó con los jugadores de Alianza Lima en el año 1987, donde había certeza de la muerte de algunos jugadores, pero que no se encontró el cadáver. Por ejemplo, de este joven, me acuerdo de Tomasini, Tomasini, no se le encontró el cadáver, pero ahí obviamente hubo certeza de la muerte, porque subió el avión, o sea, en ese sentido, claro que estaba dentro de los pasajeros, ¿no? Entonces, ahí también hay muerte, presunto. Entonces, la respuesta es C, verdadero, verdadero, verdadero, verdadero. Bien, entonces, verdadero.",
+        "audio_inicio_segundos": 6760.5,
+        "audio_fin_segundos": 6823.5
+      },
+      {
+        "id": 19,
+        "enunciado": "En relación al X pleno casatorio civil, constituye precedente judicial vinculante: I. Cuando el medio de prueba es extemporáneo o no fue admitido por rebeldía, el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. II. La sala superior en la resolución que programa la vista de la causa indicará la posibilidad de prueba de oficio, sometiéndola al contradictorio en la audiencia de la vista de la causa. III. Cuando proceda la apelación contra la resolución que ordena la prueba de oficio se concederá sin efecto suspensivo y con la calidad de diferida.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "II y III son precedentes judiciales."
+          },
+          {
+            "letra": "B",
+            "texto": "Todos son precedentes judiciales."
+          },
+          {
+            "letra": "C",
+            "texto": "Ninguno es precedente judicial."
+          },
+          {
+            "letra": "D",
+            "texto": "Sólo I es precedente judicial. CASO Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6823.55,
+        "audio_fin_segundos": 7349.24
+      },
+      {
+        "id": 20,
+        "enunciado": "Señale verdadero o falso: I. Declarada la rebeldía de María, el juez se pronunciará sobre el saneamiento del proceso y si lo declara saneado, procederá a expedir sentencia. II. Declarada la rebeldía de María, causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda. III. María al tener la calidad de rebelde se puede incorporarse al proceso en cualquier momento, sujetándose al estado en que éste se encuentre.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "VFV."
+          },
+          {
+            "letra": "B",
+            "texto": "FFF."
+          },
+          {
+            "letra": "C",
+            "texto": "FVF."
+          },
+          {
+            "letra": "D",
+            "texto": "FFV."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7349.44,
+        "audio_fin_segundos": 7559.34
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "transcript": "una pericia grafotécnica, ¿no? En la sentencia se indica que la resolución del conflicto de intereses se ha determinado con base a los medios de prueba aportados por las partes, mas no a los ordenados de oficio, no referirse a los puntos controvertidos, ¿no? Entonces, hay que tener en consideración que es básicamente vinculado con la prueba de oficio, ¿no? En este caso. Recordar que la prueba de oficio ha sido desarrollado en el décimo pleno casatorio civil, ¿bien? Su base legal está en el artículo 194 del código procesal civil, ¿bien? Y en consideración a ello vamos a ir desarrollando este tema. Dice, en este caso, es correcto que el juez ordene pruebas de oficio aún cuando no se relacionen con los puntos controvertidos, pues lo relevante son sus poderes probatorios. El décimo pleno casatorio, en relación al 194 del Código Procesal Civil, ha establecido la facultad del juez de incorporar pruebas de oficio tiene ciertos límites. En esos límites está en que deben ser medios probatorios pertinentes, es decir, el juez debe incorporar medios probatorios pertinentes que tengan relación con los hechos en controversia, porque si no tienen relación con los hechos en controversia, pues no tiene sentido la prueba de oficio. El juez estaría haciendo un uso inadecuado y ilegal de lo que es la prueba de oficio. En consecuencia, cuando dice A, es correcto que el juez ordene pruebas de oficio, aún cuando no se relacionen con los puntos controvertidos, pues no, no, no es correcto. Entonces sería la alternativa A, sería falso. Dice el B, las partes pudieron cuestionar a los medios de prueba que ordenó de oficio el juez. En principio, el artículo 194 establece que el medio probatorio del juez que incorpore el juez de oficio, la decisión, mejor dicho, la decisión del juez de incorporar un medio probatorio de oficio es inimpugnable. Eso es lo que dice, inimpugnable. Pero también dice, es inimpugnable siempre que, siempre que esté conforme o esté de acuerdo a lo que está previsto justamente en el 194. Por lo tanto, ¿cabe la posibilidad que las partes apelen la decisión del juez? Sí, se puede apelar. Y en este caso, el décimo pleno casatorio establece la posibilidad también de que se puede apelar en razón que esa decisión no está encuadrada en función del artículo 194 del Código Procesal Civil. Entonces, de poder cuestionar, sí se puede apelar, poder cuestionar en la medida que no es pertinente, se puede cuestionar. Entonces, ¿B? ¿Pudieron cuestionar? Sí, sí, pudieron cuestionar. ¿B? Sería, sería correcto, ¿no? La respuesta en todo caso es B, pero vamos a descartar. Bien. En ese sentido, si la pericia y la intervención testimonial no fueron útiles para resolver la controversia, el juez debió excluirlos del proceso mediante una resolución previa y anterior a la sentencia. En la prueba, el juez, cuando valora las pruebas, la valoración es al final. Es no en la sentencia, ahí, en ese momento donde se puede determinar en ese caso. Es más, el caso planteado. Dice en la sentencia se indica que la resolución del conflicto de intereses se ha determinado con base a ello. Entonces, el juez en la sentencia. Hacer una resolución previa a la sentencia, por tanto, la prueba de oficio, es dilatar más el proceso, es ir más contra lo que se quiere, resolver el conflicto de intereses basándose en la celeridad procesal, tratar de resolverla lo más pronto. Entonces, creo que no es adecuado esa cuestión, ¿no? Más allá de que no hay una norma efectiva que lo prohíba, pero creo que esa decisión de hacer previamente una, no, creo que no es correcto, ¿no? Y creo que ahí no iría la situación que se presenté. La última dice, los poderes probatorios del juez, por los principios del juez, no se rigen por los principios del derecho probatorio, sino por los principios relativos a la tutela jurisdiccional efectiva. En principio, los poderes probatorios del juez también se rigen por los principios del derecho probatorio, como es el caso del contradictorio, por ejemplo. El principio del contradictorio es importante a nivel procesal, el juez también tiene que someterse a ello. El décimo pleno casatorio, por ejemplo, ha señalado que el contradictorio es fundamental, darle la oportunidad y la posibilidad que las partes puedan decir algo en relación a ese medio probatorio es importante. Entonces, más allá de que el juez tenga esa facultad excepcional de incorporar pruebas de oficio, también debe regirse por los principios del derecho probatorio. Entonces, creo que cuando dice acá, no se rigen por los principios, me parece que no es correcto, porque también se rigen por los principios del derecho probatorio, como es la pertinencia, como es el contradictorio, ¿no?, en ese aspecto. Entonces, dicho esto, en la número uno, lo correcto sería la B de bebé, B de bebé sería lo correcto, porque en ese caso se puede, se puede cuestionar, ¿bien?, se puede cuestionar. En relación, con relación a la prueba de oficio, es válido sostener, siguiente, ¿no?, dice, los principios del derecho probatorio informan a los poderes probatorios del juez y, por tanto, también en uso de estos poderes deben ordenarse medios de prueba pertinente. Bueno, eso es correcto, es lo que busca, se busca. La idea es que el juez, cuando considere que es necesario medios probatorios, bien, en el proceso, debe ser en relación a los hechos en controversia, debe tener pertinencia y eso es lo que corresponde y eso lo sostiene el décimo pleno casatorio civil también. Bien, entonces, lo que dice A es correcto en esa parte. La decisión de ordenar prueba de oficio es inimpugnable, eso el código procesal civil 194 lo señala. Hasta ahí sería correcto. Pero dice, aun cuando no se hayan respetado los principios del derecho probatorio, esa última parte no corresponde, no es correcto, porque el décimo pleno casatorio señala que la prueba de oficio es una facultad del juez excepcional, no es la regla, porque claro, la regla es que las pruebas deben ser aportadas por las partes, es la regla. La excepción a la regla es que el juez incorpore medios probatorios de oficio, no, es la excepción a la regla. Ahora, es una facultad excepcional esa facultad debe estar sujeta a ciertos límites. Uno de los límites es la pertinencia, ¿no? Es decir, que debe ser en relación a los hechos en controversia. Otro de los límites es respetar el contradictorio, es decir, incorpora, pero dele la oportunidad a las partes de poder decir lo que consideren en relación a ese medio probatorio. Entonces, en ese sentido, tiene que, en ese caso, tiene que respetarse, ¿no? Tiene que respetarse, aun cuando sea el juez el que incorpora ese medio probatorio. Entonces, B no es correcto por esa última parte, ¿no? Por esa última parte. La número 3 dice, la, perdón, C, las partes controlan los medios de prueba que ellas ofrecen mediante el derecho de contradicción de la prueba, ¿correcto? Eso es el derecho de contradicción. En el décimo pleno casatorio se ha desarrollado mucho el contradictorio. Es importante el contradictorio no solamente para las partes, porque, claro, el contradictorio es un principio procesal que en los últimos años ha adquirido una notable importancia. No está prevista expresamente en el título preliminar del Código Procesal Civil, pero hay un proyecto de reforma que busca incorporar al título preliminar del Código Procesal Civil, parece que sería correcto. Pero más allá que no está expresamente el principio en el título preliminar, el desarrollo doctrinario y jurisprudencial del contradictorio es notable en los últimos años. Porque el proceso, al ser un método de debate, yo siendo demandante y lo que Carlos siendo demandado, lo que yo diga y haga sea puesta a conocimiento de Carlos, y lo que diga y que Carlos sea puesta a conocimiento mío, ¿no? Esa es la idea del contradictorio para controlar el desarrollo del proceso, para tratar de ver qué es lo que dice, defenderme en ese sentido, decir lo que considere en lo que dice la parte contraria. Pero eso del contradictorio también importa en la prueba de oficio, porque la idea es que, incorporada en la prueba, nosotros como partes tengamos la posibilidad de poder alegar, cuestionar, decir lo que consideramos en relación a ese medio probatorio para que finalmente el juez lo valore y tome la decisión. Entonces, el contradictorio es fundamental, por eso las partes controlan los medios de prueba que ellas ofrecen mediante el derecho de contradicción de la por este, pero, pero dice, pero este derecho no es aplicable tratándose de pruebas de oficio. Falso. Esa última parte no es correcto. Bien, también se aplica el contradictorio a las pruebas de oficio en el cual el juez tiene que otorgar, ¿no? La oportunidad a las partes de poder alegar, decir lo que consideren en relación a dicho medio probatorio. Por lo tanto, en esa C no es correcto por esa última parte. Aun cuando las partes no hayan cumplido con su carga de probar, el juez debe ordenar pruebas de oficio, pues lo relevante es que se llegue a la verdad material. En principio, el pleno ha sostenido, el décimo pleno, ha sostenido que es una facultad excepcional, no es una obligación. Por lo tanto, el juez tiene la facultad de poder incorporar pruebas de oficio si considera que los medios ofrecidos por las partes no resultan suficientes. En consecuencia, cuando dice la alternativa D, incorpora y dice el juez debe ordenar como imperativo, como si necesariamente tiene que hacerlo en todos los casos, eso no parece correcto. Porque si dijera puede ordenar, sí, si puede ordenar es eventualmente en un caso que considere ahí podrá hacerlo, pero cuando dice debe ordenar suena como una obligación, por lo tanto, eso no sería correcto. Ahora, si llegar a la verdad material, esa es una discusión que la doctrina discute mucho, si lo que pretendemos es llegar a la verdad material o a la verdad formal. La verdad material es la verdad, este, resolver en función a lo que realmente sucedió, a lo que realmente pasó, que el juez llegue a saber, llegue a resolver en función de lo que realmente sucedió, pues eso es una verdad material, evidentemente, quizás, quizás todos quisiéramos llegar a la verdad material, pero, pero muchos autores consideran que el proceso en realidad es En realidad lo que debería buscar es una verdad en sentido formal, en base a las afirmaciones de las partes, en base a las afirmaciones de las partes, resolver el caso, porque el cuestionamiento a la verdad material, básicamente es una cuestión teórica, trinaria, quienes dicen, quienes critican esto de la verdad material, dicen, este, si lo que pretendemos es llegar a conocer lo que realmente pasó, lo que realmente sucedió, eso significa que ninguna de las partes mentiría, ninguna de las partes, pues, este, todas, ambas partes, demandante y demandado, siempre dirían la verdad, y eso en la realidad es muy difícil de pedir, ¿no?, porque cada parte arma sus argumentos en ¿no? Y entonces, esa es la lógica del por qué dice, llegar a una verdad material es mucho pedir, básicamente tratemos de conformarnos con una verdad formal en base a las afirmaciones y en las alegaciones de las partes. Pero bueno, es una discusión, es una discusión que se sigue, se sigue teniendo en ese aspecto, pero creo que el décimo pleno casatorio en lo personal es una opinión, por cierto, el décimo pleno casatorio va en ese sentido, ¿no? Es decir, que llegar, justificar la prueba de oficio porque debe el proceso buscar la justicia y la verdad, ¿no? Llegar a la verdad, pero eso evidentemente eso es un objetivo, es, digamos, lo ideal, ¿no? Pero a veces eso no se logra, en un proceso concreto, poder alcanzarlo. Pero más allá de la verdad, considero que la alternativa D no es correcto por el hecho de que no llegue a la verdad material. Creo que en ese sentido es lo ideal. Yo pienso que no es correcto porque dice debe ordenar, lo cual eso constituiría un imperativo, y eso creo que no es la lógica del décimo pleno. El décimo pleno establece como una facultad del juez de carácter excepcional de incorporar pruebas en un proceso cuando considera que las pruebas ofrecidas por las partes no son suficientes.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 96.86,
+        "end": 1142.52
+      },
+      "conflict": {
+        "key": [
+          "A",
+          "B"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "transcript": "Entonces, dicho ello, la alternativa correcta en la número dos sería sería sería A, en ese caso. Bien, entonces, en la número dos sería A. en el siguiente caso dice Jorge demanda el divorcio por separación de hecho a Julia, Julia no contesta a la demanda, es rebelde, rebelde, en escrito posterior, escrito posterior, Julia asegura ser la persona que demanda el divorcio por separación de hecho a Julia, Julia no contesta a la demanda, es rebelde, rebelde, en escrito posterior, escrito posterior, Julia asegura ser la perjudicada con el divorcio. Ahí hay un detalle importante, hasta ahí un detalle importante. El tercer pleno casatorio civil que ha desarrollado el divorcio por la causal de separación de hecho, específicamente el tema de la indemnización en esos casos. Ha establecido que es posible que el pedido de indemnización no necesariamente se tenga que hacer expresamente, no como una reconvención al momento de contestar la demanda. Claro, el pleno sostiene que si Julia, por ejemplo, como en el caso de la demanda de Julia, si Julia, por ejemplo, decide contestar la demanda y además plantear una reconvención por indemnización, dado que ella ha sido perjudicada a consecuencia de la separación, de hecho, lo puede ser, segurísimo. Pero el pleno también sostiene que no necesariamente lo tienes que hacer como reconvención, sino también que lo puede pedir posteriormente. Posteriormente lo puedes pedir. Entonces, lo cual hace, en materia de derecho de familia, está flexibilizando ciertas reglas procesales, ¿no? Sobre todo esa regla que nosotros en la universidad, cuando nos enseñaban procesal civil, era muy importante, que es la preclusión, ¿no? La preclusión es, los actos procesales deben desarrollarse en su oportunidad y, pasado la oportunidad, ya no podrá desarrollarse. Entonces, esa preclusión, que siempre lo hemos tenido presente en materia procesal civil, en materia de familia, tercer pleno casatorio, se flexibiliza. Entonces, eso quiere decir que, tranquilamente, la demandada, si considera ser cónyuge perjudicada, puede dar un escrito y solicitar una indemnización posteriormente. Perfecto. Puede hacerlo. Bien. Pero hay un dato más. Hay una cuestión más. La otra cuestión es que no es necesario que el cónyuge o el cónyuge que se siente perjudicado por la separación de hecho no es necesario que pida expresamente indemnización para que el juez se pronuncie por ello. No. Porque el juez puede pronunciarse de oficio, lo cual se flexibiliza el tema también de la congruencia procesal, donde el juez puede pronunciarse de oficio, bien, por el tema de indemnización, y no necesariamente la parte tiene que pedirlo, solicitarlo expresamente, indemnización, sino que el juez puede de oficio pronunciarse sobre ella. Pero eso sí, también el pleno lo que le está diciendo, sobre todo cuando se pronuncia de oficio, lo que le está diciendo al juez, dice, juez, si te vas a pronunciar de oficio, está bien, pero ese perjuicio, ese supuesto perjuicio tiene que venir de algún escrito, de algo en el caso concreto, de un juez. Que Julia haya señalado en algún momento que hay perjuicio, que hay un problema, que hay, tiene problemas económicos. Entonces, si en un escrito el cónyuge o la cónyuge perjudicado presenta y dice yo me siento perjudicada, eso es lo que le da, lo que le va a dar lugar a que el juez se pronuncie de oficio sobre la indemnización. No necesariamente le tiene que pedir quiero una indemnización, no, puede presentar un escrito simplemente diciendo que soy perjudicado, o que aquí tengo problemas, o estos son los problemas económicos que tengo, entonces eso da lugar a que el juez se pronuncie. Entonces, eso es importante, porque el juez no puede partir de la nada, porque vamos a imaginar este caso en la cual Julia no contesta, es rebelde, pero además no presenta ningún escrito posterior pidiendo y diciendo que está publicada, es rebelde. ¿El juez podría de oficio darle? No, no podría, no podría darle. Porque el juez no puede partir de la nada. El juez no puede decir, este, como quiera que la parte demandada no conteste, yo asumo que es perjudica, no. Es la parte interesada, en este caso, Julia, tiene que alegar, decir que hay un tema aquí, que hay un perjuicio aquí. Eso es lo que tiene que señalar para que el juez de Junta pueda pronunciarse sobre ello. Entonces, cuando dice en escrito posterior, Julia asegura hacerla perjudicada con el IVA, ¿puede hacerlo? Sí, puede hacerlo, puede hacerlo. Y aun cuando no diga indemnización, sólo dice perjudicada, sí puede hacer. Eso le pide a que el juez declara fundada la demanda y otorga a Julia indemnización por la suma de 10 mil soles. Apelada la sentencia, la Sala Superior confirma el fallo y señala que, si bien no hubo reconvención ni contestación, Claro, no hubo reconvención, porque eso tiene que decirse expresamente. Y es más, la reconvención, al ser una pretensión que el demandado o la demandada plantea contra el demandante en el mismo proceso, la reconvención tiene que hacerse valer en el escrito mismo de contestación de la demanda. Entonces, en este caso, no hubo reconvención ni contestación. Entonces, ¿los escritos posteriores de Julia incorporan un pedido o petitorio implícito? Sí, sí se incorpora. Por eso digo, Julia no necesita, en un escrito posterior, decir, solicito una indemnización o quiero, se me han generado daños. Necesita que diga que me siento, a raíz de la separación de hecho con mi cónyuge, hay un cierto perjuicio hacia mi persona. ¿No? Entonces, en ese sentido, el juez, ese es lo que entenderá el juez, que eso constituye un petitorio implícito y, por lo tanto, corresponde determinar una indemnización en ese caso, evaluar sobre ese ese tema de cónyuge perjudicado. Entonces, teniendo en cuenta eso, no existen pedidos o petitorios implícitos en los procesos de familia relacionados con el divorcio por separación. De hecho, no existe, cuando dice no existe, no, eso sí existe, el tercer pleno casatorio lo desarrolla, es posible. Bien, admitirlo sería vulnerar el principio de congruencia procesal. Bueno, dice que se está flexibilizando la congruencia procesal, ¿no? Porque se está pronunciando respecto de una pretensión que la parte expresamente no pide. Pero, en cierta manera, el casatorio también pone mucho énfasis en el contradictorio que hace un momento hablamos en relación a la prueba de oficio. Aquí también mencionan mucho el contradictorio, porque más allá que el juez va a pronunciarse de oficio respecto de una indemnización, aún cuando la parte demandada expresamente no lo pida, evidentemente flexibiliza el tema congruencia, no obstante ello va a promover el contradictorio y darle la oportunidad al demandante para que se pronuncie sobre ese punto, sobre ese tema. Entonces ese contradictorio lo ha desarrollado más en extenso que en el otro pleno casatorio, el tercer pleno casatorio también lo menciona, en este sentido. Muy importante ese principio del contradictorio. Existen pedidos o petitorios implícitos en los procesos de familia, hasta ahí correcto, pero solo en asuntos de menores, no. Es más, el tercer pleno casatorio no es un asunto de menores, es un asunto vinculado con divorcio por causal de separación de hecho. Bien, en ese sentido, sí, existen pedidos o petitorios implícitos en los procesos de familia, pero ello solo es posible admitirlo siempre que se conteste la demanda y solo si se hace al post. Siempre que se conteste la demanda, eso de siempre que se conteste la demanda, no necesariamente, porque el plenicensatorio está estableciendo, aún cuando el demandado no conteste, pero puede presentar posteriormente este un escrito y en base a ello, flexibilizar el tema de la reclusión y el juez pronunciarse sobre ella. Entonces, en este caso, hay que tener en cuenta, y es más, el tercer pleno casatorio le dice, no, flexibilicemos las normas procesales, ciertas reglas o principios procesales a efectos de la tutela, de la función la tutela, de la función tutelar. Entonces, ahí hay que tener en cuenta, dice, sí, no, no necesariamente, no necesariamente, en ese sentido. Y solo si se hace algún tipo de afirmación sobre aquello que el juez va a decir, esa última parte sí sería adecuado, sí sería correcto, porque en cierto momento, si del punto que tú presentas, posteriormente, estás afirmando que hay cierto perjuicio, que hay cierto daño, que hay cierto problema económico que te ha causado, entonces, ese hecho que hace y afirma el propio interesado, será la puerta que te va a dar. la puerta que permita al juez pronunciarse sobre ello. Vuelvo a repetir, ¿qué sucede si Julia no contesta y no presenta nada? Es rebelde y ha estado en rebeldía en todo el proceso. ¿Podría el juez de oficio? No, no podría, porque la parte interesada no ha dado elemento alguno para que el juez se pronuncie sobre ello. ¿Existen pedidos o petitorios implícitos en los procesos de familia? Sabe pronunciamiento judicial, pero debe garantizarse el derecho a la defensa y el derecho a la instancia plural, correcto. Eso lo sostiene tercer pleno casatorio. ¿Por qué? Garantizarse el derecho a la defensa. Si, por ejemplo, en este caso, en fin, se va a pronunciar respecto de una indemnización a favor de Julia, que se le va a pagar a Julia, lo mínimo que el juez tiene que hacer es darle a Jorge, la posibilidad de decir algo respecto a ese tipo. Darle a Jorge la posibilidad, podría Jorge decir que es verdad que sea cónyuge perjudicado, que al contrario, él es el perjudicado. Entonces, puede, puede, en ese sentido, tener en cuenta eso, lo importante, ¿no? Entonces, derecho a la defensa. Y el derecho a la instancia plural también es importante. Porque, ¿qué sucede si, en un caso como este, en un caso como este, la parte, la Julia presenta un escrito y dice, señor, me siento perjudicada con este divorcio, estos son los problemas que tengo, estos son los problemas, los problemas que yo considero. Entonces, en ese sentido, quiero que se pronuncie. Pero el juez no se pronuncie. No se pronuncia el juez. Entonces, él va al superior jerárquico. Y el superior jerárquico, ¿qué va a hacer? ¿Podría el superior jerárquico pronunciarse sobre ello si el juez no se ha pronunciado? No. No, porque por derecho a instancia plural, lo que correspondería es que el superior declare nula la sentencia y lo devuelva al juzgado se pronuncie sobre ese tema del perjuicio a la cónyuge demandada. En ese sentido, hay que tener en cuenta que el pleno casatorio ha dicho, bueno, el tercer pleno casatorio, flexibilicemos reglas, flexibilicemos principios, pero no todo. Hay ciertas reglas o principios que no deben flexibilizarse, que tienen que respetarse para mantener un debido proceso, que es el derecho a la defensa, que se vincula mucho con el contradictorio, y el derecho a la instancia plural, el derecho a la instancia plural. Entonces, dicho esto, número tres, la correcto con respecto a la sentencia de dedo.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1142.14,
+        "end": 2026.52
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "transcript": "Entonces, dicho esto, número tres, la correcto con respecto a la sentencia de dedo. Siguiente. En lo que concierne al monto de la indemnización. Al monto de la indemnización. Los únicos perjuicios que deben tenerse en cuenta. Son los producidos antes. De la demanda. No, no, porque el pleno casatorio también está señalando que cuando el juez se pronuncia sobre esa indemnización favorable. Al cónyuge perjudicado debe ser teniendo presente lo que se le ha causado desde el momento mismo de la separación de lo que le ha generado, lo que le ha provocado y lo que le podría causar a futuro también. No solamente es ver el pasado, sino también ver el presente como está, también ver el futuro de qué es lo que va a pasar. En ese sentido, puede ser que en el momento que hubo la separación de hecho, puede ser que moralmente la persona o la cónyuge destrozada anímicamente, puede ser que le haya afectado la separación de hecho. Actualmente su economía no tiene trabajo, siempre ha sido dependiente del marido y a futuro los beneficios tal vez tenía un seguro en función, o tenía un seguro de atenciones médicas en función de la calidad de esposa, pero una vez que deje de ser cónyuge va a dejar de ser beneficiada de ese seguro. Entonces el juez tendrá que evaluar todo ese escenario. El juez no puede ver solamente lo que ocurrió o lo que pasó antes de interponer la demanda, sino lo que está pasando ahora y lo que probablemente va a pasar después. Entonces, eso es lo que tiene que ver, ¿no? Porque busca, ¿qué cosa? ¿Tutelar qué? Tutelar, en este caso, al cónyuge perjudicado, al cónyuge o a la cónyuge perjudicada en un caso de separación de hechos. En ese sentido, el juez tiene que tener aquí una visión muy amplia de lo que esto significa. No es posible causar perjuicios por la nueva situación jurídica creada por el divorcio. Por ejemplo, pérdida de pensiones o beneficio seguro. Tales derechos no son posibles de indemnizar. Falso. Es más, el pleno casatorio admite esa posibilidad incluso. Y da como ejemplos la posibilidad de que el tínuge pierda pensiones o beneficio de seguro, lo cual también se va a tener en consideración para, para finalmente, valga la redundancia, considerar que es la tínuge perjudicada a consecuencia de la separación de hechos. ¿No? El menoscabo de la estabilidad económica del cónyuge afectado sólo puede provenir del hecho objetivo del apartamento fáctico. Ahora, esto de acá es importante tener en cuenta. ¿Por qué? Importante tener en cuenta porque la idea de los perjuicios que la cónyuge afectada dice tener debe ser la consecuencia de la separación de hechos. Es decir, debe haber una causa-efecto entre la separación de hechos y el perjuicio causado al cónyuge. Entonces, esa es la idea, ¿no? Porque, ¿qué sucede? Vamos, me pongo un ejemplo. ¿Qué pasa si Julia en ese escrito dice, señor juez, yo tengo ciertos perjuicios actualmente? Porque actualmente yo estoy enferma de diabetes. Entonces el juez dirá, bueno, el tener diabetes no es una consecuencia de la separación de Y por lo tanto eso no se consideraría como un perjuicio, es consecuencia de la separación de hecho. Entonces lo que tiene que haber, el juez tiene que haber una relación de causalidad entre la causa de divorcio, porque no hay que olvidar que la causa de divorcio es la separación de hecho. Esa es la causa de divorcio. Entonces es la separación de hecho lo que le ha generado este problema. Él nos tendrá que explicar cuál es el problema que le ha generado la separación. Por ejemplo, cuando nos separamos, yo me quedé con la manutención de todos mis hijos. Yo sola los crié. Nosotros sí podríamos decir que es una consecuencia propia de la separación de hechos. Cuando nos separamos, señor juez, yo tuve que alimentar, pagar todo, la colegiatura. Todo eso lo asumí. Claro, eso es consecuencia de la separación de hechos. Eso tiene que ver, eso es lo que hay que tener en cuenta, doctores. La idea es que el menoscabo de la estabilidad económica del cónyuge afectado sólo puede provenir del hecho objetivo del apartamento fáctico, es decir, de la causal de separación de hechos. Tiene que haber una relación de causalidad, ¿bien? Tiene que tener una relación de causalidad para que te puedan dar indemnización, es consecuencia de la separación de hechos. Hay que tener en cuenta eso. C sería la respuesta, pero hay que descartar la última. La última dice, el juez siempre debe fijar una indemnización porque debe velar por la estabilidad económica del cónyuge más perjudicado, no importando que no haya legado hechos configurativos de perjuicios ni exista prueba alguna en el proceso. Falso. Falso. Es más, el pleno ha considerado, juez, usted, siendo juez de familia, tiene que velar por la estabilidad económica del cónyuge más perjudicado. Para tal efecto, nosotros le permitimos que usted de oficio se pronuncie sobre la indemnización aun cuando no sea pedido expresamente, siempre y cuando, ahí le pone, ¿no?, siempre y cuando la parte afectada o el parte afectado haya alegado en algún escrito, en algún momento en el proceso, haya alegado hechos configurativos de perjuicios, ¿bien?, y que obviamente se tenga que probar, obviamente, ¿no?, tenga elementos de perjuicio. Entonces, eso es lo que, en base a eso el juez se pronunciaría. El juez no se va a pronunciar en base a nada, en base a nada. Hubo un caso, y aquí les comento algo, hubo un caso que yo lo explico en el canal de Egacal. Es una que habla sobre el tema que yo trato de explicar en el canal de Egacal. Es la congruencia procesal. En la congruencia procesal, cuando comienzo a desarrollar el tema, me baso en una sentencia del Tribunal Constitucional. En una sentencia del Tribunal Constitucional que, obviamente, declaró sin efecto una sentencia ordinaria de un juez de familia, en la que el juez de familia había ordenado al demandante pagarle a la demandada una indemnización, supuestamente por los perjuicios causados, y considera a la demandada como cónyuge perjudicada, cuando la demandada, en el proceso que motivó este fallo del Tribunal Constitucional, ha sido rebelde, y en ese proceso no ha dicho absolutamente nada. Entonces, el Tribunal Constitucional le ha dicho, señor, es verdad que el tercer pleno casatorio ha flexibilizado la congruencia, es verdad que hay ciertas reglas procesales y ciertos principios como la congruencia que se busca flexibilizar dada aras de la tutela de la cónyuge perjudicada. Eso es correcto, señor. Hasta ahí viene. El tema es que, en el caso en concreto, la parte interesada no ha manifestado absolutamente nada. Y, por lo tanto, si no ha manifestado absolutamente nada, no corresponde otorgar una indemnización. Porque usted no se ha basado en hechos configurativos de la propia parte. Usted está basado en una hipótesis, en algo que usted cree, que usted piensa. Acá la congruencia es en función a lo que las partes dicen y no en función de lo que usted cree. Entonces, esa sentencia es interesante. Yo les recomiendo que ustedes visualicen esa grabación que está en el canal de GACAL y ahí pueden observar con mayor detalle esa parte de lo que trato de explicar en este caso.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2025.8,
+        "end": 2602.95
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "transcript": "Entonces, número 4, en lo que concierne al monto de la indemnización, la respuesta es sí. La respuesta es sí. Bien, la respuesta es sí. Muy bien, siguiente. Bueno, espero que estemos mejor en la parte técnica. Me estoy acercando lo más que puedo para que llegue bien a todos ustedes y pueden escucharme mejor. Bien, pero bueno, ya fue revisado la laptop por un técnico. Más allá de eso, ¿qué podemos hacer? A ver, vamos a ver, esperemos que no tengamos problemas. Muy bien, a ver. Una persona muy alegre y amiguera, un día le dijo a un vecino que está por recibir una noticia importante. Además, le señaló que si la noticia es positiva, le donará su automóvil valorizado Efectivamente, la noticia fue favorable, tal como lo esperaba. Entonces, el vecino, enterado de ello, le solicita la entrega del vehículo. Bien. Han pasado algunas semanas y Pedro no ha cumplido con su ofrecimiento de donar su vehículo al vecino. Bien. Bueno, en este caso estamos ante una donación, ¿no? Supuestamente una donación de un bien mueble, de un bien mueble. Bien, precisar eso, porque en los contratos de donación, la formalidad del contrato varía en función si estamos en razón de un contrato de donación de bien inmueble o si estamos en un contrato de donación de bien mueble. Entonces la formalidad varía. Porque si se tratara de un bien inmueble, el contrato debe ser por escritura pública bajo sanción de nulidad. Si se tratara de un bien inmueble, si no está en escritura pública, el contrato es nulo. En cambio, tratándose de un bien mueble, mueble, la formalidad cambia, varía, varía, varía en el sentido siguiente. El valor del bien mueble importa, el valor del bien mueble importa, ¿ok? ¿Cuál es el punto de referencia? 25% de la UIT. UIT. ¿Cuánto está actualmente la UIT? Vamos, creo que este año ha variado, ¿no? La UIT actualmente está en 5.350, me parece. Voy a confirmar, sí, 5.350, ya, 5.350, ya, para efectos. Entonces, 25% de la UIT estaría aproximadamente 1.300 y algo, ¿no? Vamos a poner 1.300, ¿ya? 1.300, con fines didácticos, obviamente, no es el monto exacto, ¿no? Entonces, si se trata de un bien cuyo valor es hasta el 25% de la UIT, aproximadamente, la donación puede ser verbal, no hay ningún problema. La donación puede ser verbal, te voy a donar y punto, es válido. O puede ser escrito simple, no hay problema. Bien, hay libertad de forma en todo caso, ¿no? Ya depende de las partes. Pero si el valor del bien que se dona es superior al 25% de la UIT, es superior, aquí 10 mil dólares, superior, por encima, ¿no es cierto? Ahí sí tiene que ser por escrito de fecha cierta bajo sanción de nulidad. Me dice escrito de fecha cierta bajo sanción de nulidad. No me dice escritura pública, me dice escrito de fecha cierta. Ahora, lo mínimo legalizar sus firmas ante un notario, eso le da fecha cierta. Entonces eso bajo sanción de nulidad, cosa que si no está así es nulo. En el caso concreto, nos hablan de una donación, pero no nos dicen la formalidad. Entonces, como no me mencionan la formalidad, yo no puedo entender porque están cumpliendo la formalidad. O sea, usted no puede, si le plantean un caso así, usted no puede decir, oye, yo pienso que es por escrito de fecha cierta bajo sanción de no. No, pues, el caso lo tendría que decir. El caso lo tendría que decir. Si no lo dice, entonces no, no, no, entonces no, no puedo yo, este, vamos, hay que resolver las preguntas en función de lo que el caso te presenta. Ya no podríamos nosotros ir más allá de lo que el caso me presenta. Entonces, en este sentido, veo que acá ese contrato de donación pues no es válido, no es válido porque no cumple la formalidad que establece el artículo 1624, que es el artículo que regula la formalidad en cuanto a la donación de bienes muebles que superen el 25% de la UIT. Entonces, dicho esto, la número 5 dice,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2602.95,
+        "end": 3013.6
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "transcript": "Entonces, dicho esto, la número 5 dice, número 5 dice, el contrato de donación es nulo, correcto. Esa es la respuesta. ¿El contrato de donación es anulable? No, porque hay una causa específica, bajo sanción de nulidad, y esa causal, si hay una formalidad establecida por ley bajo sanción de nulidad, es causal de nulidad de acto jurídico que está previsto en las causales de nulidad 219 del Código Civil. Entonces, es nulo. ¿Bien? No es anulable, es nulo. ¿El contrato de donación debió estar en escritura pública? No. No debió estar en escritura pública. Digamos, la ley exige escrito de fecha cierta. Nada más. En caso de bienes inmuebles, sí exige escritura pública. ¿El contrato de donación es válido? No, no es válido. Entonces, es nulo. La respuesta es A. Bien, entonces, la número 5, la respuesta es A. El contrato de donación es nulo. En relación al caso, para que la donación sea válida se tiene que hacer por, verbal no, si fuera una donación de un bien mueble de mil soles, de un bien mueble que vale o cuyo valor es 500 soles o mil soles, sí, puede ser verbal. Pero en este caso no, es un auto de 10 mil dólares, entonces no, no puede ser verbal. Escrito, ahí está la palabra escrito, algunos pueden marcar escrito. Escrito y con testigos, no, testigos aquí no interesa. Es que entre D y C, hay que ser específicos, porque la norma es específica. La norma me dice escrito de fecha cierta, la norma no me dice escrito. Este es el criterio que les voy a decir. En algunos casos la ley dice debe ser por escrito, a secas, bajo sanción de nulidad. Por ejemplo, la transacción. La transacción es un contrato que la ley señala debe ser por escrito, bajo sanción de nulidad. Entonces, es genérico eso, ¿no? Pero hay casos como en este caso de donación de bienes muebles cuyo valor es superior al 25% de la UIT, me dice escrito de fecha cierta bajo sanción de nulidad. Es mucho, mucho, es más concreto, más específico. Porque cuando en la transacción te dice escrito bajo sanción de nulidad, puede ser escrito simple, válido. Escrito legalizado, válido. Escritura pública, válido. ¿Por qué puedes tener diferentes documentos? Porque la norma dice escrito nada más. Y al decir escrito te da amplitud. Y al darte amplitud puedes tú hacerlo simple, legalizado, de fecha cierta o escritura pública. En cambio, en este caso, no, en este caso es específico, concreto, dice escrito de fecha cierta bajo sanción de nulidad, lo cual hay que tener en cuenta.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3013.3,
+        "end": 3223.12
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "transcript": "Número 6, bien, para que la donación sea válida se tiene que hacer por escrito de fecha cierta la respuesta es la D de dedo, en ese sentido. Muy bien. Ahora, hay una pregunta que se vincula con lo que estamos hablando de nulidad. Me pregunta la doctora, invalidez y nulidad. Acuérdense, la invalidez es una categoría genérica. La invalidez involucra dos categorías específicas, la nulidad por un lado y la anulabilidad por otro lado. Dos categorías específicas. Si usted, yo planteo una demanda, invalidez de acto jurídico, el juez me debería decir inadmisible su demanda. Precíseme, señor, ¿qué es lo que usted está planteando? ¿Me está planteando la nulidad o me está planteando la anulabilidad? Porque invalidez es genérico, amplio. Nulidad es específico, anulabilidad específica. Entonces, nulidad y anulabilidad son supuestos de invalidez, ¿bien? Son supuestos de invalidez. Entonces, la invalidez es el género y la nulidad es una especie, ¿bien? Ahora, ya hay entre nulo y anulable, es que ambos son supuestos de invalidez. Ambos tienen problemas de origen, problemas de estructura. Ambos, ¿no? Nulo y anulable. Pero vamos a seguir hablando de eso porque más adelante hay algo más sobre el respecto. Siguiente. Luis tiene un vehículo marca Toyota, vehículo que a Carlos, amigo de Luis, le gusta mucho. Carlos, en reiteradas oportunidades, le ofrecía comprarlo y Luis varias veces le decía que no. Hasta que un día, luego de tanta insistencia, Luis y Carlos celebraron un contrato de compra-venta sobre el vehículo al precio de 10 mil dólares. Tratándose que el contrato surtirá efectos si Perú clasifica al próximo Mundial de Fútbol 2026. Entonces, aquí claramente estamos ante un contrato que está sujeta a una condición, al cumplimiento de una condición. La condición es la clasificación de Perú al mundial. La condición se caracteriza por ser un hecho futuro, futuro, y se caracteriza por ser incierto, incierto, no se sabe si eso sucede o no se sabe. Nadie en este momento podría afirmar que Perú no clasifica, así como nadie podría afirmar que Perú clasifica. En eso caracteriza la condición. No se sabe si sucederá o no. Pero en esa la incertidumbre es un elemento de la condición importante, ¿bien? No solamente el hecho que sea futuro, sino que además sea incierto, ¿no? Claro, a la gente que le gusta el fútbol le dicen, no, eso ya está seguro de que Perú no va a clasificar. Bueno, eso lo vemos como hinchas, pero de un punto de vista lógico, de un punto de vista razonable, nadie en este momento puede afirmar de manera absoluta que Perú no clasifica, así como nadie puede afirmar que clasifica. Entonces, esa incertidumbre es lo que caracteriza a la condición. Entonces, no es descartado, por ende, es una condición. Ahora, puede ser la A o puede ser la D, porque las dos alternativas me hablan de condición. Por eso es que descartemos a B. B dice contrato de compra y venta y futuro. En realidad, la compra-venta se celebra hoy, ya se celebró la compra-venta, ¿no? En todo caso, los efectos del contrato están supeditados al cumplimiento de una condición. Eso únicamente es una condición. Entonces, eso no, no, en ese caso. El contrato de compraventa con cargo. Disculpen, el cargo es una modalidad de acto jurídico también, al igual que la condición. Acuérdense que a nosotros nos enseñan la condición, el plazo y el cargo en acto jurídico. En el capítulo referente a las modalidades de acto jurídico, ¿no es cierto? Ahí está la condición y ahí está el cargo. El cargo es una obligación que se le impone al beneficiario de una liberalidad. Ese es cargo. El cargo está presente en los actos gratuitos. El cargo no está en una compraventa, no puede haber una compraventa con cargo, no es posible. Lo que puede haber es una donación con cargo. Yo le regalo, por ejemplo, a la doctora María, yo le regalo un bien, le dono un bien y le impongo un cargo, una obligación a la beneficiaria de esa liberalidad. de esa liberalidad. Es como si yo, por ejemplo, yo soy una persona que tiene un patrimonio importante, se me viene a la idea el caso de la donación con cargo. Hubo una vez un señor, adulto mayor, una persona mayor, tenía pues una casa, una casa y obviamente tiene hijos, pero los hijos ya están en otro país, obviamente acá, tenía suficiente patrimonio, y una de su casa se la decide donarle a uno de sus sirvientes. quien le ha atendido durante muchos años, y bueno, ha sido leal con él, y le dona un inmueble, ¿no?, pero le impone un cargo, le impone un cargo, y el cargo que le impone es que, mientras vivan, el beneficiario alimente a los perros que él tiene, ¿no?, por lo tanto, esa es una obligación. El donante le está imponiendo, le está donando, obviamente, pero, además, le está imponiendo una obligación al beneficiario de la liberalidad. Ese es cargo. Entonces, acá no hay ese tema, en la compraventa no. Entonces, descartado. Ahora nos quedamos entre A y D. En este caso, La palabra clave es. Pactándose que el contrato surtirá efectos. La palabra clave es surtirá efectos. Esa es la palabra clave. Surtirá efectos, es decir, se celebra el contrato hoy válidamente. Pero surtirá efectos. Cumplida la condición. Entonces, qué es, qué tipo de condición? Es una condición suspensiva. Es una condición suspensiva. Qué significa eso? Que el contrato válidamente celebrado no surte efectos todavía. Recién surtirá efectos cuando se cumpla la condición. La condición produce los efectos. Eso es condición suspensiva. Bien, entonces, tengamos presente eso. Condición resolutoria, me la reservo un momento, después le explico porque hay un caso posterior que tiene que ver con eso, ¿ok? Pero acá, la palabra clave, surtirá efectos, es decir, eso quiere decir que el contrato no surte efectos desde el momento de su selección. Entonces, eso quiere decir también, preguntando la pregunta de la doctora hace un momento. Puede haber un acto válido, válido, estructuralmente bien hecho, bien formado, manifestación de voluntad de las partes, el fin es lícito, el objeto es jurídicamente posible, puede ser totalmente válido, pero no surte efectos. Claro, un contrato sujeto a condición suspensiva, el acto es válido, pero no surte efectos. Recién surtirá efectos una vez cumplida",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3222.35,
+        "end": 3806.9
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "transcript": "la condición. Entonces, en el caso se celebró un contrato de compraventa con condición suspensiva. La respuesta es de, de, dedo. De, de, dedo, la respuesta en ese caso. Muy bien. Bien, Lucho, la respuesta es de. Ahora, en relación al mismo, ¿no? Conforme a eso planteado, si no se cumple la condición, vamos a suponer, pero uno clasifica, ¿no? No se cumple la condición. ¿Qué pasa con el contrato? ¿Se tienen que restituir las prestaciones? No, porque no fueron ejecutadas. Las prestaciones recién se iban a ejecutar cuando se cumple la condición, porque recién ahí se van a producir sus efectos. Por lo tanto, como no producen los efectos, no se ejecutaron las prestaciones, entonces, ¿qué se va a restituir? Aquí no hay nada que restituir. No tienen que ejecutar las prestaciones, correcto, no tienen que ejecutar las prestaciones. Porque, claro, si no surte efectos, ¿qué voy a ejecutar? Ni yo voy a entregar el bien ni el otro va a pagar precios. Simplemente el contrato es ineficaz. No puedo decir inválido, no puedo decir nulo, no puedo decir anulable, no. Lo que puedo decir es, el sustituto es ineficaz. El sustituto fue válidamente celebrado. El contrato fue válidamente celebrado. Entonces, en ese sentido, ahí hay que tener en cuenta, ¿ya? Perfecto. Entonces, ¿no tienen que ejecutar las prestaciones? Eso sería la respuesta. El contrato no tendría validez. Falso. Es válido. Acá no hay un problema de validez. Es un contrato completamente válido. ¿Qué tiene que cumplir el contrato? ¿Por qué? Si dice la premisa, si no se cumple la condición, ¿por qué se tiene que cumplir el contrato? El contrato se va a cumplir si se cumple la condición. Entonces, dicho esto, ocho, la respuesta es B de BB. En ese caso. Ahora, me dice la doctora Elena, por qué no es venta a futuro? Si lo relacionamos, por ejemplo, doctora Elena, el tema de que una compraventa de bien futuro, por decirlo, compraventa a futuro, ese término no existe. Lo que existe es compraventa de bien futuro. Entonces, la lógica de una compraventa de bien futuro es que el bien al momento de la celebración del contrato no exista y que llegará a existir posteriormente. Esa es la compraventa de bien futuro. Entonces, eso sería el supuesto, celebro un contrato de compraventa con usted respecto a la próxima cosecha. Eso significa que físicamente el bien no existe al momento de la celebración del contrato, pero llegará a existir, ¿no? En eso consiste. Pero acá no, no estamos hablando de un bien que no exista al momento de la celebración del contrato. El bien sí existe al momento de celebración del contrato. Lo que pasa es que no surtirá efectos. Esa es la lógica de este caso. Muy bien, entonces, la respuesta ahí de... este caso siguiente. César es un personal de confianza en una empresa textil. La empresa tiene su sede principal en Lima, pero tiene la decisión de expandir su negocio por el sur. En tal sentido, abrirá una sucursal en Arequipa. Para ello, la empresa está diseñando todo el proyecto y necesitará personal de confianza para poder desarrollarlo. En la empresa se corren voces que César será el encargado de dirigir la sucursal en Arequipa, lo cual entusiasma en demasía a César, quien inmediatamente comienza a realizar una búsqueda de inmuebles en Arequipa para poder trasladarse junto a su familia una vez que se oficialice el nombramiento. Tiempo después, César viaja a Arequipa para finiquitar la adquisición de la casa, reuniéndose con el vendedor. Sin embargo, en ese momento pensó, ¿qué pasaría si no me nombran? Claro, cualquiera pensaría eso, ¿eh? Por ello, además que le pagó el precio al vendedor y éste le hizo entrega del bien inmueble. Acá, ésta es la clave. Acá, el contrato se celebró y se ejecutaron las prestaciones propias del contrato. Bien, no es como en el caso anterior. En el caso anterior se celebró el contrato, pero todavía no se ejecutaron las prestaciones. Ya eso recién se iba a producir cuando se cumpla la condición, ¿cierto? En este caso se celebró el contrato válido, pero ya se ejecutaron las prestaciones, se pagó el precio y éste le hizo entrega del bien inmueble. También se incorporó una cláusula que señala que si él, que si él, seguimos Lucho, también incorporó una cláusula que si el nombramiento no se produce, el contrato se dejará sin efecto. Esa es otra palabra clave. Miren ustedes la diferencia con el anterior caso. En el anterior caso, parte dice surtirá efectos. Es decir, que el contrato se celebró, pero que recién surtirá efectos cumplida la condición. Cumplida la condición, va a surtir efectos. Surtir efectos significa ejecutar las prestaciones, ¿ok?, completamente. En este caso en concreto, el contrato fue celebrado válidamente. Se ejecutaron las prestaciones, ya, pero si no se produce el nombramiento, pusieron eso, se dejará sin efecto el contrato. Esa es una condición resolutoria. Esa es la diferencia entre condición suspensiva y resolutoria. Mientras que en la condición suspensiva, bien, el contrato válidamente celebrado no produce efectos hasta que se cumpla la condición. En la condición resolutoria, el contrato válidamente celebrado ya produce efectos, desde su celebración, pero en el contrato se dejará sin efecto, se dejará sin efecto, eso es condición resolutoria, resolutoria, viene de resolver, dejar sin efecto, de eso trata. Entonces, en este caso en concreto, la respuesta es porque, suspensiva, obviamente que no, la alternativa A, uno dice, puede ser la A, no pues, este es otro tip que les doy. En un caso planteado, en las alternativas que se proponen, hay una alternativa genérica y una alternativa específica, marquemos la específica, tenemos que ser concretos y específicos. Si me dice condición, es genérico, porque ¿de qué condición me estás hablando? Condición suspensiva, resolutoria. Si más abajo me dijera, me dice marco condición resolutoria. Ahora, pero si solamente me generan el tema genérico, el contrato de compraventa con condición, alternativa B, contrato de compraventa con plazo, alternativa C, contrato de compraventa con cargo, alternativa D, contrato de compraventa con cláusula escenal, con condición, marco, cierto, condición, pero si me ponen dentro de las alternativas una que es genérica, que es condición, y una que es específica, condición resolutoria, tengo que ir a lo específico. Entonces, la respuesta en este caso es C. Acá no tiene que ver con el plazo, perdón, tiene que ver más con ese, ese, esa ese éxito futuro e incierto, tiene que ver más con eso. Muy bien, entonces, la respuesta en la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3806.27,
+        "end": 4386.21
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "transcript": "número nueve es contrato de compraventa con condición resolutoria. Bien, con condición resolutoria. Siguiente, en relación al caso, bien, en relación al caso, ¿es un es un supuesto de invalidez? No, el contrato es válido. Acá no es nulo ni anulable, es válido. ¿Es una resolución de contrato por incumplimiento? No, acá no hay tema de incumplimiento, es un tema de condición. ¿Es un contrato válido? Correcto, válido. ¿Es un contrato válido pero ineficaz? Hay dos alternativas, ambas pueden ser correctas, pero vuelvo a repetir, entre la C y D, ¿qué marcaríamos? ¿Cuál sería lo más concreto, lo más específico? Es un contrato válido pero ineficaz. Es un contrato válido pero ineficaz. Ahora, aquí entiendo a veces cuando esto plantearon en un caso anteriormente y acá la mayoría de doctores, algunos marcaron C, otros marcaron D. Yo creo que acá lo que podría estar mal en todo caso es la premisa que le ponen porque en relación al caso, claro, en relación al caso, pero no, pero creo que deberían decir en relación al caso, claro, en relación al caso, pero no, pero creo que deberían decir algo más, deberían decir en relación del caso si el nombramiento no se produce, ¿cómo quedará el contrato? Ahí creo que sería lo más correcto, lo más adecuado, ¿no? Pero claro, ahí puede tener, pero diríamos, teniendo presente en función de condición resolutoria, es un contrato válido, pero ineficaz, y es que obviamente no se cumple, ¿no?",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4385.96,
+        "end": 4512.24
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "transcript": "Bien, ahora, dado esto, mira, si a mí me plantearan un caso así, viendo la premisa de la número 10, porque dice en relación al caso, yo podría considerar, es un contrato válido, claro, porque es un contrato válido, porque no me están poniendo nada de esto, yo marcaría C. Ahora, si me dijeran, en relación al caso, si el nombramiento no se produce, si la premisa me dijera eso, en relación al caso, punto seguido, si el nombramiento no se produce, yo marcaría la D. Yo marcaría la D. Porque, claro, es un contrato válido, pero ineficaz. Marcaría la D. Pero si solamente me dice, en relación al caso, pues yo marcaría C. Entonces, en función de esto, para mí sería C la respuesta. Es un contrato válido. Porque no me dice nada más la premisa. No sé si me logran entender esto, ¿no? Porque si la premisa dice en relación al caso, claro, el caso me plantea un contrato tranquilamente válido, pues, ¿no es cierto? Nada más. Por lo tanto, para mí C. Ahora, si la premisa me dijera en relación al curso, sí, no, sí, el nombramiento no se produce, ahí sí sería la D, pues, ¿no? Claro. En ese sentido, ¿no? Entonces, claro, ahí, Lucho, hay que tener en cuenta, yo me parece que ahí, yo sé que han puesto por ahí, este, en las alternativas pusieron D, ¿ya?, este, creo que es C, me parece que es C la respuesta, ¿ya?, porque quienes marcaron C creo que es correcto, ¿por qué?, porque, claro, la 10 me dice en relación al caso, el caso me han planteado un contrato válido, no me dice nada más, yo creo que es C, me parece, a mí también parece C, entonces, creo que es C. Si la premisa dijera, vuelvo a repetir, en relación al caso, punto seguido, el nombramiento no se produce, no llega a producirse, ahí sí podríamos decir, la D, pues, es un contrato válido, pero ineficaz, pero yo no podría decir en este caso B, porque no me están poniendo nada en la premisa, simplemente me han desarrollado el caso y para mí el caso es completamente otro, porque dice, también se incorporó una cláusula que señala que si el nombramiento no se produce, el contrato se dejará de ser ineficaz, hasta ahí, ¿qué cosa es? el contrato cumplido, porque nada, no me están diciendo que al final no le nombraron, tampoco me están diciendo al final si le nombraron, entonces me parece que es la respuesta C, Lucho, ¿ya? ahí le marcamos la C, ¿ok? bien, doctor, bien, bien, bien, así está ahí, correcto, perfecto, este tipo de cosas pasa. Juan y Rosa celebran, Fone me dio una pregunta, eso se lo responde al final, doctor, ¿ok?, perfecto, muy bien, gracias, Juan y Rosa celebran un matrimonio constituyendo una sociedad conyugal, dicho matrimonio fue celebrado bajo el régimen patrimonial de sociedad de gananciales, tiempo después, Rosa otorgó un poder a Juan, para que se encargue de la gestión del patrimonio social. En razón del poder otorgado, Juan celebra un acto jurídico a nombre de su cónyuge, y por derecho propio, disponiendo de un bien perteneciente a la sociedad conyugal. Enterado del contrato celebrado por su cónyuge, Rosa señala que su cónyuge Juan se ha excedido de las facultades otorgadas en el poder, considera que hay un exceso de las facultades que se le otorgó, bueno, el octavo pleno casatorio ha desarrollado esta situación, bien, hay que señalar que el octavo pleno casatorio, como tema principal, no es este caso, el tema principal es cuando un cónyuge como Juan, vende como propio lo que no es propio, es decir, vende el bien como si el bien social fuera solo de él, solo él, él aparece como único vendedor respecto de un bien social, entonces el pleno, el octavo pleno casatorio ha considerado que ese contrato es nulo, ese contrato es nulo por ir contra una norma de orden público. Pero también ha desarrollado el supuesto en el cual el cónyuge puede excederse de las facultades que se le otorga. Un poder otorgado obviamente por el otro cónyuge. Y en el caso eventual de que haya un exceso de las facultades que se le otorga, se permite la posibilidad de interponer una demanda. Pero no de nulidad, este supuesto concreto no es un caso de nulidad. El supuesto de nulidad es cuando Juan vende como propio lo que no es propio. Cuando vende solo, sin mencionar que el bien es social, sin mencionar que tiene cónyuge, es más, aparece como soltero. Entonces, ese supuesto sí es nulidad. Pero este supuesto en el cual el trato lo celebra Juan a nombre propio, y a nombre de su cónyuge. Ese supuesto es un supuesto de ineficacia de contrato, conforme a lo previsto en el artículo 161 del Código Civil. Entonces, no es un supuesto de invalidez, porque si sería un supuesto de invalidez, tendríamos que precisar si es un supuesto, si es un supuesto de nulidad, o es un supuesto de anulabilidad, porque ya dijimos el género y la nulidad y la anulabilidad son las especies, entonces, la de descartadísimo, la nulidad no es el supuesto, el décimo, el octavo pleno casatorio lo ha desarrollado y dice, no es un tema de nulidad, el tema de nulidad es cuando el supuesto es que Juan vende como propio, lo que no es propio, vende solo, ese es el supuesto, pero en este caso de exceso de facultades, es un supuesto de ineficacia conforme al 161 del Código Civil, y el artículo 161 del Código Civil dice, el acto jurídico celebrado por un representante cediéndose de las facultades otorgadas es ineficaz en relación al representado, no surte efectos para el representado, entonces lo que se puede plantear es la ineficacia del contrato, bien, ineficacia respecto a ROSA, no surte efectos para ROSA, conforme al 161, bien, entonces es lo que hay que tener en cuenta, dicho esto, 11, la respuesta sería C, bien, sería C, en este caso, el, ahora, en relación al mismo caso, dice, marque la respuesta C, correcta. El artículo 162, el siguiente, 161, el 161 señala, vuelvo a repetir, cuando el el representado, no surte efectos para el representado, a menos que 162, el representado, o la poderdante, ¿no?, el representado, posteriormente ratifica el acto, y al ratificar el acto jurídico, asume los efectos de ese acto jurídico. Entonces, el 162 permite la posibilidad que el representado, ratifique lo que el representante dice, lo que el representante celebró. Entonces, esa es la palabra, la ratificación. Bien. Entonces, la palabra no es confirmación, porque la confirmación es un término que se utiliza en los actos anulables. Y acá no es un caso de anulable, no. Solo dice que es anulable. Yo no debo presumir, inferir, deducir que es anulable. Si la ley dijera en el 161, dijera, el acto celebrado por el representante es anulable, perfecto, estaríamos ante un caso de anulabilidad. Pero no, el acto jurídico es ineficaz en relación al representado, no surta efectos para el representado. Eso dice 161. Por lo tanto, la palabra correcta, posteriormente, si es que el representado, por conveniencia, por cuestión de su costo-beneficio, y dice vamos asumir los efectos de ese contrato, ¿qué está haciendo? Ratificar el acto jurídico. Esa es la palabra correcta. Entonces, cuando dice, ah, no se puede firmar el acto que produce efectos desde su celebración, confirmar no es correcto, porque confirmar es respecto a un acto anulable. Segundo, cuando Rosa ratifica el acto jurídico celebrado por su cónyuge, los efectos producen a partir de la ratificación. Entonces, dice ahí, Rosa no puede ratificar el acto porque es un contrato nul. No, puede ratificar. Rosa puede ratificar el acto jurídico si considera a su cliente. Claro, ahí lo que va a tener que evaluar Rosa es si el que corresponde. El futuro es que está bueno el negocio, entonces probablemente lo ratifique. Rosa no necesita ratificar el contrato porque el contrato es válido. En este caso sí necesitaría ratificar, dado que es un exceso de facultades. Por lo tanto, la palabra, la alternativa correcta es C. Bien, C. En ese caso. Bien. Invalidez e ineficacia. Bueno, a ver, ¿cómo le digo esto? En el balotario, por ejemplo, del profa de este año, el último temario en la parte de derechos, la parte general de derechos civil, hay un tema que se llama que dice ineficacia estructural e ineficacia funcional. No, ese es el tema. La ineficacia estructural es lo que nosotros llamamos invalidez. Invalidez es que hay defectos en la estructura, en el origen, en la formación del acto jurídico. Hay problemas en la manifestación de voluntad, hay problemas en el fin, en la finalidad, en el objeto, en la formalidad. Entonces esa es la invalidez o llamado también ineficacia estructural y los supuestos de invalidez o ineficacia estructural es la nulidad y la anulabilidad. Y frente a la ineficacia estructural existe otra ineficacia que es la ineficacia funcional, que nosotros llamamos simplemente ineficacia, porque parte de la premisa que el contrato es válido, el acto estructuralmente está bien hecho, pero que sin embargo, por razones ajenas a su estructura, no surte efectos. Entonces, es propiamente la ineficacia. Y dentro de la ineficacia, el Código Civil regula distintos supuestos de ineficacia. La resolución de contrato es uno de ellos. La revocación de poder, por ejemplo, es otro de ellos. La condición que vimos hace un momento es otro de ellos. El mutuo disenso en tema de obligaciones es otro de ellos. El divorcio es otro de ellos. El divorcio disolviendo el vínculo material es otro de ellos. Todas esas figuras tienen en cómo dejar sin efecto un acto jurídico, pero todos parten también de algo en común, que el acto jurídico cuestionado es válido, estructuralmente bien hecho. El cuestionamiento no es en cuanto a su estructura. Esa es la diferencia entre invalidez e ineficacia. Si necesitan un préstamo de María, para tal efecto, suscriben un contrato de mutuo, una de las cláusulas establece que los deudores son solidarios. Al vencimiento, María cobra el íntegro de la deuda a Alberto y este paga. El acreedor pueda solicitar íntegramente el cumplimiento de la prestación a cualquiera de los deudores. En este caso, María le cobra a Alberto el íntegro y es totalmente correcto y válido. Dicho esto, la número 13. A. La solidaridad se presume, por lo tanto, no era necesario pagarla. Falso. La solidaridad tiene que pactarse expresamente. Porque si no se pacta expresamente, se entenderá que los deudores mancomunados. Y cuando son deudores mancomunados, María le cobra a Alberto solamente la parte proporcional a la deuda. Si la deuda fuera 60, María sólo le cobraría a Alberto 20, nada más, y lo demás tendrá que cobrarle a Luis y a Carlos. Entonces, la solidaridad tiene que pactarse, y es por eso que le da la posibilidad a la acreedora de dirigirse contra todos o contra cualquiera de ellos. B. Alberto no debió pagar el íntegro porque estaba obligado a una parte proporcional. Falso. Si fuera una parte proporcional, sería un deudor mancomunado, pero en este caso no era un deudor mancomunado, era un deudor solidario. Por lo tanto, está obligado respecto al total. María tiene que dirigirse contra todos los deudores. No tiene que dirigirse contra todos los deudores solidarios exigiendo el cumplimiento, eso tiene que dirigirse, no, no es, no es impetitivo, sí, pero también puede dirigirse contra cualquiera de los deudores solidarios. En este caso, el hecho que María se haya dirigido solo contra Alberto es válido, nadie podría cuestionar y decir que por qué no demanda a los demás, no es válido. Por lo tanto, si la alternativa C dijera, María puede dirigirse, por lo tanto, la C dice, tiene que dirigirse, imperativo, como si fuera la única posibilidad. Alberto tiene derecho a repetir contra los demás deudores solidarios, correcto, eso sí, el derecho de repetición del deudor que asume y paga la totalidad respecto a los otros. Es correcto, es correcto, por lo tanto, de, la alternativa de es la respuesta, de, de dedo, la respuesta de, de dedo. Alberto, al pagarle a María, Alberto se coloca en el lugar de María como acreedor respecto de los otros deudores. Esa es una subrogación. Esa es una subrogación. El hecho que Alberto, al pagar, se coloque en el lugar de María. María ya, aquí no hay nada que hacer con María. María ya está en su casa, feliz y contenta. Aquí el tema es lo que va a hacer Alberto con respecto de los otros deudores. Entonces, Alberto, respecto de los otros deudores, se ha colocado como acreedor. Entonces, se ha producido una subrogación. Ahora, esta es una subrogación. Cuando es un codeudor que asume la totalidad de la obligación y paga a su acreedor, esto es un caso de subrogación legal, es automático, es de pleno derecho. Esto no necesita pactarse, no necesita estipularse en el contrato y decir que si uno de los deudores paga, se subroga en calidad de acreedor y por lo tanto tiene derecho a repetir contra los otros deudores solidarios. No, esto no hay necesidad de aceptarlo, eso la ley lo señala. Es una subrogación legal, en pleno gesto, no es convencional, entonces es legal, la respuesta es B, de BB. Acá no tiene que ver nada con dación en pago, dación en pago es extinguir la obligación con una prestación diferente. Es decir, yo le debo a la doctora Elena, decir, ¿no?, 500 soles. Esa es la deuda que tengo con ella, ¿bien?, la deuda que tengo con ella. Entonces, yo le obligación de dar suma de dinero, ¿no? Ocurre que no tengo liquidez en este momento. Entonces, le digo a la doctora Elena, le digo, doctora, mire, no tengo liquidez, pero si usted me permite pagarle con clases, o sea, le dicto un cierto número de horas para poder pagarle lo que le debo. Entonces, ella acepta, porque esto tiene que ser convencional, tiene que ser por acuerdo. Entonces, ella acepta y dice, ya, perfecto, acepto. Entonces, eso es dación en pago, ¿no? Extinguir la obligación con una prestación distinta, ¿ya? Esa es dación en pago. Pago indebido es cuando uno paga por error, paga por error. Es decir, yo le debo a la doctora Elena, ¿no?, 500 soles, pero ocurre que ella me dicta su número de cuenta, ¿no?, número de cuenta, y, y bueno, todo por cierto, pero al momento de yo realizar la transferencia, me equivoco en el número y la transferencia va a otro número. Entonces, ahí hay un pago indebido, ¿no?, porque hay un error de mi parte de pagar algo a quien no corresponde. Entonces, eso es pago indebido. Entonces, tengo derecho a solicitar la restitución de lo que pagué indebidamente a la persona que lo recibió indebidamente, ¿no? Entonces, ese es pago indebido. Entonces, esto no tiene que ver con pago indebido, ¿no? Entonces, en este caso, se ha producido una subrogación legal, ¿ya?, subrogación legal, de pleno derecho. Acá no hay necesidad. El hecho que Alberto paga automáticamente se coloca en calidad de acreedor y, como acreedor, tiene el derecho de dirigirse contra los demás deudores, en ese caso. Bien, quince. En relación a la acción pauliana, señale la afirmación incorrecta. Precisar. Yo soy acreedor de la doctora Melina. La doctora Melina es mi doctora. Ella me debe diez mil soles. Es la deuda que tiene conmigo. Diez mil soles. Yo, en este momento, no hay problema porque el plazo de devolución es seis meses. El mes terminante, el primer mes, entonces el plazo que hemos pactado para la devolución del préstamo es en junio, en junio, todavía, en junio. Pero ocurre que me entero a fin de mes, en enero, que la propiedad que ella tenía sobre su casa ya no es suya, es decir, lo ha transferido a otra persona. Lo ha transferido al doctor Carlos, a él lo ha transferido, lo ha vendido al doctor Carlos. Entonces, yo, obviamente, ante esa situación, dado que mi deudora está transfiriendo sus bienes, eso me preocupa, eso me pone en alerta. ¿Y por qué me pone en alerta? Porque eventualmente, si espero hasta junio, probablemente todos los bienes que ella tiene ya los ha transferido y no hay bienes que embargar, porque son de otras personas. ¿Y qué pasa si a su vez estas otras personas también a su vez transfieren? Entonces, al final hay un riesgo de que la doctora Melina no me va a pagar, vencida la obligación, hay un riesgo de que no me va a poder pagar. Y en el caso eventual que llegado el momento solicite una medida cautelar, no voy a poder, no voy a poder, no se va a poder embargar porque no hay bienes que embargar, porque esos bienes ya no le pertenecen a ella sino a otras personas. Entonces, viendo el escenario, la acción pauliana es el mecanismo que tengo para solicitar la ineficacia de ese contrato. El término pauliano solicita la ineficacia del contrato, no la invalidez, no la anulabilidad, la ineficacia del contrato. Porque parte de la premisa de que el contrato celebrado es válido, desde ese punto de vista estructural, es válido. La compraventa o la donación puede ser actos onerosos o actos gratuitos, son válidos. Entonces, planteo la ineficacia. Solicito y le digo al señor, al juez, le digo, señor juez, aquí existe una obligación de la deudora y hay el riesgo, señor juez, que no me va a pagar porque no hay otros bienes libres de gravámenes acá y los bienes que tienen, que tiene aquí, este bien que le pertenecía lo ha transferido en propiedad al codemandado, que es Carlos. Por eso la acción pauliana se dirige contra todos aquellos quienes celebraron el contrato. Planteo la demanda contra mi deudora y contra el adquirente. Entonces, la acción pauliana. Solicito la ineficacia de ese contrato, señor, porque me causa perjuicio. Muy bien. Ahora, la parte demandada, la doctora Melina puede contestar y decir, señor juez, ¿de qué perjuicio habla el demandante? Es cierto, señor, que yo le debo diez mil soles y que le voy a pagar, me incido el plazo, que es seis meses. Quinto también, señor juez, que yo he transferido la propiedad de mi casa. Pero ¿en qué me afecta esta transferencia al demandante si aquí tengo otros bienes libres de grabables que tengo cómo probar, señor? Aquí están los documentos y, por lo tanto, usted puede ver que no hay ningún perjuicio. Esa deuda está plenamente garantizada. Entonces, el juez, quien tiene que probar la existencia de otros bienes, es la parte demandada, no el demandante. El demandante no tiene que probar eso. O sea, en ese sentido, usted demanda si tiene que probar eso. Entonces, es la carga de la prueba. Entonces, dicho eso, incumbe la alternativa A. Incumbe al acreedor, yo, la prueba sobre la existencia del crédito. ¿Qué es eso? Tengo que probar el crédito, señor. ¿Quién le prestó diez mil soles a la deudora para pagarse en seis meses? Eso incumbe, eso tengo que probarlo. Por supuesto, ¿no es cierto? Corresponde al deudor, la doctora Melina, o al tercero, el doctor Carlos, la carga de la prueba sobre la inexistencia del perjuicio. Claro, ellos tendrían que probar que no hay tal perjuicio, que el disalegamento es imprudible, que esa deuda esté plenamente en la deuda. Corresponde al deudor y al tercero, la carga de la prueba sobre la existencia de bienes libres suficientes para garantizar la satisfacción del crédito. Correcto, correcto. Y la obligación está sujeta a condición o plazo, en este caso, está sujeto a un pedazo de incumplentes. No se cumplen, y no se cumplen, no se puede interponer acción pauliana, falso, sí se puede plantear acción pauliana. Porque para plantear acción pauliana yo no tengo que esperar que venza los seis meses y recién ahí pedirle que me pague, y si no me paga recién plantear pauliana, no. Pero pauliana lo puedo plantear, si yo entro de que fines de enero no he realizado la transferencia de sus bienes a otra persona y yo en febrero o marzo planteo la demanda y no necesito esperar a que venza. Lo que tengo que probar, obviamente, es que esa transferencia me cause perjuicio, me perjudica. ¿Y en qué medida me perjudica? Me perjudica, señor, porque el riesgo de que no me va a pagar, porque no hay otros bienes que aseguren el piso. Entonces, eso consiste en la pauliana. Hay un plazo de dos años para plantear acción pauliana, desde el momento que uno toma conocimiento del acto jurídico celebrado por nuestro deudor. Bien, en ese caso, hay que tener en consideración. Un detalle más. Si mi deudora, la doctora Melina, le dona el bien al doctor Carlos, yo planteo acción pauliana en la vía sumarísimo, porque ahí solicito la ineficacia de un acto gratuito. Y ahí normalmente tengo las de ganar, porque yo tengo una obligación vigente, tengo que probar que hay una transferencia gratuita posteriormente y eso me causa perjuicio. Los demandados no prueban lo contrario y fundada la demanda, vía sumarísima, fundada la demanda. Y normalmente los acreedores ganan, pero en el supuesto que la doctora es medina, mi deudora le ve de compraventa. A lo que, carlos, ahí ya la cosa es diferente, porque ahí es difícil, porque es vía de conocimiento, porque ahí no basta con decir, yo tengo una obligación, señor juez, la deudora me debe diez mil soles, que está por vencer. Ya está bien. Eso me perjudica, esa transferencia compraventa me perjudica, señor juez, porque no hay otros bienes libres de gravámenes. Perfecto, hasta ahí correcto. Los demandados no prueban lo contrario, perfecto, pero además tengo que demostrar, y ahí viene lo difícil, tengo Tengo que demostrar la mala fe del adquirente, que el adquirente sabía, conocía perfectamente de la existencia de la obligación, lo cual es difícil probar eso, es complicado, por eso se tramita en conocimiento. Ese es lo, ese es, digamos, la, el, lo difícil de la acción, Pauline, cuando se trata de actos onerosos, porque ahí tienes que probar la mala fe de los adquirentes, en cambio, cuando se trata de actos gratuitos, ahí no interesa la buena o mala fe de los adquirentes, bien, entonces, aquí, como el quince me pide, señale la afirmación incorrecta, la respuesta es de, de dedo, incorrecta es de, de dedo. Porque dice, este, si la obligación está sujeta a condición o plazo, y todavía no se cumple, no se puede interponer acción por la, sí se puede plantear, no tengo que esperar a que venza todavía. En un proceso de obligación de dar suma de dinero, el demandante afirma que realizó un préstamo de dinero al demandado, le presté, ¿no? Y que éste no le paga. Claro, el demandante dice, señor juez, le presté diez mil y la demandada no me paga. Por su parte, el demandado afirma que ya pagó, el demandado afirma que ya pagó. Entonces, el punto controvertido es, bueno, según la teoría y la doctrina de la carga de la prueba, aquí se parte de la premisa que si el demandado dice ya pagó, está asumiendo que sí hubo préstamo. O sea, está aceptando implícitamente que sí, que el préstamo se realizó. Por lo tanto, el punto en controversia ya no sería el préstamo, porque el préstamo ya está aceptando que sí se le prestó. Bien, entonces, aquí la controversia no es el préstamo. Si el demandado dice, yo a Carlos le presté cinco mil soles y Carlos dice, ya lo pagué. Entonces, ese ya pagué, ¿qué presupone? Que sí se lo prestó. Por lo tanto, establecer como punto controvertido, determinar si se prestó o no, no, pues, ya no tendría sentido determinarlo. Si se prestó o no, ya no tendría sentido que el juez le dijera al demandante, acréditame el contrato del préstamo. No tendría sentido, porque si el demandado está afirmando que ya pagó, entiende implícitamente que sí hubo préstamo. En todo caso, aquí lo que hay que determinar, el punto controvertido es estrictamente el pago realizado por el deudor. Entonces, en ese sentido, vean ustedes en la teoría y en la doctrina de la carga probatoria, así se maneja la lógica, ¿no? Claro, en la práctica legal, en la realidad, evidentemente, los jueces a veces es determinar si se realizó el préstamo, además de determinar si se pagó, utilizan todo, ¿no? Pero no, pues, si nosotros queremos ser coherentes y lógicos en función de la teoría, diríamos que aquí el punto en controversia es el pago, es el pago, ¿bien? Esa es la idea. No el préstamo, el préstamo ya en cierta manera se acepta, ¿bien? A no ser que el demandado diga, yo pagué, pero el préstamo no fue eso, señor juez, ¿ah? El préstamo no fue por cinco mil, como dice el demandante, sino el préstamo fue por otra cantidad. Entonces, a menos que diga eso, ¿no? Pero acá no, él, si me afirma genéricamente que ya pagué, si yo le estoy pidiendo cinco mil y el otro dice, ya pagué, ¿qué pasa si quiero que le preste cinco mil? Entonces, aquí el punto controvertido es el pago realizado por el deudor. Eso sería concretamente el punto controvertido. Dieciséis, la respuesta es C. Dieciséis, la respuesta es C. Descartado plenamente la D, ¿no? Porque el préstamo y el pago realizado por el acreedor, o sea, pago realizado por el acreedor, descartadísimo, ¿no? ¿No es cierto? Entonces, la A decía, ¿el préstamo realizado por el acreedor? Sí. Alguien podría decir, pero no, pues, si el préstamo, entonces, ¿el pago dónde queda? En todo caso, la duda era entre B y C. Pero creo que el préstamo no es el punto en controversia, sino el pago. El pago realizado por el deudor. En relación al caso planteado, lo afirmado por el deudor es un hecho constitutivo, no, un hecho constitutivo es lo que se exige, no, lo que se exige, lo que, lo que los presupuestos de tu pretensión. Aquí quien plantea el hecho constitutivo es el demandante, el acreedor. Aquí hay un contrato celebrado, un préstamo realizado, entonces es un hecho constitutivo. Perfecto, no, en este caso el deudor no afirma un hecho constitutivo. Un hecho invalidativo tampoco, no está diciendo ese contrato no es, no vale o ese contrato tiene defectos, no está diciendo en absoluto eso, ¿no? Si dijera, ese contrato no es válido, señor, o ese contrato no existe, bueno, podría decir, hay un hecho invalidativo. Un hecho extintivo, bueno, el pago es una forma de extinción de obligaciones, por lo tanto, el pago es un hecho extintivo, ¿no? Un hecho impeditivo, es decir, señor, esto no se puede ver en esta vía porque hemos pactado una cláusula de un acto de arbitraje, un convenio arbitral, por lo tanto es un hecho impeditivo, o sea, no se puede ver, claro, sería mediante una excepción en nuestra legislación, eso sería un hecho impeditivo. En consecuencia, lo afirmado por el deudor sería un hecho extintivo. Bien, un hecho extintivo. Perfecto, 16, 17. 18, dice, en relación a la muerte presunta, señale verdadero o falso. Se declara la muerte presunta cuando hayan transcurrido 10 años desde las últimas noticias del desaparecido. Correcto, es un supuesto de muerte presunta, es un supuesto correcto. Se declara la muerte presunta cuando hayan transcurrido 5 años desde las últimas noticias del desaparecido. Si este tuviera más de 80 años, correcto, es otro supuesto en la cual se puede declarar muerte presunta, ¿no?, entonces, por la edad, si tiene más de 80 años, basta 5 años, ¿no?, se declara la muerte presunta cuando hayan transcurrido 2 años, si la desaparición se produjo en circunstancias constitutivas de peligro de muerte, correcto también, correcto también, en ese caso es verdadero, eso es el ejemplo clásico del número tres, es el caso de los terremotos, lo que pasó en Pisco en el año 2008, donde hubo desaparecidos y obviamente después no se ubicaron a personas y su desaparición fue en circunstancias de peligro de muerte, caso un terremoto, puede ser un caso",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4514.7,
+        "end": 6748.4
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "transcript": "una inundación, caso un terremoto, una avalancha, un huaico, en estas circunstancias. Entonces, ahí se produce eso. Y el último,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6747.57,
+        "end": 6760.5
+      }
+    },
+    "12": {
+      "pdfNote": "CASO Luis, Alberto y Carlos solicitan un préstamo de María. Para tal efecto suscriben un contrato de mutuo. Una de las cláusulas establece que los deudores son solidarios. Al vencimiento, María cobra el íntegro de la deuda a Alberto y éste paga."
+    },
+    "18": {
+      "transcript": "obviamente, si ya las tres son verdaderas, ya la alternativa C es la correcta. Se declara la muerte presunta cuando exista certeza de la muerte sin que el cadáver sea encontrado o reconocido. El ejemplo clásico de ese último número es el caso que pasó con los jugadores de Alianza Lima en el año 1987, donde había certeza de la muerte de algunos jugadores, pero que no se encontró el cadáver. Por ejemplo, de este joven, me acuerdo de Tomasini, Tomasini, no se le encontró el cadáver, pero ahí obviamente hubo certeza de la muerte, porque subió el avión, o sea, en ese sentido, claro que estaba dentro de los pasajeros, ¿no? Entonces, ahí también hay muerte, presunto. Entonces, la respuesta es C, verdadero, verdadero, verdadero, verdadero. Bien, entonces, verdadero.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6760.5,
+        "end": 6823.5
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "transcript": "Diecinueve dice, en relación al décimo pleno casatorio civil, constituye precedente judicial vinculante. Uno, cuando el medio de prueba es extemporáneo, o no fue admitido por rebeldía, el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. Eso sí es un precedente judicial, muy discutible, por cierto, ¿no?, porque usted entiende a un rebelde, ¿no?, este, presenta pruebas posteriormente, la regla es que no debería admitirse, ¿no? Porque ya pasó la oportunidad para ofrecer medios de prueba. Si nosotros quisiéramos ser en estricto, aplicar la regla de la preclusión, ¿no?, que está, que hablamos al inicio de la clase de hoy, entonces, la idea es que si un rebelde, habiendo sido válidamente notificado, no contesta la demanda y posteriormente ofrece pruebas, lo correcto un juez lo retira. Lo correcto es que el juez diga no se admite porque ya pasó la oportunidad, pasó el momento, es lo correcto. Sin embargo, aún así, la Corte Suprema en este décimo pleno casatorio ha dicho que el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. Por lo tanto, ahora viene el tema de que un cliente viene y me dice, doctor, ya pasó la oportunidad, Ya pasó el tiempo para contestar la demanda, ¿podemos presentar pruebas? Pues presentemos las pruebas. Y si nos rechazan, doctor, no hay problema si nos rechazan, porque al final, el décimo pleno casatorio dice, el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. Entonces, ahí viene el tema, ¿no? O sea, podemos presentar pruebas en cualquier momento, lo cual es muy discutible. Me parece que ya llegará la flexibilización de todo y que al final ya se trastoca mucho el proceso, ¿eh? Se trastoca, ¿no? En aras de qué, de la verdad, de la justicia, me parece que ya demasiado, ¿no? Igual pasa con las pruebas extemporáneas. Ustedes saben que ofrecer pruebas extemporáneas tiene que ser, pues, bajo ciertos supuestos, ¿no? Bajo ciertos requisitos que prevé el 429 del Código Procesal Civil. Pero, ¿qué pasa si yo ofrezco prueba extemporánea que no cumple lo previsto en el 429? El juez me lo rechaza, válidamente rechazado, bien rechazado, pero bueno, el pleno dice, al final, señor juez, usted deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. Entonces, al final, ¿en qué quedamos? Entonces, ya la regla de la preclusión, que es una regla que era parte importante en el proceso civil, parte esencial en el proceso civil, ahora prácticamente pasa a segundo plano. Entonces, me parece que ahí creo que es muy debatible este tema. Pero lo concreto, doctores, más allá de las opiniones que uno pueda tener, lo concreto es que sí está como precedente vinculante. El uno es precedente vinculante. Entonces, dos, la sala superior y jueguen, cuando ya encontraron el uno, jueguen con las alternativas. Entonces, no puede ser el dos, porque dos, el, no puede, perdón, no puede ser la A, porque la A dice dos y tres son precedentes judiciales. Entonces, ¿dónde está el uno? El uno sí es precedente judicial, entonces la A no puede ser. ¿Puede ser la B? Claro, si es que todos son. Ninguno está descartado, porque si la uno ya es precedente, la A y C descartado. ¿Puede ser D? Claro, solo uno. Perfecto. Vamos a ver, entonces, traten de jugar, porque en un examen de concurso público el tiempo corre y a veces es importante también tener en cuenta las alternativas, ¿ok? Tener el sentido ahí, manejar muy bien el tema. Entonces, la sala superior en la resolución que programa la vista de la causa, en la resolución, porque la prueba de oficio puede no ser sólo en primer grado, sino también en segunda instancia, ¿bien? Puede ser en primera o en segunda instancia. Se discute mucho en la doctrina respecto a prueba de oficio en segunda instancia, por el tema de la pluralidad de instancias, pero es una opinión. Lo concreto es que se permite. En ese sentido, en el caso hay que tener en consideración que aquí la prueba de oficio se puede dar en segunda instancia. Lo dice el 194 del Código Procesal Civil, pero también lo dice el décimo pleno casatorio. Entonces, en segunda instancia. Entonces dice la sala superior en la resolución que programa la vista de la causa. Hay una resolución, dice se programa vista de la causa para tal fecha. Indicará la posibilidad de prueba de oficio. Correcto. Ahí tiene que indicar la posibilidad de prueba de oficio sometiéndola al contradictorio al debate, no sometiéndolo al debate. El contradictorio es importante en la audiencia de la vista de la causa. Eso es correcto. Sí, eso es precedente judicial también. Sí, también es precedente judicial en ese caso. Entonces uno y dos son precedentes judiciales. Claro que sí. Entonces. No puede ser A porque está descartando uno. No puede ser C porque ninguno. Acá ya hay dos. No puede ser D porque dice solo es uno. No. Entonces la respuesta ya la encontré. Todos son precedentes judiciales sin necesidad de ir al número tres. Ahí tiene que tener en cuenta usted. Pero la tres dice, cuando procede la apelación contra la resolución que ordena la prueba de oficio, ¿cuándo procede? Porque en principio la resolución que ordena la prueba de oficio es inimpugnable, ¿ya? Pero el elemento número 194 dice, y lo leo para ustedes, dice, ya, dice, este, 194. En la parte pertinente nada más lo voy a leer, ¿ya? Dice, la resolución que ordena las pruebas de oficio, este, deben estar debidamente motivada bajo sanción de nulidad. Siendo esta resolución inimpugnable, siempre que se ajuste a los límites establecidos en la Constitución. Dice, la resolución que ordena las pruebas de oficio, este, deben estar debidamente motivada bajo sanción de nulidad. Dice, la resolución que ordena las pruebas de oficio, este, deben estar debidamente motivada bajo sanción de nulidad. Dice, la resolución que ordena las pruebas de oficio, este, deben estar debidamente motivada bajo sanción de nulidad. Dice, la resolución que ordena las pruebas de oficio, este, deben estar debidamente motivada bajo sanción de nulidad. El pleno establecido en el 194, de lo contrario, se puede apelar. Por eso, el pleno dijo, cuando proceda la apelación contra la resolución que ordena la prueba de oficio, se concederá un sin efecto suspensivo, continuará el proceso y con calidad de diferido. Entonces, eso tendrá que ser resuelta conjuntamente con la apelación de la sentencia. Entonces, en ese aspecto, también es precedente. También lo ha dicho el pleno casatorio, el décimo como precedente judicial. Entonces, la respuesta es B de BB. Todos son precedentes judiciales en ese caso. Normalmente los exámenes del profa son 40 aproximadamente, normalmente son 40, ¿no? Ahora, el tiempo que te dan, eso sí, creo que el tiempo no estoy tan enterado del tiempo que te da, pero usualmente son entre 40 preguntas. Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso, quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello, hay que señalar que cuando hay codemandados, si los dos no contestan la demanda, si las dos personas no contestan la demanda y el juez la declara rebelde, en un caso de obligaciones,",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 6823.55,
+        "end": 7349.24
+      },
+      "conflict": {
+        "key": [
+          "B",
+          "D"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "transcript": "ahí sí podríamos decir que el juez esté declarada la rebeldía de las dos, el juez pronunciará sobre el saneamiento del proceso, revisará las condiciones de la acción y los presupuestos procesales, y si lo declara saneado, procederá a expedir sentencia. En el caso de que las dos fueran rebeldes, podría pasar eso. Eso es juzgamiento anticipado del proceso. El juez puede hacer juzgamiento anticipado del proceso en caso de rebeldía, pero en el caso que las dos sean rebeldes. Si uno contestó, no puede ser. No puede ser. Si uno contestó, ya no. Tendrá que continuar el proceso en su trámite regular. Falso uno. Declarada la rebeldía de María causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda. En principio, si las dos no contestan, las dos fueran rebelde, también ahí se producirá esa presunción. Se presume, ¿verdad?, los hechos. No se presume, ¿verdad?, los hechos de la demanda. Eso sí sería ahí. Pero si contesta uno, no, ahí no hay nada que presumir. Ahí no hay nada que presumir. El juez continuará el trámite regular y resolverá al final en base a las pruebas y las afirmaciones de las partes. Entonces, ahí hay que tener en cuenta. Y aquí hay un error en la 2, es falso, no solamente porque solo declaran rebelde a María, sino que dice relativa de verdad del petitorio. No, aquí la verdad del petitorio no, la verdad de los hechos de la demanda. Es lo que se presume verdad. Entonces, por esa razón, este, cuando uno contesta la demanda, ya no hay nada que presumir, ¿no? No, no se no se podría producir juzgamiento anticipado. El proceso va a continuar en su trámite regular. María, al tener la calidad de rebelde, se puede incorporarse proceso en cualquier momento. Bueno, ahí el incorporar sería la palabra correcta, pero ya, entendamos que se puede incorporar el proceso en cualquier momento sujetándose al estado en que ésta se encuentra, sujetándose al estado en que ésta se encuentra. Eso es correcto, es correcto. Eso sí, se puede presentar en cualquier momento sujetando al estado en que ésta se encuentra. Es lo que dice la ley. Imagínese usted que ya no puede hacer lo que pudo haber hecho si se hubiera presentado oportunamente, ¿no? Entonces, eso es lo que dice la ley en la rebeldía. Sin embargo, lo que dijimos hace un rato, el décimo pleno casatorio dice, el rebelde puede ofrecer pruebas en cualquier momento, y aun cuando sea rechazada inicialmente, el juez tendrá su pertinencia, su relevancia, y de ser relevante y pertinente, admitirla de oficio, al final, no. Entonces, es lo que dice el décimo pleno casatorio. En consecuencia, señale verdadero o falso, es falso, falso, verdadero. Falso, falso, verdadero. La D, la respuesta en ese caso. Muy bien. Entonces, las respuestas,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7349.44,
+        "end": 7559.34
+      },
+      "conflict": {
+        "key": [
+          "B",
+          "D"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    }
+  },
+  "ranking": null,
+  "duration": 7863.066125,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "markdown"
+  ],
+  "note": "Verificación cruzada: 4 claves, 12 textos y 12 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 1, 19, 20. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1281 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 7, 12, 13, 14, 15, 16, 17. Extractos vinculados con la grabación: 13 de 20. Tramos por vincular: 7, 12, 13, 14, 15, 16, 17. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.406 s, extracción 0.077 s, transcripción 0.036 s, análisis 1.69 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T10:12:58.611Z",
+    "timings": {
+      "lectura": 0.406,
+      "extraccion": 0.077,
+      "transcripcion": 0.036,
+      "analisis": 1.69,
+      "total": 2.2
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 9,
+      "failed": 0,
+      "windows": 9,
+      "total": 1281,
+      "gaps": 1
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}

@@ -1,0 +1,1646 @@
+# Fuentes · 8) Simulacro Civil (13-02-25)
+
+## Clase transcrita
+
+- **0.00–22.18 s** Buenas noches, doctores, doctoras, buenas noches. Vamos a iniciar la el simulacro programado
+- **22.18–22.54 s** para el
+- **22.54–27.56 s** día de hoy. Sin más preámbulo, comenzamos.
+- **30.00–50.89 s** Número 1 señala que, dice lo siguiente, Juan, Pedro y Felipe se han obligado solidariamente a
+- **50.89–53.08 s** pagar la suma de 500.000.
+- **53.08–59.20 s** Si Pedro fallece, dejando, si Pedro fallece,
+- **59.20–65.48 s** dejando, si Pedro fallece, dejando como herederos a sus tres hijos, señale lo que corresponde.
+- **65.48–72.96 s** Entonces, por lo tanto, en eso hay que tener presente. Que Pedro fallece, uno de los deudores
+- **72.96–74.56 s** solidarios fallece.
+- **74.56–85.70 s** Hay que, en principio, voy a ir explicando conforme vamos explicando las alternativas, ¿bien?
+- **85.70–92.42 s** La alternativa A dice, la deuda no es transmisible a los herederos.
+- **92.42–100.46 s** No, falso, ¿no? Obviamente, por regla, siempre hay que partir de la regla, ¿no?
+- **100.46–112.94 s** Y la regla es que las obligaciones son transmisibles, las obligaciones se transmiten a los herederos.
+- **112.94–114.98 s** Esa es la regla, ¿no?
+- **115.70–121.24 s** Salvo que se trate de obligaciones personalísimas, ¿no?
+- **122.90–133.22 s** Intuito persona, obligaciones que sean celebrados bajo la calidad de la persona, bajo las cualidades,
+- **134.54–140.36 s** como puede ser un contrato celebrado con un artista, con un escultor, con un escritor.
+- **141.12–145.36 s** Entonces, en cuyo caso, obviamente, las obligaciones no son transmisibles.
+- **145.70–152.50 s** Pero, en este sentido, la regla, la regla es que las obligaciones son transmisibles y tratándose
+- **152.50–155.70 s** de suma de dinero, más, ¿no?
+- **155.70–162.70 s** Entonces, por lo tanto, cuando dice, ah, la deuda no es transmisible a los herederos, es falso.
+- **162.70–166.70 s** Sí es transmisible, ¿ok?
+- **166.70–173.79 s** La siguiente dice, la deuda se divide entre los herederos en proporción a sus participaciones
+- **173.79–175.70 s** en herencia.
+- **175.70–191.39 s** Eso es verdad. ¿Por qué? Porque en principio sus tres hijos asumen la obligación. Pero no es
+- **191.39–200.67 s** que asumen la misma calidad que Pedro. Porque si asumieran la misma calidad de Pedro, imaginemos
+- **200.67–205.68 s** que los hijos sean solidarios, significaría que los hijos sean solidarios.
+- **205.70–215.84 s** que el acreedor le puede exigir a cualquiera de los hijos los 500 mil a cualquiera de los hijos
+- **215.84–226.61 s** si es que si es que decimos que los hijos adquieren la misma calidad que el papá el papá que
+- **226.61–234.78 s** era un deudor solidario entonces los hijos asumen la misma calidad no no asumen la misma
+- **234.78–235.34 s** calidad
+- **235.70–243.84 s** entonces qué quiere decir eso que lo justo y lo equitativo es que si bien la
+- **243.84–252.16 s** obligación se transmite a los hijos los hijos lo asuman en función a la
+- **252.16–259.12 s** proporción a su participación en la herencia creo que es lo correcto si los
+- **259.12–265.68 s** hijos adquieren igual cantidad de bienes en la herencia tendría que establecer
+- **265.68–280.78 s** se establece la norma. Artículo 1187 del Código Civil regula eso. Que en caso de un deudor
+- **280.78–288.22 s** solidario fallece, la obligación se transmite a los herederos, pero los herederos asumirán en
+- **288.22–295.66 s** la proporción en función a la participación que tienen en la herencia. En consecuencia,
+- **295.66–305.15 s** B es correcto. ¿Se puede demandar sólo a uno de los herederos exigiéndole el íntegro de la deuda?
+- **305.15–305.38 s** No,
+- **305.38–316.86 s** no, eso sería en la hipótesis que los hijos de Pedro asuman la misma calidad que Pedro,
+- **316.86–325.06 s** y no es así, no asumen la misma calidad que Pedro, no son solidarios, son deudores, sí,
+- **325.64–331.14 s** pero dejan de ser solidarios. Ellos no son solidarios. El papá era solidario, ellos no.
+- **332.06–340.60 s** Bien, entonces, en eso no podría pasar. Imagínense, ¿no?, que a uno de los hijos le exigimos el
+- **340.60–341.62 s** pago de todo.
+- **342.36–345.56 s** No, pues, no, no sería justo, no sería equitativo.
+- **347.48–353.86 s** ¿Sólo Juan y Felipe pueden ser demandados? No, es verdad que Juan está vivo, Felipe también
+- **353.86–354.50 s** está vivo.
+- **355.62–360.98 s** Y los hijos de Pedro, obviamente, también son responsables.
+- **361.92–367.00 s** Entonces, el acreedor tiene el derecho de dirigirse contra cualquiera.
+- **367.60–372.99 s** En el caso, el acreedor tiene el derecho de dirigirse contra Juan, si quiere, exigiéndole el
+- **372.99–375.52 s** total, 500.000, que es un deudor solidario.
+- **376.44–381.34 s** El acreedor tiene el derecho de irse contra Felipe, si quiere, porque es un deudor solidario.
+- **381.34–385.60 s** Y como Pedro ha fallecido, entonces, vamos...
+- **385.60–388.26 s** Vamos a exigirle a los hijos de Pedro, también es posible.
+- **388.94–394.57 s** Pero claro, ahí cambia la figura, porque ahí los hijos de Pedro asumirán la responsabilidad en
+- **394.57–398.42 s** proporción a su participación en herencia, ¿no?
+- **398.88–400.56 s** Ahí cambia la cuestión.
+- **401.50–407.78 s** Entonces, dicho esto, en la número uno, la respuesta es la B de bebé.
+- **408.88–410.34 s** B de bebé.
+- **411.56–415.30 s** ¿Ya? Entonces tengan presente eso en ese sentido, ¿ya?
+- **415.58–434.00 s** Número 2. Alberto convive desde hace diez años con Rosa, siendo que Rosa se percata que Alberto
+- **434.00–445.56 s** le es infiel, dado que mantiene relaciones sexuales con tercera persona heterosexual, por lo
+- **445.56–453.56 s** por adulterio y como pretensión subordinada, teniendo en ambas causales medios probatorios
+- **453.56–465.76 s** idóneos, conducta de sonrosa. Lo primero, aquí la palabra clave es la convivencia.
+- **466.78–475.54 s** Conviven. Por lo tanto, no, por ninguna parte del caso, me habla de matrimonio. Bien, no
+- **475.54–479.74 s** hay una, una, no son cónyuges. Bien, me
+- **479.74–481.96 s** habla de una convivencia, pero no me
+- **481.96–485.88 s** habla de matrimonio. Por lo tanto, si no
+- **485.88–488.76 s** hay matrimonio, no se puede demandar
+- **488.76–492.54 s** divorcio. Bien, porque en todo caso sería
+- **493.30–496.54 s** una demanda por petitorio jurídicamente
+- **497.28–501.76 s** imposible, en cuyo caso la demanda sería
+- **501.76–504.54 s** declarada improcedente, por petitorio
+- **505.52–515.52 s** jurídicamente imposible, ¿no?, la demanda de divorcios se plantea respecto de un matrimonio, no
+- **515.52–526.90 s** de una convivencia, ¿no?, en consecuencia, no sería posible. En ese sentido, la demanda debe
+- **526.90–535.50 s** ser declarada improcedente, por petitorio jurídicamente imposible, esa es la respuesta. Bien,
+- **535.50–541.92 s** a veces el asunto... Ahora, en el caso eventual que fuera un matrimonio, porque la última
+- **541.92–542.62 s** alternativa
+- **542.62–547.06 s** dice la demanda debe ser declarada inadmisible por indebida acumulación de pretensiones,
+- **547.94–565.48 s** en el supuesto caso que sea un matrimonio, que sea un matrimonio y se solicite divorcio por una
+- **565.48–570.58 s** conducta deshonrosa. Es posible acumular, es posible acumular, es posible plantear una
+- **570.58–576.58 s** causal como pretensión principal y la otra causal como pretensión subordinada. En la
+- **576.58–583.08 s** práctica judicial se da eso, se da, se presenta, ¿no? Entonces es posible hacer, no habría
+- **583.08–589.72 s** una indebida acumulación de pretensiones si es que obviamente se está en el caso de
+- **589.72–595.46 s** un divorcio, ¿no? Pero como en este caso no estamos hablando de un matrimonio, lo que
+- **595.46–603.18 s** se está planteando es jurídicamente imposible. La demanda debería ser improcedente. En consecuencia,
+- **603.62–609.06 s** la número 2 es C, concretamente. Muy bien, siguiente lucha.
+- **611.92–624.76 s** El artículo que mencioné en la número 1 es el artículo 1187, en la pregunta número 1187.
+- **625.46–628.16 s** Esa es, digamos, la disposición en ese caso.
+- **631.30–636.50 s** Víctor y Carlos son copropietarios de un bien inmueble.
+- **637.84–641.94 s** Tiempo después de haber adquirido el bien, Carlos
+- **643.08–646.54 s** tiene una propuesta de trabajo en el exterior.
+- **647.78–651.76 s** Por ello, quien se queda en posesión del bien es Víctor.
+- **652.76–654.82 s** Han pasado más de diez años
+- **654.82–659.76 s** y Víctor decide interponer una demanda de prescripción adquisitiva,
+- **660.40–665.46 s** señalando que tiene una posesión pacífica, pública, continua y como propietario
+- **666.10–670.20 s** y que le permita adquirir la propiedad respecto a la totalidad del bien.
+- **671.68–675.74 s** Bien, entonces es una demanda de prescripción adquisitiva
+- **675.74–679.08 s** interpuesta por un copropietario.
+- **680.92–684.18 s** Al respecto, hay que recordar
+- **684.82–688.16 s** lo que está previsto en el Código Civil.
+- **689.26–692.48 s** Hay una norma específica sobre este tema
+- **692.48–697.28 s** y es el artículo que está en copropiedad.
+- **699.12–704.48 s** El artículo 985 señala,
+- **706.28–706.88 s** dice,
+- **708.44–712.62 s** la acción de partición es imprescriptible.
+- **712.62–718.36 s** Hasta ahí no tiene que ver con este tema, ya, no tiene que ver, esa primera parte del artículo
+- **718.36–729.27 s** 985 no tiene que ver con esto, pero a continuación dice, y ninguno de los copropietarios ni sus
+- **729.27–736.22 s** sucesores pueden adquirir por prescripción los bienes comunes, o sea, ningún copropietario ni
+- **736.22–736.24 s** sus sucesores pueden adquirir por prescripción los bienes comunes, o sea, ningún copropietario
+- **736.24–745.54 s** O sea, ningún copropietario ni sus sucesores pueden adquirir por prescripción el bien común.
+- **745.54–751.08 s** Entonces, hay un impedimento legal, hay un impedimento legal.
+- **751.08–753.82 s** ¿Y esto por qué?
+- **753.82–761.62 s** Porque se entiende la posibilidad que para ser copropietario no necesitas estar físicamente
+- **761.62–763.90 s** en el bien.
+- **763.90–768.52 s** No necesitan que todos los copropietarios estén físicamente en el bien.
+- **768.52–771.94 s** Puede uno estar físicamente en el bien.
+- **771.94–778.20 s** Puede los otros no estar físicamente en el bien, pero aún así hay copropiedad.
+- **778.20–781.78 s** Entonces, no sería razonable.
+- **781.78–786.06 s** Que el ordenamiento jurídico permita.
+- **786.06–791.56 s** Que si bien yo siendo copropietario no me obliguen a estar en posesión, pero.
+- **791.56–797.50 s** Pero el no estar en posesión le permita al otro adquirir el bien por prescripción adquisitiva.
+- **797.50–805.72 s** Sería una contradicción, sería una falta de coherencia en el ordenamiento permitir eso, porque
+- **805.72–807.80 s** para ser copropietario.
+- **808.98–812.94 s** No tienes que estar físicamente en el bien.
+- **814.04–815.78 s** Lo importante es el título.
+- **817.12–820.22 s** Puede uno estar en el bien físicamente, el otro no.
+- **821.26–829.98 s** No hay problema, hay copropiedad igual, porque lo importante en la copropiedad es la parte alícuota
+- **829.98–835.14 s** que tenemos derecho, el porcentaje que tenemos derecho.
+- **835.14–843.49 s** Eso es lo importante. Estar físicamente todos bien puede ser, no hay problema, pero si uno está
+- **843.49–845.68 s** y el otro no está, también no hay problema.
+- **845.68–850.96 s** Hay copropiedad igual. Entonces ese es el asunto acá.
+- **850.96–858.90 s** El legislador lo que ha querido es una prohibición expresa, legal, en la que no se puede pues
+- **858.90–867.10 s** ningún copropietario, y lo dice tajantemente, ningún copropietario ni sus sucesores pueden adquirir
+- **867.10–872.10 s** el bien por prescripción adquisitiva del bien común, la totalidad.
+- **872.10–874.62 s** Entonces eso no es posible.
+- **874.62–880.66 s** Muy bien, dicho esto, Víctor no puede adquirir el bien por prescripción.
+- **880.66–886.78 s** Sí, es verdad. Esa es la respuesta. Víctor no puede adquirir el bien por prescripción.
+- **886.78–892.16 s** Víctor sí puede adquirir el bien común por prescripción. No, eso no es correcto.
+- **892.16–897.02 s** Víctor sí puede adquirir el bien común por prescripción, siempre que sea la de buena
+- **901.93–906.18 s** buena fe, ni la precripción larga, que es la de mala fe, nada.
+- **907.18–911.20 s** Víctor, ¿sí puede adquirir el bien común por prescripción debido a que la copropiedad formada
+- **911.20–912.86 s** con Carlos ya se habría extinguido?
+- **912.86–915.38 s** No, por ningún lado se ha extinguido.
+- **916.12–922.86 s** El hecho de que uno ha mantenido la posesión y el otro no ha mantenido la posesión, eso no es
+- **922.86–927.60 s** una forma o mecanismo legal para extinguir la copropiedad.
+- **928.76–934.69 s** No hay nada. Una manera de extinguir la copropiedad es la partición, la división y partición.
+- **934.69–936.42 s** Eso es extinguir la copropiedad.
+- **936.84–940.20 s** O cuando los copropietarios vendan el bien a un tercero
+- **940.60–943.98 s** y se distribuyan lo que le corresponde a cada uno.
+- **944.48–948.38 s** O cuando uno de los copropietarios le vende al otro su derecho.
+- **948.64–953.04 s** Bien, son maneras, pero en este caso ninguna de esas maneras nos manifiesta.
+- **953.04–957.90 s** Entonces yo no puedo entrar a una cuestión que el caso no me lo plantea.
+- **958.38–962.14 s** Y entonces no hay una extinción de la copropiedad.
+- **962.68–965.84 s** El hecho de no estar en posesión del bien
+- **966.50–969.54 s** hace una buena cantidad de años
+- **970.10–972.10 s** de uno de los copropietarios
+- **972.56–976.16 s** no es una causa para extinguir la copropiedad.
+- **976.74–978.24 s** La copropiedad se mantiene.
+- **978.90–983.10 s** Bien, entonces, dicho esto, tres, la respuesta es A.
+- **984.60–986.10 s** La respuesta es A.
+- **996.16–1012.08 s** Si Pedro fallece dejando como herederos a sus hijos, la deuda se dividiría entre los seres en
+- **1012.08–1025.82 s** proporción, la deuda se dividiría entre los seres en proporción, la deuda se dividiría entre
+- **1025.82–1026.78 s** la herencia.
+- **1030.78–1036.70 s** Bueno, yo puedo aceptar, doctora Consuelo, que la redacción no sea la más perfecta,
+- **1036.80–1039.14 s** pero de ahí a que genere confusiones creo que no.
+- **1039.78–1043.24 s** Creo que eso de generar confusiones me parece que no.
+- **1043.36–1048.57 s** Claro, el hecho de que la deuda a los herederos van a asumir en función a la proporción que
+- **1048.57–1048.92 s** tienen.
+- **1049.90–1055.48 s** ¿No? Eso creo que ahí no habría ninguna confusión respecto de otras alternativas.
+- **1055.48–1063.28 s** Ahora que la redacción puede cuestionarse de un punto de vista gramatical o semántico, es
+- **1063.28–1075.84 s** ¿no? Es posible. El vehículo de X conducido por A iba a excesiva velocidad. Por ello,
+- **1075.84–1083.58 s** no puede evitar colisionar con tres vehículos estacionados en la vía pública de propiedad de
+- **1083.58–1092.26 s** W, Y y Z, respectivamente. Posteriormente, los tres afectados se ponen de acuerdo para
+- **1092.26–1101.44 s** presentar una sola demanda y exigir a X los indemnice. En relación al caso planteado señale
+- **1101.44–1105.28 s** la afirmación incorrecta.
+- **1107.08–1114.18 s** Este es un es... este es un ejemplo, este es un ejemplo
+- **1114.18–1123.32 s** de lo que es un litis consórcio, donde los tres afectados
+- **1123.50–1130.64 s** interponen la demanda de indemnización, los tres. Entonces es un litis consórcio.
+- **1131.44–1139.44 s** Pero como este litis consórcio nace de la voluntad de los mismos afectados,
+- **1139.44–1149.94 s** porque nadie los obliga, nadie ordena que los tres tienen que estar presentes en la demanda
+- **1149.94–1151.44 s** como demandantes,
+- **1151.44–1157.44 s** sino esto depende estrictamente de la voluntad de ellos,
+- **1157.44–1163.44 s** porque ellos deciden voluntariamente interponerla.
+- **1163.44–1172.44 s** Este es el ejemplo de un litis consorcio facultativo que el Código Procesal Civil regula.
+- **1172.44–1181.44 s** Este litis consorcio facultativo también se le conoce como litis consorcio voluntario,
+- **1181.44–1186.44 s** voluntario en ese sentido, un litis consorcio facultativo,
+- **1186.44–1195.12 s** o litis consorcio voluntario, ¿por qué voluntario? porque depende de la voluntad de los tres
+- **1195.12–1195.44 s** afectados.
+- **1195.44–1208.44 s** Tan es así, que si ellos quisieran o deciden hacer sus procesos individualmente separados,
+- **1208.44–1215.44 s** cada uno hacer su propio proceso, también lo pueden hacer.
+- **1216.44–1224.76 s** También lo pueden hacer. Nadie podría cuestionar su proceso de Y contra X diciéndole que tendrían
+- **1224.76–1230.44 s** que venir todos para que el proceso sea válido. Nadie.
+- **1231.44–1239.45 s** Porque así como lo pueden hacer individualmente, han decidido de manera voluntaria hacerlo de
+- **1239.45–1241.44 s** manera conjunta.
+- **1242.44–1246.44 s** Entonces, cuando eso pasa, es un litis consorcio facultativo.
+- **1247.44–1249.44 s** Entonces, no es un litis consorcio necesario.
+- **1250.44–1264.56 s** Porque si fuera necesario, significaría que X, este, W, Y y Z obligatoriamente tendrían que
+- **1264.56–1265.44 s** interponer la demanda.
+- **1266.44–1269.44 s** Obligatoriamente tendrían que ir los tres a un proceso.
+- **1270.44–1271.44 s** Eso sería un litis consorcio facultativo.
+- **1273.44–1274.44 s** Pero en este caso no.
+- **1275.44–1276.44 s** No, ¿por qué?
+- **1276.44–1282.02 s** Porque así como se permite que los tres presenten la demanda, se permite la posibilidad que
+- **1282.02–1284.44 s** cada uno vaya con su propia demanda.
+- **1285.44–1291.88 s** Incluso se permite la posibilidad que W y Y presenten una sola demanda y Z vaya solo en otra
+- **1291.88–1293.44 s** demanda.
+- **1294.44–1298.44 s** Entonces, al final decidieron los tres ir en la misma demanda.
+- **1299.44–1306.44 s** Eso es un litis consorcio facultativo o litis consorcio voluntario.
+- **1306.44–1316.60 s** Bien, entonces, en ese sentido, la alternativa B de la número 4 está descartada, descartado la
+- **1316.60–1317.44 s** alternativa B.
+- **1317.44–1327.44 s** Entonces, ahora, en un litis consorcio facultativo como este caso,
+- **1327.44–1337.52 s** hay tres demandantes, tres demandantes, pero así como hay tres demandantes, tres sujetos demandantes,
+- **1339.12–1348.08 s** cada uno tiene su pretensión, es decir, hay tres pretensiones, cada uno tiene su propia pretensión,
+- **1349.44–1357.44 s** bien, cada uno tiene su propia pretensión, entonces más allá que el hecho que motiva el caso,
+- **1357.44–1368.74 s** es el mismo. La pretensión de W es la pretensión de Y, la pretensión de Z es autónoma, cada uno
+- **1368.74–1379.22 s** maneja una pretensión autónoma. Tan es así que el abogado que asume el caso de los demandantes
+- **1379.22–1379.38 s** va
+- **1379.38–1386.36 s** a tener que redactar la demanda y en esa demanda establecer claramente cuánto es lo que está
+- **1386.36–1394.86 s** pidiendo w cuáles son sus daños de qué daños me está hablando presentar sus pruebas cuánto está
+- **1394.86–1403.56 s** pidiendo y de qué daños la prueba cuánto está pidiendo z cuáles son sus daños cuál es la prueba
+- **1404.46–1414.96 s** eso es lo que llaman una acumulación de pretensiones también entonces en un litis consorcio
+- **1414.96–1423.18 s** facultativo es un supuesto de acumulación subjetiva guión objetiva correcto y porque
+- **1423.18–1430.80 s** subjetiva por la presencia de tres demandantes objetiva porque hay tres pretensiones entonces
+- **1430.80–1439.64 s** es una suma de sujetos y de pretensiones por eso subjetiva y objetiva a la vez
+- **1439.64–1444.74 s** trata de una demanda con pluralidad de pretensiones si hay pluralidad de
+- **1444.74–1452.48 s** pretensiones vuelvo a repetir los hechos que originaron el caso puede ser el mismo
+- **1452.48–1459.38 s** pero los daños no necesariamente el monto no necesariamente los cada uno
+- **1459.38–1464.88 s** tendrá que establecer el daño cada uno tendrá que establecer el monto y la
+- **1464.88–1472.38 s** prueba correspondiente y el juez emitirá un pronunciamiento respecto de cada uno,
+- **1472.38–1477.50 s** respecto de lo que le corresponde a W, respecto de lo que le corresponde a Y,
+- **1477.50–1484.36 s** respecto de lo que le corresponde a Z. En el actual caso que la demanda al final sea
+- **1484.36–1491.94 s** declarada fundada no significa que vaya el juez a establecer un monto global para
+- **1491.94–1500.92 s** los demandantes porque si si eso fuera así el error está en el juez porque no es posible que él
+- **1500.92–1501.18 s** le
+- **1501.18–1508.46 s** ordene al demandado a pagarle a los demandantes un monto global y el sentencia tiene que ir en
+- **1508.46–1516.88 s** función de cada uno eso es están están es así que incluso es posible en un caso concreto que
+- **1516.88–1523.09 s** un juez diga respecto de la pretensión de b dobles fundadas en todos los extremos respecto de
+- **1523.09–1523.18 s** la
+- **1523.18–1529.28 s** pretensión y es fundada en parte le voy a dar un monto pero no todo lo que me pide y respecto
+- **1529.28–1529.36 s** de
+- **1529.36–1534.08 s** la pretensión de z es infundada porque no hay elementos probatorios que acrediten lo que
+- **1534.08–1540.88 s** manifiesta entonces es posible que el juez se pronuncie de esa manera es posible porque
+- **1540.88–1546.34 s** porque estamos hablando no solamente de la presencia de una pluralidad de
+- **1546.34–1555.26 s** demandantes sino también una pluralidad de pretensiones y son no más acá no hay
+- **1555.26–1562.78 s** alternativa accesoria no son autónomas es verdad que el código procesal civil no
+- **1562.78–1570.04 s** hace mención de una acumulación de pretensiones autónomas sino la doctrina
+- **1570.04–1576.88 s** lo viene estableciendo ya la jurisprudencia por ahí también lo viene a también señalando
+- **1576.88–1582.88 s** ya es algo que se acepta es más hay un proyecto en el código de código procesal civil que busca
+- **1582.88–1590.32 s** incorporarlo al código de manera expresa entonces eso eso se da pretensiones autónomas el estrés
+- **1590.32–1599.82 s** entonces dicho esto el número cuatro me dice señale la afirmación incorrecta en la es un
+- **1599.82–1607.10 s** supuesto de acumulación subjetiva objetiva eso es corto estamos ante un caso de litigio consorcio
+- **1607.10–1614.40 s** necesario eso es incorrecto se trata de una demanda con pluralidad pretensiones es correcto
+- **1614.40–1620.66 s** cada pretensión constituye una pretensión autónoma correcto entonces como aquí me
+- **1620.66–1629.60 s** dicen señale la afirmación incorrecta la respuesta es b de bebé la respuesta es b
+- **1629.60–1641.22 s** debe en relación al mismo caso si x llega a un acuerdo conciliatorio con b doble
+- **1641.22–1646.40 s** durante el desarrollo del proceso es posible eso sí es posible y por qué
+- **1646.40–1653.58 s** porque son pretensiones autónomas acá cada uno puede llegar a un acuerdo como
+- **1653.58–1659.38 s** considere no hay problema el proceso puede concluir respecto de la pretensión
+- **1659.38–1666.46 s** de doble y continúa respecto de la pretensión de y y de z pero es posible dado que es son
+- **1666.46–1673.26 s** autónoma y un litis consorcio facultativo es posible entonces dice el acuerdo no sería
+- **1673.26–1681.22 s** válido tratándose de un litis consorcio necesario ahora alguien me dirá acá pero lo que dice
+- **1681.22–1689.16 s** a es correcto sí claro porque en un litis consorcio necesario si se tratara de un litis
+- **1689.16–1695.10 s** consorcio necesario no podría ser válido no porque no puede haber conciliación parcial
+- **1695.10–1704.88 s** en un litis consorcio necesario o nadie o sonar pero no una un un y el otro no no ahí no puede
+- **1704.88–1714.72 s** si le hemos ido más allá de que lo que dice a puede ser puede sonar cierto y hay y esto es y
+- **1714.72–1718.94 s** esto lo que se pone también para que ustedes lo tengan presente en un examen concreto
+- **1718.94–1724.98 s** en una evaluación de concurso público puede existir una afirmación en una
+- **1724.98–1731.54 s** alternativa que puede sonar cierto perfecto muy bien
+- **1731.54–1739.14 s** pero nunca hay que perder de perspectiva la premisa de la pregunta porque la
+- **1739.14–1744.82 s** premisa de la pregunta dice en relación al mismo caso entonces en relación al
+- **1744.82–1748.72 s** mismo caso el mismo caso en el caso no estamos frente a un litis
+- **1748.72–1754.82 s** consorcio necesario, estamos frente a un litis consorcio facultativo. Por lo tanto, eso hace
+- **1754.82–1761.79 s** que la alternativa no podría ser, pues. No podría ser, pues, porque sería contradecirme con la
+- **1761.79–1767.95 s** pregunta anterior y con la respuesta dada en la pregunta anterior. Porque la número cuatro,
+- **1767.95–1775.14 s** estamos diciendo claramente que es incorrecta la afirmación cuando dice estamos ante un caso de
+- **1775.14–1778.50 s** litis consorcio, es incorrecto. ¿Y por qué es incorrecto? Porque no
+- **1778.50–1785.70 s** es clítis, consorción, es exclusivo. Entonces, yo no puedo, pues, en la 5 marcar A, por más que
+- **1785.70–1793.94 s** me suene de alguna manera cierto. Entonces, hay que tener mucho cuidado, nunca olvidar la premisa.
+- **1793.94–1800.75 s** B, que el acuerdo es válido solo si los demás demandantes lo ratifican. No es necesario que los
+- **1800.27–1801.80 s** demás los demás lo ratifican.
+- **1801.80–1809.11 s** Cada uno maneja su pretensión, cada uno aquí baila con su pañuelo más allá de los demandantes,
+- **1809.11–1813.80 s** más allá de los que han decidido interponer la demanda de manera conjunta.
+- **1814.16–1817.32 s** Pero los que hay aquí, cada uno puede llegar a un acuerdo.
+- **1818.24–1822.36 s** El acuerdo es válido porque la pretensión de B doble es autónoma, correcto.
+- **1823.56–1827.04 s** El acuerdo no es válido porque se trata de un litis consorcio facultativo.
+- **1827.08–1831.12 s** Es contradictorio porque dice no es válido y al final dice que es facultativo.
+- **1831.12–1833.80 s** Siendo facultativo sería válido.
+- **1833.80–1836.64 s** Entonces el no acá malogró todo.
+- **1836.64–1843.32 s** Entonces, dicho esto 5, la alternativa C, el acuerdo es válido porque la pretensión
+- **1843.32–1852.46 s** de W es autónoma, ¿ya?, en ese caso. Bien, siguiente.
+- **1861.78–1868.14 s** Hay que señalar que la copropiedad, lo que decía, la copropiedad se puede extinguir por la
+- **1868.14–1868.84 s** partición,
+- **1868.84–1879.16 s** no la partición. La partición es una forma de extinción de la copropiedad y la partición puede
+- **1879.16–1885.90 s** ser convencional, es decir, cuando las partes, los copropietarios están de acuerdo, normalmente
+- **1885.90–1886.22 s** puede
+- **1886.22–1893.16 s** ser convencional sin ningún problema, pero en caso que no haya acuerdo la partición probablemente
+- **1893.16–1893.44 s** será
+- **1893.44–1902.62 s** judicial o se hará judicialmente entonces convencional ojo este extrajudicial si es
+- **1902.62–1908.10 s** por acuerdo y judicial si es que normalmente no hay acuerdo no
+- **1908.10–1913.24 s** pero hay que tener en cuenta la naturaleza del bien que se uno se está
+- **1913.24–1918.60 s** realizando la partición hay bienes que son fácilmente de
+- **1918.60–1926.46 s** realizarlos por ejemplo la doctora hilda y yo somos copropietarios de un terreno de 500 metros
+- **1926.46–1932.46 s** cuadrados pues ahí no hay problema no a ella y yo nos ponemos de acuerdo hacemos la división
+- **1932.46–1939.66 s** 250 metros cuadrados para cada uno y luego de la división hacemos la partición que es partición
+- **1939.66–1947.52 s** particiones que los derechos que yo tenía en la parte que a ella le pertenece ahora se lo cedo
+- **1948.34–1954.04 s** los derechos que ella tenía en la parte que ahora a mí me pertenece ella me lo cedo entonces la
+- **1954.04–1960.48 s** partición es una renuncia recíproca de derechos entonces yo renuncio a los derechos que yo
+- **1960.48–1960.84 s** tenía
+- **1960.84–1967.27 s** en la parte que ahora a ella le pertenece y ella renuncia los derechos que ella tenía en la
+- **1967.27–1967.60 s** parte
+- **1967.60–1973.30 s** que ahora a mí me pertenece entonces esa es la partición entonces se puede hacer eso tratándose
+- **1973.30–1978.08 s** de un bien que se puede dividir y hacer la partición si es un terreno 500 metros cuadrados
+- **1978.08–1984.64 s** y pues el problema es cuando se trata de bienes indivisibles es decir somos con
+- **1984.64–1990.10 s** propietarios de un departamento de 70 metros cuadrados pequeño entonces como
+- **1990.10–1994.96 s** hacemos la partición ahí no vamos a poder hacer una pared en el medio no es
+- **1994.96–1998.72 s** imposible no se va a poder hacer entonces en el respecto de bienes
+- **1998.72–2005.20 s** indivisibles ahí si la partición se da de otra manera que podemos hacer que yo
+- **2005.20–2007.82 s** le venda mis derechos a ella y que ella me adquiera
+- **2007.82–2013.18 s** la totalidad de mis derechos y con eso se extinga. Esa es una posibilidad. La otra posibilidad
+- **2013.18–2018.90 s** es que los dos decidamos vender el bien a un tercero y una vez que nos pague, nos dividimos
+- **2018.90–2023.84 s** el monto que corresponda. Perfecto, es otra posibilidad. Y la tercera y última posibilidad
+- **2023.84–2028.54 s** es que si no quiere vender a un tercero y tampoco adquirir mis derechos, solicitar la
+- **2028.54–2033.62 s** venta judicial del bien, una subasta pública. Entonces, eso es otra posibilidad. Entonces,
+- **2033.62–2038.54 s** hay posibilidades en ese sentido, ¿ya? Entonces, hay que tener en cuenta eso.
+- **2038.54–2047.06 s** A ver, siguiente caso. Antes de ir a este caso, me preguntan,
+- **2047.06–2054.86 s** ¿hemos dado un ejemplo de un litis consorcio facultativo? Clarísimo, ¿no? Clarísimo ejemplo
+- **2054.86–2059.24 s** de litis consorcio facultativo. Cuando ustedes escuchan la palabra litis consorcio facultativo,
+- **2060.62–2065.12 s** acuérdense de este caso que vimos hace un momento
+- **2065.12–2071.80 s** y al acordarse de ese caso se van a dar cuenta de lo que trata el litis
+- **2071.80–2077.26 s** consorcio facultativo, bien, cómo opera, cómo funciona el litis consorcio
+- **2077.26–2082.14 s** facultativo, acuérdense de ese caso. Ahora el doctor John me dice puede dar un
+- **2082.14–2085.30 s** ejemplo de litis consorcio necesario, bueno, un ejemplo de litis consorcio
+- **2085.30–2090.46 s** necesario, a ver, el doctor John y yo
+- **2090.62–2095.92 s** somos copropietarios
+- **2095.92–2104.06 s** y como copropietarios que somos, él tiene 50% en el bien, yo tengo 50% en el bien
+- **2104.06–2109.72 s** y los dos hemos decidido transferir la propiedad del bien, la totalidad, a un
+- **2109.72–2114.22 s** tercero, a la doctora Hilda, por ejemplo. Hemos decidido celebrar contrato de
+- **2114.22–2120.30 s** compraventa del 100% de los derechos, transferir la totalidad del bien a la
+- **2120.30–2126.16 s** compradora, la doctora Hilda. Un contrato privado celebrado el día de hoy.
+- **2126.16–2131.04 s** Pero ese contrato está en un documento privado.
+- **2131.04–2137.72 s** Entonces pasa el tiempo, no se llega a formalizar, a elevar
+- **2137.72–2144.40 s** escritura pública, entonces al final hay una demora y la doctora Hilda nos demanda
+- **2144.40–2149.98 s** otorgamiento de escritura pública a los dos, al doctor John y a
+- **2149.98–2157.54 s** mí. Eso es un litigio consorcio necesario en la cual el doctor John y yo obligatoriamente
+- **2157.54–2164.80 s** tenemos que estar como demandados en ese proceso. No hay otra opción. La demanda no puede dirigirse
+- **2164.80–2170.36 s** solamente contra el doctor John y la demanda no puede dirigirse solamente contra mí. La
+- **2170.36–2175.86 s** demanda tiene que dirigirse obligatoriamente contra los dos. Eso es un litigio consorcio
+- **2175.86–2179.66 s** necesario. Perfecto.
+- **2179.66–2182.84 s** Siguiente.
+- **2182.84–2205.14 s** ¿En qué otro casos no se puede adquirir el bien por prescripción? Hemos dicho los copropietarios,
+- **2205.14–2209.34 s** ¿no? Bienes del Estado, bienes de dominio público, bienes de dominio
+- **2209.34–2214.70 s** del Estado no se pueden adquirir por prescripción también, ¿no? Entonces, ahí también hay una
+- **2214.70–2221.86 s** cuestión. Muéstrame el caso, Lucho, ¿ya? Te has pasado las preguntas, muéstrame el caso. Te has
+- **2221.86–2239.02 s** pasado las preguntas. Rosa y María celebran un contrato de compraventa por el cual,
+- **2239.02–2247.62 s** Rosa vende un bien inmueble a María por el precio de 100.000 soles.
+- **2247.62–2255.70 s** En la fecha de celebración del contrato, se realizó la entrega del inmueble,
+- **2255.70–2260.34 s** pero el precio se acordó pagar de la siguiente manera.
+- **2260.34–2268.70 s** Al momento de suscribir el contrato, María le hace entrega a Rosa de 28.000 soles
+- **2268.70–2277.00 s** en efectivo. El saldo se pagará durante 24 meses a un valor de 3.000 soles cada cuota.
+- **2277.00–2284.00 s** Los primeros seis meses María venía cumpliendo el contrato tal como se pactó.
+- **2284.00–2290.20 s** Ocurre que, ante la crisis política y el mal manejo económico,
+- **2290.20–2297.18 s** genera una inflación de tal magnitud que provoca una devaluación monetaria.
+- **2298.38–2305.04 s** De tal magnitud, lo cual cuando me dice de tal magnitud que provoca una devaluación monetaria
+- **2305.04–2313.68 s** es grave el tema inflacionario, o sea, normalmente sabemos que en lo que tenemos actualmente
+- **2313.68–2319.76 s** siempre hay inflación, siempre va subiendo las cosas, pero no pues al punto de decir que
+- **2319.76–2326.32 s** nuestra moneda está devaluada, no, no, no, no, al menos el sol en la actualidad en los últimos
+- **2326.32–2328.06 s** años mantiene un valor muy alto.
+- **2328.06–2336.06 s** Constante, ¿no? Pero cuando hay una devaluación monetaria ya la cosa es distinta, ¿no? Ahí se
+- **2336.06–2342.03 s** acordarán la gente que vivió en los 90, ¿no? Cuando hubo devaluación monetaria en el shock que
+- **2342.03–2350.94 s** hubo en esa época. Entonces ahí el dinero, no sé, una persona tenía dinero en su casa, fajos de
+- **2350.94–2357.74 s** billetes y al día siguiente esos fajos no servían, no tenían valor.
+- **2357.74–2365.22 s** Es lo que pasa, ¿no? Y en otros países, por ejemplo, Argentina, también hay una devaluación
+- **2365.22–2367.42 s** monetaria los últimos años, ¿no?
+- **2367.42–2379.18 s** Yo me acuerdo que en el año 2008, por ejemplo, estudié una maestría en la Universidad Nacional
+- **2379.18–2387.42 s** de Rosario, en Argentina, cuando yo viajé a Argentina y viví en ese tiempo allá.
+- **2387.42–2397.64 s** El cien pesos de ese entonces, cien pesos de ese entonces es lo que nosotros ahora cien
+- **2397.64–2398.64 s** soles.
+- **2398.64–2406.58 s** Ya, el cien soles de lo que nosotros tenemos cien soles es cien pesos de ahí.
+- **2406.58–2414.42 s** Y el cien pesos podías tú, pues, tener para tres, cuatro días, ¿no?, para tu menú, para
+- **2414.42–2421.66 s** que vayas al micro, trasladarte, hacerlo normal, sin hacer mucho gasto, obviamente cuidando
+- **2421.66–2429.08 s** el presupuesto. Esos 100 pesos me alcanzaban para tres días, por ejemplo. Actualmente
+- **2429.08–2441.90 s** ese 100 pesos es como si tuvieras un sol. Entonces, esa devaluación monetaria, a eso
+- **2441.90–2449.46 s** me estamos refiriendo, ¿no? Entonces, esa es la cuestión. ¿Qué pasa ahí, entonces?
+- **2449.46–2457.70 s** Uno se pregunta. Yo celebro un contrato así como está en el caso, así como se presenta,
+- **2457.70–2465.16 s** pero ocurre que estoy cumpliendo el contrato, ¿no? Estamos perfectos ahí. Pero hay un
+- **2465.16–2473.22 s** cambio, una decisión, es mal manejo y genera una crisis económica, generan una devaluación
+- **2473.22–2480.94 s** monetaria. Entonces, al final, la pregunta es, ¿usted en calidad de rosa seguiría con
+- **2480.94–2490.28 s** el contrato? Probablemente María sí, porque María dice, bueno, te estoy pagando ¿cuánto?
+- **2490.28–2495.21 s** Este, tres mil soles cada cota. Ah, bueno, te voy pagando tres mil soles cada mes, no hay
+- **2495.21–2495.80 s** problema.
+- **2495.80–2501.99 s** Para María sí no habría problema, porque está pagando tres mil soles, pero Rosa no, Rosa dice,
+- **2501.99–2509.20 s** no, no, no, porque ya esos tres mil soles a mí no me sirve, esos tres mil soles es como tener
+- **2509.20–2510.24 s** treinta soles.
+- **2510.24–2516.60 s** Entonces, no, no, ya hay una devaluación monetaria, no, el valor no, no, no tiene el mismo,
+- **2516.60–2519.58 s** digamos, el dinero no tiene el mismo valor.
+- **2520.28–2525.78 s** Entonces, yo no voy a seguir recibiendo tres mil cada mes, tres mil cada vez, hasta la última
+- **2525.78–2530.28 s** cuota, cuando el dinero perdió su valor.
+- **2530.28–2538.28 s** Entonces, ¿qué se puede hacer ahí? ¿Qué se puede hacer ahí?
+- **2545.28–2557.92 s** Cuando uno se presenta a una situación así, y en calidad de rosa, o pensando como en rosa, dice,
+- **2557.92–2564.28 s** señor, no voy a seguir con el contrato. No me conviene, pues. No me conviene.
+- **2565.28–2569.79 s** Entonces, pensando en rosa, pero tal vez pensando en María, pensando en María, dice, no, el
+- **2569.79–2571.28 s** contrato debe cumplirse.
+- **2572.28–2579.56 s** El contrato, el pacta sum servanda, que lo pactado debe ser cumplido, ¿cierto?
+- **2579.68–2587.54 s** Existe una regla contractual que es el pacta sum servanda, que lo pactado debe cumplirse.
+- **2588.50–2590.60 s** Perfecto, esa es la regla, sí, es la regla.
+- **2591.76–2593.28 s** Contractual, sí, es la regla.
+- **2594.56–2600.28 s** Pero frente a esa regla pacta sum servanda existe otra regla que es el rebus sic estandibus.
+- **2602.28–2606.84 s** Una regla contractual también se utiliza mucho en contratos y en el derecho internacional,
+- **2606.84–2615.60 s** incluso en contratos internacionales, porque el rebus sic estandibus, que está en la siguiente
+- **2615.60–2622.68 s** pregunta, el rebus sic estandibus dice ¿qué significa rebus sic estandibus?
+- **2622.68–2633.12 s** Rebus sic estandibus significa mientras continúen así las cosas.
+- **2633.84–2640.93 s** Entonces yo voy a decir en calidad de rosa, en calidad de rosa, rosa va a firmar rebus sic estandibus,
+- **2640.93–2645.16 s** mientras continúen así las cosas, voy a continuar con el contrato.
+- **2645.32–2650.17 s** Pero si las cosas no continúan así, vamos a tener que modificar el contrato o tratar de buscar
+- **2650.17–2652.08 s** la manera de cómo arreglarlo.
+- **2652.68–2657.34 s** Porque aquí hay un desequilibrio contractual, por cierto, se produce un desequilibrio contractual.
+- **2657.34–2664.40 s** Entonces, para María, María va a alegar pactos un servanda, Rosa probablemente va a alegar
+- **2664.40–2665.40 s** lo contrario.
+- **2665.40–2674.74 s** Entonces, acá es un tema de ver un poco la equidad, la buena fe, y es lo que hay que
+- **2674.74–2675.74 s** tener presente.
+- **2675.74–2682.58 s** Por eso dice, señale la afirmación correcta, el contrato tiene que cumplirse tal como se
+- **2682.58–2689.24 s** pactó por el principio de Tosun Cervantes. Bueno, eso es lo que diría María. Señor
+- **2689.24–2697.04 s** juez, el contrato tiene que cumplirse tal como se pactó por el principio de Tosun Cervantes.
+- **2705.00–2711.07 s** no es algo que se presenta así de todos los días, algo ordinario, no, no, no, eso es algo que
+- **2711.07–2712.20 s** es extraordinario.
+- **2712.20–2718.52 s** En un país como el nuestro, al menos durante estos últimos 30 años, eso sería extraordinario.
+- **2718.52–2720.48 s** Nadie me podría decir, no, pero hay crisis económica.
+- **2720.48–2726.61 s** No, no, olvídese, hay problemas políticos, tenemos, pero esos problemas políticos que tenemos,
+- **2726.61–2729.00 s** ¿ha generado una devaluación monetaria?
+- **2729.00–2733.96 s** Afortunadamente no, afortunadamente no.
+- **2733.96–2739.12 s** Entonces, ¿es un hecho extraordinario si es que se produce? Sí.
+- **2739.12–2741.96 s** ¿Es imprevisible para las partes? Sí.
+- **2742.20–2748.42 s** Es algo que no se puede prever, o sea, usted no está pensando en función de lo que va
+- **2748.42–2754.80 s** a pasar de aquí a dos meses o tres meses, ¿no? Más aún tratándose de personas naturales
+- **2754.80–2759.78 s** como nosotros, a menos que sea un ronco, a menos que sea una institución financiera donde
+- **2759.78–2766.74 s** obviamente hacen sus cálculos mediano y largo plazo. Pero en personas naturales como usted
+- **2766.74–2773.56 s** y como yo, nosotros celebramos contratos hoy y nos ponemos de acuerdo en función del valor de
+- **2773.56–2773.70 s** hoy.
+- **2773.70–2779.98 s** Y si después de aquí unos 4, 5, 6 meses sucede algo extraordinario, imprevisible,
+- **2779.98–2784.80 s** eso hace que se pueda revisar el contrato. Se puede revisar el contrato.
+- **2787.18–2791.52 s** Entonces, ¿el contrato puede revisarse judicialmente? Posible,
+- **2791.52–2795.78 s** posible revisarse el contrato judicialmente. Bien.
+- **2796.74–2802.50 s** En el Código Civil hay una figura que se llama excesiva onerosidad en la prestación.
+- **2803.88–2811.60 s** Eso significa que a una parte un hecho extraordinario e imprevisible ha generado que
+- **2811.60–2819.33 s** para una de las partes le resulta demasiado oneroso cumplir. No imposible cumplir, porque no es
+- **2819.33–2819.58 s** posible
+- **2819.58–2826.24 s** que cumpla, pero es muy oneroso, demasiado oneroso, sacrificio patrimonial altísimo para poder
+- **2826.24–2831.79 s** ejecutar y cumplir el contrato. Porque imagínese, usted va a transferir una propiedad de un
+- **2831.79–2831.98 s** bien
+- **2831.98–2837.92 s** inmueble a cien mil soles. Cien mil soles que al valor ya... Entonces, ¿qué se busca ahí?
+- **2840.86–2847.36 s** ¿El contrato sólo puede revisarse judicialmente si se pactó esa posibilidad? No. No, en este
+- **2847.36–2847.70 s** caso,
+- **2847.70–2853.18 s** la ley lo permite. La ley lo permite. No... Y ojo a...
+- **2855.74–2865.20 s** Siempre partamos de que en materia contractual hay que respetar los contratos.
+- **2865.20–2867.68 s** Hay que cumplir los contratos.
+- **2867.68–2872.54 s** El Pacta Sum Servanda es la regla, es el principio.
+- **2872.54–2879.58 s** No obstante la regla, no obstante el principio, existe la posibilidad que el contrato sea
+- **2879.58–2885.24 s** revisado judicialmente en la medida que se demuestre que
+- **2885.24–2893.48 s** hay un hecho extraordinario e imprevisible que altere el contrato y que haga que para
+- **2893.48–2900.06 s** una de las partes resulte muy oneroso cumplir el contrato en las condiciones originalmente
+- **2900.06–2910.12 s** pactadas. Entonces lo que se busca es revisar el contrato para tratar de alguna manera restablecer
+- **2910.12–2916.72 s** el equilibrio y cómo se puede restablecer el equilibrio tal vez aumentando la contraprestación
+- **2916.72–2923.74 s** es decir que yo no sea 100.000 soles sino tal vez sea 200.000 o 300.000 ya se verá pero en la
+- **2923.74–2929.14 s** medida que se pueda hacer eso se va a tratar de salvar y si no se puede se va a tener que
+- **2929.14–2939.54 s** resolver el contrato eso es lo que establece el código sí entonces dicho esto 6 señale la
+- **2939.54–2947.32 s** afirmación correcta sería se el contrato puede revisarse judicialmente
+- **2947.58–2953.24 s** 7 en relación al mismo caso ante la posibilidad de revisar y eventualmente
+- **2953.24–2960.66 s** modificar el contrato se justifica por él rebus si es antiguos
+- **2960.66–2968.96 s** ahí la respuesta sería a en ese sentido en el caso en ese sentido ya
+- **2968.96–2974.20 s** sería a yo bueno se lo demás se puso adrede no mezclando para para poder
+- **2974.20–2979.16 s** confundir pero el digamos el orden correcto es rebus sic estantibus vuelvo a
+- **2979.16–2987.58 s** repetir rebus sic estantibus significa es mientras continúen así las cosas
+- **2987.58–2996.50 s** eso significa rebus sic estantibus muy bien es de sería como especie de una
+- **2996.50–2998.38 s** regla en contraposición
+- **2998.38–3005.92 s** al Pacta Sonservanda. El Pacta Sonservanda, lo pactado debe cumplirse, ¿no? Esa es la cuestión.
+- **3005.92–3019.12 s** Muy bien. Ahora, él me dice, me dice, la respuesta B en la 6, se refiere a la 6, es más
+- **3019.12–3019.98 s** específica
+- **3019.98–3023.54 s** porque al poder revisar el contrato judicial va a terminar equilibrando la restricción contractual.
+- **3023.54–3027.80 s** Sí, claro. Ahora, ¿por qué
+- **3027.80–3036.96 s** para mí no es la B doctor? Este, no es, no es la B, porque claro, para muchos pueden
+- **3036.96–3045.62 s** haber marcado B doctores, ¿ok? C, otros pueden haber marcado C. Pero ¿por qué B, más allá
+- **3045.62–3052.18 s** de que a mí me hablan ahí de modificarse para restablecer? Eso creo que se puede hacer,
+- **3052.18–3057.22 s** por cierto. El tema es que ahí me dice, tiene que.
+- **3057.22–3065.84 s** A mí cuando me dicen el tiene que como imperativo, no, eso ya trastoca todo, porque es una
+- **3065.84–3067.70 s** facultad que tiene la parte afectada.
+- **3067.70–3074.61 s** ¿Qué sucede si Rosa no va? No, no decide, no quiere. Al final quiere seguir con el contrato.
+- **3074.61–3079.63 s** Para ella seguir con el contrato tal vez es una cuestión personal que tiene y no genera ningún
+- **3079.63–3080.34 s** problema.
+- **3080.34–3086.64 s** Al final considera que no, tal vez considera que le va a salir mucho más caro hacer un proceso.
+- **3086.64–3092.84 s** Llegar un abogado y que terminar el tiempo que dure el proceso, entonces no, entonces tal vez
+- **3092.84–3097.72 s** Rosa su intención es querer salir de esta situación lo más pronto posible, entonces es más,
+- **3097.72–3102.70 s** incluso extrajudicialmente poder llegar a un acuerdo con el comprador diciendo sabes que esto
+- **3102.70–3110.28 s** ha pasado, que podemos arreglar, ya, eso puede hacerse, entonces cuando me parece imperativo
+- **3110.28–3116.06 s** como si fuera única posibilidad, como si fuera la única opción, eso creo que no es correcto.
+- **3116.06–3123.42 s** Si me dijera el contrato puede modificarse, claro, eso sí sería correcto.
+- **3123.42–3129.70 s** El tiene que es lo que aquí me hace dudar y por eso marco la C en este caso, que creo
+- **3129.70–3131.66 s** que es la que se puede hacer, ¿no?
+- **3131.66–3135.80 s** Porque dice el contrato puede revisarse judicialmente, ni siquiera si tiene que revisarse
+- **3135.80–3136.64 s** judicialmente,
+- **3136.64–3140.78 s** porque puede extrajudicialmente llegarse un acusado.
+- **3140.78–3145.48 s** Ningún problema, y evitamos todo un proceso, ¿bien?
+- **3145.48–3151.98 s** Entonces, y en número 7, en relación al mismo caso, ante la posibilidad de revisar y eventualmente
+- **3151.98–3158.19 s** modificar el contrato, se justifica por la regla del resbuxib estintibus, la regla A es la
+- **3158.19–3164.46 s** alternativa A, ¿ya? La alternativa A, ¿bien? Esa es la regla.
+- **3171.14–3181.94 s** Respecto a la lesión, señale la afirmación correcta, un caso de lesión, un caso de lesión. Ya,
+- **3181.94–3183.54 s** vamos a ver un caso de lesión.
+- **3187.54–3194.08 s** Claro, lo que pasó en la época de pandemia hizo que muchos contratos se revisen, se modifiquen,
+- **3194.08–3200.68 s** por supuesto, y creo que era justo, creo que era correcto, ¿no?
+- **3201.14–3208.86 s** Porque imagínese usted, usted alquila, por ejemplo, un local para tener un restaurante
+- **3208.86–3219.42 s** y celebra un contrato de arrendamiento por cinco años y mensualmente la renta es dos mil
+- **3219.42–3221.82 s** dólares al mes que usted tiene que pagar.
+- **3223.60–3230.82 s** Y entonces una decisión gubernamental de ese momento dice no se van a abrir contratos.
+- **3231.14–3235.36 s** Nada, todos confinados en sus casas.
+- **3235.36–3242.60 s** Entonces, usted es el arrendatario, doctor Alex, ¿qué hace ahí?
+- **3242.60–3250.76 s** ¿Seguir pagando dos mil dólares al mes durante los meses que haya que pagar sin tener la posibilidad
+- **3250.76–3253.46 s** de trabajar?
+- **3253.46–3260.42 s** Sin tener la posibilidad, meses ahí, no, pues no, creo que no es justo, porque eso le conviene
+- **3260.42–3264.58 s** al arrendado, porque el arrendado, bueno, no hay problema, tú depósitame, no, si lo
+- **3264.58–3271.82 s** uses o no lo uses, no es tu problema, para él el Pacta Sunsarbanda es sagrado, pero
+- **3271.82–3277.58 s** para usted siendo arrendatario, no, pues, para usted siendo arrendatario, no, usted
+- **3277.58–3283.80 s** siendo arrendatario, dice, no, aquí vamos a tener que revisar el contrato, ya, no, no
+- **3283.80–3290.40 s** me, no, no me conviene. Entonces, esa es la cuestión aquí, no. Un caso de lesión, a
+- **3290.40–3290.60 s** ver,
+- **3295.60–3305.64 s** hay una persona, vamos a suponer el doctor Alex, es amigo mío, nos conocemos hace un buen
+- **3305.64–3306.08 s** tiempo,
+- **3308.34–3309.06 s** sin embargo,
+- **3310.72–3320.38 s** él en estos momentos está atravesando problemas de liquidez, problemas de
+- **3320.38–3334.68 s** problemas económicos, temas de salud, por ejemplo, o para un hijo, por X razones. El tema es
+- **3334.68–3345.13 s** que está él atravesando situaciones muy difíciles y es un tema de liquidez. Entonces yo, enterado
+- **3345.13–3350.36 s** de la situación, me aprovecho
+- **3350.36–3360.14 s** de esa situación, por lo tanto, amigo, amigo no he sido, que un amigo no haces, pero bueno,
+- **3360.86–3372.26 s** entonces me aprovecho de esa situación y le planteo una propuesta de compra de su casa.
+- **3374.68–3379.74 s** Y le digo, mira, quiero comprarte tu casa, aquí tengo un dinero ahorrado,
+- **3380.34–3386.74 s** tengo aquí unos unos 20 mil dólares y no sé que esos 20 mil dólares pues para
+- **3386.74–3393.74 s** comparte tu casa. Él dice no, pero mi casa vale 80 mil, bueno, no tengo más, sólo tengo 20 mil.
+- **3396.40–3399.90 s** Entonces a él no le queda
+- **3401.90–3410.32 s** otra alternativa en ese momento y acepta y dice sí, ya está bien, te voy a vender mi
+- **3410.32–3418.48 s** casa, dame los 20 mil dólares por eso. Yo le pago los 20 mil dólares, él me entrega
+- **3418.48–3426.22 s** su casa. Ahí se produce una lesión. La lesión se
+- **3426.22–3432.88 s** presenta cuando hay una desproporción en las prestaciones, hay un desequilibrio en
+- **3432.88–3440.30 s** las prestaciones, porque yo le estoy pagando 20 cuando su casa vale 80, y esa desproporción
+- **3440.30–3450.16 s** esa desproporción se produce por el aprovechamiento de una parte y este caso yo soy el que me
+- **3450.16–3457.06 s** aprovecho de la necesidad apremiante de la otra parte en este caso él es la otra parte
+- **3457.06–3465.02 s** porque él tiene la necesidad apremiante entonces esa es la lesión desproporción que existe
+- **3465.02–3470.28 s** entre las prestaciones que se producen a consecuencia
+- **3470.28–3476.72 s** del aprovechamiento de una de las partes de la necesidad premiante de la otra parte.
+- **3476.72–3478.96 s** Eso es lesión.
+- **3478.96–3484.38 s** ¿Y qué dice el Código Civil cuando hay lesión?
+- **3484.38–3494.78 s** Que es causal de rescisión de contrato, porque la causa está presente al momento de celebrarse
+- **3494.78–3497.14 s** y es causal de rescisión de contrato.
+- **3500.28–3508.30 s** Y el plazo que tiene el doctor Alex para interponer su demanda de rescisión por la causal de
+- **3508.30–3516.85 s** lesión es desde el momento que yo le hago el pago, desde ese momento, desde ahí tiene seis
+- **3516.85–3521.62 s** meses para interponer la demanda de rescisión por lesión.
+- **3521.62–3529.04 s** Es un plazo de caducidad, no es de prescripción, es de caducidad.
+- **3529.04–3537.34 s** Seis meses y en seis meses tiene que juntar otros 20 mil dólares porque la rescisión
+- **3537.34–3541.28 s** hace que se van a tener que restituir las prestaciones.
+- **3541.28–3547.30 s** Si en el eventual caso hay un intendente de rescisión en el curso por causal de lesión
+- **3547.30–3554.56 s** y le declaran fundada su demanda, el juez va a tener que se restituyan las prestaciones,
+- **3554.56–3558.40 s** que yo le voy a tener que devolver su casa y él me va a tener que devolver el dinero.
+- **3559.04–3562.52 s** Esa es la rescisión, es lo que produce cuando hay rescisión.
+- **3562.52–3565.12 s** Y es plazo 6 meses.
+- **3565.12–3570.86 s** Si él no lo ejerce, no lo plantea, no puede hacer nada.
+- **3570.86–3576.66 s** Al final, la compraventa, en cierta manera, no va a tener ningún problema, ningún cuestionamiento
+- **3576.66–3579.12 s** y la propiedad y la titularidad del bien lo voy a tener yo.
+- **3579.12–3583.28 s** Es la lección.
+- **3583.28–3588.42 s** Entonces dice aquí, señale la afirmación correcta.
+- **3588.42–3596.72 s** La simple inadecuación de la relación entre la prestación, ¿basta para activar el remedio?
+- **3596.72–3601.74 s** La simple inadecuación de la relación entre las prestaciones, la simple desproporción
+- **3600.48–3604.20 s** la simple desproporción de las prestaciones es suficiente para activar la decisión?
+- **3604.20–3604.88 s** No.
+- **3604.88–3607.04 s** ¿Con qué forma hay que analizar la decisión?
+- **3607.04–3613.04 s** Hay que analizar el aprovechamiento de una parte de la necesidad apremiante de la otra parte.
+- **3615.00–3620.60 s** Lo cual es más difícil, ¿no? Porque el analizar la desproporción es un tema de humor, eso se
+- **3620.60–3625.20 s** puede establecer con una pericia, por ejemplo, ya se puede establecer.
+- **3625.20–3631.91 s** Pero en caso del aprovechamiento de una parte y la necesidad apremiante de la otra parte, ya
+- **3631.91–3634.90 s** esa cuestión es mucho más difícil.
+- **3634.90–3641.10 s** Entonces, pero solo la simple inadecuación de la relación entre las prestaciones, ¿basta para
+- **3641.10–3643.70 s** activar el remedio? No, no basta.
+- **3645.00–3650.80 s** La desproporción en función de un parámetro, la desproporción en función de un parámetro cuantitativo
+- **3650.80–3659.21 s** fijado por la ley, aquí bueno, hay que recordar, la ley ha fijado de cuánto tiene que ser la
+- **3659.21–3668.18 s** desproporción para que haya lesión, la ley fija, la desproporción tiene que ser las dos quintas
+- **3668.18–3674.84 s** partes, igual o mayor a las dos quintas partes, esa es la desproporción.
+- **3675.00–3680.80 s** La ley fija el parámetro cuantitativo, no es cualquier desproporción.
+- **3680.80–3681.70 s** ¿Esto qué significa?
+- **3681.70–3687.50 s** Por ejemplo, si lo que el doctor Alex, su casa vale 80
+- **3689.00–3692.46 s** y yo le pago 70.
+- **3692.60–3694.46 s** Pues no habría,
+- **3694.76–3699.34 s** no habría lesión porque la desproporción no sería mayor a las dos quintas partes.
+- **3701.16–3703.34 s** Entonces eso tiene que ser un tema matemático.
+- **3704.60–3710.70 s** Entonces, como a los abogados a veces a nosotros se nos complica la matemática, por eso es
+- **3710.70–3717.56 s** recomendable hacer, pues ayudarnos de una persona que nos haga el tema de un peritaje contable
+- **3717.56–3722.54 s** para establecer si está, está dentro del parámetro que fija la ley o no.
+- **3723.08–3724.34 s** Eso es lo que hay que tener en cuenta.
+- **3724.64–3727.04 s** Los parámetros no los fijamos nosotros.
+- **3727.22–3731.10 s** La ley determina cuánto debe ser esa desproporción.
+- **3731.60–3731.92 s** ¿Ok?
+- **3733.44–3734.20 s** La desproporción.
+- **3734.20–3741.85 s** La desproporción debe valorarse en base a valores subjetivos y no objetivos, no, tiene que ser
+- **3741.85–3748.77 s** en base al valor del bien comercialmente hablando, no en base al valor subjetivo que uno pueda
+- **3748.77–3756.29 s** tener, porque a veces uno, su casa, por ejemplo, una persona siente porque es el caso donde vivió,
+- **3756.29–3763.14 s** con su familia, entonces hay un tema subjetivo ahí, en mi casa vale lo que yo quiero.
+- **3763.80–3771.34 s** Ya eso no, no importa en la rescisión por lesión para establecer la desproporción en las prestaciones,
+- **3771.34–3779.60 s** lo que importa es el valor objetivo de de cuánto estamos va está eh eh valo valuándose el bien
+- **3779.60–3785.70 s** en el momento de la celebración del contrato, entonces cuánto valor tiene el bien desde un
+- **3785.70–3793.40 s** punto de vista comercial objetivo para eso es un peritaje de evaluación del bien es importante
+- **3793.40–3801.50 s** subjetivos no para mí vale buenos para para mí mi casa vale 500 no no es no es así no acá no se
+- **3801.50–3809.01 s** va no se va no se va a establecer la desproporción en base a valores subjetivos sino en valores
+- **3809.01–3809.50 s** objetivos
+- **3809.50–3820.59 s** la sentencia de rescisión por lesión es declarativa no no es declarativa la la la la la sentencia
+- **3820.59–3823.00 s** de rescisión por lesión es constitutiva
+- **3823.00–3833.56 s** no es declarativa es constitutiva porque el contrato produce efectos normales y la única
+- **3833.56–3840.10 s** manera de eliminar los efectos es con la sentencia que lo declara fundada si no existe eso el
+- **3840.10–3846.14 s** contrato va a seguir produciendo efectos normales en toda sentencia que busca modificar una
+- **3846.14–3851.78 s** estatus quo es constitutiva esto no es declarativo acá bien por lo tanto este no
+- **3851.78–3858.38 s** es dicho esto correcto sería ve la desproporción en función de un
+- **3858.38–3864.38 s** parámetro cuantitativo fijado por la ley la ley es la que te fija el parámetro
+- **3864.38–3867.82 s** en ese sentido
+- **3876.14–3883.68 s** bien, dice, en el ejemplo de la lesión, bueno, la lesión es, ¿no?, ¿qué pasa si mi copropietario
+- **3883.68–3884.96 s** me demandó por retracto?
+- **3884.96–3894.80 s** copropietario demandó por retracto, es decir, en el eventual caso que usted está vendiendo
+- **3894.80–3901.20 s** solamente sus derechos, siendo copropietario, siendo copropietario demandó
+- **3901.20–3906.12 s** y si el retracto sale fundamentalmente de la ley, ¿qué pasa?
+- **3906.12–3915.15 s** El copropietario ingresa en el lugar del que compra. Igual puedo demandar lesión con mi amigo.
+- **3915.15–3926.32 s** Al final no logro entender muy bien la pregunta, pero yo entiendo que usted siendo copropietario
+- **3926.32–3936.10 s** ha vendido su parte alícuota y tal vez lo ha vendido a un precio que no es correcto.
+- **3936.10–3942.36 s** que no corresponde, dada la necesidad que usted tenía y el aprovechamiento de la otra parte.
+- **3942.48–3945.68 s** ¿Es posible que pase eso? Sí, veo que es posible que pase eso.
+- **3946.68–3954.02 s** Pero como usted vende, el otro copropietario se entera de esa venta y plantea retracto con la
+- **3954.02–3956.60 s** intención de subrogarse en el lugar del que compra.
+- **3957.22–3962.82 s** ¿Posible que pase eso? Sí, posible, porque al otro copropietario no le importa, ni siquiera
+- **3962.82–3965.28 s** tiene en cuenta la lesión.
+- **3966.08–3977.69 s** Entonces, si hace retracto y gana, usted podría plantear la rescisión por lesión contra el cop,
+- **3977.69–3979.96 s** contra lo que antes era su copropietario, ¿no?
+- **3982.42–3984.10 s** Interesante, ahí ya yo lo entiendo.
+- **3986.10–3995.16 s** Creo que si ya hay un retracto y ganó el retrayente, y ahora él es el que adquiere la totalidad,
+- **3996.06–4003.72 s** Me parece que usted ya no tendría la posibilidad de una rescisión por lesión, porque ya definitivamente
+- **4003.72–4010.34 s** la demanda contra quién iría, contra quién iría, si el demandado ya no tiene derechos
+- **4010.34–4019.50 s** de propiedad. No, la rescisión por lesión va con quién celebra el contrato. Entonces
+- **4019.50–4026.04 s** ahí creo que ya no tendría sentido.
+- **4026.04–4029.96 s** Muy bien.
+- **4029.96–4035.36 s** Siguiente.
+- **4035.36–4039.28 s** Alejandra vende a Víctor
+- **4039.28–4043.04 s** un automóvil por ochenta mil.
+- **4043.04–4047.76 s** Bien.
+- **4047.76–4052.36 s** Víctor tenía que pagar el precio en ocho cotas,
+- **4052.36–4056.02 s** en ocho cotas mensuales iguales.
+- **4056.02–4058.24 s** 10.000, ¿no? 10.000, 10.000.
+- **4058.24–4065.06 s** Víctor paga las dos primeras y la cuarta.
+- **4065.06–4070.30 s** Son ocho cotas, miren ustedes, esto vamos a ir por partes.
+- **4070.30–4072.86 s** Ocho cotas.
+- **4072.86–4077.30 s** Pero paga las dos primeras, la 1 y la 2.
+- **4077.30–4081.08 s** Paga la 1 y la 2.
+- **4081.08–4086.00 s** La tercera, no, la tercera no paga.
+- **4086.00–4094.74 s** La cuarta, la cuarta sí paga, la quinta también paga, la sexta no, séptima no, la octava
+- **4094.74–4095.18 s** tampoco.
+- **4097.80–4104.80 s** Ah, ya, entonces de las ocho cuotas solo ha pagado cuatro, la uno y la dos, la cuarta y la quinta.
+- **4106.50–4111.50 s** Entonces no ha pagado la tercera, ni ha pagado la sexta, la séptima, ni la octava.
+- **4112.44–4113.96 s** Perfecto, ese es el primer dato.
+- **4115.98–4123.32 s** Alejandra inicia un proceso en el que plantea como pretensión la resolución del contrato de
+- **4123.32–4124.08 s** compraventa.
+- **4124.74–4129.47 s** Bueno, resolución de contrato de compraventa, si no me paga, pues tengo el derecho de plantearla,
+- **4129.47–4132.26 s** yo creo que eso, ahí no hay problema.
+- **4134.82–4137.04 s** Alejandra alega como hechos.
+- **4138.46–4140.06 s** Se celebró el contrato.
+- **4141.98–4142.70 s** Perfecto.
+- **4144.02–4145.72 s** Que le entregó el bien.
+- **4145.96–4148.64 s** Le entregó el bien al demandado.
+- **4148.80–4149.28 s** Perfecto.
+- **4149.98–4153.14 s** Que pagaron las cuotas 1, 2, 4 y 5.
+- **4153.30–4154.28 s** Bueno, es lo que dijimos.
+- **4155.26–4157.68 s** Y que no pagaron las cuotas 3 y restantes.
+- **4158.50–4159.02 s** Perfecto.
+- **4160.06–4162.58 s** Bien, esos son los hechos que afirma Alejandro.
+- **4164.18–4168.60 s** Víctor alega como hechos que se celebró el contrato.
+- **4168.60–4173.60 s** Bueno, entonces, respecto al contrato no existe controversia.
+- **4175.94–4183.43 s** Respecto al contrato no hay controversia, porque Alejandra afirma que se celebró el contrato y
+- **4183.43–4185.58 s** Víctor afirma que se celebró el contrato.
+- **4185.58–4196.26 s** Dos, que no recibió el auto. Ese sí es un hecho en controversia, porque Alejandra afirmó que le
+- **4196.26–4201.24 s** entregó el vehículo y Víctor afirma que no recibió el auto.
+- **4201.24–4205.92 s** Entonces, eso sí es la controversia.
+- **4205.92–4211.58 s** Y la pregunta es, si hay una controversia, ¿quién tiene que probar eso?
+- **4213.62–4214.98 s** ¿Quién tiene que probar?
+- **4216.56–4222.02 s** ¿Tiene que probar Alejandra, acreditar a Alejandra que hizo entrega del vehículo?
+- **4223.52–4226.16 s** ¿O tiene que probar Víctor que no recibió el vehículo?
+- **4226.26–4229.06 s** Entonces, la pregunta es, ¿cómo acredito que no recibió?
+- **4229.60–4234.66 s** Es decir, un hecho negativo, lo más fácil es acreditar un hecho positivo.
+- **4234.66–4235.90 s** O sea, yo, si yo estoy diciendo,
+- **4235.90–4242.86 s** yo le entregué, pues, bueno, acredite que lo hiciste, ¿no?
+- **4242.92–4247.64 s** Porque un hecho negativo, no recibí, pero acrítame que no recibiste,
+- **4247.76–4249.10 s** pero ¿cómo acredito que no recibí?
+- **4251.62–4255.42 s** Entonces, ahí parece que Alejandro es quien tendrá que probar la entrega, ¿no?
+- **4256.56–4259.08 s** No lo veo, no lo veo de otro lado.
+- **4259.48–4261.94 s** Creo que aquí quien tendrá que probar la entrega es Alejandro.
+- **4264.32–4265.88 s** Que sí se pagó la cota 13.
+- **4265.90–4267.44 s** Ese es otro punto en controversia.
+- **4268.56–4271.06 s** Porque Alejandra dice que no se pagó la cota 3.
+- **4272.94–4278.26 s** Y Víctor dice si se pagó la cota 3 y reconoce, mas no las demás.
+- **4278.38–4279.28 s** Oye, perfecto.
+- **4280.72–4283.84 s** Entiende que la sexta, la séptima, la.
+- **4286.70–4290.86 s** Cuando dice mas no las demás, no significa la primera, la segunda, la cuarta, no, no, no, se
+- **4290.86–4295.86 s** refiere a la sexta, séptima, octava, ok, porque claro, la acta
+- **4295.86–4303.56 s** creedora, que es Alejandra, está aceptando que le han pagado el 1, el 2, 4 y 5. La controversia
+- **4303.56–4309.10 s** gira en el 3, porque Alejandra dice no me pagaron la 3, pero Víctor dice sí le pagué la 3.
+- **4309.10–4317.69 s** Ahora, los restantes 6, 6, 7 y 8, eso sí no le pagué. Asimismo señala que envió una carta
+- **4317.69–4321.40 s** formulando la excepción de incumplimiento del contrato hasta que no se le entregue el auto.
+- **4321.40–4325.84 s** Claro, ¿eso qué quiere decir? La excepción de incumplimiento del
+- **4325.84–4332.76 s** contrato está previsto en el 1426 del Código Civil. Y qué dice esa excepción? Es una excepción
+- **4332.76–4340.00 s** de naturaleza material, sustancial, no es una excepción procesal. Porque a nivel de excepciones
+- **4340.00–4345.18 s** hay excepciones de naturaleza procesal, las que están en el Código Procesal Civil como
+- **4345.18–4350.28 s** medios de defensa, y hay excepciones de naturaleza material, como es este caso, excepción de
+- **4350.28–4355.82 s** incumplimiento que está previsto en el 1426 del Código Civil, que le dice yo no voy a
+- **4355.82–4361.62 s** cumplir, señor, hasta que usted no me cumpla lo que usted debe cumplir. Es una excepción
+- **4361.62–4371.38 s** de incumplimiento de contrato. Muy bien, entonces, ese es el caso. Ahora, dice, el juez está
+- **4371.38–4378.94 s** por dictar sentencia, establezca la afirmación correcta. El hecho consistente en la celebración
+- **4378.94–4385.80 s** del contrato es un hecho controvertido. Falso, pues ya hace que todo lo demás está ya descartado.
+- **4385.80–4393.84 s** No hay nada más que leer en la A. Porque cómo va a ser la celebración del contrato un hecho
+- **4393.84–4398.35 s** controvertido si Alejandra dice que se celebró el contrato y Víctor dijo que se celebró el
+- **4398.35–4407.02 s** contrato. Eso ya está descartado. Eso ya no es un hecho controvertido. Bien. Entonces A no es.
+- **4407.02–4414.46 s** B. El hecho consistente en el incumplimiento del pago de las cuotas le corresponde al demandante
+- **4414.46–4415.78 s** por ser un hecho adecuado.
+- **4415.78–4423.38 s** ¿Quién tiene que probar el pago de las cotas? ¿El demandante Alejandra tendrá que probar el pago
+- **4423.38–4431.39 s** de las cotas? No. ¿Quién tendrá que acreditar el pago? Es el deudor. Es quien dice haber efectuado.
+- **4431.39–4437.56 s** Entonces, por ejemplo, respondo su cota 3. ¿Quién dice que ha pagado? Ha pagado Víctor. Perfecto.
+- **4437.56–4442.49 s** ¿Quién tendrá que probar? Alejandra dice no me ha pagado la cota 3. Víctor dice sí le pagué la
+- **4442.49–4445.76 s** cota 3. ¿Quién tendrá que acreditar el pago? El pago de las cotas.
+- **4445.76–4449.90 s** Víctor lo tiene que acreditar, Víctor. Víctor tendrá que demostrar que sí pagó el cota 3.
+- **4451.70–4456.04 s** Entonces, en ese caso, no, al demandante no le corresponde. Descartado B.
+- **4456.82–4461.26 s** C. ¿El hecho consistente en la entrega de la luz es un hecho controvertido? Sí.
+- **4462.26–4465.28 s** La entrega de la luz es un hecho controvertido. Sí, hasta ahí viene.
+- **4466.02–4469.88 s** ¿La carga de probarlo le corresponde a la demandante al ser un hecho afirmado por ella?
+- **4470.14–4472.80 s** Correcto, en mi opinión, sí, le corresponde.
+- **4475.74–4481.98 s** Es más razonable que decirle que usted, Alejandra, demuestre haberle entregado, porque decirle
+- **4481.98–4486.78 s** a Víctor, acredite que usted no recibió, ¿cómo acreditaría, Víctor, no recibí, señor?
+- **4487.32–4490.86 s** Entonces, eso no tendría lógica, ¿no?
+- **4491.52–4495.94 s** Y además, por tratarse de una prestación que la demandante afirma haber cumplido, lógico, creo
+- **4495.94–4499.50 s** que en razón del auto sí le correspondería a Alejandra, ¿no?
+- **4498.24–4503.90 s** a Alejandra, ¿no? Por lo tanto, C me parece correcto. Pero descartemos la última.
+- **4505.46–4509.27 s** La exigibilidad o no de la prestación consistente en el pago del precio a consecuencia del
+- **4509.27–4514.16 s** ejercicio de la excepción de incumplimiento debe ser acreditada por el demandante.
+- **4515.00–4522.32 s** No, pues, no, es como si a la demandante Alejandra le dijera, acredite usted que no le han pagado
+- **4522.32–4526.08 s** la cuota 6, 7, 8, acredite usted que no le pagaron todas.
+- **4526.08–4532.65 s** No, que tendría que probar el pago es la parte deudora, ¿no? Puesto que en tal condición le
+- **4532.65–4535.78 s** corresponde probar todos los hechos en el que sustenta su pretensión.
+- **4535.78–4544.24 s** No, esa es una, esa es una, en realidad, esa es una confusión que a veces nosotros mismos lo
+- **4544.24–4544.80 s** generamos
+- **4544.80–4552.02 s** en la práctica legal es verdad cuando hablan de la carga de la prueba normalmente pensamos en
+- **4552.02–4552.62 s** el
+- **4552.62–4557.80 s** demandante no el demandante que es la carga él tendrá que probar no porque el código
+- **4557.80–4564.36 s** procesal civil dice la carga de la prueba le corresponde a quien afirma hechos oa quien los
+- **4564.36–4569.36 s** contradice alegando hechos por lo tanto la carga de la prueba lo puede tener tanto la
+- **4569.36–4574.76 s** parte demandante como lo puede tener la parte demandada es verdad que el hecho
+- **4574.76–4580.60 s** constitutivo y todo alejandra alejandra tiene mucho que probar acá bien que
+- **4580.60–4586.52 s** víctor tiene que probar es que sólo alejandra entonces me parece que ahí lo
+- **4586.52–4593.70 s** último no es correcto todo dicho esto 9 se establezca la afirmación correcta la
+- **4593.70–4598.74 s** respuesta es sí la respuesta es ese
+- **4598.74–4601.60 s** bien
+- **4601.60–4604.50 s** en relación al mismo caso planteado
+- **4604.50–4607.74 s** establezca la afirmación correcta
+- **4607.74–4610.18 s** el pago del precio sólo puede ser
+- **4610.18–4613.92 s** acreditado con una prueba documental
+- **4613.92–4615.98 s** por ello si quien tiene la carga del
+- **4615.98–4617.82 s** programa ofrece un documento que debe
+- **4617.82–4620.16 s** darle la opción al demandado
+- **4620.16–4626.02 s** no en realidad el pago del precio
+- **4626.02–4628.12 s** no no no sólo una prueba documental
+- **4628.12–4635.22 s** no es verdad que la prueba documental es la que mayor se presenta en estos casos
+- **4635.22–4642.52 s** pero no es que sólo la prueba documental sea idóneo para aprobar no no no no aquí
+- **4642.52–4647.24 s** puede haber declaraciones de las propias partes declaración de parte qué pasa si
+- **4647.24–4652.78 s** yo ofrezco declaración de parte de la otra parte de la persona y en la audiencia le hacen
+- **4652.78–4657.50 s** preguntas y al final reconoce que si se le pagó eso acreditaría también el pago
+- **4657.50–4664.74 s** no declaraciones testimoniales por ejemplo también podría presentarse en una situación así
+- **4664.74–4665.90 s** entonces
+- **4665.90–4672.47 s** no es que sólo puede ser acreditado con la prueba documental creo que eso sólo esta palabra
+- **4672.47–4673.70 s** sólo si
+- **4673.70–4681.48 s** dijeron puede eso sí sería correcto pero cuando me ponen él sólo puede eso cambia todo esto no
+- **4681.48–4688.16 s** entonces por eso a no sería correcto como no es un hecho controvertido el pago
+- **4688.16–4695.50 s** de las cuotas 1 2 4 y 5 hasta ahí correcto pero si el pago de la cuota 3
+- **4695.50–4699.98 s** se presume que al haberse pagado las cuotas 4 5 se ha pagado las hasta ahí es
+- **4699.98–4707.68 s** correcto mire usted lo interesante acá claro si yo digo que me han pagado 1 2 4
+- **4707.68–4711.46 s** y 5 perfecto lo reconozco siendo alejandra
+- **4711.46–4716.70 s** pero alejandra dice la cuota 3 no me pagaron
+- **4716.70–4723.60 s** pero uno podría decir oye pero es raro no o sea te pagan el encuentro te pagan las 5
+- **4723.60–4730.52 s** pero el 4 y 3 no se presume entonces se presume que al haberse pagado las cuotas 4 y 5 se ha
+- **4730.52–4741.44 s** pagado las 3 es correcto eso si hay una presunción del pago de las cuotas si tú has pagado marzo
+- **4741.44–4751.66 s** sumen que has pagado servicio eso es así hay una presunción pero cabe prueba en contrario cabe
+- **4751.66–4757.04 s** prueba en contrario acá lo último dice por lo que el demandante no puede ofrecer medio probatorio
+- **4757.04–4757.16 s** en
+- **4757.16–4763.71 s** contra falsa esa última parte malogró todo porque si bien la parte demandada siendo víctor
+- **4763.71–4763.84 s** puede
+- **4763.84–4771.42 s** decir señor juez le pagué el 1 2 le pagué el 4 5 se presume que le pagué el 3 perfecto el juez
+- **4771.42–4779.60 s** Muy bien, señor Víctor, hasta ahí le entiendo. Pero eso no es una presunción absoluta. Es una
+- **4779.60–4786.94 s** presunción relativa, juris tantum. Alejandra, podría probar, señor, eso no es verdad. No, no,
+- **4786.94–4796.59 s** no, no, aquí tengo cómo demostrar. Perfecto. Entonces, eso de que no puede ofrecer, eso es falso.
+- **4796.59–4800.26 s** Ya esa última parte no es correcta, por eso ve.
+- **4801.40–4807.24 s** ¿El solo hecho que las dos partes hayan afirmado que el contrato fue celebrado convierte a
+- **4807.24–4809.64 s** dicho hecho en un hecho no controvertido? Correcto.
+- **4809.64–4815.88 s** En eso creo que estamos de acuerdo respecto al contrato. Sí es correcto.
+- **4815.88–4822.46 s** ¿La declaración de testigos es inidónea para acreditar la celebración de un contrato? Falso, es
+- **4822.46–4831.38 s** verdad que la prueba documental es la reina en estos casos.
+- **4831.38–4838.60 s** Pero no puede haber testigos para acreditar. Por ejemplo, mire usted, la autora Jessica y yo,
+- **4838.60–4844.90 s** la autora Jessica me dice, doctor, préstame 5 mil soles. Perfecto, yo le presto 5 mil soles a
+- **4844.90–4854.89 s** la autora Jessica. Pero es de palabra, ¿no? Palabra. Pero no le hago firmar nada, confío en la
+- **4854.89–4858.48 s** amistad que hay, nos conocemos.
+- **4861.36–4866.12 s** Y luego, cuando no me paga, le planteo la demanda.
+- **4866.94–4869.20 s** Señor juez, quiero que la doctora Jessica me pague.
+- **4871.70–4876.14 s** El argumento de la doctora Jessica probablemente diga, señor juez, pero que acredite la existencia.
+- **4877.60–4882.00 s** Entonces ahí me sorprenderé, pero yo le he prestado, sí, pero tú tienes que acreditarlo, ya
+- **4882.00–4882.34 s** bueno.
+- **4883.94–4886.28 s** Pero no necesariamente puede haber documentos.
+- **4887.08–4890.46 s** En ese caso, nadie puede decir que no hay contrato, hay contrato, lo que pasa es que no está
+- **4890.46–4891.34 s** documentado.
+- **4891.34–4896.62 s** Es correcto, o sea, que voy a tener dificultad de probar, sí, claro, que más va a ser más va a
+- **4896.62–4900.29 s** ser más difícil probar la existencia de la obviedad, sí, va a ser más difícil, pero no es que
+- **4900.29–4901.14 s** no sea posible.
+- **4902.42–4907.07 s** Entonces, ahí me trataré de utilizar la declaración de parte, por ejemplo, ¿no? Haré las
+- **4907.07–4913.42 s** preguntas precisas, correspondientes, para que el juez le pregunte a la autora yóxica en la audiencia
+- **4913.42–4918.32 s** de pruebas, y ojo que con las preguntas bajo juramento tendrá que decir, ¿no?
+- **4919.32–4920.82 s** Entonces, ahí está importante, ¿no?
+- **4921.32–4925.44 s** Testigos, tal vez estuvo presente en ese momento, hubo personas que vieron, sabían perfectamente
+- **4925.44–4926.82 s** el préstamo.
+- **4926.82–4927.82 s** Podemos llamarlos.
+- **4927.82–4933.92 s** Entonces, o tal vez estamos en una zona donde había una cámara de por ahí, tú podemos
+- **4933.92–4938.98 s** ver la grabación, que sí le hice entrega de cierta suma de dinero, o sea, a una serie
+- **4938.98–4939.98 s** de cosas.
+- **4939.98–4940.98 s** ¿Puedo yo acreditar?
+- **4940.98–4943.30 s** ¿Puedo buscar?
+- **4943.30–4945.90 s** Otra manera, que no necesariamente sea prueba de documental.
+- **4945.90–4946.90 s** ¿Bien?
+- **4946.90–4949.30 s** Entonces, eso es lo que hay que tener en cuenta.
+- **4949.30–4951.30 s** Entonces, cuando dicen, testigo no decido.
+- **4951.30–4953.58 s** Testigo se puede, no se puede.
+- **4957.44–4961.64 s** Muy bien, entonces, 10. Establezca la afirmación correcta.
+- **4972.54–4978.58 s** En relación al contrato de donación, señale verdadero o falso.
+- **4981.28–4988.18 s** Donante se obliga a transferir gratuitamente al donatario la posesión de un bien. Falso, etc.
+- **4988.76–4995.33 s** Se obliga a transferir gratuitamente al donatario la propiedad de un bien, no la posesión. La
+- **4995.33–4997.02 s** propiedad de un bien.
+- **4998.16–5000.62 s** Entonces, por eso uno es falso.
+- **5002.80–5007.02 s** ¿El contrato de donación puede hacerse verbalmente?
+- **5009.30–5011.26 s** Aquí hay que tener cuidado.
+- **5011.26–5017.58 s** Cuando me dice contrato de donación genéricamente,
+- **5018.40–5027.56 s** ahí sí puede hacerse verbalmente.
+- **5028.26–5031.16 s** Esa afirmación sería correcta.
+- **5032.76–5034.52 s** Sería correcta.
+- **5034.72–5040.06 s** Si me está afirmando el contrato de donación de manera genérica,
+- **5041.24–5046.82 s** puede hacerse veronética, genérica, esa afirmación sería correcta.
+- **5046.82–5055.02 s** Si me dijera el contrato de donación de un bien inmueble, específico, puede hacerse
+- **5055.02–5062.82 s** veronética, eso ya no sería correcto. Porque entendamos que en bienes inmuebles debe ser
+- **5062.82–5071.22 s** por escritura pública bajo sanción de nulidad. Pero hay que recordar que en los bienes muebles,
+- **5071.22–5081.06 s** de acuerdo al valor del bien, dependiendo del valor del bien, puede ser verbal.
+- **5081.06–5090.66 s** Entonces, si yo le hago una donación de un bien cuyo valor, por ejemplo, tiene 200 soles
+- **5090.66–5101.20 s** de valor, verbalmente, no necesita hacerse por escrito.
+- **5101.20–5112.30 s** Si me dicen genéricamente el contrato de donación puede hacerse, es cierto, es correcto,
+- **5112.30–5119.78 s** puede hacerse verbalmente, pero claro, va a depender, ¿no? Porque si se trata de un
+- **5119.78–5125.16 s** bien mueble, puede ser verbalmente, pero si se trata de un bien inmueble, hay si no, hay
+- **5125.16–5130.38 s** si tiene que ser por escritura pública bajo sanción de nulidad. Entonces, lo que dice
+- **5130.38–5139.14 s** ahí la afirmación, está ahí lo correcto. Pero bueno, hay que descartarlo. El contrato
+- **5139.14–5146.76 s** de donación de bienes inmuebles debe estar inscrita bajo sanción de nulidad. No, no es
+- **5146.76–5154.32 s** correcto. De donación de bienes inmuebles debe estar por escritura pública bajo sanción
+- **5154.32–5163.48 s** de nulidad. No necesita inscribirse. Escritura pública bajo sanción de nulidad. No tenemos
+- **5163.48–5171.42 s** un sistema constitutivo en tema de transferencia de propiedad. El derecho de propiedad no nace
+- **5171.42–5178.74 s** con el registro. El registro publicita el derecho. El registro lo hace oponible, pero
+- **5178.74–5184.20 s** no lo constituye. Nuestro sistema es declarativo.
+- **5184.20–5190.30 s** El derecho lo constituye el contrato, por lo tanto, la escritura pública bajo sanción
+- **5190.30–5191.30 s** de nulidad.
+- **5191.30–5197.64 s** El donante puede revocar la donación.
+- **5197.64–5200.06 s** La revocación está presente en la donación.
+- **5200.06–5204.16 s** El donante puede revocar la donación, sí.
+- **5204.16–5206.36 s** Por cualquier motivo, no.
+- **5206.36–5209.34 s** Eso por cualquier motivo, no.
+- **5209.34–5214.08 s** El Código Civil permite que el donante puede revocar.
+- **5214.08–5224.48 s** Dejar sin efecto la donación por las mismas causales de desheredación o indignidad.
+- **5224.48–5233.36 s** Basándose en esas causales de desheredación o causales de indignidad, en esas causales puedes
+- **5233.36–5233.84 s** revocar.
+- **5233.84–5241.06 s** No es que revocas porque te da la gana o porque consideras cualquier motivo, no, es un motivo
+- **5241.06–5243.96 s** legal, la ley te dice en qué caso.
+- **5243.96–5251.52 s** Qué caso, causas de indignidad, causas de desheredación que se aplica en sucesiones,
+- **5251.52–5258.26 s** esas son las causas que vas a utilizar también para revocar la donación, en ese caso.
+- **5258.26–5268.42 s** Entonces, dicho esto, uno es falso, dos verdadero, tres falso, cuatro falso.
+- **5268.42–5273.84 s** La respuesta es de dedo, de dedo.
+- **5273.84–5290.16 s** En relación al contrato de comodato, señale verdadero o falso.
+- **5290.16–5301.96 s** El comodante se obliga a entregar gratuitamente al comodatario un bien consumible para que
+- **5301.96–5303.72 s** lo use por cierto tiempo.
+- **5303.72–5307.94 s** Para cierto fin y luego lo devuelva.
+- **5307.94–5311.54 s** Bueno, eso es falso porque en principio.
+- **5311.54–5318.48 s** Yo, por ejemplo, el doctor André es yo soy el comodante.
+- **5318.48–5322.22 s** El doctor André es el comodatario.
+- **5322.22–5326.10 s** Yo le entrego un bien.
+- **5326.10–5329.72 s** Un bien al comodatario.
+- **5329.72–5333.60 s** Tiene que ser un bien no consumible.
+- **5333.60–5341.95 s** Esa es la regla en el comodat, un bien no consumible, por ejemplo, un préstamo de uso respecto
+- **5341.95–5342.44 s** de un bien.
+- **5342.44–5353.15 s** Entonces yo, el doctor André me dice, Elmer, se me ha malogrado mi laptop y no tengo una para
+- **5353.15–5354.44 s** tener las clases.
+- **5354.44–5360.99 s** Entonces, bueno, yo le digo, te lo presto, pues yo tengo una que aquí tengo guardada y te lo
+- **5360.99–5361.48 s** presto.
+- **5361.48–5363.48 s** Eso es préstamo de uso.
+- **5363.48–5374.62 s** El uso es comodato y el comodato es gratuito, o sea, no le cobro por eso, porque si le cobro
+- **5374.62–5380.28 s** por ese préstamo sería arrendamiento y en este caso no es un comodato.
+- **5380.28–5390.10 s** Yo me obligo a entregarle gratuitamente al comodatario, doctor André, un bien no consumible,
+- **5390.10–5393.36 s** porque el delito es un bien no consumible.
+- **5393.36–5399.70 s** para que lo use por cierto tiempo o para cierto fin y luego lo devuelva.
+- **5397.32–5407.35 s** y luego lo devuelva. Eso es el comodato. De eso trata el contrato de comodato. Bien no consumible.
+- **5407.35–5408.60 s** ¿Ok?
+- **5408.60–5417.52 s** Porque si fuera bien consumible, por ejemplo, le presto cincuenta kilos de arroz, porque
+- **5417.52–5418.52 s** me dice, ¿sabes qué?
+- **5418.52–5424.34 s** Necesito arroz para una actividad y para una actividad familiar, entonces, cincuenta kilos
+- **5424.34–5426.66 s** de arroz para mi.
+- **5426.66–5436.26 s** Bien consumible, eso no es comodato, eso es mutuo, contrato de mutuo, el mutuo es préstamo
+- **5436.26–5438.30 s** respecto de un bien de consumo.
+- **5438.60–5447.46 s** Por eso es que en diferencia del mutuo, el mutuo es un préstamo de consumo, el comodato es un
+- **5447.46–5448.70 s** préstamo de uso.
+- **5448.70–5456.88 s** Bien, entonces acá no es correcto porque acá me dice un bien consumible, no, ahí tiene que ser
+- **5456.88–5460.10 s** un bien no consumible, esa es la regla.
+- **5460.10–5464.60 s** Muy bien, uno no es correcto.
+- **5464.60–5467.56 s** Dos, hay comodato de un bien consumible
+- **5467.56–5471.16 s** sólo si es prestado bajo condición de no ser consumido.
+- **5471.16–5474.36 s** Bueno, esa es la excepción a la regla.
+- **5474.36–5479.00 s** Es decir, un comodato respecto de un bien consumible,
+- **5479.00–5482.92 s** pero sólo si es prestado bajo condición de no ser consumido.
+- **5482.92–5485.56 s** Correcto, eso es verdad.
+- **5485.56–5489.80 s** ¿Un ejemplo, doctor? Bueno, el ejemplo es este.
+- **5489.80–5496.76 s** Yo soy una persona que tiene una empresa
+- **5496.76–5499.50 s** que fabrica vinos
+- **5499.50–5505.00 s** y el doctor André es un colega que también tiene otra empresa
+- **5505.00–5508.46 s** que fabrica vinos de la región.
+- **5508.46–5511.00 s** Ambos vivimos en la región de Ica
+- **5511.00–5518.12 s** y él tiene su empresa y yo también tengo mi empresa.
+- **5518.12–5524.60 s** Ocurre que él está invitado a una exposición,
+- **5524.60–5538.84 s** en una feria de vinos en el extranjero y él me dice, mira, hay un vino que quiero exponerlo
+- **5538.84–5548.10 s** en esta feria, que tú y yo lo fabricamos, que tanto tú como yo lo fabricamos, pero en
+- **5548.10–5553.76 s** este momento no lo tengo a disposición, así es que préstame unas 10 botellas de ese vino
+- **5554.60–5564.24 s** para exponerlo en esa feria ya y luego te lo regreso entonces si se dan cuenta
+- **5564.24–5571.46 s** ese vino es un bien consumible pero yo le presto la condición de no ser consumido
+- **5571.46–5577.12 s** no esa es la lógica en esto entonces esa es la excepción a la regla
+- **5577.12–5583.76 s** esa es la excepción a la regla porque la regla en un comodato es respecto de
+- **5583.76–5589.92 s** bienes no consumibles. Entonces, dos es cierto por ser la excepción.
+- **5589.92–5601.04 s** Tres, se presume que el comodatario recibe el bien en buen estado de uso y de conservación
+- **5601.04–5610.52 s** salvo prueba en contrario. Eso es verdad. Si yo le presto la laptop al doctor André,
+- **5610.52–5619.28 s** presume que le estoy dando en buen estado de uso y de conservación, salvo prueba en contrario.
+- **5619.28–5626.70 s** Entonces, si él me demuestra y me dice, ¿qué pasa si yo le presto la laptop y cuando me devuelve
+- **5626.70–5633.14 s** funciona la laptop? Pues ahí se presenta un problema, porque yo le voy a decir, vamos al
+- **5633.14–5640.06 s** juez por decir, ¿no? Señor juez, mire, yo le entregué la laptop y aquí la ley me favorece,
+- **5640.06–5647.74 s** porque se presume, señor juez, que el comodatario recibe el bien en buen estado de uso, porque
+- **5647.74–5654.70 s** cuando lo recibió funcionaba, y de conservación. Por lo tanto, señor, yo no tengo que probar
+- **5654.70–5659.96 s** lo contrario. ¿Qué dice lo contrario? No es verdad, señor. Es verdad que funcionaba
+- **5659.96–5666.22 s** al momento, pero luego de eso inmediatamente se apagó. Entonces, salvo prueba en contrario,
+- **5666.22–5675.26 s** usted tendría que probar un examen técnico para evaluar si el problema se originó por
+- **5675.26–5681.02 s** algo preexistente, ¿no? Entonces, ahí se tendrá que evaluar. Entonces, pero salvo
+- **5681.02–5690.06 s** prueba en contrario, ¿bien? Eso es correcto. El comodatario no puede ceder el uso del bien
+- **5690.06–5696.22 s** a un sincero sin autorización escrita del comodante bajo sanción de nulidad. Eso también
+- **5696.22–5702.30 s** es correcto. Si yo le presto la laptop al doctor André, la laptop no le puede entregar
+- **5702.30–5709.66 s** a la doctora Jessica, salvo que me pida la autorización a mí y que sea la autorización
+- **5709.66–5718.02 s** por escudo. No habría el problema que le ceda a otra persona. Pero si él lo cede a
+- **5718.02–5726.22 s** la autora Jessica sin tener autorización mía, eso es nulo. Esa cesión es nulo.
+- **5726.22–5729.26 s** Entonces, eso es lo que hay que tener presente.
+- **5729.26–5739.36 s** Bien, entonces, dicho esto, 12 señales verdadero, falso, es falso, verdadero, verdadero, verdadero.
+- **5739.36–5742.08 s** La respuesta es C.
+- **5742.08–5749.42 s** Sí, en ese caso.
+- **5749.42–5756.22 s** Arturo y María celebran un contrato de compraventa
+- **5756.22–5765.02 s** del cual Arturo vende un bien inmueble de su propiedad a María, quien es la compradora.
+- **5765.02–5773.68 s** Al momento de celebrar el contrato, María paga el 50% del precio y acuerdan que el saldo
+- **5773.68–5781.40 s** se pagará en cuotas periódicas y al momento de la suscripción del contrato, María entra
+- **5781.40–5786.22 s** en posesión del bien. No obstante lo acordado, María no cumple
+- **5786.22–5795.39 s** con pagar las cuotas pactadas en los plazos acordados. Ante ello señale la afirmación correcta.
+- **5795.39–5804.21 s** Esto sí lo voy a explicar conforme voy desarrollando las alternativas. Arturo solo puede interponer
+- **5804.21–5814.30 s** la demanda de resolución de contrato por incumplimiento. Falso. Ante una situación de incumplimiento,
+- **5814.30–5816.20 s** la parte siendo Arturo,
+- **5816.22–5827.56 s** tiene la opción. ¿Qué opción? ¿Exigir judicialmente el cumplimiento del pago del precio o la
+- **5827.56–5827.84 s** otra
+- **5827.84–5834.61 s** alternativa, solicitar la resolución del contrato por incumplimiento? Pero cuando dice sólo,
+- **5834.61–5835.60 s** eso sólo
+- **5835.60–5842.36 s** no es correcto, porque también se permite la posibilidad de interponer una demanda exigiendo
+- **5842.36–5845.54 s** el cumplimiento del pago. Bien, posible.
+- **5846.22–5854.32 s** Ah, no es correcto. Arturo no puede interponer la demanda de resolución de contrato debido a
+- **5854.32–5865.36 s** que se pagó el 50% del precio. Eso no es correcto. Hasta el año 2001, ya hace más de 20 años,
+- **5865.36–5875.12 s** había una norma, existía una norma en el Código Civil que decía que si el comprador pagaba el
+- **5875.12–5876.20 s** 50% del precio,
+- **5876.22–5882.54 s** el valor del precio, el contrato ya no se podía resolver, en cuyo caso sólo se podía
+- **5882.54–5893.12 s** exigir el pago del precio. Eso existía hasta el 2001. Ahora no. Ahora no me pague, me pagó
+- **5893.12–5899.18 s** el 50, el 60, el 70% y me deja de pagar el 30, el 20, el 10%, igual puedo pedir la resolución
+- **5899.18–5906.22 s** del contrato. Lo que sí actualmente se permite es que las
+- **5906.22–5919.14 s** autoridades pueden acordar y poner y decir, por ejemplo, si tu comprador me pagas el 60%
+- **5919.14–5925.52 s** por decir, puedo decir 40, puedo decir 50, puedo decir 60, si tú me pagues el 60% el
+- **5925.52–5935.50 s** contrato ya no se resolverá. Eso hoy se puede pactar. Eso hoy se puede pactar. Eso hoy se
+- **5935.50–5936.22 s** puede pactar.
+- **5936.22–5941.38 s** Pero acá no es que se pacte.
+- **5941.38–5942.96 s** Se puede pactar.
+- **5942.96–5952.60 s** Entonces, en este caso no dicen que han pactado.
+- **5952.60–5955.22 s** Arturo puede resolver el contrato de manera extrajudicial.
+- **5955.22–5956.22 s** Eso es posible.
+- **5956.22–5965.46 s** Sí, es posible, porque también tienes la opción, si tú en el futuro decides resolver
+- **5966.22–5972.64 s** puedes hacerlo judicialmente a través de una demanda de resolución de contrato por
+- **5972.64–5979.48 s** causal de incumplimiento, pero también puedes utilizar la resolución extrajudicial del contrato
+- **5979.48–5988.24 s** conforme al 1429 del Código Civil vía notarial. En esa carta notarial le dice, no, intimo,
+- **5988.24–5996.20 s** María, que usted me pague el saldo correspondiente a tal suma. Le doy un plazo de 15 días para
+- **5996.20–6000.76 s** que lo hagan bajo apercibimiento, que en caso usted no lo haga, el contrato queda resuelto
+- **6000.76–6006.60 s** del pleno derecho. Entonces, eso puede hacerse. Eso es, ¿puede resolverse el contrato de manera
+- **6006.60–6013.16 s** extrajudicial? También se puede hacer. Sí, es correcto. ¿Arturo solo puede exigir el
+- **6013.16–6019.24 s** pago del saldo? No, ya dijimos, ¿no? Tienes el derecho, tienes la posibilidad, la facultad
+- **6019.24–6026.06 s** o de exigir el pago del saldo o solicitar la resolución del contrato, ¿no? Eso de solo
+- **6026.18–6034.66 s** no, no es correcto. Entonces, dicho esto, en la número 13 señale la afirmación correcta,
+- **6034.66–6039.20 s** la respuesta es C. La respuesta es C.
+- **6039.20–6055.05 s** 14. ¿Qué significa el aforismo tantum appellatum quantum devolutum? Bueno, eso en procesal
+- **6055.05–6056.16 s** civil
+- **6056.16–6064.10 s** se utiliza mucho en materia de impugnación, en tema de apelación, entonces eso tiene un
+- **6064.10–6070.66 s** significado y eso lo vamos a explicar conforme vamos desarrollando las alternativas.
+- **6070.66–6081.14 s** La alternativa A, prohibición del superior de empeorar la situación del apelante, eso no es
+- **6081.14–6086.14 s** esto, no es este euforismo, eso es lo que llama la reformatio individual.
+- **6086.14–6094.89 s** No es la prohibición de la reforma en peor. No se puede reformar en peor de quien apela. Eso es
+- **6094.89–6101.88 s** el aforismo reformatio impeyus. Entonces, no es esto. Bien, ha descartado.
+- **6103.50–6108.53 s** Exposición de los fundamentos fácticos y jurídicos que ameritan la anulación o revocación de la
+- **6108.53–6115.96 s** resolución impugnada. No, tampoco. Eso tiene que ver más con la formalidad de la apelación.
+- **6116.12–6123.92 s** Del, de la motivación de la apelación, ¿no? Entonces, creo que evidentemente, claro, es hay que
+- **6123.92–6129.76 s** señalar fundamentos fácticos y jurídicos que ameritan la anulación o revocación de la resolución
+- **6129.76–6136.98 s** impugnada. La anulación es un tema estrictamente procesal. Estrictamente procesal, la revocación
+- **6136.98–6146.10 s** es un tema de fondo. Porque la anulación hace que se vuelva, que se retrotrae, es devolver.
+- **6146.10–6153.54 s** La revocación, no. La revocación es reformarla, cambiarle el sentido. Entonces, no es lo mismo,
+- **6153.54–6160.26 s** ¿no? Anular o revocar. Entonces, a veces los apelantes piden, solicito la anulación y revocación.
+- **6160.26–6168.23 s** No. En todo caso, lo primero es solicito la anulación de la sentencia y en caso no prospere
+- **6168.23–6175.44 s** este argumento, solicito la revocación de la sentencia. Creo que es el orden lógico en ese
+- **6175.44–6176.08 s** sentido.
+- **6176.08–6183.31 s** La decisión del superior se encuentra limitada por los agravios expuestos en la apelación. Esto
+- **6183.31–6190.73 s** se refiere al tantum appellatum quantum devolutum. Es decir, que el superior debe emitir pronunciamiento
+- **6190.73–6197.92 s** en razón de los agravios que se expone en la apelación. Eso se vincula también con el principio
+- **6197.92–6205.36 s** de congruencia recursal, recursiva a nivel de segunda instancia. En principio, el superior debe
+- **6205.36–6206.06 s** resolver la apelación.
+- **6206.06–6210.88 s** El superior debe resolver en base a los agravios que se le presenta en el recurso de apelación.
+- **6211.80–6216.26 s** Entonces, eso es importante en materia procesal, en materia procesal, ¿no?
+- **6217.26–6222.26 s** Es la idea de que el superior no vea aspectos de oficio.
+- **6222.52–6228.60 s** Hay una excepción a la regla porque el Código Procesal Civil también permite que el superior
+- **6228.60–6236.04 s** pueda declarar nulidad de oficio, ¿no?
+- **6236.04–6246.82 s** sea trascendente, sea algo grave, aun cuando no haya sido expuesto en el recurso de apelación
+- **6246.82–6254.52 s** y en la medida que se vulnere derechos fundamentales dentro del proceso, el superior podría de
+- **6254.52–6260.10 s** oficio declarar la nulidad de la sentencia y devolverlo al juzgado, ¿no? Digamos, sería
+- **6260.10–6266.02 s** la excepción a la regla, pero en principio lo que se tiene es que el superior debe resolver
+- **6266.02–6273.26 s** en base a los agravios expuestos en la apelación. Entonces eso sí sería el principio tanto
+- **6273.26–6279.40 s** un appellatum quanto un devolutum. Y lo último, ¿la apelación procede a iniciativa de parte
+- **6279.40–6284.04 s** que se justifica en el principio dispositivo? No, eso no tiene que ver, eso tiene que ver
+- **6284.04–6289.94 s** más con lo que dice aquí, iniciativa de parte que se justifica en el principio dispositivo
+- **6289.94–6296.00 s** finalmente, ¿no? Eso es lo que hay que tener presente, ¿no?
+- **6296.00–6299.32 s** Entonces, la respuesta es U.
+- **6306.98–6307.66 s** Siguiente.
+- **6310.00–6313.02 s** En relación a la contracautela, señale
+- **6313.02–6314.06 s** verdadero o falso.
+- **6315.00–6326.34 s** Hay que recordar que la contracautela es una garantía que ofrece el solicitante de la medida
+- **6326.34–6336.62 s** cautelar ante los posibles daños que esa medida cautelar pueda causarle al ejecutado.
+- **6337.78–6346.60 s** Entonces, contracautela se llama también garantía, también le dicen caución. Entonces, tiene
+- **6346.60–6355.27 s** por objeto, la número uno dice, tiene por objeto asegurar al afectado con la medida cautelar el
+- **6355.27–6362.30 s** resarcimiento de los daños y perjuicios que pudiera causar su ejecución.
+- **6362.30–6369.06 s** Eso es correcto. Es correcto. Por eso es la contracautela.
+- **6370.38–6379.28 s** Dos, la admisión de la contracautela en cuanto a su naturaleza y monto, puede ser una contracautela
+- **6379.28–6387.45 s** de naturaleza real, un bien, por ejemplo, o una contracautela de naturaleza personal, como una
+- **6387.45–6389.24 s** fianza y monto, ¿no?
+- **6389.24–6395.79 s** Es decidida por el juez. Hasta ahí, ¿qué? Bueno, hasta ahí bien, claro. ¿Quién debe aceptar la
+- **6395.79–6403.41 s** propuesta por el solicitante? No, no es necesariamente acepta lo que el solicitante propone, ¿eh?
+- **6403.41–6410.14 s** Porque muchas veces el solicitante propone y plantea una contracautela, pero el juez dice, no,
+- **6410.14–6412.02 s** ofréceme otra, ¿no?
+- **6412.02–6422.51 s** A veces pasa que ofrecen como contracautela una llamada caución juratoria. ¿Y la caución juratoria
+- **6422.51–6430.02 s** qué es? La promesa del solicitante, su sola palabra, ¿no? Su solo compromiso.
+- **6430.02–6442.35 s** Yo, es como decir, yo me comprometo, señor, pues, a asumir las consecuencias que pueda ocasionar
+- **6442.35–6448.02 s** esta medida cautelar en contra del afectado.
+- **6449.36–6452.34 s** Entonces, es mi compromiso, señor, yo me comprometo a eso.
+- **6452.34–6459.54 s** Entonces, esa caución juratoria muchas veces para los jueces no es suficiente.
+- **6460.02–6466.45 s** Los jueces te piden otra contra cautela que asegure de manera mucho más eficaz esos posibles daños
+- **6466.45–6471.96 s** que pueda causar la vía cautelar. Entonces no es que necesariamente va a aceptar lo que propone
+- **6471.96–6473.92 s** el solicitante, eso no es verdad.
+- **6475.96–6483.11 s** El juez puede graduarla, modificarla o incluso cambiarla por el que sea necesaria para garantizar
+- **6483.11–6486.77 s** los eventuales daños que puede ocasionar la ejecución de la medida. Es por esto. Es más, a
+- **6486.77–6490.62 s** veces el juez te dice, no, ofrezca un cautelio de naturaleza real.
+- **6491.54–6509.34 s** Entonces, ahí viene el tema de que el juez tiene una prerrogativa de poder establecer esto.
+- **6510.08–6517.40 s** Bien, entonces, dicho esto, señale verdadero o falso, sería verdadero, falso, verdadero.
+- **6517.40–6519.66 s** La respuesta sería B de BB.
+- **6521.54–6536.96 s** Según el segundo pleno casatorio civil, son presupuestos esenciales de la coposesión.
+- **6536.96–6546.74 s** Hay que recordar el caso que motivó el segundo pleno casatorio. Se trata de un señor, llamémosle
+- **6546.74–6557.96 s** Juan, y de su hija, llamémosle Rosa, que interponen una demanda de prescripción adquisitiva,
+- **6559.54–6570.30 s** Donde ambos demandantes, Juan y Rosa, afirman tener la calidad de coposesionarios y que por lo
+- **6570.30–6579.79 s** tanto, siendo coposesionarios, solicitan la prescripción adquisitiva para que se les declare
+- **6579.79–6581.84 s** copropietarios.
+- **6583.42–6593.90 s** Entonces, en ese caso, lo que se analiza es si efectivamente existe una coposesión.
+- **6593.90–6605.20 s** Y cuando se analizó la coposesión, se estableció que en relación al papá, al señor Juan, no
+- **6605.20–6613.06 s** había ningún inconveniente de aceptar su calidad de poseedor.
+- **6613.42–6616.10 s** independientemente
+- **6616.10–6618.24 s** de que si cumple o no los requisitos
+- **6618.24–6620.00 s** de la prescripción adquisitiva, que es otra cosa
+- **6620.00–6621.32 s** esa es otra cosa
+- **6621.32–6624.20 s** pero lo primero es analizar
+- **6624.20–6626.46 s** su calidad de coposesionarios
+- **6626.46–6627.92 s** entonces
+- **6627.92–6630.22 s** al analizar la calidad del señor
+- **6630.22–6632.16 s** Juan, su calidad de posesionario
+- **6632.16–6633.48 s** dijeron que sí es poseedor
+- **6633.48–6635.64 s** bueno, sí califica como poseedor
+- **6635.64–6638.10 s** bueno, después analizaron
+- **6638.10–6640.06 s** otras cosas, pero en principio
+- **6640.06–6641.90 s** dijeron, señor Juan es poseedor
+- **6643.42–6650.70 s** Pero respecto de la hija de Rosa, quedaban muchas dudas respecto de su calidad de poseedora.
+- **6652.10–6661.63 s** Porque se entendía que al ser hija, dependía de la posesión del papá, estaba en una situación
+- **6661.63–6665.06 s** inferior al papá, estaba en una situación de dependencia.
+- **6667.14–6670.56 s** Y por lo tanto no puede ser calificado como poseedora.
+- **6670.80–6674.94 s** En todo caso, calificaría como una servidora de la posesión, por ejemplo.
+- **6676.52–6686.32 s** Y en ese sentido, generaba mucha duda respecto de la calidad de co-posedores.
+- **6688.04–6694.70 s** Porque dijeron que para ser co-posedores, tiene que haber unidad en el bien, sí.
+- **6695.08–6698.04 s** Que dos o más personas estén ocupando el bien, perfecto.
+- **6699.16–6703.88 s** Pero además es importante la homogeneidad del poder.
+- **6705.10–6715.80 s** Homogeneidad que quiere decir que ambos poseedores tengan el mismo estatus, el mismo poder.
+- **6718.22–6725.56 s** Entonces no es que uno sea inferior al otro ni uno dependa del otro, porque no sería poseedor
+- **6725.56–6728.10 s** si uno depende del otro.
+- **6729.16–6738.93 s** En ese aspecto, dijeron, no le dieron la demanda a los demandantes, no, no le dieron. En el
+- **6738.93–6746.74 s** caso que motivó el segundo pleno casatorio, rechazaron la demanda, pero dejaron sentado como
+- **6746.74–6755.22 s** precedente vinculante que no existía ningún inconveniente, ningún impedimento.
+- **6755.22–6764.75 s** Cuando dos o más coposesionarios, en medida que sean coposesionarios y en la medida que haya
+- **6764.75–6770.97 s** una homogeneidad en la posesión respecto del mismo estatus que ostenta, no habría ningún
+- **6770.97–6779.08 s** inconveniente de admitir una demanda de prescripción inquisitiva y finalmente declararles vietarios.
+- **6780.08–6786.52 s** Eso no había ningún problema, ¿no? Entonces, eso de la homogeneidad hay que tener presente, ¿no?
+- **6786.52–6792.50 s** Homogeneidad en ese sentido, ¿no? Es por ejemplo, por ejemplo, yo tengo la posesión de esta
+- **6792.50–6797.10 s** casa, vamos a suponer soy un poseedor nada más, ¿no?
+- **6798.72–6804.53 s** Y yo soy el que asumo todo, pues, ¿no? Todos los gastos, yo pago la luz, yo pago el agua, lo pago
+- **6804.53–6810.87 s** los servicios, ¿no? Prácticamente todo. Y el doctor Alex, que es amigo mío, viene, no tiene
+- **6810.87–6817.56 s** dónde quedarse en Lima, tal vez viene de provincia, y entonces le digo, oh, es que tiene un
+- **6817.56–6819.16 s** tiempo conmigo.
+- **6820.84–6828.05 s** Y está físicamente en el bien, pero la pregunta es, ¿calificamos como co-posedores? No, pues,
+- **6828.05–6836.08 s** no calificamos. Por más que físicamente está aquí, no califica como co-posedor. ¿Por qué?
+- **6836.08–6839.46 s** Porque él no tiene el mismo nivel que yo.
+- **6839.46–6845.98 s** Pero él está aquí porque yo le estoy autorizando que esté aquí, porque yo en cierta manera le
+- **6845.98–6853.09 s** permito que esté aquí. Entonces, él sería más como un servidor de la posesión más que un poseedor,
+- **6853.09–6853.70 s** ¿no?
+- **6853.70–6860.36 s** pero qué sucede si llega un momento en la que dice alex como alex si en esta buen tiempo acá
+- **6860.36–6866.05 s** es donde llega un momento donde hablamos de alex ya pues no te pasas no ya tienes punto tiempo
+- **6866.05–6866.24 s** acá
+- **6866.24–6874.68 s** ya pues quiere quiere seguir estando acá si él quiere perfecto entonces ya vamos a tener que
+- **6874.68–6880.34 s** asumir pues ambas la situación que ya ver qué vamos a hacer que vas que asumes tú que asumo
+- **6880.34–6888.38 s** Perfecto. A partir de ese momento ya sería coposición, ¿no? Porque ya tendríamos la homogeneidad
+- **6888.38–6895.42 s** en el poder, ¿no? A partir de ese momento, ¿no es cierto? Eso trata esto, ¿ya? La coposición.
+- **6896.24–6902.66 s** Entonces, en ese sentido, por ejemplo, yo ahorita estoy, por ejemplo, yo soy poseedor de esta
+- **6902.66–6912.00 s** casa. Tengo a dos hijos. Mis hijos, uno tiene 12 años, el otro tiene 7 años.
+- **6913.12–6920.63 s** Nadie podría decir, oye, son coposedores. No, pues no, no puede ser coposedores. Yo soy el poseedor.
+- **6920.63–6926.52 s** Ellos no tienen la calidad de poseedores. Está en una situación de dependencia frente a mí. En
+- **6926.52–6929.80 s** ese sentido, ya tengan presentes.
+- **6930.28–6934.76 s** Entonces, según el segundo pleno casatorio civil, son presupuestos esenciales de la coposición.
+- **6934.76–6939.81 s** La unidad del bien sobre el que ostentan el poder los copropietarios, cuando dicen copropietarios,
+- **6939.81–6943.82 s** descartado, te habla de coposición, ya, copropietarios no, coposición.
+- **6944.66–6949.40 s** B, la unidad del bien sobre el que ostentan el poder los poseedores, hasta ahí bien. ¿Y la cota
+- **6949.40–6955.69 s** ideal que se tiene respecto del bien? No, cota ideal es propiedad. En la coposesión no existe cota
+- **6955.69–6962.76 s** ideal, no hay porcentajes. Si ambos somos poseedores, poseemos todo, físicamente todo el bien.
+- **6962.76–6966.10 s** Aquí no hay cotas ideales como en la copropiedad.
+- **6967.14–6971.90 s** C. La pluralidad de bienes sobre el que ostentan el poder de coposedor. No, pues pluralidad no,
+- **6971.90–6977.11 s** pues estamos hablando de un único bien para aquella coposesión. D. La unidad del bien sobre el
+- **6977.11–6985.90 s** que ostentan el poder los coposedores y la homogeneidad del poder. D. Correcto. 16. D. De dedo.
+- **6985.90–6987.60 s** En ese caso.
+- **6991.54–6998.78 s** El doctor André me dice, en la prescripción adquisitiva de dominio, ¿qué pasa si el padre muere?
+- **6998.78–7002.84 s** ¿La hija puede acumular los plazos prescriptorios si es afirmativo?
+- **7004.60–7011.41 s** Sí, yo creo que es posible acumular plazos posesorios. Sí, la ley permite sumar plazo posesorio
+- **7011.41–7017.20 s** del anterior poseedor, la actual poseedor, sumar plazo posesorio en ese sentido.
+- **7018.00–7025.21 s** Ahora, respecto al requisito, ¿para eso sea posible necesita sucesión intestinal? No, creo que
+- **7025.21–7030.66 s** no. Aquí no se va a discutir temas hereditarios. Acá lo que voy a sumar es el plazo posesorio
+- **7030.66–7036.12 s** del anterior poseedor y el plazo posesorio mío. Entonces, eso es lo que hay que tener presente.
+- **7037.18–7042.90 s** Acá más que probar la sucesión, el tema de ser heredero es probar más el entroncamiento, me
+- **7042.90–7048.70 s** parece, ¿no? Pero bueno, si lo tienes, perfecto, ¿no? Tampoco lo descarto, pero no es que sea
+- **7048.70–7049.82 s** necesario, ¿no?
+- **7051.78–7060.45 s** 17. En relación al recurso de casación excepcional, señale la afirmación correcta. Hay que
+- **7060.45–7072.08 s** recordar que actualmente la casación no procede cuando la pretensión, digamos, procede cuando
+- **7072.08–7077.66 s** la pretensión supera las 500 URP.
+- **7077.66–7086.47 s** Entonces, eso. Procede cuando la pretensión es inestimable en dinero y procede cuando es revocatorio.
+- **7086.47–7094.76 s** Pero cuando es confirmatorio no procede. No procede cuando es confirmatorio. Cuando segunda
+- **7094.76–7103.18 s** instancia confirma la regla, casación no procede. Esa es la regla. Casación no procede cuando
+- **7103.18–7104.96 s** superior confirma.
+- **7105.90–7107.16 s** Perfecto, hasta ahí bien.
+- **7108.62–7119.95 s** Pero ¿qué sucede si el superior confirma la sentencia de primera instancia, la confirma, y el razonamiento
+- **7119.95–7130.46 s** del superior trasgrede, trasgrede flagrantemente los plenos casatorios, por decir?
+- **7131.60–7136.52 s** Me pongo, por ejemplo, que trasgrede lo que se ha dicho en un pleno casatorio vinculante.
+- **7138.36–7140.84 s** Y el superior confirma, pero trasgrede.
+- **7143.00–7149.06 s** Entonces, interponer una casación normal no va a prosperar.
+- **7150.08–7151.30 s** Me lo van a rechazar.
+- **7152.42–7156.30 s** ¿Qué tengo que hacer? Interponer una casación excepcional.
+- **7158.34–7165.88 s** Que es si la casación en sí misma es extraordinario. Este es mucho más extraordinario. Ok, los
+- **7165.88–7171.10 s** tengamos en cuenta. Estoy partiendo de la premisa, por ejemplo.
+- **7171.10–7177.40 s** Que la sentencia de segunda instancia confirma. La sentencia de primera instancia. Ante esa
+- **7177.40–7184.12 s** sentencia confirmatoria, la regla actual, la regla actual es que no procede casación.
+- **7185.30–7193.80 s** Entonces, si yo presento una casación normal, me lo van a rechazar de plano, ¿ok?
+- **7194.66–7201.16 s** Sin embargo, si presento una casación excepcional, ahí la cosa puede cambiar.
+- **7204.02–7211.76 s** Pero lo primero, la casación excepcional procede en aquellos casos en que no procede lo ordenado,
+- **7211.76–7217.98 s** lo normal. Bien, y el caso que estoy planteando es cuando confirma el superior la sentencia del
+- **7217.98–7226.62 s** juzgado y asumiendo que la sentencia del superior es flagrantemente vulnera lo que en un procederio
+- **7226.62–7232.08 s** vinculante se ha establecido. Entonces, en esa situación, ¿qué hago? Presento una casación
+- **7232.08–7239.84 s** excepcional. Lo primero es que tengo que invocar, invocar, y la casación excepcional está prevista
+- **7239.84–7245.86 s** en el artículo 387 del Código Procesal Civil.
+- **7245.86–7254.38 s** El 386 regula la casación normal, en los casos en que procede normalmente.
+- **7254.38–7260.60 s** Por lo tanto, si yo planteo una casación excepcional, el 386 no, pues.
+- **7260.60–7262.62 s** Si yo invoco el 386, me van a rechazar.
+- **7262.62–7268.58 s** Yo tengo que invocar el 387, que es la casación excepcional.
+- **7269.84–7271.84 s** Perfecto.
+- **7271.84–7277.29 s** Ahora, ¿por eso la alternativa A es procedente al recurso de casación excepcional en casos previstos
+- **7277.29–7279.04 s** del artículo 386 del Código Postal Civil?
+- **7279.04–7286.76 s** No, pues, en los casos previstos en el 386 es lo que procede la casación normal.
+- **7286.76–7294.00 s** Y ahí te dice en el 386, no procede cuando el superior confirma, ahí te dice, ¿ya?
+- **7294.00–7299.70 s** Entonces, en consecuencia, no, pues, no puedo, ¿no?
+- **7299.84–7304.86 s** Tengo que invocar el 387, ahí está, casación excepcional.
+- **7304.86–7310.66 s** Esta casación excepcional se interpone ante la Sala Civil de la Corte Suprema, no, igual
+- **7310.66–7315.34 s** que una casación normal, ante la misma Sala Superior, y la Sala Superior lo califica y
+- **7315.34–7319.50 s** lo eleva a la Suprema, perfecto.
+- **7319.50–7324.58 s** Se declara procedente por la Corte Suprema de manera discrecional, eso sí es correcto,
+- **7324.58–7329.82 s** porque aún yo planteando la casación excepcional invocando el 387, porque hay que invocarla
+- **7329.82–7338.06 s** 387, y sustentándola de la mejor manera posible, interponiéndola ante la corte superior, la
+- **7338.06–7338.28 s** corte
+- **7338.28–7345.90 s** superior lo elige, la subprima y el código procesal civil dice 387, discrecionalmente
+- **7345.90–7352.62 s** evaluará su procedencia. Por lo tanto, depende de la corte suprema. Eso de discrecional no me
+- **7352.62–7352.86 s** gusta
+- **7352.86–7358.55 s** mucho, ¿no? Es discrecional y quiere decir, depende de mí si acepto o no pronunciarme sobre
+- **7358.55–7359.04 s** esto.
+- **7359.80–7369.92 s** Entonces, pero claro, al menos hacemos el esfuerzo de primero invocar la casación excepcional y
+- **7369.92–7379.16 s** argumentarla de tal modo y decir claramente que ustedes tienen que pronunciarse sobre esto
+- **7379.16–7388.38 s** porque de lo contrario estarían aceptando la posibilidad que el superior jerárquico
+- **7389.78–7399.16 s** defina un tema contraviniendo flagrantemente lo que ustedes mismos han dicho en un pleno
+- **7399.16–7409.10 s** casatorio anterior. Entonces, claro, eso iría contra el fin de la casación, que es la uniformidad
+- **7409.10–7412.80 s** de la jurisprudencia, y eso es lo que no quiere.
+- **7412.80–7419.76 s** Entonces, planteo en esos términos a efectos de que el Corte Supremo, pues, digamos, lo
+- **7419.76–7426.62 s** vea difícil poder decir no, no, sino que admitir para discutir el tema, porque lo
+- **7426.62–7434.58 s** que sí la norma dice, eso la Corte Suprema decidirá discrecionalmente si es procedente
+- **7434.58–7442.90 s** o no. Entonces, C es correcto. Y D, no es necesario invocarla expresamente, eso. Hay
+- **7442.90–7449.62 s** que invocar expresamente 387. Invocarla expresamente. Porque no es la
+- **7449.74–7457.78 s** casación normal. No es la casación que procede en los casos conforme al 386. No. Acá es una
+- **7457.78–7467.86 s** casación excepcional. Bien, así trabaja, así funciona esto. Bien, entonces 17C, la respuesta.
+- **7479.72–7490.49 s** Alicia celebra un contrato de compraventa con Roxana en minuta de fecha 26 de mayo del 2024,
+- **7490.49–7496.02 s** mediante el cual Alicia le transfiere la propiedad de un bien inmueble a Roxana.
+- **7496.02–7504.85 s** Posterior a la celebración del contrato de compraventa, hay que recordar que la transferencia
+- **7504.85–7509.70 s** de propiedad de bien inmueble se perfecciona con el contrato.
+- **7509.70–7517.59 s** La ley 949 del Código Civil se basa en el consentimiento, en el acuerdo, en la voluntad, ¿no es
+- **7517.59–7524.56 s** cierto? En ese sentido, por lo tanto, Roxana es la propietaria en mérito al contrato, pero que
+- **7524.56–7535.32 s** muchas veces el contrato no se inscribe y a nivel incluso registral, pues, aparece como titular
+- **7535.32–7539.06 s** la que vendió y en esas circunstancias, ¿no?
+- **7539.68–7543.62 s** Alicia es demandada por obligación de dar suma de dinero
+- **7543.62–7547.94 s** y en ese proceso de obligación de dar suma de dinero
+- **7547.94–7553.74 s** se solicita una medida cautelar de embargo en forma de inscripción
+- **7553.74–7559.66 s** respecto del bien inmueble que fue objeto del contrato de compraventa.
+- **7561.38–7566.50 s** Entonces, la medida cautelar logró inscribirse el 15 de agosto del año 2024.
+- **7567.56–7569.56 s** Tiempo después, se inscribió.
+- **7569.66–7570.76 s** El embargo.
+- **7571.90–7577.40 s** Roxana, enterada de la situación, decide interponer la demanda de tercería excluyente de propiedad.
+- **7579.16–7591.32 s** Bueno, el tema es que estos casos de tercería excluyente de propiedad
+- **7591.32–7597.56 s** han sido desarrollados en el séptimo pleno casatorio civil.
+- **7598.92–7599.06 s** ¿Ya?
+- **7599.18–7599.64 s** En el séptimo pleno casatorio civil.
+- **7599.64–7602.98 s** En el séptimo pleno casatorio civil ha desarrollado esto.
+- **7604.04–7614.34 s** Ha desarrollado el conflicto entre la propiedad no inscrita de los demandantes
+- **7614.34–7619.62 s** y el embargo inscrito a favor del demandado.
+- **7621.68–7624.76 s** Es un versus, es un conflicto de derechos.
+- **7626.76–7629.62 s** De un derecho de propiedad que es justicia,
+- **7629.62–7635.36 s** que fundamenta Roxana, que es la demandante, que es la tercerista,
+- **7636.06–7644.02 s** y que la parte demandada alega un derecho inscrito, un embargo inscrito a su favor,
+- **7644.88–7648.76 s** en calidad de acreedor en esos procesos de tercería.
+- **7651.06–7656.06 s** El séptimo pleno casatorio ha considerado
+- **7659.60–7660.98 s** los demandantes
+- **7660.98–7664.60 s** ganan el caso de tercería,
+- **7664.74–7667.00 s** los terceristas ganan el caso de tercería
+- **7667.00–7667.92 s** si es que
+- **7667.92–7671.38 s** su derecho de propiedad
+- **7671.38–7676.60 s** está sustentado en un documento de fecha cierta.
+- **7679.28–7682.60 s** Si es que está en un documento de fecha cierta
+- **7683.18–7686.68 s** gana el caso.
+- **7689.58–7697.88 s** Y si no está en un documento privado simple, un documento privado cualquiera, pierde el caso.
+- **7699.44–7708.04 s** Es decir, para que el tercerista Roxana gane, su derecho de propiedad debe estar contenida en
+- **7708.04–7715.42 s** un documento de fecha cierta con anterioridad a la inscripción del embargo.
+- **7717.86–7719.56 s** En el caso en concreto, Roxana,
+- **7719.56–7723.74 s** solo tiene una minuta de fecha 26 de mayo de 2024.
+- **7723.74–7729.04 s** Es un documento privado y no es fecha cierta.
+- **7731.74–7742.32 s** Un documento privado adquiere fecha cierta en los casos previstos en el 245 del Código Procesal
+- **7742.32–7742.78 s** Civil.
+- **7744.16–7749.54 s** Ahí está el artículo donde te dice cuándo un documento
+- **7749.54–7752.54 s** privado adquiere fecha cierta.
+- **7756.32–7758.84 s** Tendría que estar en uno de sus supuestos.
+- **7760.14–7764.00 s** Un documento público por sí mismo tiene fecha cierta.
+- **7764.92–7768.56 s** Porque claro, un documento público interviene un funcionario público en
+- **7768.56–7773.68 s** ejercicio de sus funciones, e incluso es considerado documento público,
+- **7774.30–7777.80 s** escritura pública otorgada por notario o antenotario,
+- **7779.52–7783.54 s** documento público reconocido en el Código Procesal Civil.
+- **7785.28–7790.56 s** Entonces, en este caso en concreto, Roxana va a perder el caso.
+- **7792.30–7798.77 s** 18. Ante ello, dice, ¿la demanda es fundada en razón que el amnistía es un documento público?
+- **7798.77–7800.34 s** No, descartado.
+- **7801.72–7809.04 s** Una escritura pública sería un documento público. La demanda es fundada en razón que la tercerista
+- **7809.04–7809.50 s** es propietaria desde el 26 de mayo
+- **7809.50–7818.44 s** de 2019, que justamente es importante, ¿no? Es decir, para ganar un caso de tercería no
+- **7818.44–7825.92 s** basta afirmar el 949, es decir, no basta con decir yo soy propietario conforme al 949, yo
+- **7825.92–7833.68 s** soy propietario conforme al contrato. Esa afirmación es correcta, es verdad. Qué duda
+- **7833.68–7839.06 s** cabe que el 949 dice que la propiedad de un bien inmueble lo adquieres con el contrato.
+- **7839.50–7841.50 s** Eso es correcto.
+- **7841.50–7847.24 s** Sin embargo, para efectos de tercería excluyente de propiedad no es suficiente.
+- **7847.24–7851.98 s** Lamentablemente, lamentablemente, no es suficiente.
+- **7851.98–7859.32 s** Y ahí viene la gran discusión del tema, la gran discusión, porque en cierta manera
+- **7859.32–7866.08 s** la ley misma 949 te está señalando que la propiedad lo adquieres con el contrato, con el
+- **7866.08–7867.40 s** consentimiento.
+- **7867.40–7873.40 s** Sin embargo, cuando tienes un caso de tercería, esa propiedad que supuestamente lo tienes no te
+- **7873.40–7880.08 s** sirve de mucho, entonces no te sirve para oponerte a otra persona, entonces ahí viene un,
+- **7880.08–7883.74 s** digamos, un problema normativo que tenemos, ¿no?
+- **7883.74–7890.60 s** Es por eso que la decisión en el séptimo pleno casatorio fue muy discutida y hasta el momento
+- **7890.60–7897.02 s** hay profesores que no la comparten, que consideran aquí que debería, este,
+- **7897.40–7903.56 s** que debería sólo verse de otra manera, pero, pero bueno, lo que se pueda decir, lo que se pueda
+- **7903.56–7908.50 s** discutir, es irrelevante en función a lo que está en pleno.
+- **7909.36–7917.46 s** Nos guste o no nos guste, el pleno casatorio dice, como precedente vinculante, que el tercerista
+- **7917.46–7924.22 s** gana si tiene su derecho de propiedad en un documento de fecha cierta con anterioridad al
+- **7924.22–7927.38 s** embargo inscrito, para ganar el caso.
+- **7927.40–7933.74 s** Si no lo tiene, el acreedor con embargo inscrito va a mantener su embargo y va a ganar.
+- **7935.86–7942.52 s** Entonces, no, B no es correcto. ¿La demanda es infundada en razón que el embargo se encuentre
+- **7942.52–7947.98 s** escrito? Sí, lo más probable en este caso el juez va a decir infundada porque no resulta oponible.
+- **7951.50–7961.63 s** Bien, ahora, alguien, a mí, por ejemplo, cuando yo vi este caso, C y D, a mí me daban la posibilidad
+- **7961.63–7966.79 s** de marcar C o D, porque claro, la demanda es infundada de razón que el embargo se encuentra inscrito,
+- **7966.79–7974.80 s** claro, aquí el embargo está inscrito, ¿cierto o no? Ya, y uno dice, puede ser C, puede ser C,
+- **7974.80–7979.02 s** pero la siguiente, la D, la demanda es infundada de razón que el derecho de la demandante no
+- **7979.02–7981.48 s** resulta oponible al derecho de la demandante.
+- **7981.50–7993.54 s** Entre las dos afirmaciones, a mí la última me parece completa, me parece la que corresponde por
+- **7993.54–8001.15 s** ser completa, ¿no? Porque la sé, claro, pero el solo hecho inscrito no es la razón, sino el
+- **8001.15–8009.46 s** hecho que el embargo esté inscrito, no, no, no, porque si así fuera, si la demandante presentara
+- **8009.46–8011.10 s** una escritura pública,
+- **8011.10–8016.58 s** y el embargo está inscrito, sería la respuesta C, pues el solo hecho que está inscrito. No, me
+- **8016.58–8016.86 s** parece
+- **8016.86–8024.16 s** que la inscripción es un punto importante del embargo, perfecto, es un punto. Pero es
+- **8024.16–8025.08 s** importante
+- **8025.08–8031.16 s** tener en cuenta que al ser la tercería excluyente de propiedad, un tema de oponibilidad de
+- **8031.16–8032.00 s** derechos,
+- **8032.00–8040.02 s** un tema donde por un lado hay un derecho y por el otro también, y que se busca establecer cuál
+- **8040.02–8040.38 s** los
+- **8040.70–8047.18 s** derechos se prefiere o cuál de los derechos prevalece, me resulta que el último es lo
+- **8047.18–8052.42 s** más adecuado, lo más correcto. Porque la demanda, dice, es infundada en razón de que
+- **8052.42–8057.64 s** el derecho de la demandante, en este caso la propiedad, no resulta oponible al derecho
+- **8057.64–8062.82 s** del acreedor demandado que tiene un embargo inscrito, ¿no es cierto?, y el otro no tiene
+- **8062.82–8070.30 s** un documento privado simple. Entonces, en este caso 18 es la D de dedo, ¿ya?, D de
+- **8070.30–8075.75 s** imputación, ¿ya?, entonces podría entenderse la C, pero creo que la última en este caso creo
+- **8075.75–8082.88 s** que representa todo lo que es la tercería. En relación al caso, el pleno casatorio también
+- **8082.88–8090.05 s** estableció, el séptimo pleno casatorio, que la norma aplicable a los casos de tercería de propiedad,
+- **8090.05–8096.02 s** en la cual hay un conflicto entre un derecho real, que es la propiedad, y un embargo inscrito,
+- **8096.02–8099.90 s** debe ser aplicable la segunda norma aplicable a los casos de tercería de propiedad, en la cual
+- **8098.58–8106.88 s** parte del artículo 2022 del Código Civil en relación a la oponibilidad de derechos.
+- **8106.88–8116.30 s** Es el artículo 2022 la norma aplicable en esos casos. Por lo tanto, la A, 2016, descartado. La
+- **8116.30–8120.88 s** D, 1135, concurrencia de acreedor, descartado. 2022.
+- **8120.88–8128.52 s** Lo que se evalúa es si es la primera parte o la segunda parte. La primera parte no, porque la
+- **8128.52–8133.88 s** primera parte dice que cuando hay un conflicto de derechos de igual naturaleza,
+- **8133.88–8137.82 s** se prefiere al derecho que está inscrito.
+- **8137.82–8144.62 s** En este caso, no resulta aplicable porque, por un lado, hay un derecho real de propiedad y,
+- **8144.62–8150.74 s** por el otro lado, hay un embargo inscrito que es una medida cautelar que no es catalogada como
+- **8150.74–8156.53 s** un derecho real. En todo caso, es una medida que asegura el cumplimiento de una obligación que
+- **8156.53–8156.88 s** es
+- **8156.88–8163.66 s** un derecho personal. Entonces, no son derechos de igual naturaleza. Por ende, no resulta aplicable
+- **8163.66–8169.58 s** en la primera parte. La segunda parte del 2022 dice, cuando hay un conflicto de derechos
+- **8169.58–8175.58 s** de diferente naturaleza, en este caso estamos ante diferente naturaleza, se aplicarán las
+- **8175.58–8180.22 s** normas del derecho común y el Pleno ha dicho que el derecho común entiéndase el derecho
+- **8180.22–8185.94 s** civil, por lo tanto se aplicarán normas del derecho civil y no las normas basadas en el
+- **8185.94–8193.44 s** registro, porque esto no lo vamos a resolver en base al registro, sino en base a las
+- **8193.44–8202.16 s** normas del derecho civil. Puro civil, ¿no? Entonces, en ese sentido, 19 en relación
+- **8202.16–8208.82 s** al caso, la respuesta es C, la norma aplicable, la segunda parte del artículo 20.22 en relación
+- **8208.82–8220.62 s** a la oponibilidad de derecho. Número 20 dice, son herederos de quinto orden sucesorio. Bueno,
+- **8220.62–8226.92 s** aquí nos ayuda el cuadrito, aquí sí le pedí que me ponga el cuadrito para graficar esto,
+- **8226.92–8235.82 s** ¿no? Ustedes, cualquiera de nosotros, somos equis. Queremos saber quiénes son nuestros
+- **8235.82–8242.52 s** parientes por consanguinidad en línea colateral, no en línea recta, porque en línea recta
+- **8242.52–8250.02 s** sabemos ascendente, padre, abuelo, bisabuelo, tatarabuelo, no hay límite hacia arriba,
+- **8250.62–8256.80 s** parientes por consanguinidad en línea recta, descendente, hijos, nietos, bisnietos, hacia abajo,
+- **8256.80–8265.92 s** aquí no hay problema respecto a eso. Nuestros parientes por consanguinidad de sangre en línea
+- **8265.92–8277.02 s** colateral, ahí está, línea colateral, de primer grado no existe, no existe pariente en línea
+- **8277.02–8285.84 s** colateral de primer grado ya no existe porque porque sí porque si nosotros vemos en la figura
+- **8285.84–8296.87 s** el hermano que es de segundo grado hay una flechita nosotros somos x siendo x hay una flecha
+- **8296.87–8297.40 s** que sube
+- **8297.40–8305.96 s** hacia el papá ese es un grado y hay otra fecha que baja al hermano colateralmente baja al
+- **8305.96–8306.88 s** hermano
+- **8307.02–8314.76 s** es otro grado entonces un grado al papá un grado al hermano segundo grado no existe pariente
+- **8314.76–8315.30 s** colateral
+- **8315.30–8322.38 s** de primer grado eso no existe ok los parientes colaterales es a partir del segundo grado y
+- **8322.38–8322.62 s** quién
+- **8322.62–8329.22 s** es mi pariente colateral de segundo grado mi hermano mi hermano es el pariente colateral
+- **8329.22–8336.48 s** de segundo grado quiénes son mis parientes colaterales de tercer grado mis tíos y mis
+- **8336.48–8342.00 s** sobrinos y porque son de tercer grado porque subimos por ejemplo a mi sobrino
+- **8342.00–8349.08 s** somos x una flechita hasta nuestro padre un grado bajamos hasta nuestro hermano dos
+- **8349.08–8355.94 s** grados y bajamos una flecha más sobrino tres grados entonces ahí tercer grado a
+- **8355.94–8360.58 s** nuestro tío tercer grado porque el tío tercer grado nosotros somos
+- **8360.58–8365.94 s** tuvimos una flecha nuestro papá un grado otra flecha a nuestro abuelo dos
+- **8365.94–8371.68 s** grados y de ahí bajamos a nuestro tío tres grados y en la persona que hace que
+- **8371.68–8379.20 s** nuestro tío y nosotros seamos parientes de sangre no es nuestro padre es nuestro
+- **8379.20–8386.38 s** abuelo nuestro abuelo es la persona que hace que el tío y yo seamos parientes de
+- **8386.38–8390.84 s** sangre ok no es el papá ok tengan presente eso por
+- **8390.84–8395.40 s** eso tres grados los parientes por consanguinidad en línea colateral de
+- **8395.40–8404.51 s** cuartos grados quienes son mi tío abuelo mi primo mi sobrino nieto como mi sobrino nieto a ver
+- **8404.51–8404.76 s** a ver
+- **8404.76–8410.14 s** nosotros somos x subimos una fecha a nuestro punto y bajamos una flecha a nuestro hermano
+- **8410.14–8414.24 s** segundo grado de bajamos a nuestro sobrino tras grado y hay sobre un oriento cuarto grado
+- **8414.24–8415.12 s** nuestro
+- **8415.12–8420.48 s** primo a ver primo a ver si somos x subimos una fecha a nuestro papá le dio otra flecha a
+- **8420.48–8420.72 s** nuestro
+- **8420.72–8426.96 s** abuelo y bajamos a nuestro tío y de ahí a nuestro primo entonces entonces ahí hay
+- **8426.96–8432.30 s** que tener en cuenta quién hace quién es la persona que hace que nuestro primo
+- **8432.30–8437.40 s** hermano y nosotros nuestro primo y nosotros seamos parientes de sangre
+- **8437.40–8443.48 s** nuestro abuelo a nuestro abuelo hace que seamos pariente
+- **8443.48–8448.60 s** sangre y el tío abuelo al que al tío abuelo el
+- **8448.60–8453.76 s** hermano del abuelo no el tío abuelo entonces vamos una flecha al papá otra
+- **8453.76–8458.10 s** flecha al abuelo otra flecha al bisabuelo y de ahí bajamos al tío abuelo
+- **8458.10–8463.78 s** cuarto grado quien es la persona que hace que nuestro tío abuelo y nosotros seamos
+- **8463.78–8469.28 s** parientes de sangre el bisabuelo y pues el bisabuelo hace que la persona que el
+- **8469.28–8473.20 s** tío abuelo y nosotros seamos parientes de sangre entonces esos son nuestros
+- **8473.20–8481.42 s** parientes en línea colateral en tema civil en línea en línea recta parientes
+- **8481.42–8487.16 s** por consanguinidad en línea recta no hay límites hasta donde quiera se hasta
+- **8487.16–8491.56 s** arriba o hacia abajo hasta donde quieras en línea colateral sólo hasta el cuarto
+- **8491.56–8496.96 s** grado línea colateral sólo hasta el cuarto grado de ahí el hijo de nuestro
+- **8496.96–8503.08 s** primo que nos dice tío eso no es nuestro pariente bueno nuestra familia
+- **8503.08–8511.68 s** puede ser grande pero para efectos legales no no no no no cierto ahí en ese sentido
+- **8511.68–8520.26 s** hasta ahí es el límite ahora orden sucesorio el código civil establece en el artículo
+- **8520.26–8532.96 s** 816 el orden sucesorio primer orden sucesorio dice aquí y lo leo para ustedes ya 816
+- **8532.96–8547.82 s** Orden, órdenes, sucesorios son herederos del primer orden los hijos y demás descendientes
+- **8547.82–8554.18 s** primer orden aquí me están hablando del quinto orden sucesoria me está pidiendo el 20 son herederos
+- **8554.18–8562.84 s** del quinto orden sucesoria y del segundo orden los hijos y demás descendientes
+- **8562.84–8569.99 s** del tercer orden, el tan yuje, por supuesto que el integrante sobreviviente de la unión de
+- **8569.99–8570.40 s** hecho,
+- **8571.66–8579.93 s** a este tercer orden, del cuarto, quinto y sexto orden, respectivamente, los parientes colaterales
+- **8579.93–8582.52 s** del segundo, tercer y cuarto grado de cruce mediel.
+- **8586.34–8592.72 s** Cuarto orden sucesorio, pariente por consanguinidad en línea colateral de segundo
+- **8592.72–8599.96 s** grado mis hermanos están cuarto orden sucesorio quinto orden sucesorio parientes colaterales
+- **8599.96–8601.40 s** por
+- **8601.40–8609.56 s** consanguinidad en línea colateral de tercer grado que en tíos y sobrinos tíos sobrinos sexto
+- **8609.56–8609.84 s** orden
+- **8609.84–8615.82 s** sucesorios parientes por consanguinidad en línea colateral de cuarto grado tío abuelo primo sobrino
+- **8615.82–8623.98 s** nieto culto grado entonces quinto orden sucede quienes los tíos y sobrinos parientes por
+- **8623.98–8630.86 s** consanguinidad en línea colateral de tercer grado la respuesta es c la respuesta es c
+- **8633.38–8640.42 s** movimientos de la número 20 son herederos de quinto orden sucesorio y la respuesta es
+- **8640.42–8646.34 s** los parientes por consanguinidad en línea colateral de tercer grado.
+- **8647.74–8649.14 s** Lucho, la respuesta es la C.
+- **8656.66–8667.06 s** El orden sucesorio es la ley ha previsto quien tiene derecho hereditario.
+- **8667.22–8669.22 s** Eso es importante en casos de herencia.
+- **8670.42–8677.12 s** En primer orden sucesorio, quien tiene, obviamente, la preferencia de todos, es los hijos y
+- **8677.12–8678.78 s** demás descendientes.
+- **8678.98–8681.62 s** Ahí están los nietos, bisnietos.
+- **8681.82–8689.34 s** El segundo orden sucesorio están los padres y demás ascendientes, los abuelos, bisabuelos,
+- **8689.34–8690.02 s** segundo orden.
+- **8690.22–8696.98 s** Tercer orden sucesorio están el cónyuge y el conviviente de una unión de hecho.
+- **8697.18–8700.34 s** El cuarto orden están los hermanos.
+- **8700.58–8705.22 s** Que son los parientes por consanguinidad en segundo grado, línea colateral.
+- **8707.22–8711.86 s** El quinto orden sucesorio están los tíos y sobrinos, que son los parientes por consanguinidad
+- **8711.86–8714.70 s** en línea colateral de tercer grado.
+- **8714.90–8720.07 s** Y el último orden sucesorio, el sexto orden sucesorio, para efectos sucesorios, el último,
+- **8720.07–8725.57 s** están el tío, abuelo, primo, sobrinos, nietos, que son los parientes por consanguinidad en
+- **8725.57–8727.98 s** línea colateral de cuarto grado.
+- **8728.18–8730.26 s** Ese es el orden sucesorio.
+- **8730.42–8733.42 s** ¿Muy bien? Perfecto.
+- **8738.42–8739.42 s** Muy bien.
+- **8743.42–8749.82 s** La doctora Gladys dice, conforme a la primera parte del 2022, en el caso planteado, si se trata
+- **8749.82–8754.42 s** de la inscripción registral de una compraventa, se declara fundada la demanda del tercer...
+- **8754.42–8757.42 s** No, no, hay que distinguir, doctora Gladys.
+- **8758.42–8765.62 s** En la tercería de propiedad que hemos mencionado en el caso concreto, es aplicable la segunda
+- **8765.62–8772.42 s** parte del 2022. Olvídese de la primera parte. La primera parte no se aplica. La segunda parte.
+- **8773.42–8779.42 s** La primera parte del 2022 es una norma que suele aplicarse en casos de mejor derecho de propiedad.
+- **8779.42–8786.42 s** En un caso de mejor derecho de propiedad, ahí sí puede aplicar la primera parte del 2022.
+- **8786.42–8790.42 s** Y ahí sí vamos a evaluar el derecho inscrito, ¿no? Ahí.
+- **8790.42–8797.42 s** Pero en el caso de tercería, doctora, el 2022, primera parte, olvídese, no es.
+- **8797.42–8799.42 s** Es la segunda parte.
+- **8799.42–8806.42 s** Y para ganarle un caso de tercería, basta que usted tenga, siendo la tercerista,
+- **8806.42–8811.42 s** que su derecho de propiedad conste en un documento público,
+- **8811.42–8814.42 s** o en todo caso, siendo un documento privado,
+- **8814.42–8817.42 s** este tenga, esto sea de fecha cierta.
+- **8817.42–8822.42 s** Por ejemplo, un documento, un contrato legalizado ante un notario público,
+- **8822.42–8825.42 s** con firmas legalizadas, eso le da fecha cierta.
+- **8825.42–8828.42 s** Basta con eso para ganar la tercería.
+- **8828.42–8830.42 s** Basta con eso.
+- **8830.42–8833.42 s** Pero es aplicable la segunda parte, no la primera parte.
+- **8835.42–8836.42 s** Muy bien.
+- **8837.42–8838.42 s** Perfecto.
+- **8842.42–8843.42 s** Muy bien.
+- **8843.42–8844.42 s** Entonces.
+- **8853.42–8859.14 s** Dice, en caso me encuentre en posesión de un bien inmueble registrado a nombre de mi abuela,
+- **8859.14–8862.42 s** que tiene varios hijos, usted sería nieta.
+- **8864.42–8866.42 s** ¿Puede adquirir la propiedad por petición?
+- **8866.42–8867.42 s** No.
+- **8868.42–8870.42 s** No, en realidad.
+- **8870.42–8878.74 s** Hay los propietarios, incluso usted podría tener derecho hereditario y los herederos incluso
+- **8878.74–8883.98 s** son copropietarios y por copropietarios no pueden adquirir la propiedad por prescripción.
+- **8883.98–8894.52 s** No, en ese sentido.
+- **8894.52–8898.26 s** Si colisionan los derechos del titular de la hipoteca con el prescribiente, ¿a quién
+- **8898.26–8899.26 s** se prefiere?
+- **8899.26–8911.26 s** Bueno, ese es un tema que en la actualidad es discutible en realidad, por ejemplo, yo
+- **8911.26–8921.62 s** tengo la posesión de la casa desde el año 2010 hasta la actualidad 2025, tengo 15 años
+- **8921.62–8927.44 s** de posesión pública, pacífica, continua como propietario, con la posibilidad de solicitar
+- **8927.44–8928.66 s** la prescripción adquisitiva.
+- **8929.26–8937.64 s** Pero ocurre que hay una hipoteca inscrita, que hay una hipoteca inscrita en el 2018, por
+- **8937.64–8943.66 s** decir, está inscrita la hipoteca a favor de otra persona, a favor de una creadora.
+- **8945.50–8949.66 s** Entonces, la gran pregunta es si cuando me declaran propietario a mí, porque el tener
+- **8949.66–8954.68 s** la hipoteca no impide que me declaren propietario por prescripción, ya, es lo que primero hay
+- **8954.68–8961.52 s** que señalar. Desde mi opinión, el que haya una hipoteca inscrita no es un impedimento para que
+- **8961.52–8961.68 s** yo
+- **8961.68–8968.99 s** adquiera la propiedad por prescripción adquisitiva. Lo que se discute en sí es si la hipoteca
+- **8968.99–8969.14 s** se
+- **8969.14–8977.41 s** mantiene o también se extingue. Eso es lo que está en discusión. Porque, claro, el argumento de
+- **8977.41–8977.78 s** que
+- **8977.78–8982.46 s** para quienes se extingue, dice, no, el argumento es que el derecho de propiedad del anterior
+- **8982.46–8987.26 s** propietario se extinguió, ya no ya no es del anterior propietario, por lo tanto la hipoteca
+- **8987.26–8994.46 s** debería también seguir el mismo camino, no? es como es decir a mí al prescribiente me están
+- **8994.46–9002.32 s** entregando el bien limpio sin ninguna sin ningún gravamen, pero el otro argumento dice bueno el
+- **8998.06–9006.02 s** Pero el otro argumento dice, bueno, el que adquiere la propiedad, el poseedor, que en este caso
+- **9006.02–9010.21 s** está también adquiriendo, así como adquiere la propiedad, también adquiere el gravamen, porque
+- **9010.21–9014.84 s** sabe perfectamente que había una hipoteca y sabía perfectamente que había una hipoteca.
+- **9014.84–9021.28 s** Y por lo tanto, siendo propietario, está adquiriendo la propiedad con el gravamen y además es
+- **9021.28–9025.28 s** un derecho que perteneciente a un tercero que no debe ser afectado en esta situación.
+- **9027.08–9033.83 s** Entonces, esos dos argumentos, ahora que si usted me pregunta, en mi opinión, considero que la
+- **9033.83–9039.97 s** hipoteca debería mantenerse y en todo caso buscar la manera de que el propietario actual, el
+- **9039.97–9044.68 s** prescribiente, para liberar la hipoteca, pues,
+- **9044.68–9051.14 s** consumir el pago y de alguna manera recuperarlo de otra manera, el remonto al otro, al deudor,
+- **9051.14–9058.04 s** o repetir contra el deudor posteriormente. Pero no es que va a hacer que te declaran
+- **9058.04–9062.84 s** propietario y automáticamente se extingue todo. Me parece que ahí no sería justo ni
+- **9062.84–9068.72 s** lógico. Pero eso es un tema que actualmente no hay un pleno casatorio que regule eso,
+- **9068.72–9073.56 s** no hay un pronunciamiento específico, pero va por esa orientación.
+- **9073.56–9080.56 s** Es un tema de argumento que actualmente se viene dando, pero sí.
+- **9090.08–9094.12 s** En el caso, mi abuela tenga una propiedad de cuatro pisos inscrita en registros públicos,
+- **9094.12–9098.24 s** pero no está independizado, bueno, eso es lo que mucha gente tiene en Lima,
+- **9098.72–9105.78 s** mucha gente tiene construida su casa de pisos, pero no, ni siquiera está inscrita la edificación.
+- **9107.08–9111.16 s** Ella realiza una donación antenotaria a favor de una tercera persona en cuanto a un piso,
+- **9111.16–9118.64 s** esa noción es válida. Sí, sí, porque, como dije, nuestro sistema registral no es constitutivo,
+- **9118.64–9124.50 s** los derechos no los adquirimos con el registro, los derechos los adquirimos con el contrato.
+- **9125.64–9128.14 s** Es más, porque, y es más,
+- **9128.14–9132.68 s** si se da cuenta, en Lima, por ejemplo, sin irme a todo el país, en Lima,
+- **9134.26–9144.20 s** miles de inmuebles está inscrito sólo el terreno, pero no la edificación. Tres, cuatro pisos.
+- **9145.96–9154.52 s** Entonces, esperar a que se realice o se formalice todo para recién permitir los contratos,
+- **9154.52–9157.56 s** imagínense, no se celebraría ningún contrato, ¿no?
+- **9157.56–9164.04 s** Por eso creo que ahí no hay problema en celebrar una donación o una compraventa respecto de
+- **9164.04–9170.32 s** una parte y bueno, lo posterior es regularizarlo formalmente, ¿no?
+- **9170.32–9171.94 s** Pero sí, yo entiendo que es válido.
+- **9171.94–9182.96 s** Dice, cuando una asociación adquiere la posesión de sus padres de un bien inmueble, una de
+- **9182.96–9186.24 s** las copropietarias puede pedir la prescripción pese a que los demás sucesores no tienen
+- **9186.24–9186.98 s** ningún interés de registrar el bien.
+- **9186.98–9196.50 s** Mire, los herederos, en principio, son copropietarios. Perfecto, entendamos eso, los hijos son
+- **9196.50–9202.88 s** copropietarios, los herederos son copropietarios, por ley, por ley, no necesitan pactar, por
+- **9202.88–9204.36 s** ley son copropietarios.
+- **9204.36–9213.11 s** Entonces, siendo copropietarios, están impedidos legalmente de adquirir el bien por prescripción
+- **9213.11–9216.40 s** adquisitiva. No pueden, porque la ley que les mencioné antes,
+- **9216.40–9223.66 s** les mencioné hace un rato, que ningún copropietario ni sus sucesores pueden adquirir bien por
+- **9223.66–9230.26 s** prejuicio adquisitivo. No se va a poder. Ya, no se va a poder. Entonces hay un impedimento
+- **9230.26–9241.86 s** legal. Perfecto, Lucho, repetimos las respuestas.
+- **9246.40–9250.76 s** En la número 1, la respuesta es B, de BB.
+- **9251.98–9257.90 s** La número 2, la respuesta es C, señale la opción correcta.
+- **9258.84–9261.02 s** Número 3, la respuesta es A.
+- **9263.32–9270.62 s** Número 4, la respuesta es B, de BB, señale la afirmación incorrecta, ahí me dice incorrecta,
+- **9270.62–9271.60 s** por lo tanto, B, de BB.
+- **9272.72–9274.78 s** Número 5, la respuesta es C.
+- **9276.40–9280.52 s** Número 6, la respuesta es C.
+- **9280.52–9284.36 s** Número 7, la respuesta es A.
+- **9284.36–9290.28 s** Número 8, la respuesta es B, de bebé.
+- **9290.28–9295.56 s** Número 9, la respuesta es C.
+- **9295.56–9300.64 s** Número 10, la respuesta es C, también.
+- **9300.64–9304.34 s** Número 11, la respuesta es D, de dedo.
+- **9306.40–9308.24 s** Número 12, la respuesta es C.
+- **9309.96–9311.90 s** Número 13, la respuesta es C.
+- **9313.58–9316.02 s** Número 14, la respuesta es C también.
+- **9317.98–9320.24 s** Número 15, la respuesta es B, de bebé.
+- **9322.14–9325.52 s** Número 16, la respuesta es D, de dedo.
+- **9326.74–9328.70 s** Número 17, la respuesta es C.
+- **9330.72–9333.30 s** Número 18, la respuesta es D, de dedo.
+- **9334.12–9336.38 s** Número 19, la respuesta es C.
+- **9337.28–9339.64 s** Y número 20, la respuesta es C.
+- **9345.80–9347.00 s** Muy bien, doctores.
+- **9347.82–9348.70 s** Perfecto, muy bien.
+- **9349.14–9352.14 s** Muchas gracias por su atención, por su paciencia.
+- **9353.42–9354.48 s** Muy bien, muchísimas gracias.
+- **9354.62–9355.94 s** Nos estamos viendo la próxima.
+- **9357.36–9358.28 s** Buen fin de semana.
+- **9359.02–9364.22 s** Y bueno, que el día de mañana lo pasen muy bien, el día del amor y la amistad.
+- **9365.40–9370.35 s** Muchísimas gracias, doctores. Muy amables. Hasta la próxima. Nos estamos viendo. Gracias, Lucho,
+- **9370.35–9371.08 s** por el apoyo, ¿ok?
+- **9374.06–9374.74 s** Nos vemos.
+
+## Repaso de claves
+
+- 1. B · 9246.40 s
+- 2. C · 9251.98 s
+- 3. A · 9258.84 s
+- 4. B · 9263.32 s
+- 5. C · 9272.72 s
+- 6. C · 9276.40 s
+- 7. A · 9280.52 s
+- 8. B · 9284.36 s
+- 9. C · 9290.28 s
+- 10. C · 9295.56 s
+- 11. D · 9300.64 s
+- 12. C · 9306.40 s
+- 13. C · 9309.96 s
+- 14. C · 9313.58 s
+- 15. B · 9317.98 s
+- 16. D · 9322.14 s
+- 17. C · 9326.74 s
+- 18. D · 9330.72 s
+- 19. C · 9334.12 s
+- 20. C · 9337.28 s
+
+## Solución por pregunta
+
+### Pregunta 1 · B
+
+Texto de la clase
+
+Número 1 señala que, dice lo siguiente, Juan, Pedro y Felipe se han obligado solidariamente a pagar la suma de 500.000. Si Pedro fallece, dejando, si Pedro fallece, dejando, si Pedro fallece, dejando como herederos a sus tres hijos, señale lo que corresponde. Entonces, por lo tanto, en eso hay que tener presente. Que Pedro fallece, uno de los deudores solidarios fallece. Hay que, en principio, voy a ir explicando conforme vamos explicando las alternativas, ¿bien? La alternativa A dice, la deuda no es transmisible a los herederos. No, falso, ¿no? Obviamente, por regla, siempre hay que partir de la regla, ¿no? Y la regla es que las obligaciones son transmisibles, las obligaciones se transmiten a los herederos. Esa es la regla, ¿no? Salvo que se trate de obligaciones personalísimas, ¿no? Intuito persona, obligaciones que sean celebrados bajo la calidad de la persona, bajo las cualidades, como puede ser un contrato celebrado con un artista, con un escultor, con un escritor. Entonces, en cuyo caso, obviamente, las obligaciones no son transmisibles. Pero, en este sentido, la regla, la regla es que las obligaciones son transmisibles y tratándose de suma de dinero, más, ¿no? Entonces, por lo tanto, cuando dice, ah, la deuda no es transmisible a los herederos, es falso. Sí es transmisible, ¿ok? La siguiente dice, la deuda se divide entre los herederos en proporción a sus participaciones en herencia. Eso es verdad. ¿Por qué? Porque en principio sus tres hijos asumen la obligación. Pero no es que asumen la misma calidad que Pedro. Porque si asumieran la misma calidad de Pedro, imaginemos que los hijos sean solidarios, significaría que los hijos sean solidarios. que el acreedor le puede exigir a cualquiera de los hijos los 500 mil a cualquiera de los hijos si es que si es que decimos que los hijos adquieren la misma calidad que el papá el papá que era un deudor solidario entonces los hijos asumen la misma calidad no no asumen la misma calidad entonces qué quiere decir eso que lo justo y lo equitativo es que si bien la obligación se transmite a los hijos los hijos lo asuman en función a la proporción a su participación en la herencia creo que es lo correcto si los hijos adquieren igual cantidad de bienes en la herencia tendría que establecer se establece la norma. Artículo 1187 del Código Civil regula eso. Que en caso de un deudor solidario fallece, la obligación se transmite a los herederos, pero los herederos asumirán en la proporción en función a la participación que tienen en la herencia. En consecuencia, B es correcto. ¿Se puede demandar sólo a uno de los herederos exigiéndole el íntegro de la deuda? No, no, eso sería en la hipótesis que los hijos de Pedro asuman la misma calidad que Pedro, y no es así, no asumen la misma calidad que Pedro, no son solidarios, son deudores, sí, pero dejan de ser solidarios. Ellos no son solidarios. El papá era solidario, ellos no. Bien, entonces, en eso no podría pasar. Imagínense, ¿no?, que a uno de los hijos le exigimos el pago de todo. No, pues, no, no sería justo, no sería equitativo. ¿Sólo Juan y Felipe pueden ser demandados? No, es verdad que Juan está vivo, Felipe también está vivo. Y los hijos de Pedro, obviamente, también son responsables. Entonces, el acreedor tiene el derecho de dirigirse contra cualquiera. En el caso, el acreedor tiene el derecho de dirigirse contra Juan, si quiere, exigiéndole el total, 500.000, que es un deudor solidario. El acreedor tiene el derecho de irse contra Felipe, si quiere, porque es un deudor solidario. Y como Pedro ha fallecido, entonces, vamos... Vamos a exigirle a los hijos de Pedro, también es posible. Pero claro, ahí cambia la figura, porque ahí los hijos de Pedro asumirán la responsabilidad en proporción a su participación en herencia, ¿no? Ahí cambia la cuestión. Entonces, dicho esto, en la número uno, la respuesta es la B de bebé. B de bebé. ¿Ya? Entonces tengan presente eso en ese sentido, ¿ya? Número 2.
+
+### Pregunta 2 · C
+
+Texto de la clase
+
+Alberto convive desde hace diez años con Rosa, siendo que Rosa se percata que Alberto le es infiel, dado que mantiene relaciones sexuales con tercera persona heterosexual, por lo por adulterio y como pretensión subordinada, teniendo en ambas causales medios probatorios idóneos, conducta de sonrosa. Lo primero, aquí la palabra clave es la convivencia. Conviven. Por lo tanto, no, por ninguna parte del caso, me habla de matrimonio. Bien, no hay una, una, no son cónyuges. Bien, me habla de una convivencia, pero no me habla de matrimonio. Por lo tanto, si no hay matrimonio, no se puede demandar divorcio. Bien, porque en todo caso sería una demanda por petitorio jurídicamente imposible, en cuyo caso la demanda sería declarada improcedente, por petitorio jurídicamente imposible, ¿no?, la demanda de divorcios se plantea respecto de un matrimonio, no de una convivencia, ¿no?, en consecuencia, no sería posible. En ese sentido, la demanda debe ser declarada improcedente, por petitorio jurídicamente imposible, esa es la respuesta. Bien, a veces el asunto... Ahora, en el caso eventual que fuera un matrimonio, porque la última alternativa dice la demanda debe ser declarada inadmisible por indebida acumulación de pretensiones, en el supuesto caso que sea un matrimonio, que sea un matrimonio y se solicite divorcio por una conducta deshonrosa. Es posible acumular, es posible acumular, es posible plantear una causal como pretensión principal y la otra causal como pretensión subordinada. En la práctica judicial se da eso, se da, se presenta, ¿no? Entonces es posible hacer, no habría una indebida acumulación de pretensiones si es que obviamente se está en el caso de un divorcio, ¿no? Pero como en este caso no estamos hablando de un matrimonio, lo que se está planteando es jurídicamente imposible. La demanda debería ser improcedente. En consecuencia, la número 2 es C, concretamente. Muy bien, siguiente lucha. El artículo que mencioné en la número 1 es el artículo 1187, en la pregunta número 1187. Esa es, digamos, la disposición en ese caso. Víctor y Carlos son copropietarios de un bien inmueble. Tiempo después de haber adquirido el bien, Carlos tiene una propuesta de trabajo en el exterior. Por ello, quien se queda en posesión del bien es Víctor. Han pasado más de diez años y Víctor decide interponer una demanda de prescripción adquisitiva, señalando que tiene una posesión pacífica, pública, continua y como propietario y que le permita adquirir la propiedad respecto a la totalidad del bien. Bien, entonces es una demanda de prescripción adquisitiva interpuesta por un copropietario. Al respecto, hay que recordar lo que está previsto en el Código Civil. Hay una norma específica sobre este tema y es el artículo que está en copropiedad. El artículo 985 señala, dice, la acción de partición es imprescriptible. Hasta ahí no tiene que ver con este tema, ya, no tiene que ver, esa primera parte del artículo 985 no tiene que ver con esto, pero a continuación dice, y ninguno de los copropietarios ni sus sucesores pueden adquirir por prescripción los bienes comunes, o sea, ningún copropietario ni sus sucesores pueden adquirir por prescripción los bienes comunes, o sea, ningún copropietario O sea, ningún copropietario ni sus sucesores pueden adquirir por prescripción el bien común. Entonces, hay un impedimento legal, hay un impedimento legal. ¿Y esto por qué? Porque se entiende la posibilidad que para ser copropietario no necesitas estar físicamente en el bien. No necesitan que todos los copropietarios estén físicamente en el bien. Puede uno estar físicamente en el bien. Puede los otros no estar físicamente en el bien, pero aún así hay copropiedad. Entonces, no sería razonable. Que el ordenamiento jurídico permita. Que si bien yo siendo copropietario no me obliguen a estar en posesión, pero. Pero el no estar en posesión le permita al otro adquirir el bien por prescripción adquisitiva. Sería una contradicción, sería una falta de coherencia en el ordenamiento permitir eso, porque para ser copropietario. No tienes que estar físicamente en el bien. Lo importante es el título. Puede uno estar en el bien físicamente, el otro no. No hay problema, hay copropiedad igual, porque lo importante en la copropiedad es la parte alícuota que tenemos derecho, el porcentaje que tenemos derecho. Eso es lo importante. Estar físicamente todos bien puede ser, no hay problema, pero si uno está y el otro no está, también no hay problema. Hay copropiedad igual. Entonces ese es el asunto acá. El legislador lo que ha querido es una prohibición expresa, legal, en la que no se puede pues ningún copropietario, y lo dice tajantemente, ningún copropietario ni sus sucesores pueden adquirir el bien por prescripción adquisitiva del bien común, la totalidad. Entonces eso no es posible. Muy bien, dicho esto, Víctor no puede adquirir el bien por prescripción. Sí, es verdad. Esa es la respuesta. Víctor no puede adquirir el bien por prescripción. Víctor sí puede adquirir el bien común por prescripción. No, eso no es correcto. Víctor sí puede adquirir el bien común por prescripción, siempre que sea la de buena buena fe, ni la precripción larga, que es la de mala fe, nada. Víctor, ¿sí puede adquirir el bien común por prescripción debido a que la copropiedad formada con Carlos ya se habría extinguido? No, por ningún lado se ha extinguido. El hecho de que uno ha mantenido la posesión y el otro no ha mantenido la posesión, eso no es una forma o mecanismo legal para extinguir la copropiedad. No hay nada. Una manera de extinguir la copropiedad es la partición, la división y partición. Eso es extinguir la copropiedad. O cuando los copropietarios vendan el bien a un tercero y se distribuyan lo que le corresponde a cada uno. O cuando uno de los copropietarios le vende al otro su derecho. Bien, son maneras, pero en este caso ninguna de esas maneras nos manifiesta. Entonces yo no puedo entrar a una cuestión que el caso no me lo plantea. Y entonces no hay una extinción de la copropiedad. El hecho de no estar en posesión del bien hace una buena cantidad de años de uno de los copropietarios no es una causa para extinguir la copropiedad. La copropiedad se mantiene. Bien, entonces, dicho esto, tres, la respuesta es A. La respuesta es A. Si Pedro fallece dejando como herederos a sus hijos, la deuda se dividiría entre los seres en proporción, la deuda se dividiría entre los seres en proporción, la deuda se dividiría entre la herencia. Bueno, yo puedo aceptar, doctora Consuelo, que la redacción no sea la más perfecta, pero de ahí a que genere confusiones creo que no. Creo que eso de generar confusiones me parece que no. Claro, el hecho de que la deuda a los herederos van a asumir en función a la proporción que tienen. ¿No? Eso creo que ahí no habría ninguna confusión respecto de otras alternativas. Ahora que la redacción puede cuestionarse de un punto de vista gramatical o semántico, es ¿no? Es posible. El vehículo de X conducido por A iba a excesiva velocidad. Por ello, no puede evitar colisionar con tres vehículos estacionados en la vía pública de propiedad de W, Y y Z, respectivamente. Posteriormente, los tres afectados se ponen de acuerdo para presentar una sola demanda y exigir a X los indemnice. En relación al caso planteado señale la afirmación incorrecta. Este es un es... este es un ejemplo, este es un ejemplo de lo que es un litis consórcio, donde los tres afectados interponen la demanda de indemnización, los tres. Entonces es un litis consórcio. Pero como este litis consórcio nace de la voluntad de los mismos afectados, porque nadie los obliga, nadie ordena que los tres tienen que estar presentes en la demanda como demandantes, sino esto depende estrictamente de la voluntad de ellos, porque ellos deciden voluntariamente interponerla. Este es el ejemplo de un litis consorcio facultativo que el Código Procesal Civil regula. Este litis consorcio facultativo también se le conoce como litis consorcio voluntario, voluntario en ese sentido, un litis consorcio facultativo, o litis consorcio voluntario, ¿por qué voluntario? porque depende de la voluntad de los tres afectados. Tan es así, que si ellos quisieran o deciden hacer sus procesos individualmente separados, cada uno hacer su propio proceso, también lo pueden hacer. También lo pueden hacer. Nadie podría cuestionar su proceso de Y contra X diciéndole que tendrían que venir todos para que el proceso sea válido. Nadie. Porque así como lo pueden hacer individualmente, han decidido de manera voluntaria hacerlo de manera conjunta. Entonces, cuando eso pasa, es un litis consorcio facultativo. Entonces, no es un litis consorcio necesario. Porque si fuera necesario, significaría que X, este, W, Y y Z obligatoriamente tendrían que interponer la demanda. Obligatoriamente tendrían que ir los tres a un proceso. Eso sería un litis consorcio facultativo. Pero en este caso no. No, ¿por qué? Porque así como se permite que los tres presenten la demanda, se permite la posibilidad que cada uno vaya con su propia demanda. Incluso se permite la posibilidad que W y Y presenten una sola demanda y Z vaya solo en otra demanda. Entonces, al final decidieron los tres ir en la misma demanda. Eso es un litis consorcio facultativo o litis consorcio voluntario. Bien, entonces, en ese sentido, la alternativa B de la número 4 está descartada, descartado la alternativa B. Entonces, ahora, en un litis consorcio facultativo como este caso, hay tres demandantes, tres demandantes, pero así como hay tres demandantes, tres sujetos demandantes, cada uno tiene su pretensión, es decir, hay tres pretensiones, cada uno tiene su propia pretensión, bien, cada uno tiene su propia pretensión, entonces más allá que el hecho que motiva el caso, es el mismo. La pretensión de W es la pretensión de Y, la pretensión de Z es autónoma, cada uno maneja una pretensión autónoma. Tan es así que el abogado que asume el caso de los demandantes va a tener que redactar la demanda y en esa demanda establecer claramente cuánto es lo que está pidiendo w cuáles son sus daños de qué daños me está hablando presentar sus pruebas cuánto está pidiendo y de qué daños la prueba cuánto está pidiendo z cuáles son sus daños cuál es la prueba eso es lo que llaman una acumulación de pretensiones también entonces en un litis consorcio facultativo es un supuesto de acumulación subjetiva guión objetiva correcto y porque subjetiva por la presencia de tres demandantes objetiva porque hay tres pretensiones entonces es una suma de sujetos y de pretensiones por eso subjetiva y objetiva a la vez trata de una demanda con pluralidad de pretensiones si hay pluralidad de pretensiones vuelvo a repetir los hechos que originaron el caso puede ser el mismo pero los daños no necesariamente el monto no necesariamente los cada uno tendrá que establecer el daño cada uno tendrá que establecer el monto y la prueba correspondiente y el juez emitirá un pronunciamiento respecto de cada uno, respecto de lo que le corresponde a W, respecto de lo que le corresponde a Y, respecto de lo que le corresponde a Z. En el actual caso que la demanda al final sea declarada fundada no significa que vaya el juez a establecer un monto global para los demandantes porque si si eso fuera así el error está en el juez porque no es posible que él le ordene al demandado a pagarle a los demandantes un monto global y el sentencia tiene que ir en función de cada uno eso es están están es así que incluso es posible en un caso concreto que un juez diga respecto de la pretensión de b dobles fundadas en todos los extremos respecto de la pretensión y es fundada en parte le voy a dar un monto pero no todo lo que me pide y respecto de la pretensión de z es infundada porque no hay elementos probatorios que acrediten lo que manifiesta entonces es posible que el juez se pronuncie de esa manera es posible porque porque estamos hablando no solamente de la presencia de una pluralidad de demandantes sino también una pluralidad de pretensiones y son no más acá no hay alternativa accesoria no son autónomas es verdad que el código procesal civil no hace mención de una acumulación de pretensiones autónomas sino la doctrina lo viene estableciendo ya la jurisprudencia por ahí también lo viene a también señalando ya es algo que se acepta es más hay un proyecto en el código de código procesal civil que busca incorporarlo al código de manera expresa entonces eso eso se da pretensiones autónomas el estrés entonces dicho esto el número cuatro me dice señale la afirmación incorrecta en la es un supuesto de acumulación subjetiva objetiva eso es corto estamos ante un caso de litigio consorcio necesario eso es incorrecto se trata de una demanda con pluralidad pretensiones es correcto cada pretensión constituye una pretensión autónoma correcto entonces como aquí me dicen señale la afirmación incorrecta la respuesta es b de bebé la respuesta es b debe en relación al mismo caso si x llega a un acuerdo conciliatorio con b doble durante el desarrollo del proceso es posible eso sí es posible y por qué porque son pretensiones autónomas acá cada uno puede llegar a un acuerdo como considere no hay problema el proceso puede concluir respecto de la pretensión de doble y continúa respecto de la pretensión de y y de z pero es posible dado que es son autónoma y un litis consorcio facultativo es posible entonces dice el acuerdo no sería válido tratándose de un litis consorcio necesario ahora alguien me dirá acá pero lo que dice a es correcto sí claro porque en un litis consorcio necesario si se tratara de un litis consorcio necesario no podría ser válido no porque no puede haber conciliación parcial en un litis consorcio necesario o nadie o sonar pero no una un un y el otro no no ahí no puede si le hemos ido más allá de que lo que dice a puede ser puede sonar cierto y hay y esto es y esto lo que se pone también para que ustedes lo tengan presente en un examen concreto en una evaluación de concurso público puede existir una afirmación en una alternativa que puede sonar cierto perfecto muy bien pero nunca hay que perder de perspectiva la premisa de la pregunta porque la premisa de la pregunta dice en relación al mismo caso entonces en relación al mismo caso el mismo caso en el caso no estamos frente a un litis consorcio necesario, estamos frente a un litis consorcio facultativo. Por lo tanto, eso hace que la alternativa no podría ser, pues. No podría ser, pues, porque sería contradecirme con la pregunta anterior y con la respuesta dada en la pregunta anterior. Porque la número cuatro, estamos diciendo claramente que es incorrecta la afirmación cuando dice estamos ante un caso de litis consorcio, es incorrecto. ¿Y por qué es incorrecto? Porque no es clítis, consorción, es exclusivo. Entonces, yo no puedo, pues, en la 5 marcar A, por más que me suene de alguna manera cierto. Entonces, hay que tener mucho cuidado, nunca olvidar la premisa. B, que el acuerdo es válido solo si los demás demandantes lo ratifican. No es necesario que los demás los demás lo ratifican. Cada uno maneja su pretensión, cada uno aquí baila con su pañuelo más allá de los demandantes, más allá de los que han decidido interponer la demanda de manera conjunta. Pero los que hay aquí, cada uno puede llegar a un acuerdo. El acuerdo es válido porque la pretensión de B doble es autónoma, correcto. El acuerdo no es válido porque se trata de un litis consorcio facultativo. Es contradictorio porque dice no es válido y al final dice que es facultativo. Siendo facultativo sería válido. Entonces el no acá malogró todo. Entonces, dicho esto 5, la alternativa C, el acuerdo es válido porque la pretensión de W es autónoma, ¿ya?, en ese caso. Bien, siguiente. Hay que señalar que la copropiedad, lo que decía, la copropiedad se puede extinguir por la partición, no la partición. La partición es una forma de extinción de la copropiedad y la partición puede ser convencional, es decir, cuando las partes, los copropietarios están de acuerdo, normalmente puede ser convencional sin ningún problema, pero en caso que no haya acuerdo la partición probablemente será judicial o se hará judicialmente entonces convencional ojo este extrajudicial si es por acuerdo y judicial si es que normalmente no hay acuerdo no pero hay que tener en cuenta la naturaleza del bien que se uno se está realizando la partición hay bienes que son fácilmente de realizarlos por ejemplo la doctora hilda y yo somos copropietarios de un terreno de 500 metros cuadrados pues ahí no hay problema no a ella y yo nos ponemos de acuerdo hacemos la división 250 metros cuadrados para cada uno y luego de la división hacemos la partición que es partición particiones que los derechos que yo tenía en la parte que a ella le pertenece ahora se lo cedo los derechos que ella tenía en la parte que ahora a mí me pertenece ella me lo cedo entonces la partición es una renuncia recíproca de derechos entonces yo renuncio a los derechos que yo tenía en la parte que ahora a ella le pertenece y ella renuncia los derechos que ella tenía en la parte que ahora a mí me pertenece entonces esa es la partición entonces se puede hacer eso tratándose de un bien que se puede dividir y hacer la partición si es un terreno 500 metros cuadrados y pues el problema es cuando se trata de bienes indivisibles es decir somos con propietarios de un departamento de 70 metros cuadrados pequeño entonces como hacemos la partición ahí no vamos a poder hacer una pared en el medio no es imposible no se va a poder hacer entonces en el respecto de bienes indivisibles ahí si la partición se da de otra manera que podemos hacer que yo le venda mis derechos a ella y que ella me adquiera la totalidad de mis derechos y con eso se extinga. Esa es una posibilidad. La otra posibilidad es que los dos decidamos vender el bien a un tercero y una vez que nos pague, nos dividimos el monto que corresponda. Perfecto, es otra posibilidad. Y la tercera y última posibilidad es que si no quiere vender a un tercero y tampoco adquirir mis derechos, solicitar la venta judicial del bien, una subasta pública. Entonces, eso es otra posibilidad. Entonces, hay posibilidades en ese sentido, ¿ya? Entonces, hay que tener en cuenta eso. A ver, siguiente caso. Antes de ir a este caso, me preguntan, ¿hemos dado un ejemplo de un litis consorcio facultativo? Clarísimo, ¿no? Clarísimo ejemplo de litis consorcio facultativo. Cuando ustedes escuchan la palabra litis consorcio facultativo, acuérdense de este caso que vimos hace un momento y al acordarse de ese caso se van a dar cuenta de lo que trata el litis consorcio facultativo, bien, cómo opera, cómo funciona el litis consorcio facultativo, acuérdense de ese caso. Ahora el doctor John me dice puede dar un ejemplo de litis consorcio necesario, bueno, un ejemplo de litis consorcio necesario, a ver, el doctor John y yo somos copropietarios y como copropietarios que somos, él tiene 50% en el bien, yo tengo 50% en el bien y los dos hemos decidido transferir la propiedad del bien, la totalidad, a un tercero, a la doctora Hilda, por ejemplo. Hemos decidido celebrar contrato de compraventa del 100% de los derechos, transferir la totalidad del bien a la compradora, la doctora Hilda. Un contrato privado celebrado el día de hoy. Pero ese contrato está en un documento privado. Entonces pasa el tiempo, no se llega a formalizar, a elevar escritura pública, entonces al final hay una demora y la doctora Hilda nos demanda otorgamiento de escritura pública a los dos, al doctor John y a mí. Eso es un litigio consorcio necesario en la cual el doctor John y yo obligatoriamente tenemos que estar como demandados en ese proceso. No hay otra opción. La demanda no puede dirigirse solamente contra el doctor John y la demanda no puede dirigirse solamente contra mí. La demanda tiene que dirigirse obligatoriamente contra los dos. Eso es un litigio consorcio necesario. Perfecto. Siguiente. ¿En qué otro casos no se puede adquirir el bien por prescripción? Hemos dicho los copropietarios, ¿no? Bienes del Estado, bienes de dominio público, bienes de dominio del Estado no se pueden adquirir por prescripción también, ¿no? Entonces, ahí también hay una cuestión. Muéstrame el caso, Lucho, ¿ya? Te has pasado las preguntas, muéstrame el caso. Te has pasado las preguntas. Rosa y María celebran un contrato de compraventa por el cual, Rosa vende un bien inmueble a María por el precio de 100.000 soles. En la fecha de celebración del contrato, se realizó la entrega del inmueble, pero el precio se acordó pagar de la siguiente manera. Al momento de suscribir el contrato, María le hace entrega a Rosa de 28.000 soles en efectivo. El saldo se pagará durante 24 meses a un valor de 3.000 soles cada cuota. Los primeros seis meses María venía cumpliendo el contrato tal como se pactó. Ocurre que, ante la crisis política y el mal manejo económico, genera una inflación de tal magnitud que provoca una devaluación monetaria. De tal magnitud, lo cual cuando me dice de tal magnitud que provoca una devaluación monetaria es grave el tema inflacionario, o sea, normalmente sabemos que en lo que tenemos actualmente siempre hay inflación, siempre va subiendo las cosas, pero no pues al punto de decir que nuestra moneda está devaluada, no, no, no, no, al menos el sol en la actualidad en los últimos años mantiene un valor muy alto. Constante, ¿no? Pero cuando hay una devaluación monetaria ya la cosa es distinta, ¿no? Ahí se acordarán la gente que vivió en los 90, ¿no? Cuando hubo devaluación monetaria en el shock que hubo en esa época. Entonces ahí el dinero, no sé, una persona tenía dinero en su casa, fajos de billetes y al día siguiente esos fajos no servían, no tenían valor. Es lo que pasa, ¿no? Y en otros países, por ejemplo, Argentina, también hay una devaluación monetaria los últimos años, ¿no? Yo me acuerdo que en el año 2008, por ejemplo, estudié una maestría en la Universidad Nacional de Rosario, en Argentina, cuando yo viajé a Argentina y viví en ese tiempo allá. El cien pesos de ese entonces, cien pesos de ese entonces es lo que nosotros ahora cien soles. Ya, el cien soles de lo que nosotros tenemos cien soles es cien pesos de ahí. Y el cien pesos podías tú, pues, tener para tres, cuatro días, ¿no?, para tu menú, para que vayas al micro, trasladarte, hacerlo normal, sin hacer mucho gasto, obviamente cuidando el presupuesto. Esos 100 pesos me alcanzaban para tres días, por ejemplo. Actualmente ese 100 pesos es como si tuvieras un sol. Entonces, esa devaluación monetaria, a eso me estamos refiriendo, ¿no? Entonces, esa es la cuestión. ¿Qué pasa ahí, entonces? Uno se pregunta. Yo celebro un contrato así como está en el caso, así como se presenta, pero ocurre que estoy cumpliendo el contrato, ¿no? Estamos perfectos ahí. Pero hay un cambio, una decisión, es mal manejo y genera una crisis económica, generan una devaluación monetaria. Entonces, al final, la pregunta es, ¿usted en calidad de rosa seguiría con el contrato? Probablemente María sí, porque María dice, bueno, te estoy pagando ¿cuánto? Este, tres mil soles cada cota. Ah, bueno, te voy pagando tres mil soles cada mes, no hay problema. Para María sí no habría problema, porque está pagando tres mil soles, pero Rosa no, Rosa dice, no, no, no, porque ya esos tres mil soles a mí no me sirve, esos tres mil soles es como tener treinta soles. Entonces, no, no, ya hay una devaluación monetaria, no, el valor no, no, no tiene el mismo, digamos, el dinero no tiene el mismo valor. Entonces, yo no voy a seguir recibiendo tres mil cada mes, tres mil cada vez, hasta la última cuota, cuando el dinero perdió su valor. Entonces, ¿qué se puede hacer ahí? ¿Qué se puede hacer ahí? Cuando uno se presenta a una situación así, y en calidad de rosa, o pensando como en rosa, dice, señor, no voy a seguir con el contrato. No me conviene, pues. No me conviene. Entonces, pensando en rosa, pero tal vez pensando en María, pensando en María, dice, no, el contrato debe cumplirse. El contrato, el pacta sum servanda, que lo pactado debe ser cumplido, ¿cierto? Existe una regla contractual que es el pacta sum servanda, que lo pactado debe cumplirse. Perfecto, esa es la regla, sí, es la regla. Contractual, sí, es la regla. Pero frente a esa regla pacta sum servanda existe otra regla que es el rebus sic estandibus. Una regla contractual también se utiliza mucho en contratos y en el derecho internacional, incluso en contratos internacionales, porque el rebus sic estandibus, que está en la siguiente pregunta, el rebus sic estandibus dice ¿qué significa rebus sic estandibus? Rebus sic estandibus significa mientras continúen así las cosas. Entonces yo voy a decir en calidad de rosa, en calidad de rosa, rosa va a firmar rebus sic estandibus, mientras continúen así las cosas, voy a continuar con el contrato. Pero si las cosas no continúan así, vamos a tener que modificar el contrato o tratar de buscar la manera de cómo arreglarlo. Porque aquí hay un desequilibrio contractual, por cierto, se produce un desequilibrio contractual. Entonces, para María, María va a alegar pactos un servanda, Rosa probablemente va a alegar lo contrario. Entonces, acá es un tema de ver un poco la equidad, la buena fe, y es lo que hay que tener presente. Por eso dice, señale la afirmación correcta, el contrato tiene que cumplirse tal como se pactó por el principio de Tosun Cervantes. Bueno, eso es lo que diría María. Señor juez, el contrato tiene que cumplirse tal como se pactó por el principio de Tosun Cervantes. no es algo que se presenta así de todos los días, algo ordinario, no, no, no, eso es algo que es extraordinario. En un país como el nuestro, al menos durante estos últimos 30 años, eso sería extraordinario. Nadie me podría decir, no, pero hay crisis económica. No, no, olvídese, hay problemas políticos, tenemos, pero esos problemas políticos que tenemos, ¿ha generado una devaluación monetaria? Afortunadamente no, afortunadamente no. Entonces, ¿es un hecho extraordinario si es que se produce? Sí. ¿Es imprevisible para las partes? Sí. Es algo que no se puede prever, o sea, usted no está pensando en función de lo que va a pasar de aquí a dos meses o tres meses, ¿no? Más aún tratándose de personas naturales como nosotros, a menos que sea un ronco, a menos que sea una institución financiera donde obviamente hacen sus cálculos mediano y largo plazo. Pero en personas naturales como usted y como yo, nosotros celebramos contratos hoy y nos ponemos de acuerdo en función del valor de hoy. Y si después de aquí unos 4, 5, 6 meses sucede algo extraordinario, imprevisible, eso hace que se pueda revisar el contrato. Se puede revisar el contrato. Entonces, ¿el contrato puede revisarse judicialmente? Posible, posible revisarse el contrato judicialmente. Bien. En el Código Civil hay una figura que se llama excesiva onerosidad en la prestación. Eso significa que a una parte un hecho extraordinario e imprevisible ha generado que para una de las partes le resulta demasiado oneroso cumplir. No imposible cumplir, porque no es posible que cumpla, pero es muy oneroso, demasiado oneroso, sacrificio patrimonial altísimo para poder ejecutar y cumplir el contrato. Porque imagínese, usted va a transferir una propiedad de un bien inmueble a cien mil soles. Cien mil soles que al valor ya... Entonces, ¿qué se busca ahí? ¿El contrato sólo puede revisarse judicialmente si se pactó esa posibilidad? No. No, en este caso, la ley lo permite. La ley lo permite. No... Y ojo a... Siempre partamos de que en materia contractual hay que respetar los contratos. Hay que cumplir los contratos. El Pacta Sum Servanda es la regla, es el principio. No obstante la regla, no obstante el principio, existe la posibilidad que el contrato sea revisado judicialmente en la medida que se demuestre que hay un hecho extraordinario e imprevisible que altere el contrato y que haga que para una de las partes resulte muy oneroso cumplir el contrato en las condiciones originalmente pactadas. Entonces lo que se busca es revisar el contrato para tratar de alguna manera restablecer el equilibrio y cómo se puede restablecer el equilibrio tal vez aumentando la contraprestación es decir que yo no sea 100.000 soles sino tal vez sea 200.000 o 300.000 ya se verá pero en la medida que se pueda hacer eso se va a tratar de salvar y si no se puede se va a tener que resolver el contrato eso es lo que establece el código sí entonces dicho esto 6 señale la afirmación correcta sería se el contrato puede revisarse judicialmente 7 en relación al mismo caso ante la posibilidad de revisar y eventualmente modificar el contrato se justifica por él rebus si es antiguos ahí la respuesta sería a en ese sentido en el caso en ese sentido ya sería a yo bueno se lo demás se puso adrede no mezclando para para poder confundir pero el digamos el orden correcto es rebus sic estantibus vuelvo a repetir rebus sic estantibus significa es mientras continúen así las cosas eso significa rebus sic estantibus muy bien es de sería como especie de una regla en contraposición al Pacta Sonservanda. El Pacta Sonservanda, lo pactado debe cumplirse, ¿no? Esa es la cuestión. Muy bien. Ahora, él me dice, me dice, la respuesta B en la 6, se refiere a la 6, es más específica porque al poder revisar el contrato judicial va a terminar equilibrando la restricción contractual. Sí, claro. Ahora, ¿por qué para mí no es la B doctor? Este, no es, no es la B, porque claro, para muchos pueden haber marcado B doctores, ¿ok? C, otros pueden haber marcado C. Pero ¿por qué B, más allá de que a mí me hablan ahí de modificarse para restablecer? Eso creo que se puede hacer, por cierto. El tema es que ahí me dice, tiene que. A mí cuando me dicen el tiene que como imperativo, no, eso ya trastoca todo, porque es una facultad que tiene la parte afectada. ¿Qué sucede si Rosa no va? No, no decide, no quiere. Al final quiere seguir con el contrato. Para ella seguir con el contrato tal vez es una cuestión personal que tiene y no genera ningún problema. Al final considera que no, tal vez considera que le va a salir mucho más caro hacer un proceso. Llegar un abogado y que terminar el tiempo que dure el proceso, entonces no, entonces tal vez Rosa su intención es querer salir de esta situación lo más pronto posible, entonces es más, incluso extrajudicialmente poder llegar a un acuerdo con el comprador diciendo sabes que esto ha pasado, que podemos arreglar, ya, eso puede hacerse, entonces cuando me parece imperativo como si fuera única posibilidad, como si fuera la única opción, eso creo que no es correcto. Si me dijera el contrato puede modificarse, claro, eso sí sería correcto. El tiene que es lo que aquí me hace dudar y por eso marco la C en este caso, que creo que es la que se puede hacer, ¿no? Porque dice el contrato puede revisarse judicialmente, ni siquiera si tiene que revisarse judicialmente, porque puede extrajudicialmente llegarse un acusado. Ningún problema, y evitamos todo un proceso, ¿bien? Entonces, y en número 7, en relación al mismo caso, ante la posibilidad de revisar y eventualmente modificar el contrato, se justifica por la regla del resbuxib estintibus, la regla A es la alternativa A, ¿ya? La alternativa A, ¿bien? Esa es la regla. Respecto a la lesión, señale la afirmación correcta, un caso de lesión, un caso de lesión. Ya, vamos a ver un caso de lesión. Claro, lo que pasó en la época de pandemia hizo que muchos contratos se revisen, se modifiquen, por supuesto, y creo que era justo, creo que era correcto, ¿no? Porque imagínese usted, usted alquila, por ejemplo, un local para tener un restaurante y celebra un contrato de arrendamiento por cinco años y mensualmente la renta es dos mil dólares al mes que usted tiene que pagar. Y entonces una decisión gubernamental de ese momento dice no se van a abrir contratos. Nada, todos confinados en sus casas. Entonces, usted es el arrendatario, doctor Alex, ¿qué hace ahí? ¿Seguir pagando dos mil dólares al mes durante los meses que haya que pagar sin tener la posibilidad de trabajar? Sin tener la posibilidad, meses ahí, no, pues no, creo que no es justo, porque eso le conviene al arrendado, porque el arrendado, bueno, no hay problema, tú depósitame, no, si lo uses o no lo uses, no es tu problema, para él el Pacta Sunsarbanda es sagrado, pero para usted siendo arrendatario, no, pues, para usted siendo arrendatario, no, usted siendo arrendatario, dice, no, aquí vamos a tener que revisar el contrato, ya, no, no me, no, no me conviene. Entonces, esa es la cuestión aquí, no. Un caso de lesión, a ver, hay una persona, vamos a suponer el doctor Alex, es amigo mío, nos conocemos hace un buen tiempo, sin embargo, él en estos momentos está atravesando problemas de liquidez, problemas de problemas económicos, temas de salud, por ejemplo, o para un hijo, por X razones. El tema es que está él atravesando situaciones muy difíciles y es un tema de liquidez. Entonces yo, enterado de la situación, me aprovecho de esa situación, por lo tanto, amigo, amigo no he sido, que un amigo no haces, pero bueno, entonces me aprovecho de esa situación y le planteo una propuesta de compra de su casa. Y le digo, mira, quiero comprarte tu casa, aquí tengo un dinero ahorrado, tengo aquí unos unos 20 mil dólares y no sé que esos 20 mil dólares pues para comparte tu casa. Él dice no, pero mi casa vale 80 mil, bueno, no tengo más, sólo tengo 20 mil. Entonces a él no le queda otra alternativa en ese momento y acepta y dice sí, ya está bien, te voy a vender mi casa, dame los 20 mil dólares por eso. Yo le pago los 20 mil dólares, él me entrega su casa. Ahí se produce una lesión. La lesión se presenta cuando hay una desproporción en las prestaciones, hay un desequilibrio en las prestaciones, porque yo le estoy pagando 20 cuando su casa vale 80, y esa desproporción esa desproporción se produce por el aprovechamiento de una parte y este caso yo soy el que me aprovecho de la necesidad apremiante de la otra parte en este caso él es la otra parte porque él tiene la necesidad apremiante entonces esa es la lesión desproporción que existe entre las prestaciones que se producen a consecuencia del aprovechamiento de una de las partes de la necesidad premiante de la otra parte. Eso es lesión. ¿Y qué dice el Código Civil cuando hay lesión? Que es causal de rescisión de contrato, porque la causa está presente al momento de celebrarse y es causal de rescisión de contrato. Y el plazo que tiene el doctor Alex para interponer su demanda de rescisión por la causal de lesión es desde el momento que yo le hago el pago, desde ese momento, desde ahí tiene seis meses para interponer la demanda de rescisión por lesión. Es un plazo de caducidad, no es de prescripción, es de caducidad. Seis meses y en seis meses tiene que juntar otros 20 mil dólares porque la rescisión hace que se van a tener que restituir las prestaciones. Si en el eventual caso hay un intendente de rescisión en el curso por causal de lesión y le declaran fundada su demanda, el juez va a tener que se restituyan las prestaciones, que yo le voy a tener que devolver su casa y él me va a tener que devolver el dinero. Esa es la rescisión, es lo que produce cuando hay rescisión. Y es plazo 6 meses. Si él no lo ejerce, no lo plantea, no puede hacer nada. Al final, la compraventa, en cierta manera, no va a tener ningún problema, ningún cuestionamiento y la propiedad y la titularidad del bien lo voy a tener yo. Es la lección. Entonces dice aquí, señale la afirmación correcta. La simple inadecuación de la relación entre la prestación, ¿basta para activar el remedio? La simple inadecuación de la relación entre las prestaciones, la simple desproporción la simple desproporción de las prestaciones es suficiente para activar la decisión? No. ¿Con qué forma hay que analizar la decisión? Hay que analizar el aprovechamiento de una parte de la necesidad apremiante de la otra parte. Lo cual es más difícil, ¿no? Porque el analizar la desproporción es un tema de humor, eso se puede establecer con una pericia, por ejemplo, ya se puede establecer. Pero en caso del aprovechamiento de una parte y la necesidad apremiante de la otra parte, ya esa cuestión es mucho más difícil. Entonces, pero solo la simple inadecuación de la relación entre las prestaciones, ¿basta para activar el remedio? No, no basta. La desproporción en función de un parámetro, la desproporción en función de un parámetro cuantitativo fijado por la ley, aquí bueno, hay que recordar, la ley ha fijado de cuánto tiene que ser la desproporción para que haya lesión, la ley fija, la desproporción tiene que ser las dos quintas partes, igual o mayor a las dos quintas partes, esa es la desproporción. La ley fija el parámetro cuantitativo, no es cualquier desproporción. ¿Esto qué significa? Por ejemplo, si lo que el doctor Alex, su casa vale 80 y yo le pago 70. Pues no habría, no habría lesión porque la desproporción no sería mayor a las dos quintas partes. Entonces eso tiene que ser un tema matemático. Entonces, como a los abogados a veces a nosotros se nos complica la matemática, por eso es recomendable hacer, pues ayudarnos de una persona que nos haga el tema de un peritaje contable para establecer si está, está dentro del parámetro que fija la ley o no. Eso es lo que hay que tener en cuenta. Los parámetros no los fijamos nosotros. La ley determina cuánto debe ser esa desproporción. ¿Ok? La desproporción. La desproporción debe valorarse en base a valores subjetivos y no objetivos, no, tiene que ser en base al valor del bien comercialmente hablando, no en base al valor subjetivo que uno pueda tener, porque a veces uno, su casa, por ejemplo, una persona siente porque es el caso donde vivió, con su familia, entonces hay un tema subjetivo ahí, en mi casa vale lo que yo quiero. Ya eso no, no importa en la rescisión por lesión para establecer la desproporción en las prestaciones, lo que importa es el valor objetivo de de cuánto estamos va está eh eh valo valuándose el bien en el momento de la celebración del contrato, entonces cuánto valor tiene el bien desde un punto de vista comercial objetivo para eso es un peritaje de evaluación del bien es importante subjetivos no para mí vale buenos para para mí mi casa vale 500 no no es no es así no acá no se va no se va no se va a establecer la desproporción en base a valores subjetivos sino en valores objetivos la sentencia de rescisión por lesión es declarativa no no es declarativa la la la la la sentencia de rescisión por lesión es constitutiva no es declarativa es constitutiva porque el contrato produce efectos normales y la única manera de eliminar los efectos es con la sentencia que lo declara fundada si no existe eso el contrato va a seguir produciendo efectos normales en toda sentencia que busca modificar una estatus quo es constitutiva esto no es declarativo acá bien por lo tanto este no es dicho esto correcto sería ve la desproporción en función de un parámetro cuantitativo fijado por la ley la ley es la que te fija el parámetro en ese sentido bien, dice, en el ejemplo de la lesión, bueno, la lesión es, ¿no?, ¿qué pasa si mi copropietario me demandó por retracto? copropietario demandó por retracto, es decir, en el eventual caso que usted está vendiendo solamente sus derechos, siendo copropietario, siendo copropietario demandó y si el retracto sale fundamentalmente de la ley, ¿qué pasa? El copropietario ingresa en el lugar del que compra. Igual puedo demandar lesión con mi amigo. Al final no logro entender muy bien la pregunta, pero yo entiendo que usted siendo copropietario ha vendido su parte alícuota y tal vez lo ha vendido a un precio que no es correcto. que no corresponde, dada la necesidad que usted tenía y el aprovechamiento de la otra parte. ¿Es posible que pase eso? Sí, veo que es posible que pase eso. Pero como usted vende, el otro copropietario se entera de esa venta y plantea retracto con la intención de subrogarse en el lugar del que compra. ¿Posible que pase eso? Sí, posible, porque al otro copropietario no le importa, ni siquiera tiene en cuenta la lesión. Entonces, si hace retracto y gana, usted podría plantear la rescisión por lesión contra el cop, contra lo que antes era su copropietario, ¿no? Interesante, ahí ya yo lo entiendo. Creo que si ya hay un retracto y ganó el retrayente, y ahora él es el que adquiere la totalidad, Me parece que usted ya no tendría la posibilidad de una rescisión por lesión, porque ya definitivamente la demanda contra quién iría, contra quién iría, si el demandado ya no tiene derechos de propiedad. No, la rescisión por lesión va con quién celebra el contrato. Entonces ahí creo que ya no tendría sentido. Muy bien. Siguiente. Alejandra vende a Víctor un automóvil por ochenta mil. Bien. Víctor tenía que pagar el precio en ocho cotas, en ocho cotas mensuales iguales. 10.000, ¿no? 10.000, 10.000. Víctor paga las dos primeras y la cuarta. Son ocho cotas, miren ustedes, esto vamos a ir por partes. Ocho cotas. Pero paga las dos primeras, la 1 y la 2. Paga la 1 y la 2. La tercera, no, la tercera no paga. La cuarta, la cuarta sí paga, la quinta también paga, la sexta no, séptima no, la octava tampoco. Ah, ya, entonces de las ocho cuotas solo ha pagado cuatro, la uno y la dos, la cuarta y la quinta. Entonces no ha pagado la tercera, ni ha pagado la sexta, la séptima, ni la octava. Perfecto, ese es el primer dato. Alejandra inicia un proceso en el que plantea como pretensión la resolución del contrato de compraventa. Bueno, resolución de contrato de compraventa, si no me paga, pues tengo el derecho de plantearla, yo creo que eso, ahí no hay problema. Alejandra alega como hechos. Se celebró el contrato. Perfecto. Que le entregó el bien. Le entregó el bien al demandado. Perfecto. Que pagaron las cuotas 1, 2, 4 y 5. Bueno, es lo que dijimos. Y que no pagaron las cuotas 3 y restantes. Perfecto. Bien, esos son los hechos que afirma Alejandro. Víctor alega como hechos que se celebró el contrato. Bueno, entonces, respecto al contrato no existe controversia. Respecto al contrato no hay controversia, porque Alejandra afirma que se celebró el contrato y Víctor afirma que se celebró el contrato. Dos, que no recibió el auto. Ese sí es un hecho en controversia, porque Alejandra afirmó que le entregó el vehículo y Víctor afirma que no recibió el auto. Entonces, eso sí es la controversia. Y la pregunta es, si hay una controversia, ¿quién tiene que probar eso? ¿Quién tiene que probar? ¿Tiene que probar Alejandra, acreditar a Alejandra que hizo entrega del vehículo? ¿O tiene que probar Víctor que no recibió el vehículo? Entonces, la pregunta es, ¿cómo acredito que no recibió? Es decir, un hecho negativo, lo más fácil es acreditar un hecho positivo. O sea, yo, si yo estoy diciendo, yo le entregué, pues, bueno, acredite que lo hiciste, ¿no? Porque un hecho negativo, no recibí, pero acrítame que no recibiste, pero ¿cómo acredito que no recibí? Entonces, ahí parece que Alejandro es quien tendrá que probar la entrega, ¿no? No lo veo, no lo veo de otro lado. Creo que aquí quien tendrá que probar la entrega es Alejandro. Que sí se pagó la cota 13. Ese es otro punto en controversia. Porque Alejandra dice que no se pagó la cota 3. Y Víctor dice si se pagó la cota 3 y reconoce, mas no las demás. Oye, perfecto. Entiende que la sexta, la séptima, la. Cuando dice mas no las demás, no significa la primera, la segunda, la cuarta, no, no, no, se refiere a la sexta, séptima, octava, ok, porque claro, la acta creedora, que es Alejandra, está aceptando que le han pagado el 1, el 2, 4 y 5. La controversia gira en el 3, porque Alejandra dice no me pagaron la 3, pero Víctor dice sí le pagué la 3. Ahora, los restantes 6, 6, 7 y 8, eso sí no le pagué. Asimismo señala que envió una carta formulando la excepción de incumplimiento del contrato hasta que no se le entregue el auto. Claro, ¿eso qué quiere decir? La excepción de incumplimiento del contrato está previsto en el 1426 del Código Civil. Y qué dice esa excepción? Es una excepción de naturaleza material, sustancial, no es una excepción procesal. Porque a nivel de excepciones hay excepciones de naturaleza procesal, las que están en el Código Procesal Civil como medios de defensa, y hay excepciones de naturaleza material, como es este caso, excepción de incumplimiento que está previsto en el 1426 del Código Civil, que le dice yo no voy a cumplir, señor, hasta que usted no me cumpla lo que usted debe cumplir. Es una excepción de incumplimiento de contrato. Muy bien, entonces, ese es el caso. Ahora, dice, el juez está por dictar sentencia, establezca la afirmación correcta. El hecho consistente en la celebración del contrato es un hecho controvertido. Falso, pues ya hace que todo lo demás está ya descartado. No hay nada más que leer en la A. Porque cómo va a ser la celebración del contrato un hecho controvertido si Alejandra dice que se celebró el contrato y Víctor dijo que se celebró el contrato. Eso ya está descartado. Eso ya no es un hecho controvertido. Bien. Entonces A no es. B. El hecho consistente en el incumplimiento del pago de las cuotas le corresponde al demandante por ser un hecho adecuado. ¿Quién tiene que probar el pago de las cotas? ¿El demandante Alejandra tendrá que probar el pago de las cotas? No. ¿Quién tendrá que acreditar el pago? Es el deudor. Es quien dice haber efectuado. Entonces, por ejemplo, respondo su cota 3. ¿Quién dice que ha pagado? Ha pagado Víctor. Perfecto. ¿Quién tendrá que probar? Alejandra dice no me ha pagado la cota 3. Víctor dice sí le pagué la cota 3. ¿Quién tendrá que acreditar el pago? El pago de las cotas. Víctor lo tiene que acreditar, Víctor. Víctor tendrá que demostrar que sí pagó el cota 3. Entonces, en ese caso, no, al demandante no le corresponde. Descartado B. C. ¿El hecho consistente en la entrega de la luz es un hecho controvertido? Sí. La entrega de la luz es un hecho controvertido. Sí, hasta ahí viene. ¿La carga de probarlo le corresponde a la demandante al ser un hecho afirmado por ella? Correcto, en mi opinión, sí, le corresponde. Es más razonable que decirle que usted, Alejandra, demuestre haberle entregado, porque decirle a Víctor, acredite que usted no recibió, ¿cómo acreditaría, Víctor, no recibí, señor? Entonces, eso no tendría lógica, ¿no? Y además, por tratarse de una prestación que la demandante afirma haber cumplido, lógico, creo que en razón del auto sí le correspondería a Alejandra, ¿no? a Alejandra, ¿no? Por lo tanto, C me parece correcto. Pero descartemos la última. La exigibilidad o no de la prestación consistente en el pago del precio a consecuencia del ejercicio de la excepción de incumplimiento debe ser acreditada por el demandante. No, pues, no, es como si a la demandante Alejandra le dijera, acredite usted que no le han pagado la cuota 6, 7, 8, acredite usted que no le pagaron todas. No, que tendría que probar el pago es la parte deudora, ¿no? Puesto que en tal condición le corresponde probar todos los hechos en el que sustenta su pretensión. No, esa es una, esa es una, en realidad, esa es una confusión que a veces nosotros mismos lo generamos en la práctica legal es verdad cuando hablan de la carga de la prueba normalmente pensamos en el demandante no el demandante que es la carga él tendrá que probar no porque el código procesal civil dice la carga de la prueba le corresponde a quien afirma hechos oa quien los contradice alegando hechos por lo tanto la carga de la prueba lo puede tener tanto la parte demandante como lo puede tener la parte demandada es verdad que el hecho constitutivo y todo alejandra alejandra tiene mucho que probar acá bien que víctor tiene que probar es que sólo alejandra entonces me parece que ahí lo último no es correcto todo dicho esto 9 se establezca la afirmación correcta la respuesta es sí la respuesta es ese bien en relación al mismo caso planteado establezca la afirmación correcta el pago del precio sólo puede ser acreditado con una prueba documental por ello si quien tiene la carga del programa ofrece un documento que debe darle la opción al demandado no en realidad el pago del precio no no no sólo una prueba documental no es verdad que la prueba documental es la que mayor se presenta en estos casos pero no es que sólo la prueba documental sea idóneo para aprobar no no no no aquí puede haber declaraciones de las propias partes declaración de parte qué pasa si yo ofrezco declaración de parte de la otra parte de la persona y en la audiencia le hacen preguntas y al final reconoce que si se le pagó eso acreditaría también el pago no declaraciones testimoniales por ejemplo también podría presentarse en una situación así entonces no es que sólo puede ser acreditado con la prueba documental creo que eso sólo esta palabra sólo si dijeron puede eso sí sería correcto pero cuando me ponen él sólo puede eso cambia todo esto no entonces por eso a no sería correcto como no es un hecho controvertido el pago de las cuotas 1 2 4 y 5 hasta ahí correcto pero si el pago de la cuota 3 se presume que al haberse pagado las cuotas 4 5 se ha pagado las hasta ahí es correcto mire usted lo interesante acá claro si yo digo que me han pagado 1 2 4 y 5 perfecto lo reconozco siendo alejandra pero alejandra dice la cuota 3 no me pagaron pero uno podría decir oye pero es raro no o sea te pagan el encuentro te pagan las 5 pero el 4 y 3 no se presume entonces se presume que al haberse pagado las cuotas 4 y 5 se ha pagado las 3 es correcto eso si hay una presunción del pago de las cuotas si tú has pagado marzo sumen que has pagado servicio eso es así hay una presunción pero cabe prueba en contrario cabe prueba en contrario acá lo último dice por lo que el demandante no puede ofrecer medio probatorio en contra falsa esa última parte malogró todo porque si bien la parte demandada siendo víctor puede decir señor juez le pagué el 1 2 le pagué el 4 5 se presume que le pagué el 3 perfecto el juez Muy bien, señor Víctor, hasta ahí le entiendo. Pero eso no es una presunción absoluta. Es una presunción relativa, juris tantum. Alejandra, podría probar, señor, eso no es verdad. No, no, no, no, aquí tengo cómo demostrar. Perfecto. Entonces, eso de que no puede ofrecer, eso es falso. Ya esa última parte no es correcta, por eso ve. ¿El solo hecho que las dos partes hayan afirmado que el contrato fue celebrado convierte a dicho hecho en un hecho no controvertido? Correcto. En eso creo que estamos de acuerdo respecto al contrato. Sí es correcto. ¿La declaración de testigos es inidónea para acreditar la celebración de un contrato? Falso, es verdad que la prueba documental es la reina en estos casos. Pero no puede haber testigos para acreditar. Por ejemplo, mire usted, la autora Jessica y yo, la autora Jessica me dice, doctor, préstame 5 mil soles. Perfecto, yo le presto 5 mil soles a la autora Jessica. Pero es de palabra, ¿no? Palabra. Pero no le hago firmar nada, confío en la amistad que hay, nos conocemos. Y luego, cuando no me paga, le planteo la demanda. Señor juez, quiero que la doctora Jessica me pague. El argumento de la doctora Jessica probablemente diga, señor juez, pero que acredite la existencia. Entonces ahí me sorprenderé, pero yo le he prestado, sí, pero tú tienes que acreditarlo, ya bueno. Pero no necesariamente puede haber documentos. En ese caso, nadie puede decir que no hay contrato, hay contrato, lo que pasa es que no está documentado. Es correcto, o sea, que voy a tener dificultad de probar, sí, claro, que más va a ser más va a ser más difícil probar la existencia de la obviedad, sí, va a ser más difícil, pero no es que no sea posible. Entonces, ahí me trataré de utilizar la declaración de parte, por ejemplo, ¿no? Haré las preguntas precisas, correspondientes, para que el juez le pregunte a la autora yóxica en la audiencia de pruebas, y ojo que con las preguntas bajo juramento tendrá que decir, ¿no? Entonces, ahí está importante, ¿no? Testigos, tal vez estuvo presente en ese momento, hubo personas que vieron, sabían perfectamente el préstamo. Podemos llamarlos. Entonces, o tal vez estamos en una zona donde había una cámara de por ahí, tú podemos ver la grabación, que sí le hice entrega de cierta suma de dinero, o sea, a una serie de cosas. ¿Puedo yo acreditar? ¿Puedo buscar? Otra manera, que no necesariamente sea prueba de documental. ¿Bien? Entonces, eso es lo que hay que tener en cuenta. Entonces, cuando dicen, testigo no decido. Testigo se puede, no se puede. Muy bien, entonces, 10. Establezca la afirmación correcta. En relación al contrato de donación, señale verdadero o falso. Donante se obliga a transferir gratuitamente al donatario la posesión de un bien. Falso, etc. Se obliga a transferir gratuitamente al donatario la propiedad de un bien, no la posesión. La propiedad de un bien. Entonces, por eso uno es falso. ¿El contrato de donación puede hacerse verbalmente? Aquí hay que tener cuidado. Cuando me dice contrato de donación genéricamente, ahí sí puede hacerse verbalmente. Esa afirmación sería correcta. Sería correcta. Si me está afirmando el contrato de donación de manera genérica, puede hacerse veronética, genérica, esa afirmación sería correcta. Si me dijera el contrato de donación de un bien inmueble, específico, puede hacerse veronética, eso ya no sería correcto. Porque entendamos que en bienes inmuebles debe ser por escritura pública bajo sanción de nulidad. Pero hay que recordar que en los bienes muebles, de acuerdo al valor del bien, dependiendo del valor del bien, puede ser verbal. Entonces, si yo le hago una donación de un bien cuyo valor, por ejemplo, tiene 200 soles de valor, verbalmente, no necesita hacerse por escrito. Si me dicen genéricamente el contrato de donación puede hacerse, es cierto, es correcto, puede hacerse verbalmente, pero claro, va a depender, ¿no? Porque si se trata de un bien mueble, puede ser verbalmente, pero si se trata de un bien inmueble, hay si no, hay si tiene que ser por escritura pública bajo sanción de nulidad. Entonces, lo que dice ahí la afirmación, está ahí lo correcto. Pero bueno, hay que descartarlo. El contrato de donación de bienes inmuebles debe estar inscrita bajo sanción de nulidad. No, no es correcto. De donación de bienes inmuebles debe estar por escritura pública bajo sanción de nulidad. No necesita inscribirse. Escritura pública bajo sanción de nulidad. No tenemos un sistema constitutivo en tema de transferencia de propiedad. El derecho de propiedad no nace con el registro. El registro publicita el derecho. El registro lo hace oponible, pero no lo constituye. Nuestro sistema es declarativo. El derecho lo constituye el contrato, por lo tanto, la escritura pública bajo sanción de nulidad. El donante puede revocar la donación. La revocación está presente en la donación. El donante puede revocar la donación, sí. Por cualquier motivo, no. Eso por cualquier motivo, no. El Código Civil permite que el donante puede revocar. Dejar sin efecto la donación por las mismas causales de desheredación o indignidad. Basándose en esas causales de desheredación o causales de indignidad, en esas causales puedes revocar. No es que revocas porque te da la gana o porque consideras cualquier motivo, no, es un motivo legal, la ley te dice en qué caso. Qué caso, causas de indignidad, causas de desheredación que se aplica en sucesiones, esas son las causas que vas a utilizar también para revocar la donación, en ese caso. Entonces, dicho esto, uno es falso, dos verdadero, tres falso, cuatro falso. La respuesta es de dedo, de dedo. En relación al contrato de comodato, señale verdadero o falso. El comodante se obliga a entregar gratuitamente al comodatario un bien consumible para que lo use por cierto tiempo. Para cierto fin y luego lo devuelva. Bueno, eso es falso porque en principio. Yo, por ejemplo, el doctor André es yo soy el comodante. El doctor André es el comodatario. Yo le entrego un bien. Un bien al comodatario. Tiene que ser un bien no consumible. Esa es la regla en el comodat, un bien no consumible, por ejemplo, un préstamo de uso respecto de un bien. Entonces yo, el doctor André me dice, Elmer, se me ha malogrado mi laptop y no tengo una para tener las clases. Entonces, bueno, yo le digo, te lo presto, pues yo tengo una que aquí tengo guardada y te lo presto. Eso es préstamo de uso. El uso es comodato y el comodato es gratuito, o sea, no le cobro por eso, porque si le cobro por ese préstamo sería arrendamiento y en este caso no es un comodato. Yo me obligo a entregarle gratuitamente al comodatario, doctor André, un bien no consumible, porque el delito es un bien no consumible. para que lo use por cierto tiempo o para cierto fin y luego lo devuelva. y luego lo devuelva. Eso es el comodato. De eso trata el contrato de comodato. Bien no consumible. ¿Ok? Porque si fuera bien consumible, por ejemplo, le presto cincuenta kilos de arroz, porque me dice, ¿sabes qué? Necesito arroz para una actividad y para una actividad familiar, entonces, cincuenta kilos de arroz para mi. Bien consumible, eso no es comodato, eso es mutuo, contrato de mutuo, el mutuo es préstamo respecto de un bien de consumo. Por eso es que en diferencia del mutuo, el mutuo es un préstamo de consumo, el comodato es un préstamo de uso. Bien, entonces acá no es correcto porque acá me dice un bien consumible, no, ahí tiene que ser un bien no consumible, esa es la regla. Muy bien, uno no es correcto. Dos, hay comodato de un bien consumible sólo si es prestado bajo condición de no ser consumido. Bueno, esa es la excepción a la regla. Es decir, un comodato respecto de un bien consumible, pero sólo si es prestado bajo condición de no ser consumido. Correcto, eso es verdad. ¿Un ejemplo, doctor? Bueno, el ejemplo es este. Yo soy una persona que tiene una empresa que fabrica vinos y el doctor André es un colega que también tiene otra empresa que fabrica vinos de la región. Ambos vivimos en la región de Ica y él tiene su empresa y yo también tengo mi empresa. Ocurre que él está invitado a una exposición, en una feria de vinos en el extranjero y él me dice, mira, hay un vino que quiero exponerlo en esta feria, que tú y yo lo fabricamos, que tanto tú como yo lo fabricamos, pero en este momento no lo tengo a disposición, así es que préstame unas 10 botellas de ese vino para exponerlo en esa feria ya y luego te lo regreso entonces si se dan cuenta ese vino es un bien consumible pero yo le presto la condición de no ser consumido no esa es la lógica en esto entonces esa es la excepción a la regla esa es la excepción a la regla porque la regla en un comodato es respecto de bienes no consumibles. Entonces, dos es cierto por ser la excepción. Tres, se presume que el comodatario recibe el bien en buen estado de uso y de conservación salvo prueba en contrario. Eso es verdad. Si yo le presto la laptop al doctor André, presume que le estoy dando en buen estado de uso y de conservación, salvo prueba en contrario. Entonces, si él me demuestra y me dice, ¿qué pasa si yo le presto la laptop y cuando me devuelve funciona la laptop? Pues ahí se presenta un problema, porque yo le voy a decir, vamos al juez por decir, ¿no? Señor juez, mire, yo le entregué la laptop y aquí la ley me favorece, porque se presume, señor juez, que el comodatario recibe el bien en buen estado de uso, porque cuando lo recibió funcionaba, y de conservación. Por lo tanto, señor, yo no tengo que probar lo contrario. ¿Qué dice lo contrario? No es verdad, señor. Es verdad que funcionaba al momento, pero luego de eso inmediatamente se apagó. Entonces, salvo prueba en contrario, usted tendría que probar un examen técnico para evaluar si el problema se originó por algo preexistente, ¿no? Entonces, ahí se tendrá que evaluar. Entonces, pero salvo prueba en contrario, ¿bien? Eso es correcto. El comodatario no puede ceder el uso del bien a un sincero sin autorización escrita del comodante bajo sanción de nulidad. Eso también es correcto. Si yo le presto la laptop al doctor André, la laptop no le puede entregar a la doctora Jessica, salvo que me pida la autorización a mí y que sea la autorización por escudo. No habría el problema que le ceda a otra persona. Pero si él lo cede a la autora Jessica sin tener autorización mía, eso es nulo. Esa cesión es nulo. Entonces, eso es lo que hay que tener presente. Bien, entonces, dicho esto, 12 señales verdadero, falso, es falso, verdadero, verdadero, verdadero. La respuesta es C. Sí, en ese caso. Arturo y María celebran un contrato de compraventa del cual Arturo vende un bien inmueble de su propiedad a María, quien es la compradora. Al momento de celebrar el contrato, María paga el 50% del precio y acuerdan que el saldo se pagará en cuotas periódicas y al momento de la suscripción del contrato, María entra en posesión del bien. No obstante lo acordado, María no cumple con pagar las cuotas pactadas en los plazos acordados. Ante ello señale la afirmación correcta. Esto sí lo voy a explicar conforme voy desarrollando las alternativas. Arturo solo puede interponer la demanda de resolución de contrato por incumplimiento. Falso. Ante una situación de incumplimiento, la parte siendo Arturo, tiene la opción. ¿Qué opción? ¿Exigir judicialmente el cumplimiento del pago del precio o la otra alternativa, solicitar la resolución del contrato por incumplimiento? Pero cuando dice sólo, eso sólo no es correcto, porque también se permite la posibilidad de interponer una demanda exigiendo el cumplimiento del pago. Bien, posible. Ah, no es correcto. Arturo no puede interponer la demanda de resolución de contrato debido a que se pagó el 50% del precio. Eso no es correcto. Hasta el año 2001, ya hace más de 20 años, había una norma, existía una norma en el Código Civil que decía que si el comprador pagaba el 50% del precio, el valor del precio, el contrato ya no se podía resolver, en cuyo caso sólo se podía exigir el pago del precio. Eso existía hasta el 2001. Ahora no. Ahora no me pague, me pagó el 50, el 60, el 70% y me deja de pagar el 30, el 20, el 10%, igual puedo pedir la resolución del contrato. Lo que sí actualmente se permite es que las autoridades pueden acordar y poner y decir, por ejemplo, si tu comprador me pagas el 60% por decir, puedo decir 40, puedo decir 50, puedo decir 60, si tú me pagues el 60% el contrato ya no se resolverá. Eso hoy se puede pactar. Eso hoy se puede pactar. Eso hoy se puede pactar. Pero acá no es que se pacte. Se puede pactar. Entonces, en este caso no dicen que han pactado. Arturo puede resolver el contrato de manera extrajudicial. Eso es posible. Sí, es posible, porque también tienes la opción, si tú en el futuro decides resolver puedes hacerlo judicialmente a través de una demanda de resolución de contrato por causal de incumplimiento, pero también puedes utilizar la resolución extrajudicial del contrato conforme al 1429 del Código Civil vía notarial. En esa carta notarial le dice, no, intimo, María, que usted me pague el saldo correspondiente a tal suma. Le doy un plazo de 15 días para que lo hagan bajo apercibimiento, que en caso usted no lo haga, el contrato queda resuelto del pleno derecho. Entonces, eso puede hacerse. Eso es, ¿puede resolverse el contrato de manera extrajudicial? También se puede hacer. Sí, es correcto. ¿Arturo solo puede exigir el pago del saldo? No, ya dijimos, ¿no? Tienes el derecho, tienes la posibilidad, la facultad o de exigir el pago del saldo o solicitar la resolución del contrato, ¿no? Eso de solo no, no es correcto. Entonces, dicho esto, en la número 13 señale la afirmación correcta, la respuesta es C. La respuesta es C. 14. ¿Qué significa el aforismo tantum appellatum quantum devolutum? Bueno, eso en procesal civil se utiliza mucho en materia de impugnación, en tema de apelación, entonces eso tiene un significado y eso lo vamos a explicar conforme vamos desarrollando las alternativas. La alternativa A, prohibición del superior de empeorar la situación del apelante, eso no es esto, no es este euforismo, eso es lo que llama la reformatio individual. No es la prohibición de la reforma en peor. No se puede reformar en peor de quien apela. Eso es el aforismo reformatio impeyus. Entonces, no es esto. Bien, ha descartado. Exposición de los fundamentos fácticos y jurídicos que ameritan la anulación o revocación de la resolución impugnada. No, tampoco. Eso tiene que ver más con la formalidad de la apelación. Del, de la motivación de la apelación, ¿no? Entonces, creo que evidentemente, claro, es hay que señalar fundamentos fácticos y jurídicos que ameritan la anulación o revocación de la resolución impugnada. La anulación es un tema estrictamente procesal. Estrictamente procesal, la revocación es un tema de fondo. Porque la anulación hace que se vuelva, que se retrotrae, es devolver. La revocación, no. La revocación es reformarla, cambiarle el sentido. Entonces, no es lo mismo, ¿no? Anular o revocar. Entonces, a veces los apelantes piden, solicito la anulación y revocación. No. En todo caso, lo primero es solicito la anulación de la sentencia y en caso no prospere este argumento, solicito la revocación de la sentencia. Creo que es el orden lógico en ese sentido. La decisión del superior se encuentra limitada por los agravios expuestos en la apelación. Esto se refiere al tantum appellatum quantum devolutum. Es decir, que el superior debe emitir pronunciamiento en razón de los agravios que se expone en la apelación. Eso se vincula también con el principio de congruencia recursal, recursiva a nivel de segunda instancia. En principio, el superior debe resolver la apelación. El superior debe resolver en base a los agravios que se le presenta en el recurso de apelación. Entonces, eso es importante en materia procesal, en materia procesal, ¿no? Es la idea de que el superior no vea aspectos de oficio. Hay una excepción a la regla porque el Código Procesal Civil también permite que el superior pueda declarar nulidad de oficio, ¿no? sea trascendente, sea algo grave, aun cuando no haya sido expuesto en el recurso de apelación y en la medida que se vulnere derechos fundamentales dentro del proceso, el superior podría de oficio declarar la nulidad de la sentencia y devolverlo al juzgado, ¿no? Digamos, sería la excepción a la regla, pero en principio lo que se tiene es que el superior debe resolver en base a los agravios expuestos en la apelación. Entonces eso sí sería el principio tanto un appellatum quanto un devolutum. Y lo último, ¿la apelación procede a iniciativa de parte que se justifica en el principio dispositivo? No, eso no tiene que ver, eso tiene que ver más con lo que dice aquí, iniciativa de parte que se justifica en el principio dispositivo finalmente, ¿no? Eso es lo que hay que tener presente, ¿no? Entonces, la respuesta es U. Siguiente. En relación a la contracautela, señale verdadero o falso. Hay que recordar que la contracautela es una garantía que ofrece el solicitante de la medida cautelar ante los posibles daños que esa medida cautelar pueda causarle al ejecutado. Entonces, contracautela se llama también garantía, también le dicen caución. Entonces, tiene por objeto, la número uno dice, tiene por objeto asegurar al afectado con la medida cautelar el resarcimiento de los daños y perjuicios que pudiera causar su ejecución. Eso es correcto. Es correcto. Por eso es la contracautela. Dos, la admisión de la contracautela en cuanto a su naturaleza y monto, puede ser una contracautela de naturaleza real, un bien, por ejemplo, o una contracautela de naturaleza personal, como una fianza y monto, ¿no? Es decidida por el juez. Hasta ahí, ¿qué? Bueno, hasta ahí bien, claro. ¿Quién debe aceptar la propuesta por el solicitante? No, no es necesariamente acepta lo que el solicitante propone, ¿eh? Porque muchas veces el solicitante propone y plantea una contracautela, pero el juez dice, no, ofréceme otra, ¿no? A veces pasa que ofrecen como contracautela una llamada caución juratoria. ¿Y la caución juratoria qué es? La promesa del solicitante, su sola palabra, ¿no? Su solo compromiso. Yo, es como decir, yo me comprometo, señor, pues, a asumir las consecuencias que pueda ocasionar esta medida cautelar en contra del afectado. Entonces, es mi compromiso, señor, yo me comprometo a eso. Entonces, esa caución juratoria muchas veces para los jueces no es suficiente. Los jueces te piden otra contra cautela que asegure de manera mucho más eficaz esos posibles daños que pueda causar la vía cautelar. Entonces no es que necesariamente va a aceptar lo que propone el solicitante, eso no es verdad. El juez puede graduarla, modificarla o incluso cambiarla por el que sea necesaria para garantizar los eventuales daños que puede ocasionar la ejecución de la medida. Es por esto. Es más, a veces el juez te dice, no, ofrezca un cautelio de naturaleza real. Entonces, ahí viene el tema de que el juez tiene una prerrogativa de poder establecer esto. Bien, entonces, dicho esto, señale verdadero o falso, sería verdadero, falso, verdadero. La respuesta sería B de BB. Según el segundo pleno casatorio civil, son presupuestos esenciales de la coposesión. Hay que recordar el caso que motivó el segundo pleno casatorio. Se trata de un señor, llamémosle Juan, y de su hija, llamémosle Rosa, que interponen una demanda de prescripción adquisitiva, Donde ambos demandantes, Juan y Rosa, afirman tener la calidad de coposesionarios y que por lo tanto, siendo coposesionarios, solicitan la prescripción adquisitiva para que se les declare copropietarios. Entonces, en ese caso, lo que se analiza es si efectivamente existe una coposesión. Y cuando se analizó la coposesión, se estableció que en relación al papá, al señor Juan, no había ningún inconveniente de aceptar su calidad de poseedor. independientemente de que si cumple o no los requisitos de la prescripción adquisitiva, que es otra cosa esa es otra cosa pero lo primero es analizar su calidad de coposesionarios entonces al analizar la calidad del señor Juan, su calidad de posesionario dijeron que sí es poseedor bueno, sí califica como poseedor bueno, después analizaron otras cosas, pero en principio dijeron, señor Juan es poseedor Pero respecto de la hija de Rosa, quedaban muchas dudas respecto de su calidad de poseedora. Porque se entendía que al ser hija, dependía de la posesión del papá, estaba en una situación inferior al papá, estaba en una situación de dependencia. Y por lo tanto no puede ser calificado como poseedora. En todo caso, calificaría como una servidora de la posesión, por ejemplo. Y en ese sentido, generaba mucha duda respecto de la calidad de co-posedores. Porque dijeron que para ser co-posedores, tiene que haber unidad en el bien, sí. Que dos o más personas estén ocupando el bien, perfecto. Pero además es importante la homogeneidad del poder. Homogeneidad que quiere decir que ambos poseedores tengan el mismo estatus, el mismo poder. Entonces no es que uno sea inferior al otro ni uno dependa del otro, porque no sería poseedor si uno depende del otro. En ese aspecto, dijeron, no le dieron la demanda a los demandantes, no, no le dieron. En el caso que motivó el segundo pleno casatorio, rechazaron la demanda, pero dejaron sentado como precedente vinculante que no existía ningún inconveniente, ningún impedimento. Cuando dos o más coposesionarios, en medida que sean coposesionarios y en la medida que haya una homogeneidad en la posesión respecto del mismo estatus que ostenta, no habría ningún inconveniente de admitir una demanda de prescripción inquisitiva y finalmente declararles vietarios. Eso no había ningún problema, ¿no? Entonces, eso de la homogeneidad hay que tener presente, ¿no? Homogeneidad en ese sentido, ¿no? Es por ejemplo, por ejemplo, yo tengo la posesión de esta casa, vamos a suponer soy un poseedor nada más, ¿no? Y yo soy el que asumo todo, pues, ¿no? Todos los gastos, yo pago la luz, yo pago el agua, lo pago los servicios, ¿no? Prácticamente todo. Y el doctor Alex, que es amigo mío, viene, no tiene dónde quedarse en Lima, tal vez viene de provincia, y entonces le digo, oh, es que tiene un tiempo conmigo. Y está físicamente en el bien, pero la pregunta es, ¿calificamos como co-posedores? No, pues, no calificamos. Por más que físicamente está aquí, no califica como co-posedor. ¿Por qué? Porque él no tiene el mismo nivel que yo. Pero él está aquí porque yo le estoy autorizando que esté aquí, porque yo en cierta manera le permito que esté aquí. Entonces, él sería más como un servidor de la posesión más que un poseedor, ¿no? pero qué sucede si llega un momento en la que dice alex como alex si en esta buen tiempo acá es donde llega un momento donde hablamos de alex ya pues no te pasas no ya tienes punto tiempo acá ya pues quiere quiere seguir estando acá si él quiere perfecto entonces ya vamos a tener que asumir pues ambas la situación que ya ver qué vamos a hacer que vas que asumes tú que asumo Perfecto. A partir de ese momento ya sería coposición, ¿no? Porque ya tendríamos la homogeneidad en el poder, ¿no? A partir de ese momento, ¿no es cierto? Eso trata esto, ¿ya? La coposición. Entonces, en ese sentido, por ejemplo, yo ahorita estoy, por ejemplo, yo soy poseedor de esta casa. Tengo a dos hijos. Mis hijos, uno tiene 12 años, el otro tiene 7 años. Nadie podría decir, oye, son coposedores. No, pues no, no puede ser coposedores. Yo soy el poseedor. Ellos no tienen la calidad de poseedores. Está en una situación de dependencia frente a mí. En ese sentido, ya tengan presentes. Entonces, según el segundo pleno casatorio civil, son presupuestos esenciales de la coposición. La unidad del bien sobre el que ostentan el poder los copropietarios, cuando dicen copropietarios, descartado, te habla de coposición, ya, copropietarios no, coposición. B, la unidad del bien sobre el que ostentan el poder los poseedores, hasta ahí bien. ¿Y la cota ideal que se tiene respecto del bien? No, cota ideal es propiedad. En la coposesión no existe cota ideal, no hay porcentajes. Si ambos somos poseedores, poseemos todo, físicamente todo el bien. Aquí no hay cotas ideales como en la copropiedad. C. La pluralidad de bienes sobre el que ostentan el poder de coposedor. No, pues pluralidad no, pues estamos hablando de un único bien para aquella coposesión. D. La unidad del bien sobre el que ostentan el poder los coposedores y la homogeneidad del poder. D. Correcto. 16. D. De dedo. En ese caso. El doctor André me dice, en la prescripción adquisitiva de dominio, ¿qué pasa si el padre muere? ¿La hija puede acumular los plazos prescriptorios si es afirmativo? Sí, yo creo que es posible acumular plazos posesorios. Sí, la ley permite sumar plazo posesorio del anterior poseedor, la actual poseedor, sumar plazo posesorio en ese sentido. Ahora, respecto al requisito, ¿para eso sea posible necesita sucesión intestinal? No, creo que no. Aquí no se va a discutir temas hereditarios. Acá lo que voy a sumar es el plazo posesorio del anterior poseedor y el plazo posesorio mío. Entonces, eso es lo que hay que tener presente. Acá más que probar la sucesión, el tema de ser heredero es probar más el entroncamiento, me parece, ¿no? Pero bueno, si lo tienes, perfecto, ¿no? Tampoco lo descarto, pero no es que sea necesario, ¿no? 17. En relación al recurso de casación excepcional, señale la afirmación correcta. Hay que recordar que actualmente la casación no procede cuando la pretensión, digamos, procede cuando la pretensión supera las 500 URP. Entonces, eso. Procede cuando la pretensión es inestimable en dinero y procede cuando es revocatorio. Pero cuando es confirmatorio no procede. No procede cuando es confirmatorio. Cuando segunda instancia confirma la regla, casación no procede. Esa es la regla. Casación no procede cuando superior confirma. Perfecto, hasta ahí bien. Pero ¿qué sucede si el superior confirma la sentencia de primera instancia, la confirma, y el razonamiento del superior trasgrede, trasgrede flagrantemente los plenos casatorios, por decir? Me pongo, por ejemplo, que trasgrede lo que se ha dicho en un pleno casatorio vinculante. Y el superior confirma, pero trasgrede. Entonces, interponer una casación normal no va a prosperar. Me lo van a rechazar. ¿Qué tengo que hacer? Interponer una casación excepcional. Que es si la casación en sí misma es extraordinario. Este es mucho más extraordinario. Ok, los tengamos en cuenta. Estoy partiendo de la premisa, por ejemplo. Que la sentencia de segunda instancia confirma. La sentencia de primera instancia. Ante esa sentencia confirmatoria, la regla actual, la regla actual es que no procede casación. Entonces, si yo presento una casación normal, me lo van a rechazar de plano, ¿ok? Sin embargo, si presento una casación excepcional, ahí la cosa puede cambiar. Pero lo primero, la casación excepcional procede en aquellos casos en que no procede lo ordenado, lo normal. Bien, y el caso que estoy planteando es cuando confirma el superior la sentencia del juzgado y asumiendo que la sentencia del superior es flagrantemente vulnera lo que en un procederio vinculante se ha establecido. Entonces, en esa situación, ¿qué hago? Presento una casación excepcional. Lo primero es que tengo que invocar, invocar, y la casación excepcional está prevista en el artículo 387 del Código Procesal Civil. El 386 regula la casación normal, en los casos en que procede normalmente. Por lo tanto, si yo planteo una casación excepcional, el 386 no, pues. Si yo invoco el 386, me van a rechazar. Yo tengo que invocar el 387, que es la casación excepcional. Perfecto. Ahora, ¿por eso la alternativa A es procedente al recurso de casación excepcional en casos previstos del artículo 386 del Código Postal Civil? No, pues, en los casos previstos en el 386 es lo que procede la casación normal. Y ahí te dice en el 386, no procede cuando el superior confirma, ahí te dice, ¿ya? Entonces, en consecuencia, no, pues, no puedo, ¿no? Tengo que invocar el 387, ahí está, casación excepcional. Esta casación excepcional se interpone ante la Sala Civil de la Corte Suprema, no, igual que una casación normal, ante la misma Sala Superior, y la Sala Superior lo califica y lo eleva a la Suprema, perfecto. Se declara procedente por la Corte Suprema de manera discrecional, eso sí es correcto, porque aún yo planteando la casación excepcional invocando el 387, porque hay que invocarla 387, y sustentándola de la mejor manera posible, interponiéndola ante la corte superior, la corte superior lo elige, la subprima y el código procesal civil dice 387, discrecionalmente evaluará su procedencia. Por lo tanto, depende de la corte suprema. Eso de discrecional no me gusta mucho, ¿no? Es discrecional y quiere decir, depende de mí si acepto o no pronunciarme sobre esto. Entonces, pero claro, al menos hacemos el esfuerzo de primero invocar la casación excepcional y argumentarla de tal modo y decir claramente que ustedes tienen que pronunciarse sobre esto porque de lo contrario estarían aceptando la posibilidad que el superior jerárquico defina un tema contraviniendo flagrantemente lo que ustedes mismos han dicho en un pleno casatorio anterior. Entonces, claro, eso iría contra el fin de la casación, que es la uniformidad de la jurisprudencia, y eso es lo que no quiere. Entonces, planteo en esos términos a efectos de que el Corte Supremo, pues, digamos, lo vea difícil poder decir no, no, sino que admitir para discutir el tema, porque lo que sí la norma dice, eso la Corte Suprema decidirá discrecionalmente si es procedente o no. Entonces, C es correcto. Y D, no es necesario invocarla expresamente, eso. Hay que invocar expresamente 387. Invocarla expresamente. Porque no es la casación normal. No es la casación que procede en los casos conforme al 386. No. Acá es una casación excepcional. Bien, así trabaja, así funciona esto. Bien, entonces 17C, la respuesta. Alicia celebra un contrato de compraventa con Roxana en minuta de fecha 26 de mayo del 2024, mediante el cual Alicia le transfiere la propiedad de un bien inmueble a Roxana. Posterior a la celebración del contrato de compraventa, hay que recordar que la transferencia de propiedad de bien inmueble se perfecciona con el contrato. La ley 949 del Código Civil se basa en el consentimiento, en el acuerdo, en la voluntad, ¿no es cierto? En ese sentido, por lo tanto, Roxana es la propietaria en mérito al contrato, pero que muchas veces el contrato no se inscribe y a nivel incluso registral, pues, aparece como titular la que vendió y en esas circunstancias, ¿no? Alicia es demandada por obligación de dar suma de dinero y en ese proceso de obligación de dar suma de dinero se solicita una medida cautelar de embargo en forma de inscripción respecto del bien inmueble que fue objeto del contrato de compraventa. Entonces, la medida cautelar logró inscribirse el 15 de agosto del año 2024. Tiempo después, se inscribió. El embargo. Roxana, enterada de la situación, decide interponer la demanda de tercería excluyente de propiedad. Bueno, el tema es que estos casos de tercería excluyente de propiedad han sido desarrollados en el séptimo pleno casatorio civil. ¿Ya? En el séptimo pleno casatorio civil. En el séptimo pleno casatorio civil ha desarrollado esto. Ha desarrollado el conflicto entre la propiedad no inscrita de los demandantes y el embargo inscrito a favor del demandado. Es un versus, es un conflicto de derechos. De un derecho de propiedad que es justicia, que fundamenta Roxana, que es la demandante, que es la tercerista, y que la parte demandada alega un derecho inscrito, un embargo inscrito a su favor, en calidad de acreedor en esos procesos de tercería. El séptimo pleno casatorio ha considerado los demandantes ganan el caso de tercería, los terceristas ganan el caso de tercería si es que su derecho de propiedad está sustentado en un documento de fecha cierta. Si es que está en un documento de fecha cierta gana el caso. Y si no está en un documento privado simple, un documento privado cualquiera, pierde el caso. Es decir, para que el tercerista Roxana gane, su derecho de propiedad debe estar contenida en un documento de fecha cierta con anterioridad a la inscripción del embargo. En el caso en concreto, Roxana, solo tiene una minuta de fecha 26 de mayo de 2024. Es un documento privado y no es fecha cierta. Un documento privado adquiere fecha cierta en los casos previstos en el 245 del Código Procesal Civil. Ahí está el artículo donde te dice cuándo un documento privado adquiere fecha cierta. Tendría que estar en uno de sus supuestos. Un documento público por sí mismo tiene fecha cierta. Porque claro, un documento público interviene un funcionario público en ejercicio de sus funciones, e incluso es considerado documento público, escritura pública otorgada por notario o antenotario, documento público reconocido en el Código Procesal Civil. Entonces, en este caso en concreto, Roxana va a perder el caso. 18. Ante ello, dice, ¿la demanda es fundada en razón que el amnistía es un documento público? No, descartado. Una escritura pública sería un documento público. La demanda es fundada en razón que la tercerista es propietaria desde el 26 de mayo de 2019, que justamente es importante, ¿no? Es decir, para ganar un caso de tercería no basta afirmar el 949, es decir, no basta con decir yo soy propietario conforme al 949, yo soy propietario conforme al contrato. Esa afirmación es correcta, es verdad. Qué duda cabe que el 949 dice que la propiedad de un bien inmueble lo adquieres con el contrato. Eso es correcto. Sin embargo, para efectos de tercería excluyente de propiedad no es suficiente. Lamentablemente, lamentablemente, no es suficiente. Y ahí viene la gran discusión del tema, la gran discusión, porque en cierta manera la ley misma 949 te está señalando que la propiedad lo adquieres con el contrato, con el consentimiento. Sin embargo, cuando tienes un caso de tercería, esa propiedad que supuestamente lo tienes no te sirve de mucho, entonces no te sirve para oponerte a otra persona, entonces ahí viene un, digamos, un problema normativo que tenemos, ¿no? Es por eso que la decisión en el séptimo pleno casatorio fue muy discutida y hasta el momento hay profesores que no la comparten, que consideran aquí que debería, este, que debería sólo verse de otra manera, pero, pero bueno, lo que se pueda decir, lo que se pueda discutir, es irrelevante en función a lo que está en pleno. Nos guste o no nos guste, el pleno casatorio dice, como precedente vinculante, que el tercerista gana si tiene su derecho de propiedad en un documento de fecha cierta con anterioridad al embargo inscrito, para ganar el caso. Si no lo tiene, el acreedor con embargo inscrito va a mantener su embargo y va a ganar. Entonces, no, B no es correcto. ¿La demanda es infundada en razón que el embargo se encuentre escrito? Sí, lo más probable en este caso el juez va a decir infundada porque no resulta oponible. Bien, ahora, alguien, a mí, por ejemplo, cuando yo vi este caso, C y D, a mí me daban la posibilidad de marcar C o D, porque claro, la demanda es infundada de razón que el embargo se encuentra inscrito, claro, aquí el embargo está inscrito, ¿cierto o no? Ya, y uno dice, puede ser C, puede ser C, pero la siguiente, la D, la demanda es infundada de razón que el derecho de la demandante no resulta oponible al derecho de la demandante. Entre las dos afirmaciones, a mí la última me parece completa, me parece la que corresponde por ser completa, ¿no? Porque la sé, claro, pero el solo hecho inscrito no es la razón, sino el hecho que el embargo esté inscrito, no, no, no, porque si así fuera, si la demandante presentara una escritura pública, y el embargo está inscrito, sería la respuesta C, pues el solo hecho que está inscrito. No, me parece que la inscripción es un punto importante del embargo, perfecto, es un punto. Pero es importante tener en cuenta que al ser la tercería excluyente de propiedad, un tema de oponibilidad de derechos, un tema donde por un lado hay un derecho y por el otro también, y que se busca establecer cuál los derechos se prefiere o cuál de los derechos prevalece, me resulta que el último es lo más adecuado, lo más correcto. Porque la demanda, dice, es infundada en razón de que el derecho de la demandante, en este caso la propiedad, no resulta oponible al derecho del acreedor demandado que tiene un embargo inscrito, ¿no es cierto?, y el otro no tiene un documento privado simple. Entonces, en este caso 18 es la D de dedo, ¿ya?, D de imputación, ¿ya?, entonces podría entenderse la C, pero creo que la última en este caso creo que representa todo lo que es la tercería. En relación al caso, el pleno casatorio también estableció, el séptimo pleno casatorio, que la norma aplicable a los casos de tercería de propiedad, en la cual hay un conflicto entre un derecho real, que es la propiedad, y un embargo inscrito, debe ser aplicable la segunda norma aplicable a los casos de tercería de propiedad, en la cual parte del artículo 2022 del Código Civil en relación a la oponibilidad de derechos. Es el artículo 2022 la norma aplicable en esos casos. Por lo tanto, la A, 2016, descartado. La D, 1135, concurrencia de acreedor, descartado. 2022. Lo que se evalúa es si es la primera parte o la segunda parte. La primera parte no, porque la primera parte dice que cuando hay un conflicto de derechos de igual naturaleza, se prefiere al derecho que está inscrito. En este caso, no resulta aplicable porque, por un lado, hay un derecho real de propiedad y, por el otro lado, hay un embargo inscrito que es una medida cautelar que no es catalogada como un derecho real. En todo caso, es una medida que asegura el cumplimiento de una obligación que es un derecho personal. Entonces, no son derechos de igual naturaleza. Por ende, no resulta aplicable en la primera parte. La segunda parte del 2022 dice, cuando hay un conflicto de derechos de diferente naturaleza, en este caso estamos ante diferente naturaleza, se aplicarán las normas del derecho común y el Pleno ha dicho que el derecho común entiéndase el derecho civil, por lo tanto se aplicarán normas del derecho civil y no las normas basadas en el registro, porque esto no lo vamos a resolver en base al registro, sino en base a las normas del derecho civil. Puro civil, ¿no? Entonces, en ese sentido, 19 en relación al caso, la respuesta es C, la norma aplicable, la segunda parte del artículo 20.22 en relación a la oponibilidad de derecho. Número 20 dice, son herederos de quinto orden sucesorio. Bueno, aquí nos ayuda el cuadrito, aquí sí le pedí que me ponga el cuadrito para graficar esto, ¿no? Ustedes, cualquiera de nosotros, somos equis. Queremos saber quiénes son nuestros parientes por consanguinidad en línea colateral, no en línea recta, porque en línea recta sabemos ascendente, padre, abuelo, bisabuelo, tatarabuelo, no hay límite hacia arriba, parientes por consanguinidad en línea recta, descendente, hijos, nietos, bisnietos, hacia abajo, aquí no hay problema respecto a eso. Nuestros parientes por consanguinidad de sangre en línea colateral, ahí está, línea colateral, de primer grado no existe, no existe pariente en línea colateral de primer grado ya no existe porque porque sí porque si nosotros vemos en la figura el hermano que es de segundo grado hay una flechita nosotros somos x siendo x hay una flecha que sube hacia el papá ese es un grado y hay otra fecha que baja al hermano colateralmente baja al hermano es otro grado entonces un grado al papá un grado al hermano segundo grado no existe pariente colateral de primer grado eso no existe ok los parientes colaterales es a partir del segundo grado y quién es mi pariente colateral de segundo grado mi hermano mi hermano es el pariente colateral de segundo grado quiénes son mis parientes colaterales de tercer grado mis tíos y mis sobrinos y porque son de tercer grado porque subimos por ejemplo a mi sobrino somos x una flechita hasta nuestro padre un grado bajamos hasta nuestro hermano dos grados y bajamos una flecha más sobrino tres grados entonces ahí tercer grado a nuestro tío tercer grado porque el tío tercer grado nosotros somos tuvimos una flecha nuestro papá un grado otra flecha a nuestro abuelo dos grados y de ahí bajamos a nuestro tío tres grados y en la persona que hace que nuestro tío y nosotros seamos parientes de sangre no es nuestro padre es nuestro abuelo nuestro abuelo es la persona que hace que el tío y yo seamos parientes de sangre ok no es el papá ok tengan presente eso por eso tres grados los parientes por consanguinidad en línea colateral de cuartos grados quienes son mi tío abuelo mi primo mi sobrino nieto como mi sobrino nieto a ver a ver nosotros somos x subimos una fecha a nuestro punto y bajamos una flecha a nuestro hermano segundo grado de bajamos a nuestro sobrino tras grado y hay sobre un oriento cuarto grado nuestro primo a ver primo a ver si somos x subimos una fecha a nuestro papá le dio otra flecha a nuestro abuelo y bajamos a nuestro tío y de ahí a nuestro primo entonces entonces ahí hay que tener en cuenta quién hace quién es la persona que hace que nuestro primo hermano y nosotros nuestro primo y nosotros seamos parientes de sangre nuestro abuelo a nuestro abuelo hace que seamos pariente sangre y el tío abuelo al que al tío abuelo el hermano del abuelo no el tío abuelo entonces vamos una flecha al papá otra flecha al abuelo otra flecha al bisabuelo y de ahí bajamos al tío abuelo cuarto grado quien es la persona que hace que nuestro tío abuelo y nosotros seamos parientes de sangre el bisabuelo y pues el bisabuelo hace que la persona que el tío abuelo y nosotros seamos parientes de sangre entonces esos son nuestros parientes en línea colateral en tema civil en línea en línea recta parientes por consanguinidad en línea recta no hay límites hasta donde quiera se hasta arriba o hacia abajo hasta donde quieras en línea colateral sólo hasta el cuarto grado línea colateral sólo hasta el cuarto grado de ahí el hijo de nuestro primo que nos dice tío eso no es nuestro pariente bueno nuestra familia puede ser grande pero para efectos legales no no no no no cierto ahí en ese sentido hasta ahí es el límite ahora orden sucesorio el código civil establece en el artículo 816 el orden sucesorio primer orden sucesorio dice aquí y lo leo para ustedes ya 816 Orden, órdenes, sucesorios son herederos del primer orden los hijos y demás descendientes primer orden aquí me están hablando del quinto orden sucesoria me está pidiendo el 20 son herederos del quinto orden sucesoria y del segundo orden los hijos y demás descendientes del tercer orden, el tan yuje, por supuesto que el integrante sobreviviente de la unión de hecho, a este tercer orden, del cuarto, quinto y sexto orden, respectivamente, los parientes colaterales del segundo, tercer y cuarto grado de cruce mediel. Cuarto orden sucesorio, pariente por consanguinidad en línea colateral de segundo grado mis hermanos están cuarto orden sucesorio quinto orden sucesorio parientes colaterales por consanguinidad en línea colateral de tercer grado que en tíos y sobrinos tíos sobrinos sexto orden sucesorios parientes por consanguinidad en línea colateral de cuarto grado tío abuelo primo sobrino nieto culto grado entonces quinto orden sucede quienes los tíos y sobrinos parientes por consanguinidad en línea colateral de tercer grado la respuesta es c la respuesta es c movimientos de la número 20 son herederos de quinto orden sucesorio y la respuesta es los parientes por consanguinidad en línea colateral de tercer grado. Lucho, la respuesta es la C. El orden sucesorio es la ley ha previsto quien tiene derecho hereditario. Eso es importante en casos de herencia. En primer orden sucesorio, quien tiene, obviamente, la preferencia de todos, es los hijos y demás descendientes. Ahí están los nietos, bisnietos. El segundo orden sucesorio están los padres y demás ascendientes, los abuelos, bisabuelos, segundo orden. Tercer orden sucesorio están el cónyuge y el conviviente de una unión de hecho. El cuarto orden están los hermanos. Que son los parientes por consanguinidad en segundo grado, línea colateral. El quinto orden sucesorio están los tíos y sobrinos, que son los parientes por consanguinidad en línea colateral de tercer grado. Y el último orden sucesorio, el sexto orden sucesorio, para efectos sucesorios, el último, están el tío, abuelo, primo, sobrinos, nietos, que son los parientes por consanguinidad en línea colateral de cuarto grado. Ese es el orden sucesorio. ¿Muy bien? Perfecto. Muy bien. La doctora Gladys dice, conforme a la primera parte del 2022, en el caso planteado, si se trata de la inscripción registral de una compraventa, se declara fundada la demanda del tercer... No, no, hay que distinguir, doctora Gladys. En la tercería de propiedad que hemos mencionado en el caso concreto, es aplicable la segunda parte del 2022. Olvídese de la primera parte. La primera parte no se aplica. La segunda parte. La primera parte del 2022 es una norma que suele aplicarse en casos de mejor derecho de propiedad. En un caso de mejor derecho de propiedad, ahí sí puede aplicar la primera parte del 2022. Y ahí sí vamos a evaluar el derecho inscrito, ¿no? Ahí. Pero en el caso de tercería, doctora, el 2022, primera parte, olvídese, no es. Es la segunda parte. Y para ganarle un caso de tercería, basta que usted tenga, siendo la tercerista, que su derecho de propiedad conste en un documento público, o en todo caso, siendo un documento privado, este tenga, esto sea de fecha cierta. Por ejemplo, un documento, un contrato legalizado ante un notario público, con firmas legalizadas, eso le da fecha cierta. Basta con eso para ganar la tercería. Basta con eso. Pero es aplicable la segunda parte, no la primera parte. Muy bien. Perfecto. Muy bien. Entonces. Dice, en caso me encuentre en posesión de un bien inmueble registrado a nombre de mi abuela, que tiene varios hijos, usted sería nieta. ¿Puede adquirir la propiedad por petición? No. No, en realidad. Hay los propietarios, incluso usted podría tener derecho hereditario y los herederos incluso son copropietarios y por copropietarios no pueden adquirir la propiedad por prescripción. No, en ese sentido. Si colisionan los derechos del titular de la hipoteca con el prescribiente, ¿a quién se prefiere? Bueno, ese es un tema que en la actualidad es discutible en realidad, por ejemplo, yo tengo la posesión de la casa desde el año 2010 hasta la actualidad 2025, tengo 15 años de posesión pública, pacífica, continua como propietario, con la posibilidad de solicitar la prescripción adquisitiva. Pero ocurre que hay una hipoteca inscrita, que hay una hipoteca inscrita en el 2018, por decir, está inscrita la hipoteca a favor de otra persona, a favor de una creadora. Entonces, la gran pregunta es si cuando me declaran propietario a mí, porque el tener la hipoteca no impide que me declaren propietario por prescripción, ya, es lo que primero hay que señalar. Desde mi opinión, el que haya una hipoteca inscrita no es un impedimento para que yo adquiera la propiedad por prescripción adquisitiva. Lo que se discute en sí es si la hipoteca se mantiene o también se extingue. Eso es lo que está en discusión. Porque, claro, el argumento de que para quienes se extingue, dice, no, el argumento es que el derecho de propiedad del anterior propietario se extinguió, ya no ya no es del anterior propietario, por lo tanto la hipoteca debería también seguir el mismo camino, no? es como es decir a mí al prescribiente me están entregando el bien limpio sin ninguna sin ningún gravamen, pero el otro argumento dice bueno el Pero el otro argumento dice, bueno, el que adquiere la propiedad, el poseedor, que en este caso está también adquiriendo, así como adquiere la propiedad, también adquiere el gravamen, porque sabe perfectamente que había una hipoteca y sabía perfectamente que había una hipoteca. Y por lo tanto, siendo propietario, está adquiriendo la propiedad con el gravamen y además es un derecho que perteneciente a un tercero que no debe ser afectado en esta situación. Entonces, esos dos argumentos, ahora que si usted me pregunta, en mi opinión, considero que la hipoteca debería mantenerse y en todo caso buscar la manera de que el propietario actual, el prescribiente, para liberar la hipoteca, pues, consumir el pago y de alguna manera recuperarlo de otra manera, el remonto al otro, al deudor, o repetir contra el deudor posteriormente. Pero no es que va a hacer que te declaran propietario y automáticamente se extingue todo. Me parece que ahí no sería justo ni lógico. Pero eso es un tema que actualmente no hay un pleno casatorio que regule eso, no hay un pronunciamiento específico, pero va por esa orientación. Es un tema de argumento que actualmente se viene dando, pero sí. En el caso, mi abuela tenga una propiedad de cuatro pisos inscrita en registros públicos, pero no está independizado, bueno, eso es lo que mucha gente tiene en Lima, mucha gente tiene construida su casa de pisos, pero no, ni siquiera está inscrita la edificación. Ella realiza una donación antenotaria a favor de una tercera persona en cuanto a un piso, esa noción es válida. Sí, sí, porque, como dije, nuestro sistema registral no es constitutivo, los derechos no los adquirimos con el registro, los derechos los adquirimos con el contrato. Es más, porque, y es más, si se da cuenta, en Lima, por ejemplo, sin irme a todo el país, en Lima, miles de inmuebles está inscrito sólo el terreno, pero no la edificación.
+
+### Pregunta 3 · A
+
+Texto de la clase
+
+Tres, cuatro pisos. Entonces, esperar a que se realice o se formalice todo para recién permitir los contratos,
+
+### Pregunta 4 · B
+
+### Pregunta 5 · C
+
+### Pregunta 6 · C
+
+### Pregunta 7 · A
+
+### Pregunta 8 · B
+
+### Pregunta 9 · C
+
+### Pregunta 10 · C
+
+### Pregunta 11 · D
+
+Texto de la clase
+
+imagínense, no se celebraría ningún contrato, ¿no? Por eso creo que ahí no hay problema en celebrar una donación o una compraventa respecto de una parte y bueno, lo posterior es regularizarlo formalmente, ¿no? Pero sí, yo entiendo que es válido. Dice, cuando una asociación adquiere la posesión de sus padres de un bien inmueble, una de las copropietarias puede pedir la prescripción pese a que los demás sucesores no tienen ningún interés de registrar el bien. Mire, los herederos, en principio, son copropietarios. Perfecto, entendamos eso, los hijos son copropietarios, los herederos son copropietarios, por ley, por ley, no necesitan pactar, por ley son copropietarios. Entonces, siendo copropietarios, están impedidos legalmente de adquirir el bien por prescripción adquisitiva. No pueden, porque la ley que les mencioné antes, les mencioné hace un rato, que ningún copropietario ni sus sucesores pueden adquirir bien por prejuicio adquisitivo. No se va a poder. Ya, no se va a poder. Entonces hay un impedimento legal. Perfecto, Lucho, repetimos las respuestas.
+
+### Pregunta 12 · C
+
+### Pregunta 13 · C
+
+### Pregunta 14 · C
+
+### Pregunta 15 · B
+
+### Pregunta 16 · D
+
+### Pregunta 17 · C
+
+### Pregunta 18 · D
+
+### Pregunta 19 · C
+
+### Pregunta 20 · C

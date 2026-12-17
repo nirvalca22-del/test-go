@@ -1,0 +1,1285 @@
+{
+  "id": "2dd2d69b-1282-413c-bb2f-72b19cfdfae6",
+  "updated": "2026-12-17T10:29:11.789Z",
+  "created": "2026-12-17T10:29:11.789Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-01-25",
+    "tema": ""
+  },
+  "exam": {
+    "titulo_simulacro": "9) Simulacro Temas Generales (25-01-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "Sobre la Ley N° 27444 (LPAG) señalar la verdad o falsedad de las siguientes afirmaciones: − Se aplica únicamente a las entidades públicas. ( ) − Las leyes que regulan los procedimientos especiales no podrán imponer condiciones menos. favorables a los administrados que las previstas en la LPAG. ( ) − Regula el procedimiento disciplinario de las diferentes entidades públicas. ( ) − Reconoce derechos a los administrados e impone obligaciones a las autoridades administrativas. ( )",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "V – V – V – V."
+          },
+          {
+            "letra": "B",
+            "texto": "F – V – F – V."
+          },
+          {
+            "letra": "C",
+            "texto": "V – F – V – V."
+          },
+          {
+            "letra": "D",
+            "texto": "V – F – F – V."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "Según el art. 1° de la LPAG, la norma se aplica a todas las entidades públicas y a personas jurídicas privadas que prestan servicios públicos, por lo que la primera afirmación es falsa. El artículo 2° establece que los procedimientos especiales no pueden imponer condiciones menos favorables que la LPAG, por lo que la segunda es verdadera. La LPAG no regula el procedimiento disciplinario, que está previsto en normas específicas (p. ej., Ley del Régimen Disciplinario), de ahí que la tercera sea falsa. Finalmente, la ley reconoce derechos a los administrados e impone obligaciones a la administración, confirmando la cuarta afirmación como verdadera.",
+        "audio_inicio_segundos": 142.18,
+        "audio_fin_segundos": 739.79
+      },
+      {
+        "id": 2,
+        "enunciado": "Mediante un Decreto Legislativo se regula un nuevo procedimiento para la obtención de permisos de pesca. Al respecto, ¿cuál de las siguientes alternativas constituye una disposición válida de acuerdo con lo regulado por la LPAG?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Plazo para apelar de 10 días hábiles."
+          },
+          {
+            "letra": "B",
+            "texto": "En el caso de que el solicitante sea una persona natural, requerimiento de copia legalizada del DNI y de otros documentos personales."
+          },
+          {
+            "letra": "C",
+            "texto": "La aplicación del silencio administrativo positivo en caso de que no haya pronunciamiento en el plazo legal."
+          },
+          {
+            "letra": "D",
+            "texto": "La tramitación del permiso como un procedimiento de evaluación previa."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "Según la Ley N.º 27444, art. 35 y 38, los procedimientos a instancia de parte relacionados con recursos naturales (p.ej., recursos hidrobiológicos) están sujetos al silencio administrativo negativo; por tanto, la aplicación del silencio positivo (opción C) es inválida. Además, el plazo mínimo para interponer recursos es de 15 días hábiles (art. 219) y la documentación prohibida (art. 48) impide exigir copia legalizada del DNI (opción B). Así, la única disposición compatible con la LPAG es la tramitación del permiso como procedimiento de evaluación previa (opción D).",
+        "audio_inicio_segundos": 739.27,
+        "audio_fin_segundos": 1147.2
+      },
+      {
+        "id": 3,
+        "enunciado": "involucra a todo sujeto de derecho, sin distingo de su calidad de persona jurídica o natural, pública o privada, o según actúe con personería propia o no, que se encuentre relacionado con la Administración Pública. Se le puede brindar diferentes denominaciones que pueden corresponder, según las normas que disciplinan el área en la cual se desenvuelva; de tal suerte que comprende los términos de “contribuyente” (en el procedimiento tributario), “exportador” o “importador” (en el procedimiento aduanero), “proveedor” o “contratista” (en los procedimientos de contratación), “usuario” (respecto a los servicios públicos), etc. El texto anterior se refiere a…",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El colaborador."
+          },
+          {
+            "letra": "B",
+            "texto": "El instructor."
+          },
+          {
+            "letra": "C",
+            "texto": "El administrado."
+          },
+          {
+            "letra": "D",
+            "texto": "La autoridad administrativa."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1146.83,
+        "audio_fin_segundos": 1583.1
+      },
+      {
+        "id": 4,
+        "enunciado": "El principio de Debido procedimiento garantiza:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Que el administrado sea informado de manera clara y precisa sobre la tramitación del procedimiento."
+          },
+          {
+            "letra": "B",
+            "texto": "Que la administración pueda resolver de manera sumaria sin importar la naturaleza del procedimiento."
+          },
+          {
+            "letra": "C",
+            "texto": "La prerrogativa de la administración de resolver sin notificar al administrado del informe de instrucción."
+          },
+          {
+            "letra": "D",
+            "texto": "La garantía de que los procedimientos administrativos sean siempre céleres,"
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "Según la Ley N.º 27444, art. 4 y art. 5, el principio de debido procedimiento obliga a la administración a notificar al administrado de forma clara y precisa sobre la tramitación del procedimiento, garantizando su derecho a la información y a la defensa.",
+        "audio_inicio_segundos": 1583.45,
+        "audio_fin_segundos": 2110.98
+      },
+      {
+        "id": 5,
+        "enunciado": "Respecto al principio de Impulso de oficio en el procedimiento administrativo, señalar la verdad o falsedad de las siguientes afirmaciones: − Permite que la administración solo actúe a solicitud del interesado. ( ) − Garantiza que la administración impulse y desarrolle el procedimiento administrativo hasta su conclusión, sin necesidad de requerimiento del administrado. ( ) − Permite que los procedimientos solo continúen si el administrado presenta solicitudes periódicas. ( ) − Origina que los procedimientos pueden ser suspendidos indefinidamente si el administrado no interviene. ( )",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "F – F – F – F."
+          },
+          {
+            "letra": "B",
+            "texto": "F – V – F – V."
+          },
+          {
+            "letra": "C",
+            "texto": "F – V – F – F."
+          },
+          {
+            "letra": "D",
+            "texto": "F – F – V – V."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2110.68,
+        "audio_fin_segundos": 2385.48
+      },
+      {
+        "id": 6,
+        "enunciado": "Sobre el principio de Presunción de veracidad, señale la alternativa correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "En la tramitación del procedimiento administrativo se presume, sin admitir prueba en contrario, que los documentos y declaraciones formulados por los administrados en la forma prescrita por esta ley responden a la verdad de los hechos que en ellos se afirma."
+          },
+          {
+            "letra": "B",
+            "texto": "Establece que cualquier acto de la administración pública en su relación con los administrados se presume legal, presunción que solamente podrá ser desvirtuada en la vía judicial."
+          },
+          {
+            "letra": "C",
+            "texto": "Como consecuencia de su aplicación, salvo prueba en contrario se presume que todo administrado actuó lícitamente."
+          },
+          {
+            "letra": "D",
+            "texto": "En la tramitación del procedimiento administrativo se presume salvo prueba en contrario que los documentos y declaraciones formulados por los administrados en la forma prescrita por esta ley responden a la verdad de los hechos que en ellos se afirma."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "número 6? La respuesta, señores, en este caso es la alternativa D. Alternativa D es la respuesta a la pregunta número 6. En la tramitación del procedimiento administrativo se presume, salvo prueba en contrario, que los documentos y declaraciones formulados por los administrados en la forma prescrita por esta ley responden a la verdad de los hechos que se afirman. Es, por supuesto, una presunción juristantum. Es una presunción que admite prueba en contrario.",
+        "audio_inicio_segundos": 2384.6,
+        "audio_fin_segundos": 2539.95
+      },
+      {
+        "id": 7,
+        "enunciado": "¿Qué implica el principio de Confianza legítima en un procedimiento administrativo?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La administración puede cambiar discrecionalmente su criterio al momento de resolver casos similares en aplicación de su sana crítica."
+          },
+          {
+            "letra": "B",
+            "texto": "Los administrados tienen derecho a esperar que la administración actúe de manera coherente y conforme a sus actuaciones previas."
+          },
+          {
+            "letra": "C",
+            "texto": "Los administrados pueden confiar plenamente en la estabilidad y previsibilidad de las actuaciones administrativas sin cuestionar."
+          },
+          {
+            "letra": "D",
+            "texto": "La administración no puede modificar aquellos actos administrativos que aprueban precedentes de observancia obligatoria."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "confianza legítima y en este caso doctores la respuesta es la alternativa b que los administrados tienen derecho a esperar que la administración actúe de manera coherente conforme a sus actuaciones previas esa es la respuesta confianza bien derecho a esperar confianza espero que la autoridad actúe de manera coherente confío en que la autoridad actúe de manera coherente doctores descartamos la a porque la administración puede cambiar discrecionalmente su criterio ese es todo",
+        "audio_inicio_segundos": 2539.23,
+        "audio_fin_segundos": 2772.83
+      },
+      {
+        "id": 8,
+        "enunciado": "En el artículo 233º del TUO la Ley Nº 27444 (respecto a los procedimientos trilaterales), se señala que el reclamado deberá presentar la contestación de la reclamación dentro de los quince días posteriores a la notificación de esta; vencido este plazo, la Administración declarará en rebeldía al reclamado que no la hubiera presentado. Dicha norma señala que las alegaciones y los hechos relevantes de la reclamación, salvo que hayan sido específicamente negadas en la contestación, se tendrán por aceptadas o merituadas como ciertas por la autoridad. Dicha disposición constituye una excepción al principio de……………….",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Verdad material."
+          },
+          {
+            "letra": "B",
+            "texto": "Eficacia."
+          },
+          {
+            "letra": "C",
+            "texto": "Informalismo."
+          },
+          {
+            "letra": "D",
+            "texto": "Impulso de oficio."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2772.24,
+        "audio_fin_segundos": 3178.52
+      },
+      {
+        "id": 9,
+        "enunciado": "Caso Un consumidor denuncia a una tienda por departamentos porque no atendió su reclamo realizado vía telefónica, de acuerdo con el plazo previsto en el artículo 24 del Código del Consumidor (15 días hábiles). Notificada del inicio del procedimiento sancionador, la empresa denunciada señaló que sí atendió al reclamo, para acreditar ello presentó como medio probatorio el correo electrónico que había enviado a la dirección señalada por el consumidor. A pesar de ello, la autoridad administrativa lo sancionó al considerar que la denunciada no presentó un acuse de recibo o un reporte automático del sistema, por lo que no había acreditado que haya atendido al reclamo. Como consecuencia de ello, sancionó con una multa de 2 UIT. De acuerdo con lo señalado, ¿qué principio del procedimiento administrativo no tuvo en cuenta la autoridad administrativa?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Presunción de veracidad."
+          },
+          {
+            "letra": "B",
+            "texto": "Verdad material."
+          },
+          {
+            "letra": "C",
+            "texto": "Presunción de licitud."
+          },
+          {
+            "letra": "D",
+            "texto": "Debido procedimiento."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "La autoridad no aplicó el principio de presunción de veracidad, que obliga a considerar como ciertos los documentos presentados (correo electrónico) salvo prueba en contrario, según el art. 1° y 2° de la Ley 27444 y la jurisprudencia vinculante del Tribunal Constitucional sobre la carga de la prueba en el proceso administrativo.",
+        "audio_inicio_segundos": 3178.52,
+        "audio_fin_segundos": 3429.92
+      },
+      {
+        "id": 10,
+        "enunciado": "Señalar la alternativa que determine la relación correcta sobre los principios del procedimiento administrativo: − Principio de eficacia (…) − Principio de participación (…) − Principio de simplicidad (…) I. Las autoridades deben brindar las condiciones necesarias a todos los administrados para acceder a la información que administren. II. Los trámites establecidos por la autoridad administrativa deberán ser sencillos, debiendo eliminarse toda complejidad innecesaria. III. Los sujetos del procedimiento administrativo deben hacer prevalecer el cumplimiento de la finalidad del acto procedimental sobre aquellos formalismos que no determinen aspectos importantes en la decisión final.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "III – II – I."
+          },
+          {
+            "letra": "B",
+            "texto": "II – III – I."
+          },
+          {
+            "letra": "C",
+            "texto": "III – I – II."
+          },
+          {
+            "letra": "D",
+            "texto": "II – I – III. Argumentación & Razonamiento Jurídicos GUIDO AGUILA GRADOS"
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "Según la Ley del Procedimiento Administrativo General (Ley N.º 27444), el principio de eficacia implica que los sujetos del procedimiento deben prevalecer la finalidad del acto sobre formalismos (III); el principio de participación obliga a las autoridades a brindar condiciones para que los administrados accedan a la información (I); y el principio de simplicidad exige que los trámites sean sencillos, eliminando complejidades innecesarias (II). La docente confirmó que la respuesta correcta es la alternativa C (III‑I‑II).",
+        "audio_inicio_segundos": 3429.4,
+        "audio_fin_segundos": 3760.84
+      },
+      {
+        "id": 11,
+        "enunciado": "Los elementos que constituyen la ………. son: a) Elemento material: Hace referencia a la práctica reiterada y constante, es decir, alude a la duración y reiteración de conductas en el tiempo (consuetudo inveterate). b) Elemento espiritual: Hace referencia a la existencia de una conciencia social acerca de la obligatoriedad de una práctica reiterada y constante; es decir, alude a la convicción generalizada respecto de la exigibilidad jurídica de dicha conducta (opinio iuris necesitatis).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "jurisprudencia."
+          },
+          {
+            "letra": "B",
+            "texto": "doctrina."
+          },
+          {
+            "letra": "C",
+            "texto": "costumbre."
+          },
+          {
+            "letra": "D",
+            "texto": "principios generales del Derecho."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3760.59,
+        "audio_fin_segundos": 5771.55
+      },
+      {
+        "id": 12,
+        "enunciado": "Lo que pretende sostenerse cuando se afirma que un tratado internacional sobre derechos humanos ostenta rango constitucional, es que una vez que forma parte del Derecho nacional (artículo 55º de la Constitución), y asumida su plena constitucionalidad, por voluntad del propio Poder Constituyente, manifestada en la Cuarta Disposición Final de la Constitución, existe la obligación de interpretar los derechos y las libertades reconocidos en la Norma Fundamental, de conformidad con el contenido de tales tratados. La Constitución, así interpretada, será el parámetro último de constitucionalidad de la ley, más no el tratado mismo. A este respecto, conviene recordar lo sostenido por este Tribunal en el sentido de que el establecimiento de la pirámide jurídica nacional se sujeta a dos criterios rectores: ………. Las primeras “aluden a un conjunto de normas de contenido y valor semejante o análogo” y los segundos “exponen una jerarquía existente entre las normas pertenecientes a una misma categoría”. En la primera categoría de nuestro sistema jurídico se encuentran “las normas constitucionales y las normas con rango constitucional”, distribuidas en grados, siendo la Constitución la norma de primer grado, las leyes de reforma constitucional las normas de segundo grado, y los tratados internacionales sobre derechos humanos, las normas de tercer grado.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "las disposiciones y normas."
+          },
+          {
+            "letra": "B",
+            "texto": "las normas con rango de ley y las normas con fuerza de ley."
+          },
+          {
+            "letra": "C",
+            "texto": "las categorías y los grados."
+          },
+          {
+            "letra": "D",
+            "texto": "los grados y las categorías."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5771.22,
+        "audio_fin_segundos": 5782.56
+      },
+      {
+        "id": 13,
+        "enunciado": "Son normas que ordenan que algo sea realizado en la mayor medida posible, de acuerdo con las posibilidades fácticas y jurídicas. Se caracterizan porque pueden ser cumplidos en diferentes grados y porque la medida de cumplimiento ordenada depende no solo de las posibilidades fácticas, sino también de las posibilidades jurídicas.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Las reglas."
+          },
+          {
+            "letra": "B",
+            "texto": "Los precedentes."
+          },
+          {
+            "letra": "C",
+            "texto": "Los principios."
+          },
+          {
+            "letra": "D",
+            "texto": "Las leyes."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5782.56,
+        "audio_fin_segundos": 6427.55
+      },
+      {
+        "id": 14,
+        "enunciado": "No es una característica de todo ordenamiento jurídico:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Unidad."
+          },
+          {
+            "letra": "B",
+            "texto": "Plenitud."
+          },
+          {
+            "letra": "C",
+            "texto": "Coherencia."
+          },
+          {
+            "letra": "D",
+            "texto": "Ponderación."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6427.12,
+        "audio_fin_segundos": 7368.9
+      },
+      {
+        "id": 15,
+        "enunciado": "Según Ricardo Guastini, existen siete condiciones para poder sostener que un ordenamiento jurídico está ……….: 1) Constitución rígida, 2) Garantía jurisdiccional de la Constitución, 3) Fuerza vinculante de la Constitución, 4) Sobreinterpretación del texto constitucional, 5) Aplicación directa de las normas constitucionales, 6) La interpretación conforme (constitucional) de las leyes y 7) Influencia de la Constitución sobre las relaciones políticas.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "democrático."
+          },
+          {
+            "letra": "B",
+            "texto": "constitucionalizado."
+          },
+          {
+            "letra": "C",
+            "texto": "un Estado democrático de Derecho."
+          },
+          {
+            "letra": "D",
+            "texto": "validez."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7368.68,
+        "audio_fin_segundos": 7478.7
+      },
+      {
+        "id": 16,
+        "enunciado": "Efecto expansivo de las normas constitucionales, cuyo contenido material o axiológico se irradia con fuerza normativa, por todo el sistema jurídico. (Luis Barroso, Brasil). La frase define:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La constitucionalización del Derecho."
+          },
+          {
+            "letra": "B",
+            "texto": "La constitucionalización de la política."
+          },
+          {
+            "letra": "C",
+            "texto": "El Estado social y democrático de Derecho."
+          },
+          {
+            "letra": "D",
+            "texto": "La jerarquía normativa."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7478.72,
+        "audio_fin_segundos": 7655.2
+      },
+      {
+        "id": 17,
+        "enunciado": "La Constitución es considerada fuente suprema, puesto que:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Crea los órganos de producción normativa."
+          },
+          {
+            "letra": "B",
+            "texto": "Otorga competencias materiales."
+          },
+          {
+            "letra": "C",
+            "texto": "Determina los procedimientos para la elaboración normativa."
+          },
+          {
+            "letra": "D",
+            "texto": "Más de una corresponde."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "Listo. La respuesta es la letra D. No me interesa la letra C. Si tú tienes dos y me dices más de una, corresponde. Listo. Pero tienes que estar convencido. Ahora, si te queda tiempo, porque te va a quedar tiempo, verifica, si dice, determina los procedimientos para la elaboración normativa.",
+        "audio_inicio_segundos": 7655.2,
+        "audio_fin_segundos": 7892.73
+      },
+      {
+        "id": 18,
+        "enunciado": "Los Decretos Leyes vigentes deben ser considerados:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Normas inválidas por su origen inconstitucional."
+          },
+          {
+            "letra": "B",
+            "texto": "Válidos mientras no exista una declaración de inconstitucionalidad."
+          },
+          {
+            "letra": "C",
+            "texto": "Normas carentes de efectos, puesto que tienen un origen espurio."
+          },
+          {
+            "letra": "D",
+            "texto": "Normas vigentes y válidas siempre y cuando hayan sido revisadas."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7893.21,
+        "audio_fin_segundos": 8229.96
+      },
+      {
+        "id": 19,
+        "enunciado": "Marque la respuesta correcta después de establecer las relaciones lógicas entre los enunciados. I. El derecho positivo es el reflejo de la evolución del pueblo. La validez del ordenamiento corresponde al ordenamiento mismo. II. No es necesario que los pueblos desarrollen el Derecho como una ciencia jurídica, pues basta entender el comportamiento social del pueblo para encontrar las soluciones a sus problemas, las cuales deben responder a las necesidades reales del pueblo. III. Es una especie del género ley. Se trata de una ordenación de la razón encaminada al bien común hecha por el que tiene a su cargo el cuidado de la comunidad y suficientemente promulgada. IV. No existe más derecho que aquel producido por el legislador. Este derecho está reunido y sistematizado en un ordenamiento, vigente y variable en cada sociedad.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Realismo clásico iusnaturalista."
+          },
+          {
+            "letra": "B",
+            "texto": "Teoría Sociológica del Derecho."
+          },
+          {
+            "letra": "C",
+            "texto": "Positivismo jurídico."
+          },
+          {
+            "letra": "D",
+            "texto": "Teoría del Derecho Histórico."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "Listo, apuesta. Uno con D, la respuesta es la letra C. No hay otra, uno con D. Pero si tú te llevas algo más, es el derecho positivo, ¿correcto?, el positivismo jurídico, la La 4 dice, no existe más derecho que aquel producido por el legislador. El derecho está reunido y sistematizado en un ordenamiento vigente y variable en cada sociedad. Listo, esto es, 4C. Sea por uno D, o sea por 4C, o sea por ambas,",
+        "audio_inicio_segundos": 8229.96,
+        "audio_fin_segundos": 8505.56
+      },
+      {
+        "id": 20,
+        "enunciado": "Según HART la “textura abierta del derecho” descansa en:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "En las rutinas jurídicas propias del ejercicio profesionalizado de jueces y magistrados."
+          },
+          {
+            "letra": "B",
+            "texto": "En la complejidad del tráfico moderno."
+          },
+          {
+            "letra": "C",
+            "texto": "En la necesidad de dotar de autoridad a los jueces."
+          },
+          {
+            "letra": "D",
+            "texto": "En la existencia de una zona de penumbra en las normas jurídicas."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 8509.61,
+        "audio_fin_segundos": 9332.59
+      },
+      {
+        "id": 21,
+        "enunciado": "(…) se consideran normas ………. aquellas cuya aplicabilidad, una vez que han entrado en vigor, resulta inmediata e incondicionada; es decir, tienen eficacia inmediata ya que no se encuentran sujetas a la realización de actos posteriores de aplicación o a una eventual reglamentación legislativa, sino que la adquieren al mismo momento de entrar en vigor.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "autoaplicativas."
+          },
+          {
+            "letra": "B",
+            "texto": "heteroaplicativas."
+          },
+          {
+            "letra": "C",
+            "texto": "diferidas."
+          },
+          {
+            "letra": "D",
+            "texto": "progresivas."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 22,
+        "enunciado": "(…), el ………. está compuesto por una diversidad de disposiciones o normas producidas por diversas fuentes, muchas de las cuales pueden llegar a contraponerse afectando la coherencia del ordenamiento. Por ello existen en todo ordenamiento principios o criterios para subsanar estos conflictos. Desde el punto de vista del momento en que se realiza la coherencia, se distingue: (a) criterios que realizan la coherencia en el momento de producción del Derecho. Y entre ellos, 1° los que conciernen directamente a la validez de los actos normativos y sólo indirectamente a la de las disposiciones o normas producidas por ellos (es el caso del criterio de competencia). 2° los que están directamente relacionados con la validez de las normas y disposiciones jurídicas (es el caso del criterio de jerarquía). (b) criterios que realizan la coherencia en el momento de aplicación del Derecho. Son aquellos que versan directamente sobre las relaciones entre los distintos tipos de normas válidas y que, por tanto, operan sólo en el momento de aplicación del Derecho, especialmente en la aplicación judicial (es el supuesto de los criterios de especialidad, cronológico y de prevalencia).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "ordenamiento jurídico."
+          },
+          {
+            "letra": "B",
+            "texto": "control constitucional."
+          },
+          {
+            "letra": "C",
+            "texto": "Poder Constituyente."
+          },
+          {
+            "letra": "D",
+            "texto": "sistema constitucional."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "¿Es el ordenamiento jurídico correcto, doctores? Correcto, la respuesta es la A, y lo han hecho bien. Pero, doctores, no siempre va a ser así. No siempre, doctores, va a ser en las condiciones excepcionales. Puede que sea un tema que no lo domines, puede que sea un factor tiempo. Entonces, doctores, siempre hay mecanismos.",
+        "audio_inicio_segundos": 9341.64,
+        "audio_fin_segundos": 9469.65
+      },
+      {
+        "id": 23,
+        "enunciado": "La Constitución, en efecto, no es solo “una” norma, sino, en realidad, un “ordenamiento”, que está integrado por el Preámbulo, sus disposiciones con numeración romana y arábica, así como por la Declaración sobre la Antártida que ella contiene. Toda ella comprende e integra el documento escrito denominado “Constitución Política de la República del Perú” y, desde luego, toda ella posee fuerza normativa, aunque el grado de aplicabilidad de cada uno de sus dispositivos difiera según el modo cómo estén estructurados. A partir de esta afirmación podemos colegir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Las disposiciones finales y transitorias son normas jurídicas."
+          },
+          {
+            "letra": "B",
+            "texto": "El preámbulo no tiene contenido jurídico."
+          },
+          {
+            "letra": "C",
+            "texto": "Las normas preconstitucionales no tienen validez"
+          },
+          {
+            "letra": "D",
+            "texto": "Las inconstitucionalidades por omisión están reguladas en el texto constitucional"
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 9468.8,
+        "audio_fin_segundos": 9788.06
+      },
+      {
+        "id": 24,
+        "enunciado": "La cesación de vigencia de una norma en el ordenamiento jurídico puede deberse a la derogación o a su declaración de ………. .",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "ilegalidad."
+          },
+          {
+            "letra": "B",
+            "texto": "nulidad"
+          },
+          {
+            "letra": "C",
+            "texto": "inaplicación"
+          },
+          {
+            "letra": "D",
+            "texto": "inconstitucionalidad."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 9788.06,
+        "audio_fin_segundos": 9936.74
+      },
+      {
+        "id": 25,
+        "enunciado": "(…) cuando el objeto regulado por la ley vieja es incompatible con el regulado por la ley nueva, o cuando la materia de aquella es regulada íntegramente por la ley nueva; (…)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Vacío legal."
+          },
+          {
+            "letra": "B",
+            "texto": "Desuetudo."
+          },
+          {
+            "letra": "C",
+            "texto": "Derogación expresa."
+          },
+          {
+            "letra": "D",
+            "texto": "Derogación tácita."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 9936.74,
+        "audio_fin_segundos": 9989.2
+      },
+      {
+        "id": 26,
+        "enunciado": "La ………. constituye un estado temporal de suspensión de los efectos de la norma, es decir. de los efectos prohibitivos, permisivos u ordenantes de una acción u omisión, hasta en tanto acontezca una condición temporal -la expiración de un plazo- o material - la verificación de un suceso-. (…).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "inconstitucionalidad."
+          },
+          {
+            "letra": "B",
+            "texto": "vacatio legis."
+          },
+          {
+            "letra": "C",
+            "texto": "ultraactividad."
+          },
+          {
+            "letra": "D",
+            "texto": "vacatio sententiae."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 9989.2,
+        "audio_fin_segundos": 10077
+      },
+      {
+        "id": 27,
+        "enunciado": "(…) la ………. es una categoría del Derecho sustancialmente distinta a la inconstitucionalidad. Mientras que la primera no necesariamente elimina los efectos (capacidad reguladora) de la ley derogada (así, por ejemplo, los casos de leyes que, a pesar de encontrarse derogadas, surten efectos ultractivos), la declaración de inconstitucionalidad “aniquila” todo efecto que la norma pueda cumplir; incluso los que pueda haber cumplido en el pasado, en caso de que haya versado sobre materia penal o tributaria (artículo 83° del Código Procesal Constitucional).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "vigencia."
+          },
+          {
+            "letra": "B",
+            "texto": "inaplicación."
+          },
+          {
+            "letra": "C",
+            "texto": "derogación."
+          },
+          {
+            "letra": "D",
+            "texto": "ilegalidad."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 10077,
+        "audio_fin_segundos": 10161.82
+      },
+      {
+        "id": 28,
+        "enunciado": "El principio de legalidad en materia sancionadora impide que se pueda atribuir la comisión de una falta si ésta no está previamente determinada en la ley, y también prohíbe que se pueda aplicar una sanción si ésta no está determinada por la ley. Como lo ha expresado este Tribunal (Cfr. Expediente N° 010-2002-AI/TC), este principio impone tres exigencias: la existencia de una ley (……….), que la ley sea anterior al hecho sancionado (……….), y que la ley describa un supuesto de hecho estrictamente determinado (……….).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "lex certa – lex praevia – lex scripta."
+          },
+          {
+            "letra": "B",
+            "texto": "lex scripta – lex certa – lex praevia."
+          },
+          {
+            "letra": "C",
+            "texto": "lex scripta – lex praevia – lex certa."
+          },
+          {
+            "letra": "D",
+            "texto": "lex certa – lex scripta – lex praevia."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 10161.82,
+        "audio_fin_segundos": 10271.6
+      },
+      {
+        "id": 29,
+        "enunciado": "(…). Es necesario recordar que la Constitución en su artículo 139º inciso 9) establece el principio de inaplicabilidad por ………. de las normas que restrinjan derechos fundamentales (…), lo que implica que no se pueden extender las restricciones de derechos fundamentales desde aquellos supuestos regulados en la ley a aquellos supuestos no regulados en ella.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "complementariedad."
+          },
+          {
+            "letra": "B",
+            "texto": "analogía."
+          },
+          {
+            "letra": "C",
+            "texto": "subsidiaridad."
+          },
+          {
+            "letra": "D",
+            "texto": "incompatibilidad."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 10271.68,
+        "audio_fin_segundos": 10319.8
+      },
+      {
+        "id": 30,
+        "enunciado": "Señale qué afirmación no es correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La desuetudo (o desuso) de una ley determina su derogación."
+          },
+          {
+            "letra": "B",
+            "texto": "La ley sólo se deroga por otra ley. También queda sin efecto por sentencia que declara su inconstitucionalidad."
+          },
+          {
+            "letra": "C",
+            "texto": "No es posible la derogación de una ley, por la existencia de prácticas o costumbres contra legem."
+          },
+          {
+            "letra": "D",
+            "texto": "La exclusión de la desuetudo como criterio para determinar la vigencia o derogación de las leyes subyace la afirmación de un principio ínsito al Estado Constitucional de Derecho: el principio de seguridad jurídica."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "transcript": "Pregunta, pregunta número uno. Sobre la ley 27.444, ley del procedimiento administrativo general, señalar la verdad o falsedad de las siguientes afirmaciones. A ver, doctores, en este tipo de preguntas, donde justamente nos dan un conjunto de enunciados, donde nosotros tenemos que señalar que es verdad o falsedad, aquí hay una estrategia muy importante que ustedes deben considerar, que es justamente la visualización de las alternativas. Bien, de tal manera de que, acuérdense que esta es una cuestión de tiempo también. Mientras menos enunciados tenemos que nosotros, mientras menos enunciados nosotros tenemos que evaluar, va a ser mejor. Entonces, en ese sentido, fíjense, por favor, que todas las alternativas, todas, desde la A hasta la D, coinciden en que la última es verdadera. ¿Estamos de acuerdo? Si ustedes se dan cuenta, la A, la B, la C, la D, todas coinciden en que la última es verdadera. Por lo tanto, señores, no tendría sentido ya detenernos justamente en este tipo de, en esta última. Ya sabemos nosotros que es verdadera. Pero el análisis, nuestro radar tiene que orientarse a las tres primeras bien a las tres primeras perfecto y en ese sentido entonces nosotros vamos a hacer el análisis respecto a las tres primeras afirmaciones fíjense que la primera de ellas nos indica lo siguiente se aplica únicamente a las entidades públicas uno podría decir ajá si es la ley del procedimiento administrativo. general entonces el procedimiento administrativo solamente involucra a entidades públicas por lo tanto puedo decir la primera afirmación es verdadera pero doctores si nosotros pensamos de esa manera si nosotros hemos llegado a esa conclusión estamos incurriendo en un error y es que claro existe un mito de que solamente las entidades públicas las entidades del estado no aplicable la ley del procedimiento administrativo general pero doctores eso es un mito un mito en que ustedes no pueden incurrir bien un error en que ustedes no pueden incurrir por qué porque la misma norma general señores la ley 27444 establece doctores específicamente a quienes debemos considerar a quienes justamente se aplica dicha norma y eso ustedes lo van a encontrar claramente aquí vamos a ver este es el texto único ordenado en el artículo primero invito de aplicación de la ley de la ley del procedimiento administrativo general la presente ley se aplica o será de aplicación para todas las entidades de la administración pública para fines de esta ley se integra por entidad o entidades de la administración pública y fíjense acá 6 los organismos a lo que en la constitución política del perú y las leyes le confirman autonomía un ejemplo de ellos son los colegios profesionales a los colegios profesionales la constitución y la ley le reconoce autonomía a pesar de ser privados y no fíjense en el 8 las personas jurídicas bajo el régimen privado que prestan servicios públicos una persona jurídica bajo el régimen privado que presta un servicio público llámese una operadora de telecomunicaciones bien llámese la empresa que distribuye electricidad o distribuye gas natural y la empresa digamos que brinda el servicio público de transporte aéreo todas esas empresas bien si bien es cierto son de naturaleza privada pero al prestar un servicio público justamente le es aplicable la ley del procedimiento administrativo general y nos fijense aquí en la parte inferior cuando dice los procedimientos que tramitan las zonas jurídicas personas mencionadas en el párrafo anterior en otras palabras las privadas se rigen por lo dispuesto en la presente ley en lo que fuera aplicable de acuerdo a su naturaleza privada entonces señores moraleja cuando nosotros estamos hablando de la aplicación de la ley 27 mil 444 no solamente nos estamos refiriendo a las personas este digamos a las entidades exclusivamente del estado no sino también a aquellas personas jurídicas pero bajo ciertos supuestos supuesto número uno estamos hablando de aquellos que la constitución y la ley le confiere autonomía y sobre todo las personas jurídicas bajo el régimen privado que prestan servicios públicos entonces todos ellos en cuanto a su naturaleza privada se lo permita se aplica la ley del procedimiento administrativo general por lo tanto si no les llegamos a esta a esta acotación fíjense aquí si nosotros empezamos el simulacro fíjense que ya hemos llegado a la conclusión que ésta es falsa la primera afirmación es falsa la pregunta es en cuál de las cuatro alternativas la primera afirmación es falsa en las cuatro alternativas la única de ellas donde la primera la primera afirmación es falsa es la alternativa de la biviso por lo tanto señores esa es la respuesta bien esa es la respuesta justamente a nuestra pregunta número uno bien es la respuesta a la pregunta número por lo tanto llegamos a la conclusión de que se aplica únicamente a las entidades públicas falso porque también se aplican a personas jurídicas que corresponden al régimen privado bajo ciertos requisitos como ya hemos mencionado 2 las leyes que regulan los procedimientos especiales no pueden imponer condiciones menos favorables a los administrados que las previstas en la ley general señores eso es correcto no se olviden ustedes que la ley actualmente la ley 27 mil 444 constituye lo que la doctrina denomina una ley de mínimos las normas especiales no pueden imponer a los administrados condiciones menos favorables que las establecidas en la ley general tercera afirmación la ley general la ley 27 mil 444 regula el procedimiento disciplinario de las diferentes entidades públicas doctores eso es falso eso es algo que siempre doctores nosotros en las diferentes sesiones aquí tenemos a varios doctores y agradecemos justamente ese detalle el que nos digne justamente con su presencia el día de hoy en clases anteriores hemos señalado siempre preguntan carlos y el procedimiento disciplinario no que ocurre en este procedimiento disciplinario se aplica la ley general doctores las respuestas no la ley 27 mil 444 no se aplica a los procedimientos disciplinarios sino que éstos se rigen por su propia normativa para justamente para que esto les quede completamente claro vamos doctores a lo siguiente nos vamos al artículo 247 si nosotros justamente nos fijamos en el artículo 247 encontramos el procedimiento sancionador que sé por favor lo que señala aquí 247 número 3 la potestad sancionadora disciplinaria sobre el personal de las entidades se rige por la normativa sobre la materia la ley 27.444 no se aplica para los procedimientos disciplinarios se aplica la normativa sobre la materia obviamente esa normativa sobre la materia no puede ir contra la constitución no puede ir contra lo establecido en el ordenamiento jurídico en general pero no es aplicable la ley 27.444 por lo tanto doctores como ya hemos dicho respuesta justamente a la pregunta número uno la alternativa de bien la alternativa de ahora la pregunta sería y por qué la ley 27 mil 444 no se aplica no se aplica a los procedimientos disciplinarios porque no se aplica al personal de las entidades públicas con una sencilla razón doctores fíjense no olviden ustedes que el concepto de administrado de la ley 27 mil 444 el concepto de administrado que incluye la ley 27 mil 444 no incluye en disculpen la redundancia no incluye en ningún momento al personal de la entidad pública no incluye ni al funcionario ni al servidor público no lo incluye fíjense bien se consideran como administrados en un procedimiento administrativo quienes los titulares de derechos o intereses legítimos individuales o colectivos y aquellos que si no han iniciado el procedimiento posean intereses legítimos que pueden ser afectados por la decisión a adoptarse aquel que inicia un procedimiento o aquel respecto al cual el procedimiento lo puede afectar pueden intervenir como administrados pero recuerden ustedes que siempre el administrado es alguien que está fuera de la entidad persona natural o persona jurídica pero que está siempre fuera de la entidad bien vamos a continuar doctores con las con el desarrollo las preguntas primero primera pregunta alternativa vamos con la segunda pregunta he visto que han planteado algunas consultas por favor permítanos llegar hasta la tercera pregunta para poder luego ya observar las consultas que ustedes tengan pregunta número 2 dice así mediante un decreto",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 142.18,
+        "end": 739.79
+      },
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ],
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "transcript": "ya observar las consultas que ustedes tengan pregunta número 2 dice así mediante un decreto legislativo se regula un nuevo procedimiento para la obtención de permisos de pesca por supuesto no cualquier persona natural o persona jurídica que quiera obtener un permiso de pesca de parte del ministerio de la producción por supuesto que hay una ley que justamente hay una norma que regula el otorgamiento de esos permisos de pesca sin embargo aquí estamos ante el hipotético caso aquí estamos ante el hipotético caso de que hay un decreto legislativo que va a regular justamente un nuevo procedimiento no se quiere modificar el procedimiento se quiere establecer un nuevo procedimiento en respecto cuál de las siguientes alternativas constituye una disposición válida de acuerdo con lo regulado por la ley general bien y es que claro esta pregunta doctores tiene unas razones lo que nosotros encontramos aquí las leyes que regulan los procedimientos especiales como este decreto legislativo no pueden imponer condiciones menos favorables que las establecidas en la ley general la pregunta es cuál de las siguientes alternativas constituye una disposición válida o sea hay tres que son inválidas tres que no se pueden aplicar porque son contrarias a la ley 27444 y hay una que sí hay que identificar a esa única alternativa a el plazo para apelar de 10 días hábiles doctores esto es inválida porque porque la ley 27 mil 444 establece que el plazo para interponer recursos administrativos es de 15 días hábiles si este decreto legislativo impone 10 estaríamos estableciendo una condición desfavorable para el administrado de acuerdo de la norma general le otorga 15 la norma especial le estaría otorgando menos plazo para impugnar para apelar por lo tanto doctores esto no es legítimo esto no es correcto a la luz de la ley 27 444 acuérdense las leyes especiales no pueden imponer condiciones menos favorables que la establecida por la ley 27 mil 444 la es falsa bien vamos con la vez en el caso de que el solicitante sea una persona natural requerir copia legalizada de dni y de otros documentos personales doctores esto no es legítimo porque acuérdense que por simplificación administrativa hay documentos que están prohibidos de pedirse No tiene sentido, doctores, pedir una copia legalizada de un DNI cuando se entiende que todas las entidades del Estado están interconectadas con la RENIEF. Entonces no se puede pedir documentos, mucho menos copias legalizadas. Son documentaciones que están prohibidas de solicitarse. Al respecto, doctores, hay que tener en cuenta que hay un artículo 48 de la Ley 27.444 donde señala la documentación que está prohibida de pedirse. Y no solamente eso. Fíjense acá, por favor. Sí, por favor. Aquí está. Que hay incluso una norma que complementa a la ley 27.444, que es este decreto legislativo 1246, y que establece aquella documentación que está prohibida de pedirse. Por lo tanto, señores, la alternativa B es falsa. No se puede pedir eso por más que estemos hablando de un decreto legislativo. C. La aplicación del silencio positivo en el caso que no haya pronunciamiento en el plazo legal. Esto, doctores, también es incorrecto. ¿Por qué? Porque no creen ustedes de que cuando estamos hablando de un permiso de qué? Estamos hablando de un permiso de pesca. Estamos hablando, doctores, de recursos naturales. Y cuando en un procedimiento lo que se solicita está relacionado con recursos naturales, se aplica el silencio negativo. Para eso ustedes tengan en cuenta este artículo, perdón, tengan en cuenta esto de acá. Silencio administrativo, esto que quede para usted, por favor. Bien, fíjense, fíjense lo que señala el artículo 35 de la ley general, artículo 35. Todos los procedimientos a instancia de parte son sujetos al silencio negativo taxativo contemplado en el artículo 38. En otras palabras, el silencio positivo se va a aplicar a todos aquellos casos que no estén comprendidos dentro de lo que es el artículo 38 bien todos estos supuestos que están contenidos en el artículo 38 se le aplica el silencio negativo a todos los demás doctores se aplica justamente el silencio positivo y si nosotros nos damos cuenta aquí en el artículo 38 donde se aplica el silencio negativo que encontramos a recursos naturales como los recursos hidrobiológicos como los peces por lo tanto en todos aquellos casos que están contenidos taxativamente en el artículo 38 y aquí están se aplica el silencio negativo todo lo demás el silencio positivo si estamos hablando de recursos naturales se aplica el silencio negativo por lo tanto doctores cuando la alternativa se me dice la aplicación del silencio positivo en el caso que no haya pronunciamiento eso es contrario a la ley 27.444 por lo tanto doctores la única afirmación correcta y por lo tanto la única afirmación válida en este caso es la alternativa de que ese permiso de pesca sea tramitado como un procedimiento de evaluación previa esa es la respuesta o sea ese permiso de pesca no puede ser un procedimiento de aprobación automática no es que yo presento mi solicitud y automáticamente el ministerio me dice sabes que carlos tienes tu permiso de pesca o sabe que doctor luis que tengan o doctora lis usted ya tiene el permiso de pesca no si no tiene que haber una evaluación previa no y el acuerdo de esa evaluación previa se otorgará o se denegará esa es la única disposición que está conforme con lo establecido con la ley 27 mil 444 bien la respuesta doctores en este caso alternativa alternativa vamos a la pregunta número 3 pregunta y 3",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 739.27,
+        "end": 1147.2
+      },
+      "pdfNote": "TEMAS GENERALES",
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ],
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "transcript": "vamos a la pregunta número 3 pregunta y 3 a ver dice así a ver fíjense que aquí el enunciado es un enunciado extenso y fíjense que lo que me pregunta lo que me pregunta es lo siguiente el texto anterior se refiere a en otras palabras todo este texto está relacionado o tiene que ver con una de las alternativas bien ahora claro una recomendación por supuesto que siempre se brinda es oye tienes que leer completamente bien el enunciado para que sepas qué responder pero no olvidemos que en este tipo de supuestos cuando el enunciado es un tanto extenso bien hay que fijarnos muchas veces en alguna frase no es necesariamente toda todo el todo el enunciado veces es a veces incluso es más extenso que el que hemos encontrado que el que hemos establecido en la pregunta número 3 hay que encontrar una parte del enunciado que me permita finalmente llegar a la respuesta porque fíjense ustedes también doctores que las alternativas son completamente distintas colaborador instructor administrado autoridad administrativa no es que doctores las alternativas sean tan cercanas como para decir oye la diferencia entre ellas oye carlos la diferencia entre ellas son mínimas no son alternativas completamente distintas son términos completamente distintos fíjense por favor aquí dice así diferentes denominaciones que pueden corresponder según las normas que disciplinan el área en que se desenvuelva de tal suerte que a ese se le puede llamar contribuyente si estamos hablando de un procedimiento tributario o sea, si estamos hablando de un procedimiento tributario a ese sujeto, a esa persona se le llama contribuyente si estamos hablando de una exportación o de una importación o perdón, se le puede llamar exportador o importador si estamos hablando de un procedimiento aduanero Si estamos hablando de un procedimiento de contrataciones con el Estado, se le puede llamar proveedor o contratista. Si estamos hablando de un procedimiento que tiene que ver con servicios públicos, se le llama usuario. La pregunta es, ¿a quién se le va a llamar contribuyente? ¿A quién se le va a llamar usuario? ¿Al instructor? ¿A la autoridad administrativa? No doctores, entonces aquí la respuesta es la alternativa C. Vamos a llamar justamente administrado aquel que forma parte del procedimiento, que está en contacto, en relación con una entidad pública y que de acuerdo al caso, a este administrado, si es un procedimiento tributario, se le llama contribuyente. Si es un procedimiento en el marco de un servicio público, se le llama usuario. Si este administrado quiere contratar con el Estado, se le llama contratista o proveedor. Por lo tanto, doctores, la respuesta a la pregunta número 3 es la alternativa C, el concepto del administrado. Y acuérdense que administrado es todo aquel que está fuera de la entidad, persona natural o jurídica externa, ajena a la entidad y que forma parte justamente de un procedimiento administrativo. Bien, esa es la respuesta a la pregunta número 3. Antes ya de remitirnos a la pregunta número 4 y entre doctores al otro tema, al segundo gran tema, que son los principios del procedimiento administrativo, permítame por favor absolver las consultas que me han justamente formulado a través del chat. Muy bien, me dicen, doctor, doctor, este, doctor Mesa, el gusto es mío, justamente, el gusto es nuestro, doctor, de tenerlo aquí y muchas gracias por participar. Doctor Néstor, nuevamente, buenos días. Ah, doctor Néstor, las notas o puntaje, eso va a estar a cargo de Guido. Justamente, Guido, cuando ingrese a las once y media, le va a ser presente las notas, el puntaje y, por supuesto, el desarrollo correspondiente a la segunda parte de este simulacro. Doctora Stephanie, respecto a la exigencia de las formalidades de documentos legalizados, ¿también sería aplicable la prohibición de una contratación pública en la etapa de selección? Muy buena pregunta, muy buena pregunta, doctora Stephanie. A ver, acuérdese usted, doctora, acuérdese usted, doctora Stephanie, que tanto el artículo 48 como el decreto legislativo 1246 que hemos mencionado establecen documentos prohibidos a formular, a requerir. Sin embargo, ambos, tanto el artículo 248 como el decreto legislativo 1246, señalan que esos documentos están prohibidos de pedirse salvo, salvo que una norma especial así lo señalase. Como, por ejemplo, la ley de contrataciones con el Estado. Podría haber, por un tema de seguridad, ¿para quién? Para la entidad que contrata. Pero no olvidemos que en el caso que nosotros, en el caso de la pregunta número 2, era un permiso de pesca. Entonces era y DNI. No estamos hablando de cualquier documento, doctora Estefany. Si no estamos hablando de un DNI, que se entiende que, por supuesto, las entidades públicas están interconectadas y no se puede pedir en esta sala, ¿no? En la actualidad, una copia, mucho menos una copia legalizada. Bien, por eso, doctora, justamente la aclaración. Pero está bien lo que usted me dice. O sea, hay documentación que está prohibida de pedir en el marco del artículo 48 de la ley 27444 y en el marco del decreto legislativo 1246, salvo que una norma especial así lo requiera. Bien, doctora Miriam dice, en el Poder Judicial se refiere copia del DNI anexada al escrito postulatorio. ¿Está exceptuado entonces dicho poder del Estado? No, doctora, estábamos hablando para trámites administrativos. Entiendo yo que, salvo que lo que usted me diga, que en el Poder Judicial se requiere copia del DNI, para un trámite administrativo sí estaría prohibida y estaría mal. Estaríamos hablando de un caso de barrera burocrática ilegal, pero si lo que me pide, por ejemplo, es para una demanda, para la formulación de una demanda, eso no es un trámite administrativo. Nosotros nos estamos refiriendo específicamente a lo que es tramitación administrativa. De nada, doctora Estéfano. Y vamos aquí, creo que aquí hay otra pregunta. A ver, acá. Doctor Juan. Buenos días, doctor Juan. Gracias por su participación. Dice la modificación del decreto legislativo 1276 que amplía el plazo del cese hasta diciembre en el año en que se cumple 70 años. ¿Por qué no se aplica a los jueces, ni si no que se trata de un procedimiento disciplinario? Bueno, doctor. Esa sería una cuestión justamente de poderlo analizar, ¿no? El por qué no se aplica justamente a otros, digamos, a otras servidades, a otros funcionarios públicos. No olvidemos que hay procedimientos disciplinarios que son especiales, de acuerdo también al tipo de funcionario, ¿no? Entonces, eso habría que analizar las razones por las cuales no se aplica también a los jueces. Bueno, vamos a continuar.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1146.83,
+        "end": 1583.1
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "transcript": "Pregunta número 4. Mucha atención doctores, ahora cambiamos de tema por si acaso, ¿bien? Ahora cambiamos de tema y nos vamos a los principios del procedimiento administrativo. Solamente doctores, por favor, permítanos una pequeña introducción, por favor, que les va a ser de utilidad. Estoy seguro que sí, porque no olvidemos que el desarrollo justamente de este curso, el desarrollo de simulacros, es cierto, tiene como finalidad que ustedes practiquen, no solamente es conocimiento, sino también estrategias para poder responder, por lo tanto, es estrategias para poder desarrollar, como por ejemplo lo hicimos con la pregunta número uno, lo hicimos con la pregunta número tres, pero no olvidemos que el conocimiento es importante. Entonces, el objetivo también de este curso es poder complementar con ustedes algunos temas, los temas justamente que se están proponiendo en el simulacro, y si estamos hablando de principios del procedimiento administrativo, por favor mucha atención a la presente diapositiva. La ley 27.444, doctores, la ley 27.444, en su título preliminar, establece un conjunto enunciativo de 19 principios. Si nosotros revisamos el artículo cuarto del título preliminar, vamos a encontrar un conjunto enunciativo de 19 principios. Bien, tratar doctores de tener, ¿no? Nadie, obviamente no se lo van a aprender de memoria, claro que no, ¿no? Pero si nosotros, por ejemplo, en el valutario del profa encontramos, ¿no? Como tema, principios del procedimiento administrativo, ah, por supuesto, eso quiere decir, oye, hay que tener atención a esos principios, ¿no? No, no los vamos a aprender de memoria, pero debemos tener una idea. ¿Cuál es la dificultad que nosotros encontramos? La dificultad que nosotros encontramos es que esos principios, ¿ven? Están un tanto desordenados. Encontrarle la lógica a esos principios no es tan sencillo, porque vamos a encontrar que están, la gran mayoría de ellos están completamente desordenados. Entonces, la mejor manera, doctores, de comprender esos principios es justamente agruparlos en tres grandes compartimientos. ¿Bien? ¿Por qué? Porque de esos 19 hay principios que derivan de la Constitución y que derivan incluso de tratados internacionales. O sea, son principios transversales al ordenamiento jurídico. Son principios que no solamente, doctores, lo vamos a encontrar en la ley general, sino que son principios propios de de todo estado constitucional de derecho, ¿bien? De la misma manera, hay un segundo grupo de principios, que es la gran mayoría, que tienen que ver con obligaciones para la autoridad administrativa, o sea, son deberes que tiene que cumplir toda autoridad que tramita un procedimiento, ¿bien? Y, finalmente, hay otro grupo de principios que tienen que ver con la tramitación del procedimiento, o sea, con que la tramitación del procedimiento sea ágil, sea sencilla, sea simple. Entonces, principios que tienen que ver con el estado constitucional de derecho Hay otros principios que tienen que ver con obligaciones, que tiene que cumplir la autoridad que tramite el procedimiento. Y, por otro lado, hay principios que tienen que ver con que el procedimiento sea ágil, sea sencillo, sea eficiente. Bien, entonces, ahí está. Eso por un lado. Entonces, en ese sentido, obviamente que Luis Calderón va a compartir con ustedes, doctores, esta presentación. Entonces, esa es la recomendación que nosotros le brindamos. En primer lugar, tener en cuenta que hay un grupo de principios como legalidad, debido a procedimiento, razonabilidad, buena fe. Y participación, que son principios transversales. Tener en cuenta que otros principios que son obligaciones de la autoridad administrativa, por ejemplo, ustedes como autoridad administrativa que están a cargo de un procedimiento tienen la obligación de impulsarlo de oficio, tienen la obligación de ser imparciales, tienen la obligación de establecer requisitos uniformes, tienen la obligación de ser predecibles. El criterio que aplican para un caso tiene que ser el mismo criterio para un caso similar posterior. Tienen que buscar la verdad absoluta, la verdad material, o sea, tienen que buscar la verdad plena de los hechos y, por lo tanto, si es necesario solicitar medios probatorios de oficio, hacerlo. Tienen que ejercer legítimamente su poder, o sea, todas las atribuciones en el marco justamente de lo que establece la ley y, finalmente, asumir responsabilidad de alguna conducta indebida. De esa manera, doctores, vamos a recordar mejor los principios, que obviamente están aprendiéndonos de memoria, y repetir, doctores, como robot, lo que señala justamente la ley 27444 respecto a cada uno de ellos. ¿De acuerdo? Es lo que queríamos justamente compartir como una breve introducción. Ahora sí, doctores, vamos a la pregunta número 4. Pregunta número 4. El principio de debido procedimiento garantiza. A ver, señores, ¿qué garantiza el principio de debido procedimiento? Obviamente hay una sola alternativa, que es la correcta. Bien, dice A. Que el administrado sea informado de manera clara y precisa sobre la tramitación del procedimiento. Bien, doctores, eso es claro, eso está correcto. O sea, por el principio de debido procedimiento, todo administrado tiene que ser, justamente, todo administrado que valga la redundancia, forma parte del procedimiento, tiene que ser informado de manera clara y precisa sobre lo que ocurre en él. Esto es correcto. Y, por lo tanto, doctores, eso quiere decir que las demás alternativas son falsas. Cuando, doctores, tengamos la plena convicción, la plena convicción de que una alternativa, la primera, es correcta, obviamente podemos ir incluso a marcar e ir a siguiente pregunta. Sin embargo, doctores, personalmente les recomendamos, de todas maneras, puede haber un truquito, puede haber quizás una alternativa que también sea correcta, pero más específica, incluso más plena, más clara que la A, y por lo tanto ahí podríamos estar en dificultades. Brevemente, doctores, la B, que la administración pueda resolver de manera sumaria, sin importar la naturaleza, el procedimiento. Obviamente, doctores, esto es falso. Hay procedimientos que son complejos. Hay procedimientos que van a durar mucho más. Entonces, no es que la autoridad administrativa en todos los procedimientos... Claro, que la autoridad administrativa tiene la obligación de resolver en el plazo menor, por supuesto, pero sin importar la naturaleza el procedimiento, doctores, eso, por supuesto, la última parte genera la falsedad. Que hay una obligación de resolver de manera sumaria está bien, pero sin importar la naturaleza es un sin sentido. La B la descartamos. La C la prerrogativa de la administración de resolver bien sin notificar al administrado el informe de instrucción. Doctores no, no, no, no. Si hay un informe de instrucción por supuesto que tiene que notificarse al administrado. No olvidemos que el informe de instrucción contiene la recomendación de cómo se tiene que resolver. ¿Qué pasa si el informe señala que tiene que denegarse lo pedido? ¿Se tiene que sancionar? El administrado tiene derecho, por supuesto, a poder justamente presentar sus alegatos frente a ese informe. Tiene que ser comunicado. Ese es falso. Y la D. La garantía de que los procedimientos administrativos siempre céleres. Doctores, no necesariamente los procedimientos administrativos siempre tienen que ser céleres. Hay procedimientos que definitivamente pueden ser más extensos, dependiendo de la naturaleza, dependiendo de lo que se tiene que resolver. Por lo tanto, señores, qué duda cabe que la respuesta a la pregunta número cuatro es la alternativa. A ver, perdónenme, me emocioné. Vamos a ver. Mejor, para no causar confusión, la alternativa. Esa es la respuesta, ¿bien? Esa es la respuesta.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 1583.45,
+        "end": 2110.98
+      },
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ],
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "transcript": "Vamos ahora, doctores, con la pregunta número cinco. Pregunta número cinco. Respecto al principio de impulso de oficio en el procedimiento administrativo, señalar, doctores, la verdad o la falsedad. A ver, acuérdense del principio de impulso de oficio. ¿Eso qué cosa quiere decir? Que la autoridad administrativa tiene la obligación de continuar con el procedimiento, independientemente de la administrada. O sea, la administración pública tiene la obligación de finalizar el procedimiento. Procedimiento iniciado, procedimiento que tiene que concluir. Por supuesto que hay excepciones. Por supuesto, doctores, que hay excepciones. Pero la regla es que el procedimiento tiene que continuar. Sin depender, doctores, del administrado. Por un tema de interés público, el procedimiento tiene que continuar. Impulso de oficio, ¿bien? A ver, doctores, en función a ese principio, vamos a indicar la verdad o falsedad. Siempre, doctores, la recomendación. Fíjense ustedes que, a ver, en las cuatro alternativas, bien, la primera afirmación es falsa, ¿no? Fíjense, falsa, falsa, falsa, falsa. ¿Eso qué cosa quiere decir? Que ya mi atención no lo voy a destinar a la primera alternativa, porque es falsa de todas maneras, ¿bien? La primera alternativa ya sabemos que es falsa, ¿bien? Ahora, fíjense también en esta hilera. Fíjense, por favor, en la tercera afirmación. En la tercera afirmación, la única alternativa que me indica que es verdadera, estoy hablando de la tercera afirmación, es la alternativa D. Toda la demás es falsa. Entonces, doctores, pongamos nuestra atención a la tercera afirmación. ¿Qué dice la tercera afirmación? Que el principio de impulso de oficio permite que los procedimientos sólo continúen si el administrado presenta solicitudes periódicas. Bueno, doctores, eso es falso. Bien, eso definitivamente es falso. Por lo tanto, si ustedes se dan cuenta, mi afirmación, o sea, mi radar, tendría que estar fundamentalmente en las tres primeras afirmaciones. ¿Por qué y por qué? Que ya sabemos que la tercera afirmación, esta de acá, es falsa y la D me indica que es verdadera. Por lo tanto, doctores, entonces, solamente mi radar tendría que estar en la primera y en la segunda afirmación. De esa manera, ya tengo, ya invierto menos tiempo en la respuesta. Vamos a ver qué dice la segunda afirmación. Segunda afirmación. Garantiza que la administración pública impulse y desarrolle el procedimiento administrativo hasta su conclusión, sin que, sin necesidad del requerimiento del administrado. Ah, ya, doctores. Entonces, esta segunda afirmación es verdadera, esta segunda afirmación es verdadera. Por lo tanto, si la segunda afirmación es verdadera, ¿con qué alternativa me quedo? Me quedo con la B y me quedo con la C, me quedo con la B y me quedo con la C, ¿de acuerdo? Me quedo con la B y la C, que son las únicas que me indican que la segunda afirmación justamente es verdadera. Ahora, ¿cuál es la diferencia entre la B y la C? La diferencia entre la B y la C es la cuarta afirmación, en una, en la B me dice que la afirmación cuarta es verdadera y en la C me dice que es falsa, veamos, dice, origina que los procedimientos puedan ser suspendidos indefinidamente si el administrado no interviene, doctores, eso es falso, justamente ya hemos dicho, impulso de oficio quiere decir que el procedimiento que inicia tiene que concluir, independientemente de la actuación de la administración. Esto es falso. Y si es falso, por lo tanto, doctores, la respuesta correcta es la alternativa C. La alternativa C, doctores, es la respuesta. Carlos, pero yo lo he hecho de otra manera distinta. Yo he estado viendo, ¿no?, cada una de las estrategias. Si ha llegado, doctores, a la respuesta, está bien. Pero no olvidemos el objetivo de nuestro curso, tratar de desarrollar estrategias diferentes, ¿bien? Ahora, puede ser que uno se acomode mejor con otro tipo de desarrollo. Bienvenido sea, doctor. Pero hay diferentes estrategias, y ese es justamente uno de los objetivos de este curso. Bien, por lo tanto, pregunta número cinco, respuesta alternativa C.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2110.68,
+        "end": 2385.48
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "transcript": "Vamos a la pregunta número seis, sobre el principio de presunción de veracidad. A ver, doctores, recuerden ustedes que el principio de presunción de veracidad tiene que ver con que, con el principio de presunción de veracidad tiene que ver que toda documentación que ustedes presenten es veraz. Doctores, el principio de presunción de veracidad tiene que ver directamente con todo lo que es justamente la simplificación administrativa. Todo documento, toda alegación, doctores, que ustedes presenten, que ustedes brinden en un procedimiento administrativo se presume veraz. ¿Va a estar sujeto a control posterior? ¿Puede estar sujeto a control posterior? Claro que sí, pero inicialmente se presume que es veraz. Entonces, presunción de veracidad quiere decir toda documentación, toda alegación que se presente, doctores, es veraz. En función a ello, doctores, ¿cuál de las alternativas se debió haber marcado como respuesta a la pregunta número 6? La respuesta, señores, en este caso es la alternativa D. Alternativa D es la respuesta a la pregunta número 6. En la tramitación del procedimiento administrativo se presume, salvo prueba en contrario, que los documentos y declaraciones formulados por los administrados en la forma prescrita por esta ley responden a la verdad de los hechos que se afirman. Es, por supuesto, una presunción juristantum. Es una presunción que admite prueba en contrario. La respuesta, doctores, es la alternativa D. Bien. Carlos, brevemente, ¿por qué no la A? Porque dice, en la tramitación del procedimiento, se presume sin admitir prueba en contrario que los documentos y declaraciones formuladas son prescritas a la ley, etc. Doctores, no. La presunción de veracidad admite prueba en contrario. Y una cosa más, doctores. Si ustedes, por ejemplo, tienen alternativas que son completamente opuestas, la A me dice que no admite prueba en contrario y la D me dice que sí admite prueba en contrario, lo más seguro, doctores, lo más seguro, no les digo esto al ciento por ciento, pero lo más seguro, lo más probable es que entre una de ellas esté la respuesta correcta. No olvidemos que hay alternativas de relleno, hay alternativas de relleno porque una sola es la que se tiene que marcar, ¿de acuerdo? Bien, por lo tanto, respuesta a la pregunta número 6, la alternativa D.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2384.6,
+        "end": 2539.95
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "transcript": "Pregunta número 7. Pregunta número 7. A ver, doctores, ¿qué implica el principio de confianza legítima? A ver, recuerden que el principio de confianza legítima es lo que también se conoce como principio de predictibilidad. Principio de confianza legítima o predictibilidad, doctores. El nombre, confianza, me tiene que generar confianza. Está relacionado directamente con la seguridad jurídica. El criterio que yo aplico para este caso es el mismo criterio que yo como autoridad tengo que aplicar para un caso posterior similar. ¿Ven? En este caso particular, bajo los elementos de juicio, yo considero que la multa que se debe imponer es de una UIT. En un caso que sea exactamente similar, debo aplicar los mismos criterios y por lo tanto llegar a la misma multa, una UIT. Debo ser predecible, debo generar confianza en el administrado, debo generar o debo actuar de acuerdo a la seguridad jurídica. esa es confianza legítima entonces en ese sentido doctores me preguntan qué implica el principio de confianza legítima y en este caso doctores la respuesta es la alternativa b que los administrados tienen derecho a esperar que la administración actúe de manera coherente conforme a sus actuaciones previas esa es la respuesta confianza bien derecho a esperar confianza espero que la autoridad actúe de manera coherente confío en que la autoridad actúe de manera coherente doctores descartamos la a porque la administración puede cambiar discrecionalmente su criterio ese es todo lo contrario a la confianza que autoridad me va a generar confianza sin de discrecionalmente cambia de criterio según su mejor parecer bien carlos eso quiere decir que nunca puede cambiar de criterio claro que sí doctor puede cambiar de criterio pero tiene que motivarlo debidamente porque está cambiando de criterio las y los administrados pueden confiar plenamente en la estabilidad y flexibilidad de las actuaciones sin cuestionar no doctores pueden cuestionar ya por más que la autoridad esté aplicando un criterio no por más que la autoridad estable está aplicando un criterio que anteriormente ya lo aplicó como administrado ustedes y yo puedo cuestionar oiga doctor hoy oiga señor usted está resolviendo de acuerdo a criterios anteriores pero yo no estoy de acuerdo con este criterio por esta razón Y la de los administrados, bien, pueden, no pueden modificar, la administración, perdón, no puede modificar aquellos actos administrativos que aprueban precedente de observancia obligatoria, doctores, por supuesto que eso es falso. Eso es falso, eso es falso, un precedente de observancia obligatoria, doctores, puede ser modificado, obviamente habría que motivar porque ese precedente tiene que ser reemplazado o se tendría que motivar porque ese precedente puede ser modificado, ¿bien? O sea, el principio de confianza legítima no es absoluto, la idea, doctores, es generar confianza en el administrado respecto a cómo se está resolviendo, esa es la idea, esa es la finalidad, seguridad jurídica, pero eso no impide, doctores, uno, que la administración pueda cambiar de criterio, siempre que lo motive debidamente, o dos, que el administrado pueda cuestionar. Puede ser que el administrado no esté de acuerdo con ese criterio que se sigue aplicando. Bien, entonces, doctores, respuesta a la pregunta número 7, la alternativa B. Vamos para esto de aquí, para no generar confusión. Entonces, la respuesta es la alternativa B. Vamos a la pregunta número ocho.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2539.23,
+        "end": 2772.83
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "transcript": "Respondemos, doctores, la pregunta número ocho y vamos inmediatamente a, hay visto un par de consultas, ¿no?, que ustedes han formulado, a absolverlas luego ya pasamos a las dos últimas preguntas, ¿de acuerdo? De derecho nos emocionan, por supuesto, de derecho administrativo. A ver, pregunta número ocho, dice así. En el artículo 233 del tubo de la ley 27444, respecto a los procedimientos trilaterales, se señala que el reclamado deberá presentar la contestación de la reclamación dentro de los 15 días posteriores a la notificación de ésta. Vencido este plazo, la administración declarará en rebeldía al reclamado que no ha presentado justamente su contestación. Ustedes presentan un reclamo contra la empresa aseguradora, ustedes presentan un reclamo contra la empresa de agua potable o contra la empresa de luz, y le notifican de este reclamo a la empresa y la empresa no presenta su reclamo, o sea, su contestación al reclamo. Entonces, según la ley, se va a declarar en rebeldía, se va a declarar en rebeldía. Ahora dice, dicha norma, o sea, la 27444, la ley, señala que las alegaciones y los hechos relevantes de la reclamación, salvo que hayan sido específicamente negadas en la contestación, se tendrán por aceptadas o merituadas por ciertas, como ciertas por la autoridad, justamente como consecuencia de la rebeldía, ¿no? Todo lo que diga el reclamante, se va a tomar como cierto, ¿no? Y los medios probatorios que presente, se van a tomar como, justamente como cierto. Bien, los hechos y todo lo que. Dicha disposición, dice, constituye, aquí viene la pregunta, dicha disposición constituye una excepción al principio de, a ver doctores, ¿qué principio en este caso se estaría justamente flexibilizando? Y claro, esto es algo importante, estrategia y conocimientos. Recuerden ustedes que estamos hablando de procedimientos trilaterales. Y los procedimientos trilaterales, doctores, son estos de aquí. Acuérdense que estos son los procedimientos trilaterales. Los procedimientos trilaterales son aquellos en los cuales hay un conflicto, hay una controversia, y la autoridad administrativa tiene que resolver ese conflicto o controversia. Por lo tanto, aquí, doctores, la parte probatoria depende de cada uno. O sea, la autoridad va a resolver la controversia de acuerdo, señores, a los medios probatorios que se presenten el reclamo y los medios probatorios que se presenten la contestación. Entonces, el principio, doctores, que se flexibiliza es el principio de verdad material. ¿Por qué? Porque el principio de verdad material, doctores, es aquel que obliga a la autoridad a recabar todo medio probatorio para resolver de manera plena, hallar la verdad absoluta. En otras palabras, recurrir, si es posible, a medios de ser el caso, a medios probatorios de oficio. Entonces, el principio de verdad material origina, doctores, que en los procedimientos administrativos la administración no se limite a los medios probatorios de las partes. No es como un proceso civil, fundamentalmente, no. Aquí, doctores, la autoridad administrativa actúa todos los medios probatorios que sean necesarios, inclusive de oficio. Pero hay un procedimiento donde ese principio de verdad material no se aplica como tal. Y ese procedimiento es el procedimiento trilateral. ¿Por qué? Porque no olvidemos que los procedimientos trilaterales, a la vez, no es controversia. Y la autoridad administrativa, al resolver esa controversia, aquí sí es válido de que solamente se limite a los medios probatorios de las partes. Porque no es cualquier procedimiento. Es un procedimiento donde se tiene que resolver un conflicto. Entonces, ustedes van a resolver el conflicto según los medios probatorios que presenten la parte reclamante y los medios probatorios que presenten la parte reclamada. Entonces, doctores, ¿cuál es la respuesta? La respuesta en este caso es la alternativa a. Se flexibiliza el principio de verdad material. Se flexibiliza el principio de verdad material. Doctora Rocío, ¿el principio de verdad material es lo mismo que analogía? No, doctora Rocío. En la analogía usted resuelve, digamos, valga la redundancia, a través haciendo una comparación, ¿no?, un paralelismo. Esa es analogía. No, el principio de predictibilidad usted aplica el criterio que ya aplicó en un caso anterior, ¿no? Si, por ejemplo, en un caso anterior usted resuelve caso en el cual sanciona a una empresa minera porque ha estado contaminando el residuo, perdón, ha contaminado el río con residuos sólidos y ha aplicado, ¿no? Este, este criterio para llegar a una multa, por decir, de 10 huites, esos mismos criterios usted lo va a aplicar en el caso de otra empresa minera que contamina el río con residuos sólidos. Entonces, no, no es lo mismo que analogía. Doctor Alex, buenos días. Si bien el artículo 247 establece que la potestad sancionada disciplinaria se rige por la ley de la materia, ¿en tal sentido los principios que establece el artículo 248 se aplican supletoriamente? Sí, doctor. Se van a aplicar supletoriamente, pero no tanto, pero no por el hecho de que estén en la ley en el capítulo del procedimiento sancionador, sino porque varios de esos principios, doctor Alex, tienen su razón de ser en la misma constitución. Por ejemplo, el principio de irretroactividad, dónde está señalado, de dónde se desprende, se desprende la constitución. El principio de razonabilidad, de dónde se desprende, el debido procedimiento, de dónde se desprende, se desprende en la misma constitución. O sea, en otras palabras, es cierto, los procedimientos disciplinarios se rigen por su propia ley. La ley 2744 va a ser una ley referencial y si nosotros tomamos algún principio de la ley 27444, claro, podemos invocar la supletoriedad, pero más allá de la supletoriedad es porque son principios que seguramente tienen su punto de origen en la misma constitución o en tratados internacionales. Bien, esa es la idea. Bien, doctores, vamos ahora a, perdón, aquí había una pregunta más. Doctor Juan, la modificatoria que amplía, ah no, perdón, esto ya había, este, ya habíamos resuelto. Ya lo habíamos respondido.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2772.24,
+        "end": 3178.52
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "transcript": "Pregunta número nueve, doctores, penúltima No olviden que de ahí, justamente, continúa la clase, el desarrollo del simulacro con Guido y la parte correspondiente a derecho constitucional. A ver, doctores, este es un caso sumamente interesante. Señala así, dice, un consumidor denuncia una tienda por departamentos porque no atendió a su reclamo, realizado vía telefónica. Notificado del inicio del procedimiento sancionador, la empresa denunciada señaló que sí atendió el reclamo. Para acreditar ello, presentó como medio probatorio el correo electrónico que había enviado a la dirección señalada por el consumidor. Entonces, hay un reclamo, le dice, oye, por si acaso usted, la empresa, no atendió mi reclamo en el plazo que señala la ley. Actualmente, 15 días hábiles. Bien, no atendió mi reclamo. Bien, y ya ha iniciado el procedimiento sancionador, la empresa dice, oye, un momentito, sí respondí al reclamo, aquí está el correo electrónico, este es el correo electrónico donde le estoy respondiendo. Ahí dice, a pesar de ello, la autoridad administrativa lo sancionó, o sea, sancionó a la empresa al considerar que la denunciada no presentó un acuse de recibo o un reporte automático del sistema, ¿no?, que señalara que el correo electrónico fue recibido. En otras palabras, la autoridad administrativa dice, oye, has enviado el correo electrónico, está muy bien, usted de empresa envió el correo, pero no hay un acuse recibo. En ningún momento, el reclamante, el denunciante, le ha respondido que sí lo recibió. Entonces, y es más, lo sancionó con una multa de dos unidades impositivas tributarias. Pregunta, ¿qué principio del procedimiento administrativo no tuvo en cuenta la autoridad administrativa? O sea, hay un principio que se ha vulnerado. Entonces, doctores, claro, aquel que justamente no se prepara, no lleva este tipo de cursos como ustedes, uno podría decir, oye, claro, van a decir, oye, pero voy a tenerme que acordarme de los 19, voy a tener que analizar los cuatro principios que están aquí en las alternativas. Cuando, doctores, la idea es mucho más sencilla. ¿Por qué? Porque tiene que ver con qué? Con un documento, un documento donde justamente se está, ¿qué cosa? Se está presentando un medio probatorio que es el correo electrónico en la cual se le envía, se le envía a la otra parte. Entonces la pregunta es ¿cuál de los principios, cuál de los principios tiene que ver con los documentos que se presentan y que deben ser tomados como ciertos? ¿Cuál de estos principios, señores, tiene que ver justamente con los documentos que se presentan ante la autoridad administrativa y que tienen que ser tomados como cierto, salvo prueba en contrario. Entonces, ahí, doctores, si nosotros nos acordamos, se presentó un documento, éste debió ser tomado como cierto, salvo prueba en contrario, y en el caso, no me mencionan en ningún momento la prueba en contrario, entonces lo que se está vulnerando, doctores, es el principio de presunción de veracidad. La autoridad administrativa debió presumir que ese correo electrónico, cuyo justamente era cierto. Otra cosa es que el administrado señale, oye, nunca se me envió el correo electrónico, ese correo electrónico no existió, esta no es mi dirección, fíjate, ¿no? Está con esta dirección de correo, pero esta dirección no es la mía. El caso, señores, no nos señala eso. Y eso es otro punto importante. Siempre ustedes razonen de acuerdo a la información del caso. O sea, el caso no nos indica en ningún momento que hubo prueba en contrario, que hubo refute ni nada por el estilo. Entonces, señores, tengamos en cuenta ahí. Siempre la respuesta tiene que estar en función de la información que se está presentando. Bien, que nos presenta el caso. Por lo tanto, respuesta, doctores, a la pregunta número nueve, la alternativa. Y, finalmente, doctores, con esto ya damos paso seguido para que pueda ingresar",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 3178.52,
+        "end": 3429.92
+      },
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ],
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "transcript": "pregunta número diez. Fíjense aquí. Señalar la alternativa que determine la relación correcta sobre los principios del procedimiento administrativo. Recuerden ustedes lo que ya hemos señalado, doctores. Fíjense. Principios son diecinueve. Hay un listado enunciativo en el título preliminar de la ley 27444. Pero recuerden ustedes que de esos diecinueve principios, seis de ellos, poco más de la tercera parte, tienen que ver con principios que están relacionados con la tramitación del procedimiento. ¿Cómo se tiene que tramitar el procedimiento? El procedimiento administrativo que tiene que ser sencillo, tiene que ser ágil, tiene que ser célebre, se tiene que llevar, se tiene que emitir el acto administrativo en el plazo de ley, etcétera. Y de esos, justamente ahí tenemos informalismo, celeridad, eficacia, simplicidad. Muy bien, de estos principios, doctores, justamente trata la pregunta número 10. Relacionar correctamente. A ver, doctores, uno, o perdón, principio de eficacia, o vamos a ver aquí. Las autoridades deben brindar las condiciones necesarias a todos los administrados para acceder a la información que administren. Doctores, mucho cuidado con algunos términos claves. Las autoridades deben brindar las condiciones necesarias a todos los administrados. ¿Cuál de los tres principios está relacionado con que todos los administrados puedan acceder a la información? Entonces, eso tiene que ver con la participación. Por lo tanto, aquí en la participación sería justamente la afirmación 1. 2. Los trámites establecidos por la autoridad administrativa tienen que ser sencillos. No es necesario, doctores, acordarme de memoria el principio. La misma pregunta me da las herramientas para poder llegar a la respuesta. ¿Sinónimo de sencillo? Señores, sinónimo de sencillo tiene que ser simple. Por lo tanto, simplicidad está aquí. La afirmación número 2. Y entonces, doctores, la alternativa correcta es aquella que pone la afirmación número 1 en segundo lugar y la afirmación número 2 en tercer lugar. ¿Y cuál de ellas tengo que marcar? Por lo tanto, tengo que marcar, doctores, como respuesta la alternativa C. 3, 1, 2. Por lo tanto, quiere decir que los sujetos del procedimiento administrativo deben hacer prevalecer el cumplimiento de la finalidad sobre aquellos formalismos que no determinan aspectos importantes de su decisión final. En otras palabras, el procedimiento tiene que ser eficaz. Es necesario llegar a la finalización, a emitir el acto administrativo. Acá, doctores, esta es la afirmación número 13. Y de esa manera ya hemos marcado la respuesta correcta. Bien, doctores, antes de pasar con el desarrollo de la segunda parte, argumentación y razonamiento jurídicos, hay dos consultas adicionales que hemos advertido. ¿Por qué no puede ser, doctor Alex, el debido procedimiento en la 9? Mucho cuidado, doctor Alex. Mucho cuidado. Al contrario, en la pregunta número 9, cuando nosotros encontramos las alternativas, tenemos debido procedimiento. Usted me dice, ¿por qué no se marcó debido procedimiento? Porque, doctor Alex, al contrario, si usted tiene una alternativa que es muy genérica y una alternativa que es más específica como respuesta, en este caso en particular, donde me dice qué principio se está vulnerando, por lo más específico, que en este caso tiene que ver con un medio probatorio, o sea, el medio probatorio no se le ha asumido la veracidad como justamente señala la ley. Entonces, si uno presenta un documento y ese documento debe ser tomado como veraz y la autoridad no lo hace, ¿qué principio está relacionado? Tiene que ser el principio específico, no el principio general del debido procedimiento. Entonces, ahí la respuesta es la presunción de veracidad. Doctora Miriam, sobre la presunción de licitud que nos puede indicar Carlos. Doctora Miriam, siempre que usted escuche presunción de licitud, piense usted en la presunción de inocencia. La presunción de licitud es la presunción de inocencia, solamente que aquí estamos hablando del admito administrativo. Todo administrado, en el marco de un procedimiento sancionador, todo administrado se presume que es inocente, se presume que ha actuado de manera lícita, salvo evidencia en contrario. Por lo tanto, si al resolver un procedimiento sancionador existe duda, no puede ser, no puede ser infractor, como no, esa duda favorece finalmente al administrado, prevalece la presunción de inocencia o presunción del éxito. Bien, vamos a ver, doctores, si en esta parte de aquí, en la otra sección, en preguntas y respuestas, hay alguna consulta. No, no, doctores. Muy bien, entonces nos vamos de la siguiente manera.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 3429.4,
+        "end": 3760.84
+      },
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ],
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 29,
+      "transcript": "Pregunta número uno. Bien, la respuesta correcta en la pregunta número uno, doctores, es la alternativa B. La alternativa B es la que se tuvo que haber marcado. Pregunta número dos, la respuesta correcta, doctores, es la alternativa D, la tramitación del permiso como un procedimiento de proceso previo. Pregunta número tres, alternativa C. Pregunta número cinco, alternativa C. Pregunta número seis, D, de deseo. Pregunta número siete, alternativa la B de beso. Pregunta número ocho, la A, verdad material. No olviden ustedes, es un principio importantísimo, pero que se flexibiliza en los conocimientos trilaterales. Pregunta número nueve, alternativa A. Pregunta número diez, alternativa C. Doctores, muchísimas gracias nuevamente por su participación. Continúa, por supuesto, el desarrollo del simulacro a cargo de Guido con razonamiento jurídico y derecho constitucional. Buen día, Guido. ¿Cómo estás, Carloncho? Muy buenos días. ¿Cómo están, doctores? ¿Cómo estás, Lucho? ¿Cómo están todos? Bienvenidos, doctores, a este simulacro sabatinos que, doctores, vamos a ingresar a una segunda parte donde definitivamente está dedicado a argumentación y a razonamiento jurídico con aplicación al ámbito al ámbito constitucional y ya sabemos ya conocemos que doctores son temas bastante álidos son temas doctores si se quiere bastante este único no hay una allí hay un gran desafío cada vez doctores que se toque este tema porque a nosotros a los facilitadores definitivamente lo que tenemos que hacer es hacerlo aterrizar en la realidad con ejemplos con ejemplos concretos no si hay algo doctor y si usted me pregunta si yo tengo alguna sugerencia crítica jamás pero alguna sugerencia contra los grandes maestros de la argumentación jurídica del razonamiento jurídico es que sus ejemplos doctores resultan ser muy inverosímiles no como cuando nos enseñaban en derecho penal en los primeros años el principio de territorialidad y nos decían supongamos que cae un avión exactamente en la frontera de perú con chile eso es cualquier cosa menos derecho no cuando doctores habían circunstancias yo tenía a ir no uno sufre una de las mayores excepciones porque fue uno de los uno de los grandes civilistas explicando el acto jurídico decía aunque que sea un objeto que sea imposible no que el fense ilícito o el objeto sea imposible y entonces puso como ejemplo el firmar un contrato para la venta de un dinosaurio tres doctores cuestiones así definitivamente van alejando de estos temas y esto lo sabe la junta y esto lo sabe el profa en el caso por ejemplo doctores de la junta su malotario es mucho más entendible mucho más aplicativo que el malotario de la del profa El malotario del profa, doctores, por ejemplo, piden el esquema de Toulmin, que doctores, yo he, yo vaya si he revisado, doctores, sentencias, ¿no? Sea, doctores, en asesoría con expedientes, o sea, en la función pública, si he revisado sentencias, doctores, habrán pasado tranquilamente las cinco mil. Y jamás, jamás, doctores, he visto que alguien utilice el esquema de Toulmin, que debe ser utilizado seguro, que se debe de conocer también, pero doctores, como para que de alguna manera vean ustedes el divorcio que hay entre muchas veces lo que hay en el temario con lo que realmente viene a ser la función. Entonces, doctores, a veces el ámbito teórico no solamente alcanza, o sea, no alcanza solo el ámbito teórico, sino hay que llevarlo a la parte práctica. Y doctores, acá yo me quiero quedar con dos cosas de Carlos, que las escuché. En la parte final, yo ingresé a las 11.29, ya estaba el gordo Carloncho ya terminando, estaba en la pregunta nueve, y escuché dos cosas que, doctores, me dieron gran alegría porque siento que es lo que conversamos, lo que hablamos en la reunión de docentes aquí en la CAL. Lo primero respecto de la pregunta, porque la respuesta era el principio y no el debido procedimiento. Cuando, doctores, en la evaluación nos tocan un tema general, o sea, en las alternativas, hay una genérica y hay una particular, definitivamente siempre va a ser la particular, doctores. Siempre va a ser la particular. Si hay debido proceso y hay plazo razonable, entonces, doctores, el plazo razonable. Salvo que la pregunta, doctores, sea genérica, no siempre lo particular. Y lo segundo, sobre la presunción de licitud. Cuando Carlos dice, hay que pensar en la presunción de inocencia, ese es el principio de unicidad del derecho. Es decir, doctores, la presunción de inocencia, inclusive, doctores, hay en lo civil. Ah, muy bien, tú eres el deudor, perfecto, pero la carga la tiene el acreedor. O sea, muy bien, demuéstrala tú. Hay todo aquello, inclusive, eso que regula el Código Civil, de que para que se constituya la mona, tiene que haber un documento de fecha cierta. Eso se extiende, y claro, sobre todo en el ámbito administrativo. Ahora, siempre se presume que el acto fue realizado bien. Entonces, miren, doctores, qué importante es esto de hacer una transversalidad. Y esto, sobre todo, en las características del tema de las preguntas, ¿no? Entonces, aquí viene, doctor Zúñiga, cualquier tema de naturaleza, doctor, este, particular, siempre a través, siempre a través de Elia, como lo hemos, como lo hemos realizado siempre, doctor, ¿sí? Muchas gracias. Luego, sí, cómo no, doctor, cómo no, todo, todo, doctor, siempre de manera institucional, como lo hemos venido señalando, doctor Zúñiga. Muchísimas gracias. Ahora, doctores, cuando viene este desarrollo, también es lo que han dado, o sea, la cantidad de personas que está en estos momentos presente es la cantidad de personas que ha rendido el simulacro. Eso a mí me parece, doctores, muy profesional. Eso me parece muy bien, o sea, si me comprometo, me comprometo de nueve de la mañana a una de la tarde. Y en ese sentido, doctores, ya tenemos acá los resultados, que claro, hay muchos decimales, porque ya no son veinte preguntas, veinte puntos, los sábados son treinta preguntas, y esas treinta preguntas hay que reducirlas a a lo vigesimal. Y entonces, ya Lucho me está informando, el primer puesto hay una doctora Elena, así, simplemente debe ser muy conocida, porque no necesito así, como la bella Elena de Troya, ¿verdad? Igual, Elena nada más es el primer puesto con dieciocho puntos setenta y seis, por Dios, veintiocho correctas de treinta. De treinta doctores de estos temas que son tan divertidos como chupar un clavo. Argumentación y razonamiento jurídico. Muy bien, un extraordinario nivel. Hay que ver, doctora, cuáles han sido los errores, las dos preguntas que no ha contestado, que están equívocas, y también hay que ver luego en las otras qué más podemos aprender. El segundo lugar está con la doctora Miriam Camayo, con una pregunta menos, con 27 correctas de 30, con 18.09. Y a partir del tercer lugar sí hay un quíntuple empate, ¿no?, con 26. Miren, doctores, lo que va determinando. Solamente, doctores, no llegan a 40 los participantes. Y miren ustedes cómo están apiñados. Por ejemplo, el tercer puesto, el doctor Gaspar Reymundo, la doctora Alfaro Ávanoz, la doctora Arcana Guerra, la doctora Magrante Becerra, y el doctor Santos Gomero. O sea, la primera, primer puesto tenía 28 correctas, segundo puesto 27 correctas, tercer puesto 26 correctas, y hay un quíntuple empate con 17.42. Y doctores, así, con esos pequeños detalles, luego, doctores, hay otro quíntuple empate en el ámbito, doctores, con 25 correctas. Está el doctor Néstor Zúñiga, la doctora Noemí, otra doctora, al igual que la doctora Elena, verdad, muy conocida, simplemente, simplemente Noemí, ¿no? Ya todos sabemos quién es, ¿no? Al nivel de, al nivel de, al nivel de Alan García, ¿no? Simplemente Alan y ya, ya sabemos quién es, perfecto. Luego también está con el mismo puntaje el doctor, vaya, qué nombre tan largo, tan largo, Iván Lenin Abimael Stalin Trotsky Melgar Castro Chávez Maduro. Ahí está. También luego aparece el doctor William James Villanueva, la doctora Esmeralda Aguirre, el doctor Hermes León, el doctor Walpabil, el doctor Mesa Mendoza, la doctora Cornel, es decir, pegaditos, pegaditos, y doctores mostrando claramente, si doctores, si se aprueba con trece de las treinta y ocho personas que han rendido, aprobarían, doctor, doctores veintiséis. O sea, aprobarían los dos tercios. Y estos doctores, que estamos hablando del primer simulacro, vamos a tener siete, los días sábados, incluido un sábado en la tarde, exclusivamente preguntas de derecho fundamental. Entonces, doctores, vamos bien, vamos bien. Una recomendación, los primeros puestos, doctores, todavía, todavía, doctores, no hemos logrado nada. Es un buen indicador, estamos teniendo buena técnica, buenas estrategias, pero todavía no hemos logrado nada. Yo que soy futbolero lo llamo el síndrome España 82, ¿no? Yo de niño me ilusioné con esa victoria en el Parque de los Príncipes, esa gira europea, asiática que hizo la selección, una maravilla en partidos que no valían nada. Cuando llegó el Mundial de España 82, nos votaron con un 5 a 1 y con peleas internas por quién usaba la 10. Siempre el ego de por medio. Que no pase eso con nosotros, doctores. A no ensobervecernos. Es lo peor, doctores, que nos puede pasar. Siempre hay mucho por aprender. Y los que han quedado bajo ya saben por qué. Algunos porque han ingresado tarde, otros porque han tenido una confusión, otros porque han arrastrado, seguramente, alguna cuestión, digamos, de trabajo personal. No, doctores, en eso también es el ensayo. En el ensayo, doctores, es meternos en la cápsula, esa campana de vidrio del superagente 86, terrible operario del recontraespionaje. Señores, eso de allí, eso de allí, para que nada, nada nos quite esto, que es nuestro motor, nuestra herramienta de trabajo, que viene a ser nuestra profesión. Listo. Dicho esto, doctores, comenzamos. Ya está, entonces, los resultados. Gracias, Lucho. Quería rescatar lo del gordo Carloncho. Ahora sí, comenzamos. A ver, doctores, he preparado este PowerPoint porque hay una decena de preguntas que, doctores, le hemos añadido alguna información que nos permite entender el porqué de ello. Vamos a comenzar. Por ejemplo, esta de acá, doctores. Esta de acá, ¿no? Siempre, Siempre, doctores, ténganlo esto en claro, siempre, lo primero que tiene que cumplir, lo que pasa es que siempre lo damos por descontado, es la coherencia gramatical. Si me dice, los elementos que constituyen la, el sustantivo que está acá tiene que ser en singular y en femenino, la jurisprudencia, la doctrina, la costumbre, jamás, doctores, va a poder ser la principio general es del derecho, ¿no? Esto quiere decir que la prueba la han hecho en un partido político del norte, ¿no? No, no, no, doctores, no, no, no. Tiene que haber congruencia gramatical. Por lo tanto, doctores, yo ya tengo tres alternativas, ¿correcto? Punto número uno. Punto número dos, doctores, cuando ustedes vean esto, nunca, por favor, doctores, no me digan, Guido, ya lo dijiste, ya lo repetiste, porque siempre, doctores, hay alguien que se ha sumado, o siempre, doctores, hay que recordarlo. Que, doctores, cuando tiene más de cuatro líneas la pregunta, yo no voy directamente a la pregunta, sino primero voy a las alternativas. Jurisprudencia, doctrina, costumbre. Ah, entonces ya, me van a preguntar sobre las fuentes del derecho. Pero me van a preguntar sobre una fuente, digamos, una fuente secundaria. Porque la fuente primaria, la fuente principal, la fuente fundamental, es la ley. Ya cuando falta la ley, entonces acá viene la jurisprudencia. Por eso es que señores, tanto en penal como en constitucional, es que se tiene la mayor cantidad de jurisprudencia. Porque claro, como la normatividad, por más que el legislador o el constituyente quiso hacer la norma completa, no aparece. No aparece. Por eso el canal de Anita, Luces, Cámara, Derecho, todas las últimas veces la ley, el último, la ley 32.250, porque ha colocado en los delitos, ha sumado esta a grabar. Y, doctores, ya sí, ya sí, ya sí, es una fuente del derecho la jurisprudencia. Ni hablar, doctores, ni hablar en el tema constitucional. Por eso, el día de hoy, ya Lucho les envió el programa, doctores, de tribuna constitucional. Estaba listo, doctores, para que salga la Corte Penal Internacional para la ex Yugoslavia. O sea, no te contentes con los juicios de Nuremberg, también están los de Tokio, pero además están los de la Corte Penal Internacional para el tema de la ex-yugoslavia. Y todavía faltan. Entonces, doctores, ese tema ya estaba listo. Pongan eso, doctores. Llega la notificación de la sentencia del Tribunal Constitucional en un proceso de habeas corpus en el cual hace un overruling. Cambia el criterio para la aplicación de la temporalidad en el tema de los beneficios penitenciarios. Recuerden ustedes que una posición tenía el Tribunal Constitucional, otra posición tenía la Sala Penal Permanente de la Corte Suprema. Y, doctores, ahora ha cambiado el Tribunal Constitucional. ¿Sabe qué? Oiga, la solicitud de beneficio penitenciario por trabajo, por educación, semilibertad y esto no va a ser desde el momento que presenta la solicitud. Tiene que ser desde el momento de la sentencia firme, si te es favorable. Miren, doctores, qué importante. Ya lo tiene. Entonces, la jurisprudencia, la doctrina, doctores, va debajo de la jurisprudencia, porque la jurisprudencia siempre es un ente estatal, siempre son las altas cortes. Recuerden que solamente van a determinar jurisprudencia la Corte Suprema y el Tribunal Constitucional. Por más que haya sentencias, doctores, admirables a nivel de juzgado, por más que haya sentencias, doctores, paradigmáticas a través de sala, no constituyen jurisprudencia. La sola posibilidad de que puedan impugnar las doctores les quita las características de jurisprudencia. Y así, a la vez, por más que sean, doctores, sentencias o que sean jurisprudencias penosas, lamentables, equívocas, extraviadas, las que del Tribunal Constitucional o la Corte Suprema constituyen fuente del derecho, constituyen jurisprudencia. Ya luego viene la doctrina. Y entonces, ¿por qué, doctores? Porque acá ya hay mayor cantidad de subjetividad. Dicen, no, los grandes juristas, los grandes pensadores. Yo estoy seguro si, doctores, en off, no es el tema de verdad, ni siquiera con ustedes, doctores, con el mismo Luchito, con el mismo Lucho, doctores. Lucho, tú como abogado, ¿quiénes son los que tú consideras referentes en el Perú? Les aseguro que los que Lucho considera referentes, les aseguro, doctores, que yo no voy a coincidir con ninguno. Lucho me va a decir, yo creo que estos doctores hacen doctrina y yo no voy a coincidir con ninguno, doctores. Porque yo me dedico a esto hace 25 años y sé, doctores, sé, doctores, cuándo es cáscara y cuándo es fondo. Sé, doctores, que hay maravillosos pero que no tienen, doctores, o el cargo, o no tienen la publicidad, o no tienen el ego tan elevado. Entonces, doctores, la doctrina es algo absolutamente divino. Es indiscutible. Porque ¿a quién se le puede llamar jurista? ¿A quién se le puede decir, doctores, en nuestro país, en el mismo Latinoamérica, nada más? Entonces, doctores, miren qué importante es esto. Y ya la costumbre viene inclusive debajo de la jurisprudencia, perdón, debajo de la doctrina, porque en el caso de la costumbre, doctores, casi no entra derecho, ¿correcto? Ingresa el derecho cuando esta práctica se hace reiterada, cuando la práctica, sin que haya nada que establezca una coerción, te dice, oye, mira, ¿sabes qué?, todos la catamos. Entonces, doctores, ya me están hablando las fuentes del derecho, y con todo eso, que me viene a la cabeza inmediatamente, doctores, para eso te estás preparando. Para eso estás dejando tu sábado de descanso, tu sábado de familia, para eso estás faltando a tu maestría, a tu doctorado. Entonces, doctores, ahora sí, los elementos que constituyen la sombra, el elemento material y un elemento espiritual. Yo creo que, doctores, son solo hechos de tener elemento espiritual. Yo ya no tengo ninguna duda. La respuesta es la costumbre, ¿correcto? Guido, mira, yo leí primero la pregunta, igual, la contra como la tóxica. Yo leí primero la pregunta y también marqué la costumbre. Sí, perfecto, todos los caminos conducen a Roma. El tema es que no tienes todo el tiempo para el viaje. Si no adecuas, si tú no haces un automatismo de eso, cuando venga otra pregunta la vas a hacer igual y ahí te va a faltar el tiempo. No todas las preguntas van a ser así de sencillas que tú la puedas sacar. Entonces tu mecanismo, tu estilo de responder tiene que ser un hábito. Miren, doctores, lo importante que es esto. Bien, seguimos. Vamos con esto. Doctores, hablando del tema de la costumbre, ¿no? Ahí está. Ahí está, doctores. Díganme si hay lugares donde el 24 de junio es pero absolutamente feriado. Eso permite la descentralización, porque es la fiesta de San Juan. Señores, ¿y quién va a establecer una fiesta de un origen religioso? Por eso los Juanes tienen esa forma, esa forma circular, porque representan la cabeza de Juan el Bautista, que fue decapitado. ¿Una fiesta religiosa? ¿Cómo la llevan, señores, a lo que viene a ser todo el origen de ese sincretismo que hemos tenido? O sea, la llegada del catolicismo con los españoles y, señores, la religión politeísta, panteísta que se tenía y que se muestra en este sincretismo. Por eso, doctores, lo único de religioso que tienen es la misa y la procesión alrededor de la placita. El resto es Sodom y Gomorra, el resto no es él. El resto es el AINI, la MINCA, señores, es totalmente, o la fiesta de la mamacha Candelaria en Burgos. Nunca se me va a ir, doctores, nunca se me va de la cabeza año 2007. Hacemos un curso, un diplomado con el Colegio Abogado de Puno. Entonces, señores, cuando tú vas al interior, lo que más afecta es el tema de los pasajes. Entonces compramos pasajes enero y febrero, porque el diplomado duraba todo el verano. Señores, cuando en eso, el día jueves se está haciendo la coordinación para la llegada del sábado, las reservas, la coordinación con el decano, con el director académico, y dice, pero doctor, este sábado no le tomen, este sábado, doctor, usted véngase, pero véngase sin corbata, véngase sin esto, usted no va a trabajar este sábado, como que no tengo clases, no, este sábado es la fiesta de la mamacha candelaria. Señores, nada, aquí no hay, ¿cómo se le ocurra, doctor, que va a haber clases? Entonces, miren, doctores, que importante es el tema de la, sobre todo en nuestro país. Entonces, doctores, sobre todo porque por ahí se habla de, el profano, pero, doctores, el tema de la interculturalidad, el tema de la última reforma constitucional donde se reconoce al pueblo afroperuano, ¿bien? Esa es la tendencia hacia él. Seguimos, pregunta número dos, esta, por ejemplo, doctor. A ver, pues, no, a ver, a ver, a ver, sóplate todo eso de ahí sin saber de qué se trata. Entonces, doctor, yo primero voy a las alternativas, disposiciones y normas, ¿correcto? Entonces, doctor, esto de acá, esto de acá es algo que, por ejemplo, es doctrina pura. En teoría del derecho, señores, en argumentación jurídica, en la resolución del juicio, tú no vas a encontrar normas. Por eso se llama teoría. Tú lo que vas a encontrar es doctrina. Y entonces, en una doctrina que estableció Ricardo Guastini, ¿no? Aquel, aquel, inclusive está en una pregunta, es el que, es el que establece los elementos para la constitucionalización del derecho. Guastini hace la diferencia entre disposición, norma y posición. Él dice que si nosotros leemos el artículo de un, de un código, cualquiera, el artículo de la responsabilidad civil en el Código Civil, lo leemos eso todavía no es norma, eso es solamente una disposición. La disposición viene a ser un conjunto de grafemas, de fonemas, de letras que forman una oración, pero no tiene valor jurídico. Para que tú le des valor jurídico a esa disposición, tienes que interpretarla con código jurídico. Al interpretarla con código jurídico, recién se convierte en norma. Y cuando esa norma tú la puedes interpretar para este lado, para este lado, eso se llama posición. Disposición, norma y posición. De nuevo, doctores, aunque esto se va a ver en teoría, pero de nuevo, doctores, para que quede claro. Cuando encontramos un artículo, sea de la Constitución, sea de la ley, sea de un decreto, solamente es un conjunto de letras, un conjunto de fonemas y de grafemas. Si quieren, ustedes tienen un valor lingüístico. Para que pase a ser norma, hay que darle la interpretación jurídica. Fíjense cómo Guastini le da la importancia al tema de la interpretación, doctores. Claro, discípulo de Giovanni Tarello, el creador de ese libro que se llama La interpretación de la ley, donde está, doctores, todos los tipos de argumentos que finalmente luego nos preguntan. Bien. Entonces, doctor, él dice, no, recién cuando tú le das ese sentido, ahí recién ya pasa a ser una norma. Pero cuando tienes aquí la norma y da para aplicar a ambos lados. Y tú tomas postura por uno, entonces ahí se llama posición. Luego vienen normas con rango de ley y normas con fuerza de ley. Normas con rango de ley que estén en el segundo nivel, ¿correcto? El nivel de las leyes, ¿no? Entonces, señores, norma. Y otra cosa es norma con fuerza de ley. Por ejemplo, doctor, una ley orgánica tiene rango de ley y tiene fuerza de ley. Un decreto legislativo tiene rango de ley y tiene fuerza de ley. Pero, por ejemplo, doctores, una ordenanza municipal aquí de la de la municipalidad de Lima o una ordenanza una ordenanza regional de Arequipa. Señores, también tienen rango de ley. También se ponen en el segundo nivel. ¿Saben por qué? Para que, doctores, no venga una ley al Congreso y las aplaste. Por eso, la descentralización tiene como propósito frenar la centralización. Entonces, cuando se da esa situación, tienen rango de ley, pero no tienen fuerza de ley. Fuerza de ley, doctores, que llegue a todo el país. No puede llegar una ordenanza municipal. No puede llegar una ordenanza regional. Y a todos los ciudadanos, no. La ordenanza municipal solamente llega a los vecinos. La ordenanza regional a quienes forman parte de aquella región. Entonces, doctores, dicen normas con rango de ley, con fuerza de ley. De hecho, doctores, me están pidiendo, ¿no? Me están pidiendo definitivamente dos cosas. Uno me habla de disposiciones y normas. El otro, normas con rango de ley, normas con fuerza de ley. La primera es un rango totalmente filosófico. La segunda, no. La segunda, doctores, habla de algo práctico. Tercero, las categorías y los grados. Y el otro, los grados y las categorías. Listo, doctores, lo que dijimos. Cuando tú encuentras dos alternativas, dos alternativas que son absolutamente contrarias, doctores, dos alternativas que son absolutamente contrarias, dependiendo del contexto, una de ellas es la respuesta. No puede porque si una es verdadera, la otra es falsa. Si una es falsa, la otra es verdadera. Correcto, salvo que no tengan nada que ver. O sea, las descartas, pero siempre es importante que reconozcas, si hay dos alternativas. Entonces, categorías. ¿Qué cosas son las categorías? Doctores, los niveles que hay. ¿Se acuerdan? La famosa pirámide kelseniana. En realidad no es creada por, no es creada por Kelsen, es creada por su maestro Pusta. hace famosa. Por eso, pirámide de Kelsen. Bueno, la pirámide tiene así, ¿verdad? Rayitas que separan por niveles. Entonces, señores, esas normas, a eso se llaman categorías, pero dentro de ellas hay subnormas, a eso se llaman grados, y para eso, doctores, hemos preparado esto de acá. ¡Qué bonito! ¡Qué bonito! Miren, este es el Gacay, señores, la auténtica pasión por el derecho, la auténtica, ¿de acuerdo, doctores? No a los fariseos. Miren, doctores, acá, qué bien. Entonces, la categoría es constitución, pero los grados, doctores, los grados, está la constitución política, los tratados de derechos humanos y la ley de reforma constitucional. Luego viene otra categoría, las leyes, y ahí vienen ya más grados. Y entonces, doctores, aquí alguien, por eso le digo que es importante la presencialidad. Doctores, qué pasa, qué pasa con aquellas personas que agarran su PowerPoint y en vez de decir, oye, yo estoy en concurso, yo me estoy preparando, estoy invirtiendo tiempo, dinero, hace, y qué pasa con aquellos doctores que pasan su PowerPoint a otros, que no han invertido un minuto, que no han invertido un sol. Primero, doctores, les cae la maldición de Gacal. Yo siempre, todas las noches, le pido a la Virgen de Guadalupe que maldiga a aquellas personas que repaguen. ¡Esto es tuyo! Correcto. Entonces, pero si les va a llegar solamente, solamente, doctores, el Power Point, van a encontrar, ah, acá hay un error, y van a decir, acá, en la categoría de constitución me dice ley de reforma constitucional. Y en la categoría de leyes me dice ley de reforma constitucional. Y se va a quedar con la duda. Correcto, se va a quedar con la duda. Vamos, sí, y le va a quedar comer. Y si es tóxico o tóxica, si es celoso, si su frente termina en punta, peor todavía, porque va a decir, ¿a dónde pertenece la ley de reforma constitucional? Doctor, la ley de reforma constitucional pertenece a ambas. Les explico, pertenece a la categoría de leyes, porque es un producto del poder legislativo. Recuerden que el poder legislativo puede dar tres tipos de leyes. La ley ordinaria, que sobre cualquier materia, el Cholo Toledo dio señores la ley del Canillita, la ley del Ustrabota, por ahí los que candidatean siempre a nuestro Bicentenario Republicano y Panetonero, Colegio de Abogados de Lima, qué cosas dicen. La ley del abogado puede ser sobre cualquier materia. Correcto, solamente basta que voten más a favor que en contra. También está la ley orgánica. Ajá, la ley orgánica ya no es cualquier materia. La ley orgánica, la constitución te dice solamente sobre tres cosas. Derechos fundamentales, por eso que el Código Procesal Constitucional es una ley orgánica. Sobre recursos naturales, por eso es que la ley de aguas es una ley orgánica. Y sobre organización y estructura del Estado, por eso que el Ministerio Público tiene su ley orgánica. El Poder Judicial tiene su ley orgánica. Y se aprueba con la mitad más uno, mayoría calificada. Y está la ley de reforma constitucional, donde, señores, van a cambiar lo que hizo el constituyente. Lo que hizo el constituyente van a cambiarlo. No es fácil. No es fácil. ¿Correcto? No es fácil. Entonces, señores, ahí es donde viene. Aceleraron la casa de tu tatarabuelo. Y tu tatarabuelo tenía allí una pintura de Francinatra. Y tú vas a retirar eso para ponerla. Señores, ¿qué cosa? ¿Te va a dejar la familia? Entonces, señores, tiene que ser una mayoría, ¿qué cosa? Sobrecalificada. Los dos tercios más uno. Entonces, como es un producto del Congreso, pertenece a la categoría de ley. Pero, pero, atención, atención acá, doctores. Atención acá, doctores, esa ley de reforma constitucional va a modificar la Constitución. Si esta es mi Constitución, doctores, y la va a modificar, la norma que la modifica no puede ser inferior. La norma que modifica tiene que ser de su mismo rango. Por eso es que aparece en una doble categoría. Aparece con rango, en realidad, con categoría de ley. ¿Por qué, doctores? Porque es un producto del Congreso. Pero también aparece en la categoría de Constitución porque va a modificar la Constitución. Tanto es así, doctores, que logra cambiar la Constitución. Pero también se puede plantear una demanda de inconstitucionalidad contra la reforma constitucional. Porque tiene el rango de ley. Bien, doctores, miren qué importante, doctores. Miren qué bien toda esta temática que se viene a dar. Entonces, doctores, estas son constitución, ley, estas son categorías y los demás son grados. Volvemos a nuestra pregunta y, doctores, ¿qué dicen? Las primeras aluden a un conjunto de normas de contenido y valor semejante a nada y los segundos exponen una jerarquía dentro de esas normas. Doctores, la pregunta, a ver, vamos a ponerla bien. Doctores, estamos en la pregunta número 12.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3760.59,
+        "end": 5771.55
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "12": {
+      "keySlide": 29,
+      "transcript": "Doctores, estamos en la pregunta número 12. Las categorías y los grados. La respuesta, la letra C. Vamos avanzando, doctores, y luego respondo las preguntas que vienen dejando.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5771.22,
+        "end": 5782.56
+      }
+    },
+    "13": {
+      "keySlide": 29,
+      "transcript": "Pregunta número 13. Ajá, miren, doctores, lo mismo. Primero me voy a las alternativas. Y en las alternativas, a diferencia de la 11, donde había jurisprudencia, doctrina, costumbre, es decir, doctores, pertenecían a una misma naturaleza, fuentes del derecho, acá no. Acá las reglas y los principios, señores, son categorías distintas a precedentes y leyes, ¿correcto? Mientras las reglas y los principios tienen un carácter filosófico, ¿verdad? Los precedentes y las leyes tienen un carácter concreto, inclusive con ese nombre. Entonces, doctores, ¿yo qué tengo que recordar? Yo ya sé los precedentes, ¿correcto? Yo tengo los precedentes. Es aquella sentencia, hito, una sentencia fundadora, que establece una regla jurídica y que en un caso donde esa sentencia debía tener un alcance interpartes, interpartes, ahora esa sentencia va a tener un alcance ergaones. Tiene fuerza de ley el precedente. Y la ley en general, cuando me dice leyes, yo me tengo que imaginar las del Congreso. Meto legislativo, decreto urgen, también tienen rango de ley, pero no me han especificado. Si me dicen leyes, ley ordinaria, ley orgánica, ley de reforma constitucional, ya las tengo. Y reglas y principios, de ahí yo tengo que ir a argumentación jurídica. Y estos dos señores son los responsables de todo ello. Por un lado, el norteamericano Ronald Warby, desaparecido hace algunos años, ¿verdad?, es el que crea este lenguaje. Él dice, hay normas, no todas las normas jurídicas son iguales, hay normas regla y hay normas principio. Las normas regla son normas definidas. Si incumples el contrato, pagas la penalidad. Por lo tanto, hay un supuesto de hecho, el incumplimiento del contrato, y una consecuencia jurídica, la penalidad. Entonces, esto está en la norma Y tú tienes acá el hecho. El hecho tiene que calzar, el hecho tiene que entrar en la norma. Esas son las normas reglas. Pero no todas son normas reglas. Hay las normas principio. Y en el caso de las normas, son indefinidas, son mandatos de optimización. Y entonces, señores, tienes, toda persona tiene derecho a la libertad de expresión. Y entonces ahí tienes todos los aventuros de los que aprovechan el internet para decirse no de cualquier sandez. No, no, en la libertad de expresión. No, no, no, señor. Aaron Barak fue presidente de la Corte, así, así, así mostraba Marco Aurelio de Negri, ¿no? Y se agarraba la nariz así y hablaba de sexo, ¿no? Dejaba, señores, ¿y qué decía? Doctor, Aaron Barak, en este libro, La Proporcionalidad, señala que los derechos fundamentales son la base de la democracia. No puede haber una democracia sin derechos fundamentales. Pero que esos derechos fundamentales no pueden ser ilimitados. Se limitan por dos cosas, por el derecho del otro o por el interés público. Por lo tanto, en la libertad de expresión, no es que solamente como dice la prensa, no, no es la libertad de prensa, no, no, no, no, no. Porque estás afectando el derecho de otra persona. Y además estás afectando el interés público. Estás desinformando. Entonces miren, doctores, qué importante es esto. Y entonces, como es indefinido, toda persona tiene derecho a la libertad de expresión. Son mandatos de optimización. Porque cuando te dice toda persona tiene derecho, se supone que vas a hacer un buen uso. Se supone que vas a alcanzar lo máximo posible. Y claro, cuando el derecho de uno choca con el derecho de otro, o choca con el interés público, se produce esto, que ya no es doctores de Dumborking. El desarrollo de esto ya es de Robert Alex. Este señor sigue vivo. Vino para un aniversario de Gacal. Estuvo acá, tuvo toda una charla antes de la pandemia, en la presencialidad. Es alemán, habla perfectamente el inglés, pero a Latinoamérica viene con su novia, una mujer una brasileña bellísima, 50 años más joven que él, que señores, domina el italiano, el portugués, el español, es decir, una brasileña que domina increíblemente las lenguas y que señores, le sirve de, le sirve del traductor. Pero ya el tema de la ponderación viene a ser el tema de Alexis. Cuando él encuentra que hay señores, ¿qué cosa? Que hay el conflicto entre los derechos fundamentales. Ah, muy bien, es tu libertad de expresión. Ya, pero tengo mi derecho al honor, tengo mi derecho a la intimidad. Entonces, cuando viene, señores, ¿qué es lo que hace Alexis? Establece un mecanismo, porque si no, va en cada uno. A mí me parece. ¿Se dan cuenta? A mí me parece. Y en el a mí me parece, señores, se desarrolla el kemimportismo. ¿Qué cosa es el kemimportismo jurídico? El dejar de lado la norma, el dejar de lado los principios, el dejar de lado la jurisprudencia vinculante y hacer lo que me parece. No porque yo tengo discrecionalidad. Todos tenemos discrecionalidad, señor. Usted ha juramentado por la ley y por la constitución. Por lo tanto, debe resolver eso. Y entonces, señores, ahí es donde vemos. Con ese que me importismo, con esos señores de a mí me parece, señores, vemos que jueces supuestamente de garantía dan prisiones preventivas en treinta y seis meses, pide. Luego se debe la operación y le dan convalescencia con restricción. Ahí se nota el que me importismo. Porque, señores, no es que la reduzcan a treinta, a veinticuatro. Oye, está bien, puede eludir la acción de la justicia, pero aquí, no, no, no, no. Van de un extremo al otro. Van de un extremo al otro. Ahí viene, señor. Entonces, será esta situación. El día miércoles, doctores, que tenemos clases, el día miércoles vamos a analizar, que tenemos teoría de esto, vamos a analizar una última sentencia del Tribunal Constitucional, señor. Un caso que nunca debió llegar al Tribunal Constitucional. Porque señores, fue rechazado en el juzgado constitucional. Y ahí viene el nuevo Código Procesal Constitucional. Y el nuevo Código Procesal te dice prohibido el rechazo liminar de la demanda. Llega a la sala constitucional y lo rechaza liminarmente. La primera sala constitucional de Lima lo rechaza liminarmente. Oye, el código te está prohibiendo. Listo, señor. Si hubiera leído el código, señores, hubieran abajo, oye, mira, como ya cambió la norma, tienes que admitirlo y tienes que verlo y tienes que dar una decisión. Nunca debió llegar al tribunal. Llegó al tribunal. Allá no hay razonamiento y no hay argumentación. Allá hay prevaricato, allá hay ignorancia. Bien. Acá no, doctor. Acá muy bien. ¿Qué derecho? Porque en esta situación, entonces, ¿qué hace Alexi? Alexi determina tres pasos. Para quitarle, doctores, no quitarle, es imposible quitarle, pero sí reducirle el grado de subjetivismo, el grado de discrecionalidad, el grado de que a mí me parece que, no me gusta que. Primero, la idoneidad de la medida. Tiene que ser la mejor. Sí, es la mejor. Según el grado de la necesidad. Oye, no, no puede haber alguna otra medida alternativa. Y por último, muy bien. Es idónea, es necesaria, lo menos posible afecta el derecho. La proporcionalidad. La proporcionalidad. Miren, doctores, qué importantes, qué importantes determinar esto. En el caso Magali Medina, Mónica Daro, vieron, señores, si la afirmación era así, la afirmación es idónea. No había. ¿Cómo demuestras tú esto? ¿De qué otra forma? ¿De qué otra forma? Que porque ingresan tú vas a suponer, pero nunca fue proporcional, porque si el propósito es declarar la práctica de prostitución clandestina, entonces no tienes por qué pasarla en vivo. Tienes que entregarle la prueba al Ministerio Público. Entonces, doctores, crea este mecanismo que se establece, ¿no? Pero para ello, doctores, tienen que darse dos condiciones. Número uno, número uno, el que tú no tengas un prejuicio. Porque si tienes un prejuicio, me da lo mismo. Te va a parecer idóneo, necesario, pero por ejemplo, tienes que tener un total desapego con esto. Número uno. Y número dos, número dos, el segundo, doctores, es realmente hacerlo. Ver las alternativas. Por ejemplo, doctores, en el tema del muro de la vergüenza, no pasó el test de necesidad. Ah, ¿qué pasa? Ah, tú tienes que, sí, ¿no? Que del otro lado, ¿no? Viene, viene gente, viene gente malandra, ¿no? Del otro lado, ¿no? Mientras acá, pues, este, estamos hablando de que nos encontramos allá en el Parque del Retiro en Madrid, ¿no? Acá viene, acá viene gente barrio, entonces, ah, no, pero ¿por qué no, no establecieron controles cada cierto tiempo? No establecen apoyo de la Policía Nacional, porque no establecen fronteras vivas, entonces no era necesario hacer ese muro. Miren, doctores, qué importante resulta esto. El miércoles seguramente que, doctores, nos encontramos, vamos a poder ampliar. Por lo tanto, doctores, acá, ahora sí, ahora sí, ¿qué me dicen? Son normas, por lo tanto, chao precedente, que ordenan que algo sea realizado en la mayor medida posible. De acuerdo. Eso, señores, se llama principios. La respuesta es la letra C. Bien.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5782.56,
+        "end": 6427.55
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "14": {
+      "keySlide": 29,
+      "transcript": "Pregunta 14, doctores. No es una característica de todo ordenamiento jurídico. Doctores, aquí, por ejemplo, ya tú primero, para solamente una línea, no es una característica de un ordenamiento jurídico. Inmediatamente, doctores, ponderación. La ponderación, doctores, no es una característica del ordenamiento jurídico. La ponderación, doctores, es un mecanismo jurisprudencial para poder resolver un conflicto entre derechos fundamentales. No es la característica de un ordenamiento jurídico, todo lo contrario, el ordenamiento jurídico tiene que ser claro, tiene que ser previsible, pero, sin embargo, doctores, no desaprovechemos la ocasión de poder ver las características de un ordenamiento jurídico, las características del ordenamiento jurídico son cinco, unidad, plenitud, coherencia, validez, vigencia, unidad, plenitud, coherencia, validez, vigencia, de acuerdo, la unidad, doctor. Todo un ordenamiento jurídico, doctores, tiene que estar sincronizado, no puede haber nada ajeno. Lo que hemos colocado aquí, doctores, lo que hemos colocado acá, no es su definición, cuidado, es su patología, es su enfermedad. Creo que es fácil poder recordar, ¿verdad?, o poder reconocer unidad, plenitud, coherencia, validez, vigencia. Entonces, doctores, ¿para qué definirlo? Mejor colocamos su patología. ¿Cuál es la patología de la unidad del ordenamiento jurídico en el Perú? La jurisprudencia de la Corte Interamericana de Derechos Humanos. En su reciente modificación del 5 de noviembre del año pasado, el artículo 8º del título preliminar del Código Procesal Constitucional dice que solamente se van a utilizar para interpretar en el Perú las sentencias de la Corte Interamericana de Derechos Humanos, donde el Perú ha sido parte. No hay una unidad. No hay una unidad. Porque mientras la Constitución, en su cuarta disposición final y transitoria, me dice que se interprete de acuerdo a los tratados de derechos humanos, y obviamente los tratados implica también todo el sistema, su jurisprudencia y todo ello, ¿correcto? Mientras la jurisprudencia del Tribunal Constitucional utiliza la jurisprudencia de la Corte de casos que no tienen que ver con el Perú, que el Perú no ha sido parte. Mientras, doctores, los jueces supremos, apenas un juez extraviado, un juez incompetente, señores, juez supremo de investigación preparatoria del año 2019, doctores, le levantó el secreto de las comunicaciones, doctores, sin ningún motivo, a los jueces supremos. La sala plena de la Corte Suprema sacó un comunicado diciendo que, según la sentencia Escher versus Brasil de la Corte Interamericana, o sea, la Corte Suprema, sus jueces para defenderse utilizan una sentencia de la Corte en la que el Perú no ha sido parte. Sin embargo, el Código Procesal Constitucional dice no, solamente es intermedio. Allí es la falta de unidad. Allí es la falta de unidad. Plenitud. ¿Qué cosa es la plenitud? Que todo esté regulado en el ordenamiento jurídico, que todo. Tú encuentras respuesta a todo. Y, doctores, claro, Kelsen, en su tiempo, soñaba con eso. Correcto. Kelsen, en su tiempo, soñaba con eso. Pero, doctores, no, no, no, no, no es posible. Menos ahora. Entonces, hay dos, dos patologías, dos vicios que tiene la plenitud. Uno de ellos son las lagunas. Es decir, doctores, hay normas, pero la norma no es del todo completa. ¿De acuerdo? No es del todo completa. ¿De acuerdo? Y hay vacío. En los vacíos ya no hay norma. ¿De acuerdo? Mientras en la laguna hay norma, pero no establece la situación, entonces, doctores, hay insuficiencia normativa. En el vacío no hay nada. En el vacío hay inexistencia normativa, que puede ser tanto en la ley como en la constitución. Lo más grave es en la constitución. ¿De acuerdo? Cuando hay lagunas constitucionales. Por ejemplo, doctores, en el ámbito del Tratado de los Derechos Humanos, lo ponen la cuarta disposición final y transitoria. Por Dios. Por Dios. Eso no debe estar ahí. Las disposiciones finales y transitorias son, doctores, para ver cómo va a ser el tránsito, cómo va a ser el paso de la Constitución del 79 a la Constitución del 93. ¿Qué va a pasar con las normas preconstitucionales? Si la Constitución es del 93, ¿qué va a pasar con el Código Civil del 84? ¿Qué va a pasar con el Código Penal del 91? ¿Qué va a pasar con el Código Procesal Civil del 92? Es para eso. ¿Cómo se va a hacer de la bicameralidad a la unicameralidad? Esas son las disposiciones finales y transitorias. Y hay vacíos. ¿Cuál es el vacío? La inconstitucionalidad por omisión. No está regulada la inconstitucionalidad por omisión. La Constitución da determinadas órdenes y no se cumplen. Dice que la elección de magistrados del Tribunal Constitucional se hace cada cinco años. El último Tribunal Constitucional estuvo más de ocho años. Ocho años. Eso es inconstitucional. Lo mismo con la elección del defensor del pueblo. Entonces, señores, ahí es donde vienen lagunas y vacíos. Estos son patologías de la fe. Coherencia. ¿Coherencia qué cosa, doctor? Que todas las piezas calcen. Que haya, doctores, que haya una sincronía, que haya una armonía, que haya una coherencia. ¿Cuáles son sus patologías? Las antinomias, cuando hay dos normas que chocan. Entonces, doctores, para resolver las antinomias hay dos mecanismos, cuidado, cuidado, que no sea que por una pregunta te quedes en el examen. Una, que es, señores, los tres pasos, ¿no? Yo tengo aquí una norma, yo tengo acá el Código Procesal Constitucional que me dice que no puedo utilizar el tema de sentencias de la Corte de las que el Perú no ha sido parte, y tengo acá la Constitución, con todo su bloque de constitucionalidad, con toda la jurisprudencia de la Corte Interamericana, donde el Tribunal lo aplica. Señores, ¿cuál predomina? ¿Constitución o Código? Constitución. Chao, listo. Número uno, jerarquía. ¿Pero qué pasa si las dos normas son de la misma jerarquía? ¿Qué pasa, doctores, si el Código Civil me dice que la deuda, en un contrato mutuo, prescribe a los diez años, y la Ley de Títulos Valores me dice a los tres años? Ah, pero el Código Civil es la norma general y la Ley de Títulos Valores es la norma especial. Predomina la norma especial. Por eso, cuando hay un contrato en voto, pero con un título valor, no hay que esperar años. Prescribe a los tres. No, las dos son normas de la misma jerarquía y son normas de la misma especialidad. Entonces, predomina la temporalidad. La ley más reciente predomina sobre la ley anterior. ¿Cuándo me sirve jerarquía, especialidad, temporalidad? Cuando las leyes son de la misma naturaleza, cuando las normas son de la misma naturaleza. Pero, ¿qué pasa si el Congreso establece una normatividad sobre los centros históricos, sobre la plaza de armas, que dice que todas deben ser peatonales, como lo dicen Arequipa, como lo dicen Puno, verdad, peatonales. Y señores, salió una ordenanza municipal, dice, no, no, no, va a seguir habiendo pista, acá llegan los buses, por eso pagan su impuesto y todo, pero señores, te encuentras con doble, allí no hay jerarquía, porque son dos normas que son de distinta naturaleza, una que es la ley, que es de alcance general, y otra la ordenanza municipal, que es de alcance local. Entonces, allí, ¿qué cosa determina? La competencia. ¿Quién es competente para regular eso? A veces, como en el caso de, de, de, de las zonas rígidas y todo esto que tiene que ver con tránsito, competente es la municipalidad, pero no hay distrito en Lima, no hay distrito en Lima que tú no vayas a una tiendecita, a una botica y tenga ahí, ¿no? Por esta ordenanza municipal está prohibida la discriminación en este local. ¿Y en el distrito de tal? No señor, el tema de la discriminación no lo regula la municipalidad, está regulado a nivel nacional, no le corresponde, eso es antitécnico, pero que dada la circunstancia puede ser, sirve para un reforzamiento, suma seguro que suma, lo que estoy diciendo es que no es su competencia, ¿bien? Pues miren, doctores, cómo se va, la validez. Ah, doctores, toda norma, a ver, una norma válida, toda norma válida está vigente, pero no toda norma vigente es válida, ¿correcto? Cuando se entabla una demanda de inconstitucionalidad contra una ley, esa ley es porque está vigente, y luego se declara fundada la demanda, se produce esto. Entonces, la validez, ¿cómo se puede, digamos, si uno encuentra alguna normalidad, puede ser inválido por la forma o por el fondo? Inválido por la forma, el procedimiento no fuera adecuado. Inválido por el fondo, colisiona con un derecho fundamental o con un valor constitucional. Y la vigencia, ¿hasta dónde dura una norma? Depende. Puede haber la derogación o la abrogación. Y acá, doctores, quiero detenerme. En derogación abrogación. Porque, doctores, el término que utilizamos todos es derogación. El diario oficial en el peruano, doctores, jamás utiliza abrogación. Entonces, doctores, ¿qué es lo que yo, qué es lo que Gacal recomienda? Que veas la pregunta. Si en la pregunta tú ves que te hablan de derogación y abrogación, ¡ah!, quien ha hecho la pregunta sabe la diferencia. Pero si tú encuentras solamente derogación, listo, hazle cuenta que no existe abrogación, ¿de acuerdo? La derogación, doctores, es la eliminación parcial de una norma. La abrogación es la eliminación total de una norma. Por lo tanto, la derogación es lo que pasa con el Código Civil, con la parte referida a la capacidad, se ha eliminado una serie de artículos, ya el Código Civil ha sido derogado, técnicamente ha sido derogado. Ahora, tú esto lo dices, te tiran de loco, como que ha sido derogado, si sigue vigente, no, ha sido abrogado. ¿Cuál ha sido abrogado? El Código de Procedimientos Penales de 1940, ese ha sido abrogado, porque ha sido eliminado de manera total. Pero repito, no te compliques la vida, porque al igual que nos encontramos, señores, en procesos donde nosotros sabemos más que quien va a decidir o quien lo mismo pasa en el examen. Puede ser que tú sepas, estés sobrecalificado, sepas más que quién hace el examen. Es posible. Entonces, ni conozca derogación, o considere que, perdón, que ni conozca abrogación, o que considere que son sinónimos. Si tú ves solo derogación, listo, derogación equivale a la eliminación total y parcial. O sea, derogación comprende abrogación, porque lo tildan como sinónimo. Pero si tú ves a los dos, listo, quiere decir que aquella persona sí tiene la diferencia. Lo mismo con modificación y sustitución. Lo que es en derogación y abrogación era eliminar la norma, acá es cambiar la norma. En la modificación el cambio es parcial. En la sustitución el cambio es total. En el Código Procesal Civil, el artículo 625 regulaba la medida cautelar de una forma. Y luego, señores, sigue el artículo 625, pero no le sobrevivió ni una letra. Todo el contenido fue cambiado. Eso se llama sustitución. En cambio, cuando en el Código Penal simplemente le aumentan la pena, sigue el mismo supuesto derecho, pero le aumentan la pena, ahí es modificación. Y luego, doctores, en la vigencia también es muy importante conocer la norma de consuetudo y de desuetudo. Consuetudo viene de costumbre y desuetudo viene de desuso. Consuetudo y desuetudo, consuetudo, es decir, cuando una costumbre, señores, ya se ha vuelto derecho, fuente del derecho, y la desuetudo es cuando una norma estricta, una norma formal, ya entró en desuso. El Consejo de Familia en el Código Civil, los esponsales en el Libro de Familia del mismo Código Civil, qué cosa, eso es desuetudo, nadie lo usa. Pero siguen vigentes, siguen vigentes, correcto, no hay de lo, no hay que, la norma es abrogada por el desuso, no. ¿Vamos bien? Entonces, doctores, qué importante es. Acá, entonces, la respuesta era la ponderación en la 14. Listo, y aquí están las cinco características del ordenamiento jurídico. Llegamos a la 20 y respondemos las preguntas. Ah, mira acá, doctora, una pregunta totalmente de doctrina. Ricardo Guastini dice que para que un Estado, para que se diga que un Estado está constitucionalizado,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6427.12,
+        "end": 7368.9
+      },
+      "conflict": {
+        "key": [
+          "D",
+          "C"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "15": {
+      "keySlide": 29,
+      "transcript": "como sabemos, tiene estas siete características. Su constitución es rígida, o sea, no se puede modificar así nada más. Se requiere una mayoría sobrecalificada o se requiere referéndum. Número dos, existe la garantía jurisdiccional de la Constitución. ¿Qué cosa es esto? Que hay control difuso o control concentrado o control difuso y control concentrado. Tercero, la fuerza vinculante de la Constitución. La Constitución es obligatoria. Cuatro, la sobreinterpretación del texto constitucional. ¿Qué cosa es la sobreinterpretación? Cuando el Tribunal Constitucional, al interpretar la Constitución, crea verdaderas normas. O sea, la labor pasa a ser una norma nomogenética, nomonorma, génesis formación, la labor nomogenética del tribunal, por ejemplo, los precedentes, por ejemplo, la creación del estado de cosas inconstitucional, por ejemplo, la creación de la conversión de los procesos de un habeas corpus en amparo, eso es sobreinterpretación constitucional. Aplicación directa de las normas constitucionales también, no es que, ah, no, todavía falta la ley, no, directamente. Seis, la interpretación conforme a la constitución, cuando tú le dices, tú, la ley, ah, no, esta ley va contra la constitución, no, a esa ley lo que tienes que buscar es conservarla, protegerla, y entonces hay la interpretación conforme a la constitución. Tienes que buscar, tienes que hacer acrobacias interpretativas para poder lograrlo. Y por último, la influencia de la constitución sobre las relaciones políticas. De eso tenemos una sobredosis. En conclusión, el derecho peruano está constitucionalizado. La respuesta a la letra B. Bien, ya lo tienen doctores. Seguimos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7368.68,
+        "end": 7478.7
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 29,
+      "transcript": "Pregunta número 16. Esta, doctores, esta constitucionalización del derecho se basó en esto, en lo que se llama, en realidad esta es una doctrina alemana. Lo que pasa es que esta frase es del constitucionalista brasileño Luis Bajoso, ¿de acuerdo?, que en su momento fue juez supremo de Brasil. ¿Qué pasa, doctores?, el Supremo Tribunal Federal, es decir, el de Justicia Federal para todo Brasil. ¿De acuerdo?, porque luego cada estado tiene también su Corte Suprema. Pero la Suprema, esto de ahí, los once, los que están en Brasilia, son nueve, son jueces de carrera. ¿Correcto?, que la han remado, que han venido desde abajo. El diez es un juez especializado que por sus méritos saltó allá. Cuando tú tienes jueces que son notados, no estoy hablando de faranduleros o que meten a la gente a la cárcel por gusto, no, no, no, no, señor, jueces en serio, especializados, que doctores con sus fallos van creando doctrina, claro, todavía no vinculante, que hacen verdadero razonamiento político, aún sin ser jurisprudencia, aquellos que resuelven y la sala se lo confirma, cuando llega eso, escogen a uno. De frente a ser supremo del salto. Y luego, las OAB, los colegios de abogados de Brasil, eligen a uno. Señores, Luis Bajoso fue uno de ellos. ¿De acuerdo? Y él simplemente lo que hace, lo que pasa es que, doctores, el derecho brasileño tiene más formación europea que esta. El brasileño, el argentino, el uruguayo tiene más formación, porque al estar de cara al atlántico, los posgrados, las especializaciones en Europa, son mucho más fáciles, son mucho más frecuentes. Nosotros no. Colombia, estamos de espaldas. Colombia tiene, porque Kelsen visitó Colombia. Hans Kelsen estuvo en Bogotá, y el hecho de que Kelsen estuviera en Bogotá giró todo un desarrollo. Por eso es que ustedes ven que los colombianos, al igual que en la música, señores, están tres, cuatro escalones por encima de nosotros. Pero en realidad, doctores, esta es una doctrina alemana, la doctrina del efecto expansivo de las normas constitucionales. Es decir, no solamente se quedan en la constitución, sino que además se extienden a todo el ordenamiento jurídico. La fuerza y radiación. La fuerza y radiación. Bien, doctores. Pero acá esta frase. Por lo tanto, la constitucionalización del derecho, doctores, la respuesta, la letra, la letra",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7478.72,
+        "end": 7655.2
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 29,
+      "transcript": "La número 17 ya son preguntas más cortas. Por eso vamos más rápido, doctores. No, no es que por ahí veo. Oye, Guido, estás corriendo por terminar a la una. Al contrario, señores, al contrario. Aquí el sentido del simulacro es, doctores, que quede. Pero son preguntas mucho más, mucho más simples, ¿verdad? Dice, la constitución es considerada fuente suprema puesto que, ajá. Entonces, doctores, yo no es que tenga que encontrar, doctores, la correcta y las demás sean incorrectas, no. Puede ser, doctores, miren qué dice, más de una corresponde. Por eso el simulacro, ¿qué es lo que te tiene que dar? Te tiene que dar el simulacro, una visión panorámica. No todo, señores, no todo. Si tú te dedicarías al negocio de la crianza, alimentación, transporte de ganado porcino, probablemente, probablemente, tu deber nada más. Sabes cuántos hay, sabes de qué raza son, sabes si están gordos o están flacos, si esa gordura es sinónimo de... Como cualquier conocedor, como cualquier conocedor. A mí, o mi viejo, señores, desde niño íbamos al segundo Aranda Torres de Huacho a ver a La Palma, y cuando venía una contratación solamente de la forma en que se paraba en la cancha, mi viejo sacaba si era bueno o era malo. Conocedor, fútbol. Entonces, señores, lo mismo, ¿verdad? Te escucha, oye, le está fallando tal, el taxista, oiga, le está fallando tal, del oído. Así tienes que ser tú para lo profesional. Desde que te viene la pregunta, ya le das una mirada. Más de una corresponde. Ah, ah. Listo. ¿Y qué me piden? La constitución es considerada fuente suprema. ¿Por qué fuente suprema? A ver, la letra A. Crea órganos de producción normativa, claro. La constitución crea el ejecutivo, que puede dar decreto legislativo, que puede dar decreto de urgencia. Crea legislativo, que puede dar ley orgánica. Perfecto, la letra A. ¿Pero qué va a hacer, doctores, el apurado, el ansioso? Porque todos vamos a estar ansiosos y apurados. Pero cuando tienes práctica, respiras ante A, marca A. Y no he leído la B. La B. Otorga competencias materiales. Te dice, oye, Ministerio Público, tú haces esto. Oye, Tribunal Constitucional, tú haces esto. Contraloría, también es esto. Listo. La respuesta es la letra D. No me interesa la letra C. Si tú tienes dos y me dices más de una, corresponde. Listo. Pero tienes que estar convencido. Ahora, si te queda tiempo, porque te va a quedar tiempo, verifica, si dice, determina los procedimientos para la elaboración normativa. Me dice, oye, la ley orgánica tiene que ser la mitad más uno. Oye, la ley de reforma constitucional tiene que ser los dos telos y yo más uno. Si logras solo la mitad más uno, te vas a referir. Listo, también. Fíjense, doctores, debía ser todas corresponden. Pero más de una está bien, porque más de una no es dos, solamente. Más de una también es tres. Pero miren el grado que te ponen conmigo. Bien, doctores, la 17, entonces, la letra E. Tomen nota, doctores, tomen nota. Por eso es la fuente suprema. No hay otra norma que tenga estas tres posibilidades.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7655.2,
+        "end": 7892.73
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 29,
+      "transcript": "18, los decretos, leyes. Uy, ahí sí, doctores. Los decretos, leyes, ni siquiera debieran estar, doctores, en la argumentación jurídica y menos en el derecho constitucional. No debieran estar. ¿Saben por qué, doctores? ¿Saben por qué? Porque nacen en un gobierno de facto. Nacen en un gobierno espurio. Nacen en un golpe de Estado. Y entonces, ¿por qué están vigentes algunos decretos y por qué están? Aquí tenemos la explicación. Miren, ahí está. Ahí está, señor. Ahí está. Esto es lo que hace acá el doctor. Ya, ahí está. Miren, lo primero, son normas de origen, ya dijimos. Y doctores, en el solo nombre ya se representa la concentración del poder. Porque mira, mira, yo regreso, yo regreso, regreso y encuentro, y encuentro mi pirámide. Y, doctores, las leyes y los decretos, los decretos los da el Ejecutivo, todo tipo de decreto lo da el Ejecutivo, y la ley lo da el Legislativo, entonces, si yo a esto lo llamo decreto-ley, el decreto es del Ejecutivo, la ley es del Legislativo, en el nombre, ya me están diciendo que ha concentrado todo el poder. El Poder Ejecutivo y el Poder Legislativo. Ahora, señores, son normas que se dan de facto sin arma, son normas que surten efecto jurídico seguro, pero hay tres teorías para su validez. La primera, los puristas, aquellos que dicen que el golpe de Estado está aquí abajo, y entonces, señores, como el golpe de Estado es poco frecuente, dicen, todas las normas que hicieron el Dehogadas totalmente, eso tú puedes hacer en el Perú muy difícilmente. Recuerden, doctores, recuerden, doctores, que cuando se da golpe de Estado, el primero que es consciente, que no tiene legitimidad jurídica, es el que da golpe de Estado, Julio César, Napoleón, es el primero que se da cuenta que no tiene legitimidad jurídica. Al contrario, rompe el orden jurídico. ¿Y qué es lo que hace, doctores? Busca tener legitimidad social. Por eso, Julio César se hace dictador luego de conquistar las Galias. Señores, ¿quién le iba a decir no? Por eso, Napoleón, señores, se hace, da el golpe de estado del 18 de Brumario, que pone fin a la Revolución Francesa, y comienza la era napoleónica del 18 de febrero de 1860. ¿Y quién le iba a decir no? Por eso, Napoleón, señores, se hace, da el golpe de estado del 18 de Brumario, que pone fin a la Revolución Francesa, y comienza la era napoleónica del 18 de febrero de 1860. ¿Y quién le iba a decir no? Se hace, da el golpe de estado del 18 de Brumario que pone fin a la revolución francesa y comienza la era napoleónica después de ganar 18 batallas consecutivas en Italia. Por eso hay en París, en el Hospital de los Invarios, solamente hay con la Torre Eiffel. ¡No! Vete al Hospital de París, vete al Hospital de los Imbugnios donde está la tumba de Napoleón. Y ahí vas a ver su tumba y alrededor una serie de nombres. Son los nombres de las batallas que ganó en Italia. Rímoli, Árcoli, las batallas gloriosas. Esas batallas que salvaron a Francia. le va a decir no a Napoleón? El único que decía no era la bella Josefina. Y señores, acá, Odria, Velasco, en Chile, Pinochet. ¿Se han dado cuenta que hay gente que extraña a los dictadores? ¿Nos dio esto? ¿Tuvimos esto? ¿Tuvimos esto? Entonces, señores, anda a ver aquí en el Perú si ha dado un decreto que desfavorece a los más necesitados o a un grueso sector, y a ver, anda, derógalo. El mensaje es, mejor estábamos con la dictadura. Entonces, en otros países no derogan, evalúan. ¿Cuál se queda? ¿Cuál se va? Son países serios, donde el legislador lo primero que hace es evaluar. No, tampoco. En el Perú lo que hay es la teoría de la continuidad. O sea, el decreto ley continúa vigente. Ojo, Guido, pero es inconstitucional. Claro, es inconstitucional por la forma, porque no ha seguido, no ha seguido ese decreto su formación como tenía que dar. Pero desde el momento que abrazamos la teoría de la continuidad, lo estás convalidando. Por lo tanto, un decreto ley, la única forma que tú declares su invalidez es con la inconstitucionalidad por el Fondo. Que plantees una demanda de inconstitucionalidad y no vas a evaluar la forma. Pues si fue una dictadura, lo que vas a evaluar es el tema referente al Fondo. Entonces, ahora sí, cuando tienes acá, pregúntalo al número 18, los decretos leyes vigentes. Deben ser consideradas normas inválidas por su origen, no. Válidas mientras no exista una declaración inconstitucional, es así. Normas carentes, defectos, no. Normas vigentes y válidas siempre y cuando hayan sido revisadas, no. Esta de acá, por la teoría de la continuidad. La 18, doctores, la letra B. La 18, la letra B. Bien, seguimos, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7893.21,
+        "end": 8229.96
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 29,
+      "transcript": "19, 19, ajá, miren, doctores. Ahora, cada vez y sobre todo, doctores, cuando nos dedicamos a la defensa o somos procuradores o jueces o fiscales, cada vez es más la norma en sí la interpretación. Y nos vamos alejando un poquito de este tema de las teorías, ya que hay cuatro teorías y tienes tú que enganchar como una de ellas. Tienes cuatro teorías y tienes tú ahí que ver. Entonces, doctores, hay el realismo, hay la sociológica, hay el positivismo y hay el derecho histórico, ¿correcto? Entonces, doctores, no comiences tú sin antes analizar y ver cuál es de estos. A ver, señor, el tema histórico me tiene que decir algo, me tiene que decir algo del tiempo, me tiene que decir algo del pasado, ¿correcto? Y el tema, a ver, sociológico, uy, más difícil, realismo, jodido. Entonces yo agarro y digo, vale, a ver, y el positivismo, pues, ¿qué dicen? O sea, el positivismo me tiene que, él me tiene que señalar que la norma, ¿no?, la norma, o sea, tiene que estar esto, reconocido en la norma, tiene que estar previamente en la ley. Y con esas armas me voy, ¿de acuerdo? Porque, doctores, si entramos a ver a cuál es, no, ya nos van ampliando, ya nos va, nos va complicando la cosa. Porque van leyendo otras cosas. A ver, entonces, si yo tengo que ver con el tema del derecho histórico, dice, uno, el derecho positivo es el reflejo de la evolución del pueblo. Aquí está. ¿Podría apostar, doctores? Podría, no está tan claro. Uno con D. Digo, ya las otras no sé más. Listo, apuesta. Uno con D, la respuesta es la letra C. No hay otra, uno con D. Pero si tú te llevas algo más, es el derecho positivo, ¿correcto?, el positivismo jurídico, la La 4 dice, no existe más derecho que aquel producido por el legislador. El derecho está reunido y sistematizado en un ordenamiento vigente y variable en cada sociedad. Listo, esto es, 4C. Sea por uno D, o sea por 4C, o sea por ambas, la respuesta es la misma. La sociología, doctores, tiene que ver con el comportamiento. Te dice, oye, mira, ¿sabes qué? De nada vale que tu norma diga esto cuando en realidad se produce esto. Es la realidad. ¿Qué? ¿Necesitas un pasaporte? ¿Desde cuándo estás entrando todos los días después de tu trabajo a buscar una cita? ¿Desde cuándo? ¿Desde septiembre del año pasado? Ah, sigue, va a pasar el tiempo y no. Pero si tú a alguien de una agencia de viaje, oye, ¿cómo puedo hacer? Te va a decir que pagando 200 soles te van a dar una cita. Es nuestra realidad, señores. Es nuestra realidad. Es. Tú tienes que hacer un derecho de acuerdo a tu realidad. Con el respeto que, doctores, seguramente aprenderán y lograrán. Hay viajes a Tailandia, hay viajes a Singapur, de nuestras más altas. ¿Qué tiene que ver eso con nuestra realidad? Esa es la teoría, doctores, la teoría sociológica. Y, por último, el realismo es decir, doctores, lo que aparece en la letra A es una ordenación de la razón, lo que menos se puede entender, que es lo que se da en Estados Unidos. La respuesta, entonces, es la letra C. La letra C. Enfoca.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 8229.96,
+        "end": 8505.56
+      },
+      "pdfNote": "a) IC – IID – IIIB – IVA. b) IB – IIC – IIIA – IVD. c) ID – IIB – IIIA – IVC. d) IC – IIA – IIID – IVB.",
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 29,
+      "transcript": "Según Haar, ¿qué cosa es la textura abierta? Y esto está, doctores, en el valutario, claramente. ¿Qué es la textura? Doctores, que no hay normas que tú puedas darle una interpretación exacta. Porque siempre van a existir algunas situaciones, si no es en el texto, al momento de la interpretación, ¿sí?, al momento de la interpretación. Doctores, en la semana, esto ha levantado una gran probabilidad, esta no, la semana anterior. Rafael Nadal, el más grande deportista español de todos los tiempos, de todos los tiempos. Ni Iniesta, ni Xavi, ni Fernando Alonso en la Fórmula 1, nadie. Señores como Rafael Nadal. La Universidad de Salamanca, la más antigua de España, la más antigua de España, la de Fray Luis de León, ¿se acuerdan? Este literato que fue encarcelado y después de cinco años, cuando estaba el auditorio lleno para esperar lo que iba a despotricar contra sus enemigos, que lo habían, este, contra esta gente llena de maldad, porque siempre han existido los Richard, los Domingo, los Gustavo, siempre han existido. Señores, cuando llega eso, sigue su cátedra como si la última lección la había dado el día anterior y su frase, como decíamos ayer, y continuó y no dijo absolutamente nada contra los que lo habían sometido cinco años a la mazmorra. Esa es la Universidad de Salamanca. La Universidad de Salamanca le otorgó a Rafael Nadal el doctorado honoris causa. No es este de acá. Esta fuente es de otro. El doctorado honoris causa. Señores, para dar el doctorado honoris causa, la norma dice mayoría calificada. La mitad más uno de los doctores del claustro. Pero doctores, eso está en la norma. En realidad, el doctorado no les causa, no le tiene que dudar, nadie tiene que dudar. Podrán haber una, dos oposiciones, siempre algunos enfermitos por ahí, ¿verdad? Tiene que haber o alguien que se abstenga. El doctorado no les causa, señores, ¿quién va a dudarlo? Señores, ¿saben cuántos se pusieron? Noventa y un. Noventa y un doctores de la Universidad de Salamanca se pusieron. El treinta y cuatro por ciento. Entonces, señores, ojo. Y ustedes revisan para dar el doctorado honoris causa. Y entonces, los que están a favor te dicen, oye, este hombre es ejemplo de disciplina, de profesionalismo. Jamás se le vio arrojar y romper la raqueta. Ahora tú ves a Carlitos Alcaraz, ves a Esberés, ves a Sinner. Veinte, veintiún años, millonarios, rompen la raqueta cuando no, no, no, no. Jamás le vas a ver una, jamás le vas a ver una, una, una, una grosería soltada al aire o contra el árbitro. Nunca. Nunca. Y entonces dicen, ¿cómo es un ejemplo de valores para la educación? Dicen, señores, ¿qué dice el treinta y cuatro por ciento al leer la misma norma? Oigan, señores, número uno, ¿dónde está el académico? ¿Dónde está el académico? ¿Dónde está lo académico? Este señor tiene la secundaria completa. ¿Dónde está lo académico? ¿Cómo le vas a dar el doctorado si no tiene nada académico? Y el doctor de educación te dice, no, pero, ¿cuántos académicos hay? Y los valoran. Otro requisito, tener un vínculo con la universidad. Ni conocer dónde queda la Universidad de Salamanca. Miren, doctores, ¿cómo no hay un consenso para eso? A eso se refería Haar. Haar te dice, por más que tú tengas una norma, siempre va a tener una textura abierta. ¿Qué cosa es la existencia de una zona de penumbra en las normas jurídicas? La respuesta es la letra D. Hoy hemos visto, doctores, a Haar, que este es su principal aporte, a Dworkin, con reglas y principios, y a Lexi. ¡A Lexi! Tiene a las personas asesoría de tesis. ¡Doctor Díaz! ¿Y qué dice Alexis? ¡A Lexi! ¡Por Dios! ¡Da dolor de oído! ¡A Lexi! Y, doctores, los tres son los filósofos del derecho que mayor relevancia tienen respecto a reglas y principios y a ese avance. Vamos bien. Antes de pasar a la número veintiuno, doctores, vamos con las preguntas, vamos con las preguntas acá. Bien, seguimos, seguimos, doctores. Vamos a ver acá, a sus siete preguntas, vamos a ver acá, vamos a ver. Diferencia entre derogación, pensé que la había hecho, pensé que la había hecho, de nuevo doctores, voy a volver al cuadro, voy a volver al cuadro, doctor Flores, y ahí le doy. Ah, muy bien, la pregunta de la doctora Elena, quería escucharle que el Código Procesal Constitucional es ley orgánica. Escuchó bien, doctora, así es. Doctora, ¿por qué es ley orgánica? Si usted se da cuenta, el Código Civil, el Código Procesal Civil, el Código Civil, el Código Penal, el Código Procesal Penal, son decretos legislativos. Es decir, el Congreso le dio facultad al Ejecutivo, le dio facultad al Ejecutivo para que haga esa norma. Imagínese si a estos congresistas les vamos a dar que nos hagan un código. Entonces, ¿qué hace el Ejecutivo? El Ejecutivo lo que hace es convocar doctores a un grupo de especialistas, también hay especialistas entre comillas, que se hacen, y doctores preparan una norma. Por eso, eso es un código. En cambio, cuando tiene que ver con derechos fundamentales, doctora, tiene que ser ley orgánica. El Código Procesal Constitucional, para su aprobación, necesita la mitad más uno. Sí, o sea, se llama Código Procesal, porque no, no, el Código Procesal, doctora, no me indica el rango de la norma que le ha dado. Antes, doctora, antes, cuando los los congresos estaban principalmente formados por abogados, principalmente por abogados, recuerdan ustedes, ¿no?, legisladores y todo ello, los códigos procesales eran muchos por el Congreso. Lo que pasa, doctora, es que esto, esto ocurre, ¿qué pasa?, porque, este, los grandes juristas, no ingresaban al congreso, entonces, es por eso que se sacaba esto de acá, pero después, doctor, usted revisa la biografía de los grandes juristas del siglo XIX, fueron ministros de justicia, fueron congresistas, rectores de San Marco, comienza, doctores, ahí todo, ¿no?, pero, no tiene, doctora, que ver, el que se llame código procesal, no tiene que ver con la naturaleza de su, de la ley que es. Doctor, si categoría y rango significan lo mismo. O sea, cuando decimos, no, rango de ley, rango de constitución, se puede decir, doctor Flores, que rango es el lenguaje coloquial. El nombre que le ha puesto el Tribunal Constitucional es categoría. ¿Ya? ¿Qué más tenemos, doctor? Ah, doctora Rosillo, ¿cómo está? Qué gusto, muchas gracias. La respuesta de la número 11, doctora, es la letra C, la letra C, la costumbre, la costumbre, ya, y muchas gracias por sus, muchas gracias por su palabra. Y con el doctor Zúñiga, ya, doctor, como siempre, Y con el doctor Zúñiga, ¿ya, doctor? Como siempre, el medio que tenemos, doctor, ¿de acuerdo? Para poder seguir adelante con ese gran tema. Muy bien. Y acá las diferencias me piden. A ver, doctores, permítanme, permítanme volver acá y nos vamos con la 21. Acá habíamos establecido. Esto es. Doctor. Van por pareja. Derogación y abrogación, ¿en qué se parecen? En que eliminan la norma. Modificación y sustitución, en que la norma cambia. Consuetudo, desuetudo. El consuetudo es la norma que no está escrita, se practica. El desuetudo es la norma que está escrita, pero que no se practica. En la derogación es la eliminación parcial de la norma. Te eliminaron un artículo, te eliminaron tres artículos. En cambio, la abrogación es la eliminación total de la norma, te eliminaron todo el código. La modificación es el cambio a un artículo. El artículo sigue vivo, pero se cambia. En cambio, en la sustitución queda el artículo, pero se modifica absolutamente todo. ¿De acuerdo? Sustitución. ¿Ya, doctor? Perfecto. Número 21, doctores. Vamos a ver. Número 21. Ajá. Vamos a ver con la número 21, doctores. Aquí. Normas autoaplicativas, normas heteroaplicativas, normas diferidas, normas progresivas, doctores. Aquí, yo sé que esto va a ser difícil que sea en la práctica, pero, doctores, imaginémonos que ya no nos queda tiempo. Imaginémonos que nos hemos quedado, doctores, por ahí atascados en alguna pregunta y no viene esto. No te da tiempo, ni de acción, ni de leer. Ya están recogiendo el examen. Correcto, no vas a, eres un profesional, no vas a estar como en el colegio, mochiloros, ahí todavía, miran el plan, no, no, no, tienes que entregar, pero te queda, te queda un último segundo. Y tú ves las alternativas. Las normas autoaplicativas son aquellas, señores, que apenas ingresan en vigor, surten todos sus efectos. Eso es autoaplicativa. Por eso, autoaplicativa. Depende de ella misma. Heteroaplicativa, no. Entra en vigor, todavía no surten sus efectos. Todavía no surten sus efectos. Siempre cuento esta anécdota, doctores, porque brindábamos cursos en Tacna, diplomados en Tacna. No, preparación era para el consejo en ese entonces, hasta Tacna. El año 2012, más o menos. Y señores, una vez el vuelo se retrasó, no salió temprano, llegué tarde, no, no, no, ni más dije. Entonces voy un día antes, voy en el vuelo del viernes a las tres de la tarde. Se gastará una noche de hotel, pero estoy puntual. Y señores, llego y como había, llegué el vuelo a eso, salí a las tres o a las dos y media, a las cuatro, como quiera que el presidente de la corte, que había contratado a Egacal, estaba ahí, oye Guido, por si acaso, me dice, va a entrar, va a venir aquí tal autoridad del presidente de la Corte Suprema y Tacna va a comenzar a implementarse la ley procesal del trabajo, estás invitado, me dice, y yo voy, pues no llego, me cambio el hotel, me pongo el traje, la corbata, así es, Y era una cosa, doctores, ¿por qué se lo cuento? Y nada más se implementará la ley, aplausos para acá. Leían otro artículo, aplausos nuevamente, otro artículo, aplausos, hasta que dijo, todo esto se realizará con el mismo presupuesto que se le tiene asignado. Ahí sí, señores, todo el mundo puso cara de casado, porque en realidad, señores, era una situación como, o sea, si no nos alcanza para lo que hacemos, ¿cómo vamos a implementar ese tema? Esa norma, por ejemplo, es una norma heteroaplicativa, porque depende del presupuesto o depende del reglamento. Esas son las normas heteroaplicativas. El Código Procesal Penal fue una norma heteroaplicativa. La Ley Procesal del Trabajo fue. Pero también se llaman diferidas, porque no es que ingresen ya, necesitan un plazo. Y también se llaman progresivas, porque van entrando por distritos judiciales. Entonces, doctores, si esta es la aplicativa, diferida y progresiva, ¿qué es la mínima? Si la respuesta es una sola, la respuesta es autoaplicativa. Marca la A, sin haber leído. Si ya no tienes tiempo, si ya te están diciendo, entrega su examen, doctor. ¿Queda claro? Y ahí está la definición de las normas autoaplicativas. Una vez que hay una norma autoaplicativa, tiene eficacia.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 8509.61,
+        "end": 9332.59
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "21": {
+      "keySlide": 29
+    },
+    "22": {
+      "keySlide": 29,
+      "transcript": "La 22. Otra vez ese testamento. Ya saben, ¿qué hago? Ordenamiento jurídico. Ajá. O sea, en este texto me tienen que hablar en general de leyes, de decreto, me tienen que hablar en general de criterios, ya está. Control constitucional, ajá, me tienen que hablar de control difuso, me tienen que hablar de control concentrado, correcto, ¿no?, o de control político. Poder constituyente, ah, entonces si esa es la respuesta me tiene que hablar de la creación de una constitución. Y por último, sistema constitucional, ah, me tiene que hablar del Poder Judicial y del Tribunal Constitucional. ¿Se dan cuenta, doctores? Entonces, yo ya sé, y cuando voy, me corrigen, por favor, doctores, pero yo no veo por ninguna parte la palabra Constitución. Si no veo la palabra Constitución, norma suprema. Por ninguna parte veo norma suprema. Por lo tanto, doctor, y si no me habla de la Constitución, ¿cómo va a ser control constitucional? ¿Cómo va a ser el Poder Constituyente, que es la madre de la Constitución? ¿Cómo va a ser el sistema constitucional? ¿Se dan cuenta? Por eso les digo, doctores, hay acá, yo sé, Guido me dice, está compuesto por una diversidad de disposiciones o normas producidas por fuente, y luego me habla de coherencia y me habla de criterio. ¿Es el ordenamiento jurídico correcto, doctores? Correcto, la respuesta es la A, y lo han hecho bien. Pero, doctores, no siempre va a ser así. No siempre, doctores, va a ser en las condiciones excepcionales. Puede que sea un tema que no lo domines, puede que sea un factor tiempo. Entonces, doctores, siempre hay mecanismos. Y ese es el sentido de los simulacros. La 22, doctores, la letra A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 9341.64,
+        "end": 9469.65
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "23": {
+      "keySlide": 29,
+      "transcript": "La 23, a ver, otra vez, ahora, señores. A ver, me dice, las disposiciones finales y transitorias son normas jurídicas. Me están hablando de la Constitución. La Constitución tiene disposiciones finales y transitorias. Y como yo soy un conocedor, como yo soy un conocedor, yo soy un egacalino, ya le he dado una mirada a todo. Y por lo tanto, arriba he leído ya Constitución. Y aquí me dice disposiciones finales y transitorias. Y luego me dice preámbulo, y también hay preámbulo de la Constitución. Normas preconstitucionales anteriores a la Constitución. Las incumplidas inconstitucionalidades por omisión están reguladas en el texto constitucional. No, porque ya vimos, doctores, que pueden haber vacíos constitucionales. Y el ejemplo de vacíos constitucionales fue la inconstitucionalidad por omisión. Por lo tanto, no está. Y aquí me dice que está regulada. ¡Fuera! Listo, doctores. Ya me quedé con tres alternativas. Pero ojo, doctores. La letra C me dice las normas preconstitucionales no tienen validez. Cuidado. O sea, vino la constitución del noventa y tres y no valía el Código Civil. Y no valía que bueno hubiera sido, cosa que así se anula el matrimonio. O señores, no valía el Código Penal. No, las normas preconstitucionales son normas constitucionalizadas, salvo, salvo que el texto me diga una cosa diferente, porque dice a partir de esta afirmación podemos colegir. Ese es el golpe de vista, doctor. Ese es el golpe de vista. Correcto. Chicas, las damas, cuando ven un varón, ¿qué debe? A esta edad, ya, en tu plenitud, en tu pride. Solamente la carita de idiota. No, no. Ya lo fotografía. Lo mismo los varones, doctor, los varones. Yo sé más de mujeres, doctores, que de derechos. De una mirada, oye, mira, sí, sí, pero mira esas uñas con hombro. Tienes que mirar en una sola, todo. Igual, tú ya viste constitución, a esta afirmación, ya está. Entonces, ya entras con ventaja, ahora sí podemos leer. ¿Qué dice? La constitución, en efecto, no es solo una norma, ¿eh? Una norma, sino en realidad un ordenamiento integrado por. Ajá. Entonces, inmediatamente allí comienzas, ¿verdad? Suena, señores, música clásica, concierto de Aranjuez, se te ilumina tu mente, miras al vacío y te recuerdas las clases de Gacal en la cual se vieron las cuatro partes que tiene una constitución. La constitución política, que a eso siempre vas a encontrar, pero que ya sabes que ahora que además de política, ¿qué cosa es? Jurídica también. Constitución política, jurídica. Y entonces ya tú tienes, ¿qué cosa? Tienes el preámbulo, ¿verdad? Nuestro preámbulo, doctores, es un horror. Nosotros, los representantes del Congreso Constituyente Democrático, en representación de nuestros pueblos y el recuerdo de las generaciones que nos han precedido, hemos preparado el siguiente texto constitucional. Eso no es un preámbulo, señores. Lo único, en nombre de Dios Todopoderoso. Eso es fantástico. Pero un preámbulo es como la constitución de Francia. Un preámbulo es como la constitución de Bolivia. Luego viene la parte dogmática, donde están los derechos fundamentales y la garantía constitucional. Nosotros lo tenemos partido. En los primeros artículos están los derechos fundamentales y en los últimos artículos las garantías constitucionales. El derecho y su protección. Está la parte orgánica, organización y estructura del Estado, división y reparto del poder, y por último las disposiciones finales y transitorias. Todo importante. Guido, pero si tendrías tú, si ya me obligas, la parte dogmática y la parte orgánica. Puede haber una constitución sin preámbulo, seguro. Puede haber una constitución sin disposición, es muy difícil, pero puede, puede. Pero esta parte no. Pero señores, a eso se refiere, que la constitución es un conjunto de normas. El preámbulo, sus disposiciones con numeración romana y arábiga, los números arábigos para los artículos, los números romanos para las disposiciones finales. En otras palabras, dice, las normas preconstitucionales, no, esto nada tiene que ver. El preámbulo no tiene contenido, al contrario, si te está diciendo que el preámbulo es parte de la constitución. Las disposiciones finales y transitorias son normas jurídicas. Listo, doctores. La 23 es la respuesta a la letra A. Siempre, doctores. Todo. La Constitución es vinculante en toto. Todo es vinculante. Todo es vinculante. Bien, seguimos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 9468.8,
+        "end": 9788.06
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "24": {
+      "keySlide": 29,
+      "transcript": "Pregunta número 24. Ah, cortita, doctores. Ya la saben ustedes. A ver, la cesación, esa palabra que hay en el derecho, doctores. Yo estaba a Anitta escuchándole una... Anitta, le digo, nena, le digo, es ese. No, no, la norma dice cesación. Por Dios, por Dios. Cervantes, perdónalos, porque no saben lo que hacen. CESACIÓN. Ya, mire, la cesación de vigencia de una norma en el ordenamiento jurídico, el cese, ¿correcto?, puede verse a su derogación o a su declaración de, como no hay abrogación, listo. Yo entiendo que se refiere a su eliminación total, o a su declaración de qué, de ilegalidad, de nulidad, de inaplicación, no, de inconstitucionalidad. La 24, doctor, es la letra D. O la abrogas, o derogas en este caso, o declaras inconstitucionalidad. Punto. No puede ser la inaplicación que haces en el control difuso, porque en el control difuso la inaplicas al caso concreto. La inaplicas al caso concreto. Sí, pero sigue vigente. Correcto, 24 la letra D. Listo, ajá, listo, dice, tiene menos de cuatro líneas, comienzo a leer. Cuando el objeto regulado por la ley vieja es incompatible con el regulado por la ley nueva, correcto, o sea, no. O cuando la materia de aquella, o sea, de la vieja, es regulada íntegramente por la ley nueva, ¿qué cosa se produce ahí? ¿Un vacío legal? No, doctor, es el que ha marcado esto. y lo sigue practicando y sigue consumiendo determinadas sustancias. El que ha marcado la letra, doctores, yo le recomiendo por su bien que lo deje, doctores. Sí, de todo coraje. Todos hemos probado eso. Es muy rico, pero hasta determinada edad. ¿Cómo vas a marcar vacío legal si te dicen la ley vieja, si te juntan dos leyes? Te dice el desuetudo. Este es desuso. Acá hay ley. Y te dice nueva. O sea, es derogación expresa o derogación táctica. ¿Cuál es acá, doctores?",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 9788.06,
+        "end": 9936.74
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "25": {
+      "keySlide": 29,
+      "transcript": "25, ¿cuál es, doctores? Derogación expresa, no. Porque si fuera expresa, chao, ley vieja. Es una derogación básica. Esa es la forma como se resuelven las antinomias. Remember, jerarquía, especialidad, temporalidad. La 25, doctores, la letra D. ¿Qué ha marcado derogación expresa? Puede ser, puede ser. Nos confundimos. Pero hay respuestas, doctores, que no. Hay respuestas que no. El que ha marcado vacío legal, estoy seguro que tienes todas las condiciones para chef. Estoy seguro. Seguro, seguro. Gastón Acurio es un ignorante a tu lado. Ese es tu camino. Hay cosas que no se pueden marcar. Bien, seguimos, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 9936.74,
+        "end": 9989.2
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "26": {
+      "keySlide": 29,
+      "transcript": "La número 26. Ah, no, voy por acá. Primero, inconstitucionalidad. ojo, es llenar ese vacío, cinco minutos, es llenar ese vacío, la inconstitucionalidad, está vacación leyes, o sea, hay una ley, ya está promulgada todo, pero todavía no ha entrado en vigencia, correcto, está qué cosa, la ultra actividad, es decir, la ley ha sido derogada, pero sigue teniendo efectos, el código de procedimientos penales del 40, seguía teniendo efectos, Estaba en ese distrito judicial del Código Procesal Penal, pero había procesos que se habían iniciado con eso. Ultra actividad. Vacacio sentencié. Ajá. Es lo mismo que la vacacio ley. Ya está, pero esta es la sentencia. Está la sentencia publicada todo, pero no suelte sus efectos de manera inmediata, sino que le da al legislador un tiempo. Son las llamadas sentencias exhortativas para dar. Listo. Ya identifiqué ahora. Constituye un estado temporal. Chao inconstitucionalidad. De suspensión de los efectos. Chao ultraactividad. De la norma. Chao sentencia. Vacacio ley. La 26 la letra B. Y lo bueno, doctores, es que se llevan la definición. Se llevan la definición.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 9989.2,
+        "end": 10077
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "27": {
+      "keySlide": 29,
+      "transcript": "27, doctores. 27. Vigencia, inaplicación, derogación, ilegalidad. Listo, doctores. Todo tiene que ver con teoría del derecho. Todo tiene que ver. Ya hemos visto. O la norma está vigente, o la norma se inaplica, o se deroga, o es declarada ilegal. Vamos a ver. Es una categoría del derecho sustancialmente distinta a la inconstitucionalidad. Entonces, doctores, tiene que ser algo que se compare a la incompatibilidad, porque me están comparando. Y yo he visto hace un ratito, como hablas en casa, enantes, en venantitos, anditita, ha visto que hemos dicho que, señores, una norma cesa, cesa, o porque se deroga, o porque se declara su inconstitucionalidad. Entonces, doctores, aquí la única de las alternativas que me permite ir es la derogación. Salvo, doctores, que por ahí me aparezca la ilegalidad. Dice, mientras que la primera, o sea, esta, la derogación, no necesariamente elimina los efectos de la ley deroga. Listo, doctores, la letra 6. Y te llevas la diferencia que hay entre una y otra.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 10077,
+        "end": 10161.82
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "28": {
+      "keySlide": 29,
+      "transcript": "Bien, la 28, 28 ya, doctores. Esto de acá, esto de acá, doctores. Esta es una de esas preguntas que la contestan todos. Correcta, esta, doctores, la contestan todos. No has podido dejar de contestar, salvo que te haya faltado tiempo, porque has ingresado tarde. Pero, doctores, ¿a qué ingresa? A ver, dice, ¿no? El principio de legalidad. Y luego te dice tres cosas. La existencia de una ley, que la ley sea anterior al hecho, que la ley sea anterior al hecho, le exprevia. Tiene que ir la segunda. O es la A o es la C. Y luego dice que la ley describa un supuesto de hecho estrictamente, estrictamente determinado, lex, lex, a, escrita o lex certa, si es la primera, la existencia de una ley, ley, escrita, que la ley sea anterior al hecho, lex, previo, y que se describa estrictamente determinado, lex, certa. Doctores, la respuesta es la letra C. Todos sabemos esos tres principios, pero doctores tienen que calzar, tienen que calzar. Se dan cuenta los que dicen, oh, como decían los incas, Amazú, Amaqué y Amayuya, pero no saben cuáles no rogan, no saben cuáles no rogan, no saben. Simplemente lo dicen y que equivalen a esos tres. No sea socioso, sea mentiroso, pero no sabes cuál es cuál. No, doctor, a una evaluación tenemos que ir con todo.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 10161.82,
+        "end": 10271.6
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "29": {
+      "keySlide": 29,
+      "transcript": "Veintinueve, veintinueve, ajá, complementariedad, vamos a ver, analogía, subsidiariedad, incompatibilidad, ajá. que dice, es necesario recordar que la Constitución en su artículo 139, inciso noveno, este es un destructora, no te interesa, establece el principio de inaplicabilidad por, tú lo inaplicas por complementariedad, por analogía, por subsidiariedad, por incompatibilidad, me parece que queda claro, de las normas que restrinjan derechos fundamentales, por lo tanto, por analogía. La analogía está proscrita. ¿Se acuerdan, doctores, que el gordo Carloncho les dijo que la presunción de licitud administrativa tenía que recordarte la presunción de inocencia? Es lo mismo acá, doctores. La analogía está proscrita en lo penal, pero está proscrita en todo aquello que significa restricción de derechos fundamentales. Por lo tanto, si a ti te llega, como juez constitucional, un amparo contra una disposición fiscal, el plazo es 60 días. Tú no puedes homologar un acto de postulación como una disposición fiscal con un acto de decisión como una sentencia. Y lo redujas a 30 días como lo hacen algunos jueces constitucionales de Lima. No, porque tú sabes que la analogía está proscrita cuando se trata de restricción de derechos. Y, doctores, terminamos. Terminamos, doctores, pregunta número 30, para ya irnos al sábado, doctor, al fin de semana, retomar para el día lunes. Señalar qué afirmación no es correcta. Uy, aquí sí tengo, doctores, que ir uno por uno. La de suetudo. Esto sí fue nuevo para mí, doctores. Yo siempre hablaba él de suetudo. Hasta que la inteligencia artificial me lo corrigió, verifiqué y sí, doctores. Es como es la brochure. No, no, no, no es el brochure, no, no, es la brochure. ¿Es la de su etudo o es uso de una ley determinada? Ah, no, esta es la falsa. Esta es la falsa. No, señor. Esta es la falsa. Bien, pero, doctores, a veces, hasta en ciertos ámbitos, estos no lo saben. ¿Presentas tu escrito? Oigan, señores, miren, mi defendido, como una persona aforada, ha sido un alto funcionario. Por lo tanto, su caso lo ve la Fiscalía Suprema y lo ve la Corte Suprema. Si esta norma ha sido así, por lo tanto, debieran ser fiscales supremos titulares y jueces supremos titulares quienes lo ven. Y te contesta, sí, justamente teníamos una directiva de esa manera del año 2012, pero por el paso del tiempo y su desuso ha quedado derogada. Por amor a Dios, doctores, por amor a Dios. No, la desuetud o el desuso de la norma no implica su derogación. La derogación puede ser tácita, pero no por el desuso, porque hay otra norma que la contradice. Bien doctores, y luego van a encontrar ustedes acá las respuestas Bien doctores, y acá van a encontrar el recuerdo de los canales No se olviden, hoy día ha salido en el canal de GACAL Cómo se cuenta el plazo de prescripción administrativo Esto que la anterior junta no sabía Ya había prescrito y seguía investigando jueces y fiscales Y también doctores, el flash jurídico Que seguramente es un tema de especialidad de Anita Lo van a poder hablar el día lunes que tiene la clase Anita, que viene a hacer este tema de los beneficios penitenciarios. Ha salido en tribuna constitucional como flash jurídico. Vamos con las últimas preguntas, doctores. ¿En qué caso se aplica la vacacia o sentencia? Doctor Estefani, cuando el Tribunal Constitucional considera que la declaración de inconstitucionalidad de esa sentencia va a causar una inseguridad jurídica. Ese hueco, ese vacío es peligroso. Queda criterio del tribunal, doctor. Sí, doctor Iván, cómo no. Un abrazo, un abrazo hasta el norte, doctor. Sí, es una bendición tener estos doctores los sábados. Bien. Y por acá, me parece por acá, no sea que me olvide de alguien. También hay dos preguntas por este lado. La doctora Esmeralda. Muy bien. Doctora, norma con rango de ley es porque en el segundo nivel, la segunda categoría, como dice el tribunal, ahí aparece. Entonces basta que aparezca allí, pero doctora, otra cosa es fuerza de ley. Correcto, la fuerza de ley es que alcance doctora a todo el país y a todos los ciudadanos, como una ley orgánica, como una ley ordinaria, como un decreto de urgencia. En cambio, la ordenanza municipal o la ordenanza regional tienen categoría de ley, rango de ley, pero no tienen fuerzas. ¿De acuerdo, doctora? Bien, y por último, diferencia entre ley escrita, ahí está, doctora, que está ya, existe la ley, y ley estricta, es decir, doctora, que sea una ley que tenga que interpretarse siempre de manera restrictiva, que son las líneas, doctora, que, por ejemplo, restringen derechos fundamentales. Ahí tiene que aplicarse la ley de una manera estricta. Por eso, doctora, hay alguna cosa que no conocen algunos operadores de justicia. Que, doctora, hay un derecho fundamental a la pluralidad de instancias. Y si la norma procesal no regula la operación, se tiene que interpretar que sí se puede operar. Lamentablemente, doctora, algunos operadores de justicia con alto rango, con aranjo colorido en su cinta, dicen no, es improcedente porque no aparece en el código. No, la restricción de derechos es una ley estricta. ¿De acuerdo? Bien, doctores, muchísimas gracias por haber participado, por como dice el doctor Iván, por este sábado académico, intelectual, a todo dar. Vamos por buen camino, doctores, seguimos con fuerza para nuestros objetivos profesionales. Muchísimas gracias a nombre de las 20 personas que hacen acá, doctores, un bendecido fin de semana para todos. Gracias Lucho por el apoyo. Permiso.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 10271.68,
+        "end": 10319.8
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "30": {
+      "keySlide": 29
+    }
+  },
+  "ranking": {
+    "entries": [
+      {
+        "place": 1,
+        "score": 28,
+        "points": null,
+        "name": "tenía",
+        "at": 4276.62
+      }
+    ],
+    "at": 4276.62,
+    "end": 4288.62,
+    "basis": "aciertos",
+    "max": 30,
+    "pointsPerCorrect": null
+  },
+  "duration": 10673.655875,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "Segunda revisión: completó 0 claves, 0 textos y 1 audios (marcados como estimados; confírmalos en Revisar evidencia). Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 1, 2, 4, 9, 10. Verificación cruzada: 5 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 14. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2156 tramos con marcas de tiempo. Texto de clase por vincular: 21, 30. Extractos vinculados con la grabación: 28 de 30. Tramos por vincular: 21, 30. Tiempos · lectura 2.095 s, extracción 0.122 s, transcripción 0.049 s, análisis 302.465 s. Tramos de voz · 0 reutilizados de caché, 12 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T10:29:11.516Z",
+    "timings": {
+      "lectura": 2.095,
+      "extraccion": 0.122,
+      "transcripcion": 0.049,
+      "analisis": 302.465,
+      "total": 304.7
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 12,
+      "failed": 0,
+      "windows": 12,
+      "total": 2156,
+      "gaps": 0
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}

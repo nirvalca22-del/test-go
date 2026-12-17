@@ -1,0 +1,1434 @@
+# Fuentes · 6) Simulacro Civil (30-01-25)
+
+## Clase transcrita
+
+- **0.00–22.40 s** Buenas noches, doctores, doctoras, muy buenas noches.
+- **22.40–29.34 s** Vamos a dar inicio al desarrollo del simulacro programado para el día de hoy.
+- **30.00–33.18 s** Bien, sin más preámbulo, comenzamos, doctores.
+- **36.44–41.94 s** Número uno tiene que ver con el quinto pleno casatorio.
+- **43.38–49.48 s** Les comento brevemente lo que motivó el quinto pleno casatorio.
+- **51.08–57.06 s** Se trata de acuerdos tomados en una asociación.
+- **57.58–67.14 s** Bien, acuerdos que se toman en una asociación, que es una persona jurídica sin fin de lucro.
+- **67.14–80.56 s** Entonces, antes del Pleno, cuando los asociados no estaban conforme con dichos acuerdos,
+- **80.56–86.92 s** algunos iban por la nulidad de acto jurídico.
+- **87.58–96.00 s** Y otros iban por la impugnación de acuerdo asociativo conforme el artículo 92.
+- **97.70–105.46 s** Entonces, había una especie de dos vías, ¿no? De dos vías.
+- **106.84–112.28 s** Algunos utilizaban la vía de la nulidad del acto jurídico,
+- **112.28–117.20 s** porque cabe reconocer que los acuerdos asociativos,
+- **117.58–127.38 s** en el fondo, son actos jurídicos. Y, obviamente, al entender eso, pues, algunos asociados iban
+- **127.38–133.54 s** y planteaban nulidad de acto jurídico, ¿no? Y otros iban por la impugnación.
+- **134.54–143.00 s** Entonces, el Pleno, viendo ese panorama, ¿no?, ese panorama, es más, había otro detalle.
+- **144.68–156.20 s** El artículo 92 del Código Civil que regula la impugnación de acuerdo asociativo establece un plazo
+- **156.20–157.10 s** para interponer.
+- **157.92–165.55 s** Es un plazo relativamente corto, son 30 días si el acuerdo está inscrito, 60 días si el acuerdo
+- **165.55–169.86 s** no está inscrito, son plazos, y son plazos de caducidad, y lo dice el pleno.
+- **171.78–180.76 s** Entonces cuando los asociados no hacían nada en ese plazo y ya no podían hacer uso
+- **180.76–188.42 s** de la impugnación de acuerdos asociativos, entonces preguntaban ¿qué hacemos?
+- **188.42–197.90 s** Los abogados, como no pueden plantear en base al artículo 92 porque el plazo ya transcurrió,
+- **197.90–201.56 s** utilizaban la nulidad del acto jurídico como una alternativa.
+- **201.78–207.10 s** Porque el plazo prescriptorio en la nulidad sabemos que es 10 años, ¿no? Es amplio, es denso.
+- **208.16–214.38 s** Entonces, visto ese panorama, se da el quinto pleno casatorio.
+- **214.38–226.58 s** Y el quinto pleno casatorio establece que lo principal es que en caso de acuerdos asociativos,
+- **227.58–238.34 s** la demanda a interponer es la impugnación de acuerdo asociativo conforme al artículo 92 del Código
+- **238.34–238.78 s** Civil.
+- **238.78–247.18 s** Entonces, no es, en este caso así, no es la demanda nulidad de acto jurídico, no es lo que
+- **247.18–249.58 s** corresponde, ¿bien?
+- **249.58–257.38 s** Entonces, tenemos que ir al artículo 92, y el artículo 92 te dice,
+- **257.58–264.14 s** ¿quiénes interponen la demanda?, ¿en qué vía se tramita?, que es vía abreviado, ¿qué juez es
+- **264.14–270.48 s** competente?, ¿el juez civil?, ¿cuál es el plazo para interponer?, ahí te dice, 30 días si el
+- **270.48–273.58 s** acuerdo está inscrito, 60 días si no está inscrito.
+- **274.58–279.58 s** Entonces, y ahí te establece quiénes están legitimados a interponer la demanda.
+- **281.58–287.88 s** Entonces, la demanda en caso de acuerdos asociativos tiene que ver con la función del artículo
+- **287.88–289.02 s** noventa y dos.
+- **290.64–299.10 s** Entonces, dicho esto, número uno dice, conforme al quinto pleno casatorio, se encuentran
+- **299.10–306.12 s** legitimados para interponer el acuerdo asociativo, tal como señala el artículo noventa y dos
+- **306.12–310.88 s** del Código Civil, el asociado que asistió a la toma del acuerdo
+- **310.88–319.46 s** y dejó constancia de su oposición en el acta respectiva, sí, está legitimado, asistió
+- **319.46–325.46 s** a la toma del acuerdo y dejó constancia de su oposición en el acta respectivo, sí, está
+- **325.46–334.74 s** legitimado. Los asociados no concurrentes en el momento del acuerdo también están legitimados,
+- **334.74–344.47 s** entonces, hasta ahí uno y dos, ¿no?, hasta ahí uno y dos, entonces, ahí descartadísimo B,
+- **344.47–354.32 s** porque dos no lo ponen, ¿no?, por lo tanto, está descartado también C, porque no está el uno,
+- **354.32–360.29 s** entonces, así tienen que ir en función de una evaluación, tratar de también establecer las
+- **360.29–362.14 s** alternativas.
+- **362.14–364.46 s** Los asociados que fueron privados y
+- **364.46–370.60 s** legítimamente de emitir su voto también están legitimados, también están
+- **370.60–376.70 s** legitimados, y en el caso del asociado expulsado por
+- **376.70–382.70 s** el acuerdo impugnado también está legitimado. Entonces, todos están
+- **382.70–390.12 s** legitimados a interponer la demanda de impugnación de acuerdo asociativo.
+- **390.12–394.18 s** Bien, acuérdense la vía para interponer
+- **394.18–401.68 s** esto es vía abreviado el competente juez civil y el plazo para interponerse es 30
+- **401.68–410.02 s** días si el acuerdo está inscrito y si el acuerdo no es inscribible 60 días para
+- **410.02–416.32 s** interponer la demanda y el pleno también ha señalado que ese plazo previsto en el
+- **416.32–423.90 s** artículo 92 del código civil son plazos de caducidad y como ustedes entenderán
+- **423.90–431.14 s** los plazos de caducidad son perentorios, no se interrumpen, vienen por lo tanto son
+- **431.14–442.50 s** plazos perentorios. En consecuencia, en la número 1 la respuesta es A, la respuesta es A.
+- **448.90–450.02 s** La número 2
+- **453.62–461.70 s** En relación a la rescisión de contrato, señale la afirmación incorrecta.
+- **464.38–470.98 s** La rescisión deja sin efecto un contrato por causal existente al momento de celebrarlo.
+- **471.78–482.74 s** Eso es correcto, porque hay que recordar que la diferencia entre rescisión y resolución clásica
+- **482.74–483.34 s** es eso, ¿no?
+- **483.34–491.34 s** Mientras que la causa que motiva la rescisión está presente al momento de celebrar el contrato,
+- **491.34–498.26 s** en la resolución la causa está presente posterior a la celebración del contrato.
+- **498.26–504.98 s** Entonces, eso, en ese caso de la rescisión, es una causa presente al momento de celebrar el
+- **504.98–505.86 s** contrato.
+- **505.86–513.06 s** Hay que también precisar que el Código Civil, en caso de rescisión, señala causa,
+- **513.06–523.30 s** no dice vicio, no dice defecto, porque entienden que el contrato, en ese caso, es válido, ¿no?
+- **523.30–529.70 s** Entonces, no habla de un vicio, de un defecto, porque si fuera así, estaríamos hablando de una
+- **529.70–531.10 s** nulidad, por ejemplo.
+- **531.10–538.30 s** En consecuencia, la norma establece causa existente al momento de celebrarlo.
+- **540.30–542.78 s** La segunda discusión.
+- **542.78–549.02 s** La segunda dice, las causas que generan la rescisión lo establece la ley, eso también es
+- **549.02–559.42 s** correcto, porque las causas que motivan la rescisión, la ley lo tiene que precisar, no la ley,
+- **559.42–569.56 s** la ley tiene que señalar en qué situación, en qué circunstancia se presenta la rescisión.
+- **569.56–580.96 s** El Código Civil ha regulado la rescisión en tres situaciones, que yo les voy a decir el artículo.
+- **580.96–590.80 s** Bien, el artículo. Me comprometo en los próximos simulacros poner también casos concretos de
+- **590.80–597.49 s** rescisión, pero, digamos, la cuestión está en los artículos que hablan de rescisión en el Código
+- **597.49–598.26 s** Civil.
+- **598.26–608.34 s** A ver, el primero de ellos es el que tiene que ver con una figura que ustedes han escuchado en
+- **608.34–616.12 s** algún momento, seguramente, que es la figura de la lesión, y la rescisión por lesión, así lo
+- **616.12–621.78 s** establece el artículo 1447 del Código Civil.
+- **621.78–628.22 s** Entonces, ahí está la causa, la razón, la circunstancia por la cual se rescinde el contrato.
+- **631.06–641.52 s** La otra situación, a ver, está también previsto en el Código Civil referente a la venta de bien
+- **641.52–652.18 s** ajeno, que está señalado en el artículo 1539, ahí también mencionan la rescisión.
+- **652.18–658.18 s** También, este, el tercero sería lo que está previsto en el Código Civil, que es la venta de
+- **658.18–670.88 s** Eso es lo que he visto en el artículo 1574, referente a la compraventa sobre medida, ¿no? En 1575
+- **670.88–677.76 s** es el artículo que se refiere a la rescisión concretamente en ese caso de compraventa sobre
+- **677.76–678.58 s** medida.
+- **678.58–687.52 s** Entonces, ¿eso qué quiere decir? Es la ley o el legislador el que ha previsto en determinada
+- **687.52–690.52 s** situación establecer la rescisión.
+- **690.52–699.46 s** La rescisión, las causas que lo motivan, no lo podemos pactar, no lo podemos establecer convencionalmente,
+- **699.46–706.82 s** crear, mejor dicho, constituir, crear nuevas causales para rescindir el contrato, no se puede.
+- **706.82–714.70 s** A diferencia en la resolución sí, en el caso de la resolución, las causas que pueden motivar
+- **714.70–722.19 s** una resolución de un contrato sí se podrían aportar, sí se podrían crear nuevas causales,
+- **722.19–728.45 s** además de las que la ley establece, se puede, ¿no?, pero en la rescisión no, la rescisión es un
+- **728.45–732.82 s** tema estrictamente legal, por eso B es correcto.
+- **732.82–738.98 s** Los efectos de la sentencia en la rescisión se retrotraen al momento de la celebración del
+- **738.98–746.82 s** contrato, eso también es correcto, porque en el caso que haya una sentencia que rescinda el
+- **746.82–753.82 s** contrato, sus efectos se retrotraen hasta el momento de la celebración.
+- **753.82–761.98 s** Eso, en términos concretos, términos prácticos, significa que las partes tienen que restituirse
+- **761.98–769.42 s** sus prestaciones, tienen que devolver lo que ejecutaron, lo que entregaron, tiene que restituirse,
+- **769.42–775.82 s** ese es el efecto práctico de esto, ¿no? Es como si el contrato no se hubiera ejecutado, ¿no?
+- **775.82–782.02 s** Entonces, esa es la lógica de la rescisión, los efectos se retrotraen hasta la celebración del
+- **782.02–783.44 s** contrato, ¿muy bien?
+- **783.44–792.36 s** Es la única manera, no hay otra. No puedo yo rescindir un contrato vía cartas notariales o rescindir
+- **792.36–798.81 s** un contrato extrajudicialmente, no. Se hace por sentencia. En el caso de un laudo arbitral
+- **798.81–804.55 s** también es posible, pero hay un convenio arbitral y además hay un proceso de arbitraje que
+- **804.55–810.76 s** finalmente deriva en un laudo arbitral que declara la rescisión del contrato. Ahí sí.
+- **810.76–815.68 s** Pero no se puede hacer vía comunicaciones privadas, ¿no?
+- **815.68–817.36 s** Como sí en la resolución.
+- **817.36–823.48 s** La resolución de un contrato se puede hacer mediante cartas notariales, pero la rescisión no.
+- **823.48–827.44 s** Entonces, esa es otra gran diferencia entre uno y otro, ¿no?
+- **827.44–830.80 s** Por ende, C también es correcto.
+- **830.80–840.52 s** La rescisión es un supuesto de invalidez, digamos, invalidez quiere decir
+- **840.76–850.02 s** que el contrato estructuralmente es defectuoso, no cumple con los elementos esenciales, los
+- **850.02–856.76 s** requisitos de validez del acto jurídico, previsto en el 140, que se refiere a la manifestación
+- **856.76–863.88 s** de voluntad, la capacidad del gente, el fin lícito, el objeto. Entonces, en este caso
+- **863.88–870.66 s** en concreto, la rescisión no es un supuesto de invalidez, aquí dice que es supuesto,
+- **870.66–879.34 s** es falso, porque la invalidez implica que el contrato no cumple con la estructura, no
+- **879.34–885.16 s** cumple con los requisitos de validez del acto jurídico. En la rescisión se parte de la
+- **885.16–891.90 s** premisa que el contrato sí cumple con los requisitos de validez del acto jurídico.
+- **891.90–900.56 s** Tan es así que si no se interpone aún habiendo lesión, aún habiendo esa figura de lesión,
+- **902.08–909.91 s** y la parte no lo plantea en el plazo que corresponde, no lo plantea la rescisión, el contrato
+- **909.91–913.12 s** seguirá produciendo efectos normales, ¿no?
+- **913.12–917.14 s** Ese contrato es válido y, por lo tanto, seguirá produciendo efectos.
+- **917.14–923.56 s** La única manera de que deje de producir efectos es planteando la demanda.
+- **923.56–924.96 s** No hay otra manera.
+- **925.66–930.88 s** Entonces, porque mientras no haya eso, el contrato seguirá produciendo efectos normales.
+- **931.54–937.92 s** Es un contrato válido, estructuralmente bien hecho y, por lo tanto, por eso se considera que no
+- **937.92–939.24 s** es supuesto de invalidez.
+- **939.54–941.78 s** Los supuestos de invalidez son dos.
+- **942.32–946.76 s** La nulidad, por un lado, y la anulabilidad, por otro lado, ¿no?
+- **946.96–952.16 s** Es más, si ustedes revisan el temario del profa de este año,
+- **952.36–959.08 s** en parte de generalidades del derecho civil encontrarán ineficacia estructural, ¿no?
+- **959.28–964.32 s** Y dentro de la ineficacia estructural, dos supuestos, nulidad y anulabilidad.
+- **964.52–966.64 s** Y por otro lado, hablan de ineficacia
+- **966.84–971.48 s** funcional, que es la propiamente cuando el contrato es válido, pero por alguna
+- **971.52–977.70 s** razón no produce efectos y entre ellos está la rescisión, la revocación, la rescisión,
+- **977.70–983.74 s** perdón, la resolución y todo ello. Por eso es que decir que la rescisión es un supuesto
+- **983.74–992.22 s** de invalidez no, no es correcto, ¿bien? Entonces, dicho esto, la número dos lo que me pide
+- **992.22–1003.26 s** es señalar la afirmación incorrecta y, por lo tanto, la afirmación incorrecta es de dedo en ese
+- **1003.26–1006.84 s** caso, ¿bien? en ese sentido.
+- **1015.30–1027.91 s** El siguiente tiene que ver un caso. Juan vende un bien inmueble a Roberto. El bien está ocupado
+- **1027.91–1037.70 s** por Carlos. Una vez adquirido el bien inmueble, Roberto decide interponer una demanda de desalojo
+- **1037.70–1040.04 s** por ocupación precaria.
+- **1040.32–1047.32 s** Hay que tener en cuenta ese detalle, ¿no?
+- **1047.32–1056.57 s** La idea es, Juan le vende a Roberto, el Roberto es el actual propietario, pero el bien está
+- **1056.57–1059.24 s** ocupado por Carlos, ¿bien?
+- **1059.24–1064.54 s** Y una vez adquirido, Roberto interpone demanda de desalojo por precario.
+- **1064.54–1069.34 s** Debidamente notificado con la demanda, Carlos contesta,
+- **1069.34–1075.42 s** señalando que viene ocupando el bien en mérito a un contrato de anticresis celebrado con Juan.
+- **1075.42–1084.86 s** Hay que recordar que la anticresis es una garantía real, es una garantía real que recae sobre
+- **1084.86–1088.08 s** bienes inmuebles, inmuebles,
+- **1088.08–1097.33 s** y la característica principal de esa garantía real es la desposesión del bien, es decir, que si
+- **1097.33–1099.32 s** yo le digo al doctor,
+- **1099.32–1108.62 s** Carlos, en anticresis, mi casa, le tengo que entregar la posesión de mi casa. Entonces,
+- **1108.78–1115.04 s** él como acreedor anticrético tiene que estar en posesión de mi casa y yo tengo que salir
+- **1115.04–1121.70 s** de aquí. Entonces, ese es el anticresis, ¿no? A diferencia de la hipoteca, en la hipoteca
+- **1121.70–1129.30 s** no hay desposesión, no hay desplazamiento en la hipoteca. En el anticresis, sí hay
+- **1129.30–1138.12 s** una desposesión. Entonces, por eso dice, Carlos contesta señalando que viene ocupando el bien
+- **1138.12–1145.26 s** en mérito a un contrato de anticresis celebrado con Juan. Supuestamente Juan le debe plata y en
+- **1145.26–1151.18 s** cambio de ese dinero, pues le entregó en garantía el bien inmueble en anticresis, en virtud a
+- **1151.18–1159.28 s** un préstamo de dinero que le hizo con anterioridad. Para demostrar lo afirmado,
+- **1159.28–1166.22 s** Carlos presenta como medio probatorio el contrato de anticresis en un documento legalizado ante
+- **1166.22–1167.24 s** una notaría.
+- **1167.24–1175.59 s** Bueno, ahí lo que hay que recordar, el Código Civil en relación al contrato de anticresis
+- **1175.59–1177.88 s** establece una formalidad
+- **1177.88–1189.26 s** y dice claramente que el anticresis es por escritura pública bajo sanción de nulidad.
+- **1189.26–1200.36 s** No hay otra forma. Es un acto solemne. Es un acto formal. Por lo tanto, lo que está presentando
+- **1200.36–1208.29 s** Carlos como medio probatorio es un contrato nulo, un contrato de anticresis, pero nulo. Bien,
+- **1208.29–1214.24 s** porque no cumple la forma establecida por ley bajo sanción de nulidad.
+- **1214.24–1219.24 s** Entonces, ahí tenemos Carlos.
+- **1219.24–1227.38 s** Tenemos que recordar y aplicar lo que señala el cuarto pleno casatorio civil.
+- **1227.38–1239.86 s** Cuarto pleno casatorio civil establece que, si el juez del desalojo advierte que el título
+- **1239.86–1249.22 s** presentado por el demandado es manifiestamente nulo, porque es evidente acá, no hay duda,
+- **1249.22–1254.95 s** no puede decir que hay duda sobre la nulidad, dado que no cumple la formalidad establecida por
+- **1254.95–1256.82 s** ley bajo sanción de nulidad,
+- **1257.76–1261.22 s** entonces es una nulidad manifiesta, una nulidad evidente.
+- **1262.64–1270.44 s** Entonces, el cuarto pleno casatorio civil ha establecido, como precedente judicial vinculante,
+- **1271.60–1278.33 s** que el título manifiestamente nulo presentado por el demandado hace que el demandado sea un
+- **1278.33–1279.20 s** precario.
+- **1279.20–1284.58 s** Entonces, precario bajo el pleno también, entonces no es solamente aquel que no tiene
+- **1284.58–1291.26 s** título o el que tenía ofenecido, sino también aquel que tenga un título manifiestamente
+- **1291.26–1292.26 s** nulo.
+- **1292.26–1299.36 s** Y en el proceso de desalojo el juez puede declarar la nulidad del título del demandado
+- **1299.36–1306.62 s** y como consecuencia de esa nulidad, declarar fundada la demanda de desalojo, es lo que
+- **1306.62–1309.18 s** puede hacer el juez.
+- **1309.18–1318.00 s** Previo contradictorio, es decir, lo mínimo que se busca es que el juez le otorgue la posibilidad
+- **1318.00–1327.58 s** a Carlos para que se pronuncie o diga al respecto de la nulidad algo, ¿no? Para que pueda ejercer
+- **1327.58–1334.52 s** su derecho a defenderse sobre ese argumento. Entonces, previo contradictorio, el juez tiene la
+- **1334.52–1339.16 s** facultad de declarar la nulidad del título presentado por el
+- **1339.16–1347.38 s** demandado por un vicio manifiesto en el proceso de desalojo. Cuarto pleno casatorio, bien,
+- **1347.50–1357.48 s** en ese sentido. Dicho esto, dicho esto, tres, dicho eso, tres, vamos a ver. Carlos no es
+- **1357.48–1364.04 s** precario porque tiene un título que justifica su posesión. El cuarto pleno casatorio dice
+- **1364.04–1371.46 s** que sí es precario, por lo tanto A no es correcto. Bien, Carlos tiene un título manifiestamente
+- **1371.46–1371.80 s** nulo,
+- **1371.80–1377.96 s** por ello es precario. Sí, tiene un título manifiestamente nulo. Aquí ese es un tema.
+- **1377.96–1386.36 s** ¿Qué es nulidad manifiesta? Lo define el noveno pleno casatorio. Noveno pleno casatorio dice
+- **1386.36–1394.32 s** nulidad manifiesta es aquella donde el vicio se advierte claramente, evidente,
+- **1395.68–1403.54 s** inmediatamente perceptible. Esa es la nulidad manifiesta. Por lo tanto, puede ser declarado
+- **1403.54–1408.38 s** en un proceso de cognición. Entonces, en ese caso B es correcto.
+- **1408.38–1415.44 s** Carlos tiene un título viciado. Sí, bueno, viciado sí lo tiene, pero suficiente para
+- **1415.44–1422.22 s** impedir el desalojo, en este caso no, en este caso al tener un vicio. Si es que el vicio, por
+- **1422.22–1422.52 s** decir,
+- **1422.52–1429.44 s** no, si el juez tiene dudas respecto a la existencia del vicio, por lo tanto dicen, puede ser,
+- **1429.44–1430.08 s** no, pero
+- **1430.08–1438.32 s** no es evidente, no es tan claro, pero el juez tiene la duda, ¿no es cierto? En ese caso yo le
+- **1438.32–1445.32 s** recomendaría que no declare la nulidad, declare la nulidad cuando esté convencido claramente
+- **1445.32–1452.30 s** que el vicio existe. Si tiene duda, no. La duda favorece al contrato. Principio de conservación
+- **1452.30–1459.18 s** de los actos jurídicos. La duda favorece al contrato. Entonces, mantenga usted el contrato
+- **1459.18–1465.72 s** si es que usted tiene duda. Porque si hay evidente, clarísimo, no hay inobjetable, ahí
+- **1465.72–1472.50 s** sí, declare nulo en ese proceso previo contradictorio. Carlos tiene un título válido mientras
+- **1472.50–1472.64 s** no
+- **1472.64–1479.86 s** se declare lo contrario. En este caso es un título nulo, manifiesto. Bien, no es válido
+- **1479.86–1485.90 s** porque la ley claramente dice que en caso de anticresis debe ser por escritura pública
+- **1485.90–1494.22 s** bajo sanción de nulidad. Por lo tanto, tres, la respuesta es B, debe vivir. Carlos tiene
+- **1494.22–1501.62 s** un título manifiestamente nulo, por ello es precario. Cuatro, en relación al contrato
+- **1501.62–1509.46 s** de anticresis, para ser válido debe estar en, bueno, ahí sí queda claro que documento
+- **1509.46–1518.64 s** privado no, definitivamente ha descartado. Documento de fecha cierta, bueno, la escritura
+- **1518.64–1526.40 s** pública, ahí por ejemplo, miren ustedes, decir documento de fecha cierta es muy extenso,
+- **1526.40–1530.60 s** porque claro, la escritura pública en el fondo también es documento de fecha cierta,
+- **1530.60–1536.66 s** eso sin duda, pero decir documento de fecha cierta es muy amplio, porque podría estar un
+- **1536.66–1539.60 s** documento legalizado con firmas ante un notario, nada más,
+- **1539.60–1546.38 s** no, nada más, entonces, tampoco, no, no, no corresponde, porque en el caso del anticresis es
+- **1546.38–1552.60 s** una formalidad específica, concreta, bien, por lo tanto, escritura pública bajo sanción de nulidad.
+- **1552.60–1558.56 s** Marcar documento público también es muy amplio, porque documento público, ¿la escritura pública
+- **1558.56–1559.58 s** es un documento público?
+- **1559.58–1566.26 s** Sí, sí, sí, la escritura pública es un documento público conforme al Código Procesal Civil,
+- **1566.26–1571.38 s** pero documento público es muy extenso, porque documento público, el Código Procesal Civil lo
+- **1571.38–1578.57 s** define de esta manera, dice, es todo aquel otorgado por funcionario público en ejercicio de sus
+- **1578.57–1586.78 s** funciones, y además se considera documento público las que emita el notario como la escritura
+- **1586.78–1588.00 s** pública, ¿no?
+- **1588.00–1589.34 s** Entonces, en ese sentido.
+- **1589.58–1594.54 s** Es muy extenso la definición de documento público que da el Código Procesal Civil.
+- **1594.54–1601.26 s** Pero en este caso del anticresis es una formalidad concreta, específica, y en ese sentido es
+- **1601.26–1603.34 s** escritura pública.
+- **1603.34–1606.46 s** La respuesta sería C.
+- **1606.46–1609.80 s** La respuesta sería C, ¿bien?
+- **1609.80–1613.90 s** La número 4, siguiente.
+- **1613.90–1619.08 s** Antes de avanzar al siguiente, hay una pregunta, creo que pertinente, en función de una
+- **1619.08–1619.56 s** pregunta
+- **1619.56–1625.22 s** anterior, ¿no?, la doctora Yejaida me dice, ¿cuál es el plazo para pedir una rescisión
+- **1625.22–1635.22 s** y una resolución? Esa es una pregunta pertinente, una pregunta también importante, declaratoria,
+- **1635.22–1640.26 s** y creo que esa es la idea de las preguntas, que puedan ayudarnos a explicar algo más
+- **1640.26–1649.54 s** de lo que ya explicamos, ¿no?, para hacerlo un poquito más, darle un mayor contenido,
+- **1649.54–1659.88 s** ante esa pregunta, la respuesta es, depende de la causa que lo motiva, porque no hay un plazo
+- **1659.88–1667.57 s** único de rescisión, no existe un plazo único de resolución. El plazo dependerá de la causa que
+- **1667.57–1679.52 s** lo motiva. Por ejemplo, si yo planteo rescisión por lesión, tengo que sujetarme al plazo que
+- **1679.52–1689.08 s** plazo de caducidad. Si yo planteo rescisión por compra-venta de bien ajeno, ahí no existe un plazo
+- **1689.08–1695.37 s** específico. Entonces, me someto al plazo genérico de prescripción de 10 años, la acción
+- **1695.37–1702.46 s** personal prescribida a los 10 años. Igual pasa con la resolución. Si yo planteo resolución por
+- **1702.46–1708.77 s** incumplimiento de contrato, no existe un plazo específico, y ahí me tendré que someter al plazo
+- **1708.77–1709.50 s** general, la acción personal prescribida a los 10 años.
+- **1709.50–1713.26 s** La acción personal prescribida a los 10 años.
+- **1713.26–1718.28 s** Pero si yo planteo resolución por excesiva onerosidad de la prestación, que es una figura
+- **1718.28–1723.58 s** que está en contratos, hay un plazo específico, tres meses, desde el momento que se produce
+- **1723.58–1726.26 s** el acontecimiento que lo motiva.
+- **1726.26–1732.30 s** Entonces, el plazo para plantear uno u otro depende de la causa que lo motiva.
+- **1732.30–1739.48 s** Bien, entonces, ahí hay que tener en cuenta ese tema.
+- **1739.48–1746.86 s** Daniel es copropietario de un bien inmueble ocupado por Luis.
+- **1746.86–1754.70 s** Daniel decide interponer una demanda de desalojo por ocupante precario.
+- **1754.70–1763.05 s** Al contestar la demanda, Luis alega que viene ocupando el bien a título de propiedad porque
+- **1763.05–1769.46 s** tiene una posesión por más de diez años, por lo que ya habría adquirido el bien por
+- **1769.46–1781.68 s** prescripción adquisitiva. Bueno, este es un tema que también fue desarrollado en el cuarto pleno
+- **1781.68–1791.68 s** casatorio. Ahí también se ha desarrollado este punto. Es un tema muy recurrente en la práctica
+- **1791.68–1799.34 s** judicial, en la práctica legal, porque hay una demanda de una persona que afirma ser
+- **1797.44–1805.26 s** de una persona que afirma ser propietario dirigida a un poseedor a quien considera propietario,
+- **1805.26–1813.84 s** pero este poseedor dice yo tengo ya aquí más de 10 años, tengo 15 años, 20 años y ya el bien es
+- **1813.84–1814.98 s** mío por prescripción.
+- **1815.00–1825.44 s** adquisitiva. Entonces, en ese escenario, el pleno ha establecido algunas reglas que sería bueno
+- **1825.44–1831.88 s** tenerlas presente y esas reglas las voy a explicar conforme voy explicando las alternativas, ¿bien?
+- **1831.88–1840.34 s** Dice, en relación al caso en concreto señale la afirmación correcta. No puede interponer la
+- **1840.34–1844.98 s** demanda uno solo, bueno, esta es una alternativa
+- **1844.98–1851.48 s** que, en realidad, es importante también tenerla presente, que si bien no tiene
+- **1851.48–1857.06 s** la prescripción adquisitiva, pero se importa en base a la copropiedad, ¿no? No puede interponer
+- **1857.06–1861.76 s** la demanda uno solo de los copropietarios, debiendo interponer todos los copropietarios.
+- **1862.86–1873.38 s** Esa afirmación no es correcta. No es correcta porque hay un artículo en el Código Civil 979
+- **1874.96–1886.58 s** que cualquier copropietario puede ejercer acciones en defensa del bien común el bien común es
+- **1886.58–1894.89 s** el bien de todos los copropietarios por ende no es necesario que la demanda la interpongan
+- **1894.89–1904.16 s** todos no no puede plantear cualquiera si quieren hacer todos también no hay problema
+- **1904.94–1913.18 s** pero una demanda interpuesta por uno de ellos, hay legitimidad para obrar.
+- **1913.18–1921.28 s** A veces en la práctica legal, cuando hay casos de copropiedad, no solamente vinculado a desalojos,
+- **1921.28–1923.86 s** sino también a reivindicaciones,
+- **1923.86–1932.66 s** lo plantea un copropietario y el demandado cuestiona la legitimidad del copropietario, incluso
+- **1932.66–1934.92 s** plantean excepciones de falta de legitimidad.
+- **1934.92–1939.92 s** El demandante diciendo que solo.
+- **1940.52–1946.86 s** Pero esas excepciones o esos argumentos que el demandado plantea no prosperan.
+- **1947.06–1952.90 s** Y no prosperan porque hay una norma clara en el Código Civil 979.
+- **1953.30–1960.60 s** Dice claramente cualquier copropietario puede ejercer excepciones en defensa del bien común.
+- **1961.02–1963.40 s** Por lo tanto, A, no es correcto.
+- **1964.90–1971.54 s** B, la sola alegación del demandado de haber adquirido la propiedad por prescripción no
+- **1971.54–1982.58 s** será suficiente para impedir el desalojo. Eso es correcto. Eso es correcto.
+- **1982.58–1994.88 s** El Pleno Casatorio señala en un precedente judicial 5.6 del IV Pleno Casatorio Civil que
+- **1994.88–2003.90 s** es la sola afirmación del demandado, no su sola afirmación, no acompaña ninguna sentencia
+- **2003.90–2009.03 s** que lo declara propietario, ninguna nota notarial, ni ninguna resolución administrativa, ni
+- **2009.03–2009.40 s** nada
+- **2009.40–2015.08 s** nada, simplemente su sola afirmación, no yo soy propietario porque tengo la posesión
+- **2015.08–2024.86 s** más de 15 años, su sola afirmación, la sola alegación no es suficiente para impedir el
+- **2024.86–2031.74 s** desalojo. Igual se va a desalojar. Ya lo ha establecido el cuarto pleno
+- **2031.74–2040.04 s** acusatorio civil. Bien, es correcto. Sí. ¿Corresponde al juez del desalojo declarar
+- **2040.04–2048.10 s** la propiedad por prescripción adquisitiva? No, no corresponde. El juez del desalojo no va a
+- **2048.10–2048.74 s** declarar
+- **2048.74–2054.52 s** la propiedad por prescripción adquisitiva. Lo que tendrá que hacer en todo caso el demandado es
+- **2054.86–2061.10 s** otro proceso en la que pueda plantear una prescripción adquisitiva
+- **2061.10–2065.38 s** en el supuesto que el demandado haya interpuesto una demanda de prescripción
+- **2065.38–2072.84 s** adquisitiva se suspenderá el desalojo no podrían caminar en paralelo si podrían
+- **2072.84–2078.86 s** caminar en paralelos y en ese caso qué sucede
+- **2078.86–2084.64 s** el pleno casatorio ha dado una solución en caso que haya sentencias
+- **2084.64–2092.12 s** contradictorias porque claro tener dos procesos en paralelo es posible que haya
+- **2092.12–2099.10 s** fallos contradictorios al final entonces el pleno casatorio dice
+- **2099.10–2106.14 s** si el poseedor ya tiene sentencia firme de prescripción adquisitiva ya le
+- **2106.14–2113.58 s** declararon propietario con sentencia está claro entonces y el desalojo todavía
+- **2113.58–2120.62 s** no se ejecuta entonces tendría que solicitar la inejecución de la sentencia del desalojo
+- **2120.62–2126.52 s** que no se ejecute la sentencia de la inejecutabilidad de la sentencia el desalojo es lo que
+- **2126.52–2127.02 s** tiene
+- **2127.02–2133.46 s** que hacer dice no si el desalojo no se ejecuta ahora me pongo en la posición si el desalojo
+- **2133.46–2138.50 s** ya se hubiera ejecutado porque es posible dado que es sumarísimo y la prescripción
+- **2138.50–2143.16 s** adquisitiva es abreviado si el desalojo ya se hubiera ejecutado y sale
+- **2143.16–2147.38 s** posteriormente la sentencia de prescripción adquisitiva firme en el que
+- **2147.38–2152.30 s** se declara propietario el poseedor el poseedor ahora propietario puede
+- **2152.30–2157.94 s** solicitar la restitución del bien entonces los roles se invierten ahora él
+- **2157.94–2162.80 s** solicitará la restitución del bien entonces eso es lo que ha señalado el
+- **2162.80–2170.02 s** precedente, sí, el propietario casatorio, Civil. Entonces, dicho esto,
+- **2170.02–2175.70 s** en relación señale la afirmación correcta, la respuesta es B,
+- **2175.70–2182.80 s** bien, en ese sentido, B, la respuesta es B,
+- **2183.04–2191.54 s** B, B, B, es correcto, muy bien. 6, teniendo presente el caso de desalojo, se
+- **2191.54–2202.82 s** puede decir, acuérdense una cosa que les digo, una cosita, en los concursos, estoy advirtiendo
+- **2202.82–2203.12 s** en
+- **2203.12–2212.94 s** los últimos años, en los últimos exámenes de concurso público, está esta tendencia a poner
+- **2212.94–2221.02 s** un caso, como el que hemos puesto hace un momento, poner un caso, y sobre ese caso hacer dos
+- **2221.54–2240.42 s** preguntas. Normalmente la primera está vinculada con el caso mismo. Y la segunda está vinculada
+- **2240.42–2249.62 s** con el tema del caso. La segunda suele ser más teórica. En cambio, la primera suele
+- **2249.62–2258.86 s** ser más práctica. Entonces, en el presente es ese estilo de preguntar. Entonces, y ojo,
+- **2258.86–2268.25 s** si me plantean un caso y sobre ese caso giran dos preguntas, ustedes tienen que tener en cuenta
+- **2268.25–2268.46 s** que
+- **2268.46–2276.46 s** las respuestas en ambas tienen que tener relación, porque no se podría contradecir. Porque si
+- **2276.46–2276.56 s** se
+- **2276.56–2282.30 s** contradice, imagínese ya en una de ellas está mal. O puede ser que las dos estén mal. Hay que
+- **2282.30–2288.97 s** tener mucho, mucho sentido en tratar de ver las dos preguntas. Entonces, seis, teniendo
+- **2288.97–2289.34 s** presente
+- **2289.34–2297.01 s** el caso de desalojo, se puede decir, en un desalojo el derecho en disputa es la posesión como
+- **2297.01–2297.44 s** hecho y
+- **2297.44–2304.98 s** no el derecho a poseer. Eso también ha sido desarrollado en el cuarto pleno casatorio civil.
+- **2306.56–2308.24 s** Eso también fue desarrollado.
+- **2308.24–2315.38 s** Y el cuarto pleno casatorio civil ha señalado que lo que se debate en un desalojo, lo que está
+- **2315.38–2323.78 s** en tela de juicio en un desalojo, es el derecho a poseer, el derecho a la posesión.
+- **2324.54–2330.62 s** Bien, eso es lo que se discute en el desalojo, no la posesión fáctica como hecho.
+- **2331.22–2333.78 s** Le pongo un ejemplo, le pongo un ejemplo.
+- **2335.26–2341.06 s** Esa es la gran diferencia con los interdictos, esa es la gran diferencia con los interdictos.
+- **2341.06–2348.40 s** En los interdictos, que también se protege la posesión, se protege más la posesión como hecho.
+- **2349.84–2353.24 s** En cambio, en el desalojo es la posesión como derecho.
+- **2354.74–2358.08 s** Por eso es que en los interdictos no te exigen título.
+- **2359.36–2361.52 s** Basta posesión efectiva.
+- **2362.76–2363.96 s** En cambio, en el desalojo
+- **2363.96–2366.42 s** sí te exigen qué derecho tienes,
+- **2367.56–2369.40 s** qué derecho, cuál es tu título,
+- **2370.00–2372.00 s** en qué justificas tu posesión.
+- **2372.94–2374.68 s** Por eso es el derecho a poseer.
+- **2375.48–2377.28 s** En un interdicto es distinto,
+- **2378.08–2380.88 s** porque, por ejemplo, si yo soy poseedor de esta casa
+- **2381.98–2384.44 s** y a mí alguien me saca a la fuerza mis bienes,
+- **2384.88–2388.48 s** a la fuerza, empujones, toda mi familia y los inmuebles afuera,
+- **2389.28–2390.96 s** yo puedo plantear interdicto
+- **2391.78–2393.66 s** y le digo al señor juez, señor juez, mira,
+- **2393.66–2400.33 s** yo he tenido la posesión de esa casa, tengo como aprobarlo. Y me han despojado arbitrariamente
+- **2400.33–2400.80 s** sin
+- **2400.80–2407.71 s** mandato judicial, tengo como aprobarlo. Suficiente para ganar en en el interdicto. Si el juez
+- **2407.71–2407.82 s** me
+- **2407.82–2413.64 s** dijera, a ver qué derechos tiene sobre sobre la casa, yo le puedo decir al juez, eso no tiene
+- **2413.64–2413.88 s** nada
+- **2413.88–2418.32 s** que ver, señor juez. A usted no le interesa saber qué derechos tengo sobre la casa, lo
+- **2418.32–2418.80 s** importante
+- **2418.80–2423.36 s** que yo tenía la posesión y que fui despojado de ella. Porque en el interdicto, ¿qué se protege?
+- **2423.36–2429.60 s** ¿qué se protege, señor? La posesión fáctica, la posesión tal cual, no el derecho. Por eso no se
+- **2429.60–2434.45 s** pide el título. En cambio, en el desalojo sí, ¿no? ¿Qué derecho tiene usted, señor? ¿Cuál es su
+- **2434.45–2438.06 s** título? ¿Qué es lo que justifica su posesión?
+- **2438.06–2445.59 s** Entonces, el cuarto pleno casatorio ha señalado que lo que se debate en el desalojo, lo que se
+- **2445.59–2453.06 s** discute en el desalojo, es el derecho a poseer, ¿bien? No la posesión como hecho.
+- **2453.06–2456.38 s** A, no es correcto, porque ahí me hablan de posesión como hecho.
+- **2456.38–2462.02 s** B, en un desalojo el derecho en disputa es el derecho a poseer, correcto.
+- **2462.02–2463.02 s** B, es correcto.
+- **2463.02–2467.26 s** En un desalojo el derecho en disputa es el derecho de propiedad.
+- **2467.26–2472.88 s** No, no está en el debate la propiedad, es el desalojo con la acción reivindicatoria.
+- **2472.88–2478.82 s** En una acción reivindicatoria sí es importante evaluar la propiedad, tan es así que hay
+- **2478.82–2485.54 s** jurisprudencia que una acción reivindicatoria se puede debatir el
+- **2485.54–2490.88 s** mejor derecho de propiedad. Piensa que eso es impensable en un desalojo. No se puede
+- **2490.88–2496.36 s** debatir ese tema. En un desalojo hay, bueno, es un error
+- **2496.36–2499.98 s** material, ¿no? Debe decir en. En un desalojo el derecho en disputa es
+- **2499.98–2504.56 s** indistintamente el derecho de posesión y de propiedad. No, no es indistinto. Es el derecho a
+- **2504.56–2505.86 s** poseer lo
+- **2505.86–2510.94 s** que se entela de juicio en un desalojo, lo que se debate en el desalojo, ¿no? Por eso es
+- **2510.94–2511.56 s** importante
+- **2511.56–2515.94 s** evaluar el título, ¿no? Es como el juez le dice, a ver, demandante, en un desalojo dice, ¿no?
+- **2515.94–2520.60 s** Demandante, ¿qué derechos tiene usted sobre este derecho? Señor, yo soy propietario del
+- **2520.60–2525.76 s** bien. Ah, bueno, está bien. A ver, demandado, ¿cuál es tu título? ¿En qué te basas? ¿En qué
+- **2525.76–2533.82 s** te sustenta? ¿En qué justificas tu posesión? Ese es derecho a posesión, título. Muy bien,
+- **2533.82–2545.06 s** entonces, seis, se puede decir, lo correcto en ese caso es B, también. B, B, B es lo correcto.
+- **2545.06–2546.06 s** Seis, bien.
+- **2549.98–2554.38 s** Doctora Elena me pregunta, ¿qué es, en qué consiste contrato anticrético, contrato de mutuo?
+- **2555.38–2561.66 s** Ah, bueno, doctora, mire, el contrato de mutuo es un contrato de préstamo, préstamo,
+- **2562.18–2568.00 s** El préstamo de dinero es un mutuo dinerario, ¿no?, porque el mutuo, el mutuo es un contrato en
+- **2568.00–2581.58 s** la cual yo, mutuante, le presto a usted, mutuataria, un bien consumible, fungible, consumible,
+- **2581.58–2590.14 s** para que usted lo consuma y luego me lo devuelva, ¿no?, en el plazo acordado, ¿no?
+- **2590.54–2594.68 s** Entonces, en la misma cantidad, calidad o especie.
+- **2594.68–2601.59 s** El mutuo es respecto de bienes consumibles, por ejemplo, puede ser mutuo, yo le presto 50 kilos
+- **2601.59–2603.54 s** de arroz, eso es mutuo.
+- **2603.54–2609.70 s** Pero el dinero también es, préstamo de dinero también es mutuo porque es bien fungible, yo le
+- **2609.70–2613.34 s** entrego el dinero y usted me tiene que devolver en la misma cantidad.
+- **2613.34–2618.90 s** Entonces, en ese sentido es un mutuo, es préstamo.
+- **2618.90–2626.66 s** El anticresis es una garantía, justamente para asegurar ese préstamo.
+- **2626.66–2633.13 s** Y aquí la garantía, lo peculiar de la garantía es que yo, a diferencia de la hipoteca, que
+- **2633.13–2638.66 s** solamente se inscribe en el registro que hay una hipoteca sobre esta casa garantizando una deuda,
+- **2638.66–2645.60 s** En el anticresis yo le entrego la posesión de mi casa para que usted, como acreedora, posee mi
+- **2645.60–2650.08 s** casa y se vaya haciendo pago con los frutos que genera la casa.
+- **2650.08–2654.04 s** Entonces, esa es la cuestión en el caso del anticresis.
+- **2654.04–2656.04 s** Muy bien.
+- **2656.04–2668.32 s** Pedro y Pablo deciden adquirir en su propiedad un bien inmueble.
+- **2668.66–2680.28 s** Tiempo después, Pedro decide vender el 50% de los derechos que tiene respecto al bien a Juan.
+- **2680.28–2690.47 s** Por ello, Pedro y Juan celebran un contrato de compraventa por el cual Pedro vende el 50% del
+- **2690.47–2695.16 s** bien inmueble y Juan paga el precio de $50,000.
+- **2695.16–2697.70 s** Sin embargo, Pablo
+- **2697.70–2701.10 s** no está de acuerdo con dicha transferencia,
+- **2704.52–2711.60 s** Claro, es lógico que un copropietario, a veces cuando uno constituye una copropiedad con otra
+- **2711.60–2712.18 s** persona,
+- **2712.18–2720.10 s** es porque hay cierto grado de afinidad, conoces a la otra persona, hay confianza en la otra
+- **2720.10–2720.66 s** persona,
+- **2720.66–2726.40 s** y constituyen una copropiedad, en cierta manera hay un vínculo de amistad, una cercanía,
+- **2726.40–2733.30 s** ¿no es así? Y a veces cuando sucede que uno de ellos transfiere los derechos y acciones a un
+- **2733.30–2741.34 s** tercero, el otro se dice, pero, ¿este tercero quién es? Este tercero no lo conozco. Entonces,
+- **2741.34–2751.14 s** ahí viene el problema. ¿Qué puede hacer Pablo en este caso? Pablo, ¿qué puede hacer
+- **2751.14–2760.52 s** en este caso? Pablo, uno pregunta, ¿Pablo podría impedir que el otro copropietario,
+- **2760.52–2767.80 s** si Pedro quiere vender su 50%, el copropietario puede impedir que lo venda? No, no se puede
+- **2767.80–2776.26 s** impedir. ¿Por qué? Porque un copropietario tiene acceso y tiene la libertad de transferir esos
+- **2776.26–2786.56 s** derechos. Salvo que haya pacto de indivisión. Salvo que haya pacto de indivisión. Pero en una
+- **2786.56–2791.50 s** copropiedad normal no hay ese pacto de indivisión. Tiene que ser expreso y adecuado. Lo siento.
+- **2791.50–2792.28 s** Pero
+- **2792.28–2798.66 s** lo normal no. Entonces, si, si, por ejemplo, la doctora Yajaida es mi copropietaria y ella
+- **2798.66–2802.86 s** tiene cincuenta por ciento, yo tengo cincuenta por ciento, y si ella quiere venderse cincuenta
+- **2802.86–2808.44 s** por ciento, ¿qué no le voy a impedir? No puedo, en principio no le puedo impedir porque
+- **2808.44–2816.68 s** tiene el derecho de transferirlo. Lo que sí puedo hacer, y ahí viene el tema, ¿no? Existe
+- **2816.68–2826.22 s** la posibilidad de ejercer una demanda que se llama retrato, el derecho de retrato, el derecho
+- **2826.22–2826.44 s** de
+- **2826.44–2838.88 s** retrato. Entonces, cuando Pablo se entera de la transferencia, toma conocimiento de la transferencia
+- **2838.88–2850.78 s** del 50% de Pedro a Juan. Pablo tiene un plazo de 30 días, es un plazo corto, 30 días, plazo de
+- **2850.78–2859.61 s** caducidad también, 30 días. ¿Para qué? Para interponer una demanda que se llama retracto. ¿Y
+- **2859.61–2864.44 s** qué permite el retracto? El retracto permite
+- **2866.14–2874.62 s** que Pablo ingrese en el ser Juan en el contrato de compra-venta.
+- **2874.62–2882.30 s** Entonces, eso quiere decir, el retracto no busca dejar sin efecto el contrato.
+- **2882.30–2892.75 s** El retracto no pretende resolver el contrato, ni declararlo nulo, ni rescindirlo, ni resolverlo,
+- **2892.75–2893.40 s** no, no.
+- **2893.40–2900.60 s** La compraventa celebrada es válida. Es válida. No hay problema.
+- **2902.30–2910.80 s** Entonces, la única posibilidad es que Pablo, al plantear retracto, sustituya en el contrato a
+- **2910.80–2911.38 s** Juan.
+- **2912.38–2918.21 s** Pero no es que simplemente lo sustituya a Juan, sino que a Juan le tendrá que devolver lo que
+- **2918.21–2918.88 s** pagó.
+- **2918.88–2922.18 s** ¿Cuánto pagó Juan por el 50% de Pedro?
+- **2922.54–2924.54 s** 50.000 dólares.
+- **2924.54–2933.44 s** Entonces, esos 150.000 dólares tendrán que ser depositados por Pablo.
+- **2933.44–2939.36 s** Ese es el retracto, esa es la situación, tendrá el dinero para hacer el retracto, porque el
+- **2939.36–2944.20 s** retracto no es simplemente decir, quiero sustituir, el juez va a decir, muy bien, señor Pep,
+- **2944.20–2946.38 s** señor Pablo, ¿usted quiere sustituir a Juan?
+- **2946.38–2951.68 s** Sí, perfecto, entonces tiene que ser un depósito de 50.000 dólares.
+- **2951.68–2957.34 s** Ah, no, el precio me parece muy caro, no, acá no estamos discutiendo cuánto el valor, acá no,
+- **2957.34–2963.51 s** no vamos a discutir si le parece caro o le parece barato, acá lo concreto es que Juan pagó 50.000
+- **2963.51–2967.08 s** dólares, entonces, como pagó, usted tiene que depositar lo que pagó.
+- **2967.08–2970.60 s** Entonces, así funciona el retracto, ¿no?
+- **2970.60–2978.62 s** El retracto, en cierta manera, le da preferencia al copropietario, pero, pero para ejercerlo,
+- **2978.62–2980.82 s** obviamente, tiene que devolverle,
+- **2980.82–2987.76 s** pues, al comprador lo que pagó su comprador, porque el comprador, en realidad, es un contrato válido,
+- **2987.76–2994.08 s** o sea, el comprador está comprando algo que legalmente está bien, comprando el 50% de lo que le
+- **2994.08–3000.42 s** corresponde a Pedro, entonces, si el otro copropietario quiere ejercer el relato, bueno, hazlo,
+- **3000.42–3005.50 s** pero, obviamente, sabes perfectamente que tienes que reembolsar lo que pagó el comprador, y
+- **3005.50–3009.96 s** para eso tendrás que tener el dinero, ¿no?, en ese caso, ¿no?
+- **3009.96–3016.96 s** Entonces, en ese sentido, en ese aspecto, hay que tener en cuenta, ¿ya?, en relación
+- **3016.96–3026.50 s** al caso planteado, señale la afirmación correcta. Pablo no puede interponer ninguna demanda,
+- **3026.50–3033.34 s** falso, sí puede, al menos una. Pablo puede plantear la demanda de nulidad del contrato
+- **3033.34–3038.34 s** porque no prestó su consentimiento, no, no, no. Acá, en principio, la transferencia fue
+- **3038.34–3046.68 s** sobre los 50 por hora. ¿Qué hubiera pasado si es que Pedro transfiere la totalidad del
+- **3046.68–3054.32 s** bien? Si transfiere la totalidad del bien sin el consentimiento del otro copropietario,
+- **3054.32–3061.34 s** ahí sí podríamos hablar de un tema de nulidad, ahí sí, porque la transferencia es sobre
+- **3061.34–3067.52 s** la totalidad, ¿no? Porque el Código Civil dice que para transmitir, en caso de copropiedad,
+- **3067.52–3074.12 s** que la transferencia sea la totalidad del bien, tiene que ser por unanimidad, pero en este caso
+- **3074.12–3078.74 s** no es la transferencia sobre la totalidad, la transferencia es respecto del cincuenta y por
+- **3078.74–3084.38 s** ciento, por lo tanto, en ese sentido, no es un tema de nulidad, ¿bien? Pablo puede
+- **3084.38–3090.02 s** interponer la demanda buscando sustituir al comprador, claro, ese es el retroacto, en eso
+- **3090.02–3096.56 s** consiste, buscando sustituir al comprador, eso es correcto. Pablo puede plantear la demanda de
+- **3096.56–3101.18 s** resolución del contrato por no respetar su preferencia. Resolución, acá no hay ningún
+- **3101.18–3109.46 s** tema de resolución. Y además, ninguna norma en el Código Civil me dice que para que Pedro venda
+- **3109.46–3116.24 s** sus derechos, le tiene que dar primero al otro copropietario, o le tiene que dar preferencia
+- **3116.24–3123.14 s** primero al otro copropietario. No. A veces, mucha gente cree que sí, que sí, ¿no? Por algún
+- **3123.14–3123.26 s** momento,
+- **3123.26–3130.11 s** tal vez, alguien lo ha dicho y, por lo tanto, la gente piensa que sí, pero eso legalmente no
+- **3130.11–3130.26 s** hay.
+- **3130.26–3136.87 s** Ahora, si quieres darle preferencia, bueno, dale preferencia, pero no, no es que legalmente
+- **3136.87–3137.30 s** tengas
+- **3137.30–3146.60 s** que hacerlo. Entonces, no hay aquí un tema de resolución de contrato. En consecuencia,
+- **3146.60–3152.42 s** la afirmación correcta en la número 7 es C.
+- **3163.12–3170.74 s** 8. En relación al caso de ejercer Pablo el derecho de retracto, ¿tiene como finalidad?
+- **3170.74–3176.56 s** Bueno, esto ya es simplemente reiterar lo que ya dijimos antes,
+- **3176.56–3182.64 s** anteriormente, en otros términos, pero es lo mismo, es lo mismo.
+- **3182.64–3186.28 s** Resolver el contrato de compraventa, no.
+- **3186.28–3191.32 s** Subrogar al comprador es lo mismo que decir sustituir al comprador.
+- **3191.32–3197.64 s** A veces lo van a encontrar como subrogar o a veces lo van a encontrar como sustituir.
+- **3197.64–3204.08 s** Pero subrogar al comprador, al comprador, no al vendedor, al comprador.
+- **3204.08–3206.52 s** Entonces B es correcto.
+- **3206.52–3209.32 s** ¿Declarar la ineficacia del contrato en relación a Pablo?
+- **3209.32–3211.92 s** No, acá no hay un tema de ineficacia.
+- **3211.92–3213.88 s** ¿Indemnizar a Pablo por el daño causado?
+- **3213.88–3219.28 s** En principio, acá no hay ningún daño, pero tampoco no hay ningún comportamiento antijurídico,
+- **3219.28–3223.04 s** porque ustedes saben que en responsabilidad civil no basta que haya daño,
+- **3223.04–3229.12 s** sino que además ese daño tiene que ser consecuencia de una conducta antijurídica,
+- **3229.12–3232.84 s** de un comportamiento legalmente no permitido.
+- **3232.84–3236.48 s** Entonces acá no, acá el copropietario tiene derecho a transferir su
+- **3236.48–3244.80 s** derechos. Entonces, no hay problema, ¿no? Entonces, en E8, básicamente, reitera lo que
+- **3244.80–3253.96 s** hemos puesto en el 7, y 8 es B de BB. Subrogar al comprador. Subrogar al comprador.
+- **3253.96–3277.14 s** A. Arrienda una casa a B por el plazo de dos años por una renta mensual de mil soles, que el arrendatario
+- **3277.14–3281.86 s** B le pagará los 15 días de cada mes.
+- **3281.90–3293.60 s** A los pocos días de celebrado el contrato, ve con autorización de A cede su calidad de
+- **3293.60–3301.68 s** arrendatario a C. Claro, eso sí, ¿no? El arrendatario se puede ceder a un tercero, pero
+- **3301.68–3310.04 s** con autorización del arrendador. No se puede hacer, no es válido hacerlo si es que no
+- **3310.04–3317.08 s** hay autorización del arrendador. Tiene que autorizar el arrendador. Bien.
+- **3319.08–3326.62 s** Con esta operación se ha producido, la primera dice innovación subjetiva,
+- **3326.62–3333.90 s** la segunda habla de innovación objetiva. Primero, recordar, innovación es
+- **3335.80–3345.80 s** extinguir una obligación creando una segunda obligación, extinguir un primer contrato creando
+- **3345.80–3357.66 s** un segundo contrato, esa es novar, novación, bien, entonces, cuando un caso me plantea la novación,
+- **3357.66–3361.30 s** el caso me tiene que decir
+- **3361.56–3374.14 s** Que se extingue una obligación primigenia y a su vez se está constituyendo y se está creando
+- **3374.14–3380.34 s** una nueva obligación. Eso es novar, en eso consiste innovación.
+- **3380.34–3389.92 s** El caso por ninguna parte me dice, se está dejando sin efecto,
+- **3389.92–3395.18 s** o se está creando una nueva, por ninguna parte.
+- **3396.84–3403.92 s** Entonces, no es un tema de innovación. Innovación sería un caso así, por ejemplo,
+- **3408.06–3418.06 s** yo a la doctora Elena le debo cinco mil dólares porque ella me ha prestado dinero, un contrato
+- **3418.06–3418.20 s** de
+- **3418.20–3427.96 s** mutuo, de dinero. Ella es la mutuante, yo soy mutuatario. Y le tengo que devolver los
+- **3427.96–3435.44 s** cinco mil dólares en un plazo de seis meses, con los intereses putados. Así celebramos
+- **3435.44–3442.16 s** el contrato. Esa es la primera relación obligacional. Ese es el contrato, el primigenio, ¿cierto?
+- **3442.16–3447.68 s** Mutuo. Pero llega un momento, a los tres meses, por
+- **3448.20–3456.26 s** eso, yo voy a hablar con ella y le digo a la doctora Elena, doctora Elena, mire, tengo
+- **3456.26–3468.78 s** problemas de liquidez, no le voy a poder pagar, pero tengo cierto servicio que yo le
+- **3468.78–3478.18 s** puedo ofrecer y usted necesita de esos servicios, no sé si eso depende de usted, es un acuerdo,
+- **3478.18–3488.48 s** es un contrato, es un acuerdo, no es unilateral. Entonces yo le digo, ¿no? ¿Qué le parece
+- **3488.48–3500.36 s** que extinguimos este contrato de mutuo y creamos otro contrato por el cual me obligo a realizar
+- **3500.36–3507.44 s** determinados servicios o prestaciones a favor suyo? Por ejemplo, yo tengo una empresa que se
+- **3507.44–3508.16 s** dedica a
+- **3508.16–3518.50 s** a brindar asesoría contable, jurídica, y ella tiene una empresa de negocio, obviamente, que
+- **3518.50–3523.80 s** necesita servicios de asesoría contable y jurídica, y por lo tanto, digo, entonces, la doctora
+- **3523.80–3525.78 s** dice, perfecto, ya no hay problema.
+- **3525.78–3532.70 s** Entonces, ¿qué hacemos? Celebramos un contrato y decimos, ¿no? Con este nuevo contrato, en la
+- **3532.70–3538.14 s** cual el señor Elmer Capcha y su empresa se obligan
+- **3538.14–3548.18 s** a brindar asesoría técnica, jurídica con mi empresa y dejamos sin efecto el contrato
+- **3548.18–3557.56 s** que tuvimos anteriormente entre él y yo. Esa es una innovación, porque estamos constituyendo
+- **3557.56–3568.12 s** una nueva obligación, y con esa nueva estamos dejando sin efecto la anterior. Esa es una
+- **3568.12–3575.58 s** obligación. Y en el ejemplo que estoy mencionando, sería una innovación objetiva. ¿Por qué?
+- **3575.58–3582.26 s** Porque los sujetos son los mismos. Ella y yo. Lo que cambia es el objeto de la obligación,
+- **3582.26–3588.30 s** que antes era suma de dinero, cinco mil dólares, ahora es prestación de servicios. Entonces,
+- **3588.30–3594.92 s** cambia. Puede cambiar el objeto, pero también puede cambiar los sujetos. Entonces, en ese
+- **3594.92–3598.10 s** sentido, la innovación siempre implica
+- **3598.10–3601.00 s** constituir una nueva obligación dejando
+- **3598.70–3606.19 s** nueva obligación, dejando sin efecto la anterior obligación. Bien. El ejemplo innovación objetiva.
+- **3606.19–3614.14 s** Puede haber innovación subjetiva también. Por ejemplo, a ver, la doctora Elena, le debo cinco
+- **3614.14–3614.98 s** minutos.
+- **3615.00–3627.53 s** Ella es la creadora, mutuante, seis meses para pagarle, devolverle su dinero y los intereses
+- **3627.53–3629.48 s** que hemos pactado.
+- **3629.48–3641.95 s** A los cinco meses, ella viene a buscarme, me dice, Elmer, mire, está por vencer el préstamo que
+- **3641.95–3643.24 s** te hice, faltó un mes,
+- **3643.24–3651.84 s** pero ese préstamo, Elmer, se lo vas a pagar a Yajaida, que es amiga mía, y Yajaida es la que va
+- **3651.84–3652.60 s** a cobrarte,
+- **3652.60–3656.12 s** pero vas a firmar un nuevo contrato con ella.
+- **3656.12–3658.52 s** Ah, ya no hay problema, doctora.
+- **3658.52–3665.67 s** Muy bien, entonces, la doctora Yajaida viene, entonces, en ese nuevo contrato, entonces, yo,
+- **3665.67–3669.40 s** deudo, me obligo a pagar cinco mil dólares a Yajaida,
+- **3669.40–3676.18 s** y en ese contrato decimos que este contrato deja sin efecto el anterior contrato que tenía yo
+- **3676.18–3677.12 s** con Elena.
+- **3677.12–3682.16 s** Por ende, ya no le debo a Elena nada y ahora quien le debo es a Yajaida.
+- **3682.16–3688.92 s** Entonces, eso es novación subjetiva, porque hay cambio de sujeto, cambio de sujeto.
+- **3688.92–3695.18 s** Entonces, la novación puede ser subjetiva u objetiva. Subjetiva es cambio de sujetos, objetiva
+- **3695.18–3697.56 s** es cambio de prestación, ¿no?
+- **3697.56–3704.40 s** Pero siempre constituimos una nueva obligación dejando sin efecto la anterior obligación.
+- **3705.56–3709.68 s** Ahora, la pregunta es, en este caso, ¿podemos decir que hay una anovación?
+- **3710.08–3715.20 s** ¿Podemos decir que se está dejando sin efecto un contrato interior creando un nuevo contrato?
+- **3715.52–3718.80 s** No, para mí no hay por ningún lado innovación.
+- **3719.08–3720.92 s** Descartado A y descartado B.
+- **3723.80–3725.72 s** ¿El contrato original se mantiene?
+- **3725.72–3726.16 s** Sí.
+- **3726.16–3733.00 s** El contrato original se mantiene, lo único que cambia es que el arrendatario ya no será, este,
+- **3733.00–3745.16 s** ya no será B, el arrendatario ya no será B, ahora el arrendatario será C, nada más, nada más,
+- **3745.16–3750.67 s** pero el contrato se mantiene en todo lo demás, va a pagar la renta, el mismo plazo, no, eso es
+- **3750.67–3755.18 s** el mismo monto, no hay problema, en ese sentido, el contrato sigue.
+- **3756.16–3762.16 s** Aquí no se está dejando sin efecto el contrato, el contrato sigue, se mantiene, la respuesta es
+- **3762.16–3769.39 s** C, descartamos, el último, el contrato continúa entre A y B, no, pues B ya salió, ya el contrato
+- **3769.39–3776.30 s** no continúa con B, ya es descartado, de plano, entonces, en este caso, la respuesta es C, la
+- **3776.30–3780.42 s** respuesta es C, el contrato original se mantiene.
+- **3782.56–3789.20 s** Este convenio es un, este convenio se refiere a esta operación que realiza, este, la cual cede
+- **3789.20–3792.24 s** la calidad de arrendatario, ve a otra persona, ¿no?
+- **3793.80–3800.55 s** Es un contrato descartado, contrato preparatorio, descartado, porque el contrato preparatorio
+- **3800.55–3801.32 s** es algo así.
+- **3802.92–3808.92 s** El día de hoy, la doctora Elena y yo celebramos un contrato preparatorio
+- **3810.16–3818.74 s** obligándonos a celebrar en el futuro otro contrato, entonces, nos obligamos hoy a celebrar en
+- **3818.74–3825.93 s** el futuro otro contrato, por alguna razón hoy no celebramos un contrato de compraventa, por
+- **3825.93–3832.52 s** ejemplo, por alguna razón, pero nos obligamos a que en seis meses vamos a celebrar el contrato
+- **3832.52–3838.80 s** de compraventa, en eso consiste un contrato preparatorio, aquí por ningún lado es un contrato
+- **3838.80–3839.54 s** preparatorio,
+- **3839.76–3845.92 s** descartado. Descartado también contrato de compensación, acá no hay compensación,
+- **3845.92–3857.22 s** la compensación es esta. La doctora Elena me debe 500 dólares que yo le presté, ella
+- **3857.22–3864.26 s** es ahora deudora y yo soy acreedor, 500 dólares, un préstamo que le hice.
+- **3864.26–3869.36 s** Devolución 31 de enero, mañana vence, mañana me tiene que devolver los 500 dólares que
+- **3869.36–3876.76 s** yo le presté. Mañana ella viene con los 500 dólares, me dice, aquí están tus 500
+- **3876.76–3881.52 s** dólares, yo le digo, doctora, acuérdese que en diciembre, a mediados de diciembre,
+- **3881.52–3888.16 s** usted me prestó 50 dólares para la movilidad, acuérdese. Ah, ¿verdad? Sí, te presté.
+- **3888.16–3894.60 s** Ah, muy bien, de esos 500 dólares, 50, y págueme usted la diferencia.
+- **3894.60–3898.96 s** Eso es compensación, descontar una obligación de otra obligación
+- **3898.96–3902.56 s** entre personas recíprocamente acreedoras y deudoras.
+- **3902.56–3906.96 s** Entonces, en ese sentido, lo que va a hacer simplemente pagarme 450 dólares
+- **3906.96–3909.76 s** y con eso se extinguen ambas obligaciones.
+- **3909.76–3914.36 s** Yo era acreedor de 500 dólares, ella es deudor de 500 dólares.
+- **3914.36–3919.36 s** A su vez, ella era acreedora de 50 y yo era deudor de 50.
+- **3919.36–3924.36 s** Entonces, ahí se compensan, se compensan, descontamos una de otra.
+- **3924.36–3928.56 s** Eso consiste, aquí por ningún lado hay un tema de compensación.
+- **3928.56–3930.56 s** Por lo tanto, descartado.
+- **3930.56–3936.56 s** Lo que uno puede decir es contrato de cesión de derechos, contrato de posición contractual.
+- **3936.56–3940.56 s** Aquí lo que corresponde es un contrato de posición contractual.
+- **3940.56–3942.56 s** ¿Por qué?
+- **3942.56–3944.56 s** Porque, ¿quién sale del contrato?
+- **3944.56–3946.56 s** Un arrendatario, el que está obligado a pagar renta.
+- **3946.56–3948.56 s** El que sale del contrato.
+- **3950.56–3952.56 s** ¿Quién ingresa?
+- **3952.56–3954.56 s** Usted ingresa en el lugar.
+- **3954.56–3956.56 s** Una autorización de quién?
+- **3956.56–3958.16 s** Del arrendador.
+- **3958.16–3961.16 s** Ahí se ve que es sesión de posición contractual.
+- **3961.16–3964.16 s** Contrato de sesión de posición contractual.
+- **3964.16–3968.16 s** Ahí hay un error material, Lucho.
+- **3968.16–3974.16 s** La alternativa C debe decir contrato de sesión de posición contractual.
+- **3974.16–3976.16 s** Eso debe decir.
+- **3976.16–3982.16 s** Pero a quienes marcaron C, dale la respuesta correcta, C.
+- **3982.16–3984.16 s** Porque ahí la respuesta es C.
+- **3984.16–3987.76 s** Pero ahí debe decir sesión de posición contractual.
+- **3987.76–3996.39 s** ¿Ok? ¿Ya? Ahora, sesión de derechos, no. Sesión de derechos, este, lo que cedes es de ellos. No,
+- **3996.39–4002.06 s** no ceden tribunas, no ceden obligaciones. En la sesión de derechos normalmente se ve en casos
+- **4002.06–4010.56 s** de de créditos, ¿no? El el acreedor cede su derecho a un tercero y no necesita consentimiento
+- **4010.56–4017.36 s** del deudor, no necesita autorización del deudor para hacer una sesión de derechos. La sesión de
+- **4017.36–4025.94 s** bilateral, bilateral, no es bilateral. La sesión de posesión contractual sí es trilateral, es
+- **4025.94–4026.20 s** decir,
+- **4026.20–4038.44 s** acuerdo de tres. El B sale, se ingresa, pero el arrendador que es A está de acuerdo. A está de
+- **4038.44–4043.80 s** acuerdo, porque si A no estuviera de acuerdo, no se podría producir la sesión de posesión
+- **4043.80–4051.56 s** contractual. Entonces, ahí la respuesta es sí. Hay un tema de sesión de posesión contractual.
+- **4055.00–4061.56 s** Una promesa de venta es igual a un contrato preparatorio. En la práctica legal, en la
+- **4061.56–4071.26 s** práctica contractual, sí he visto documentos que dicen promesa de venta. He visto compra-venta,
+- **4072.88–4079.14 s** compromiso para contratar, que es el término legal. Compromiso para contratar. He visto promesa
+- **4079.14–4086.66 s** de venta también, como te. Más allá de la denominación que le ponen las partes, lo importante
+- **4086.66–4093.21 s** es el contenido. Es el contenido. La naturaleza de un contrato lo da el contenido más que el
+- **4093.21–4099.91 s** título que le pone. Más, si me ponen promesa de venta, pero del contenido se advierte el
+- **4099.91–4101.96 s** compromiso de ambis partes de
+- **4101.96–4108.54 s** celebrar en el futuro. Eso es contrato preparatorio más allá que me pongan promesa de venta
+- **4108.54–4109.22 s** nada más,
+- **4109.22–4116.78 s** ¿no? Entonces, pero el término legal, por ejemplo, en el caso de el contrato preparatorio hay
+- **4116.78–4117.02 s** dos
+- **4117.02–4122.42 s** modalidades. Es el compromiso para contratar es uno y el contrato de opción es el otro, ¿no?
+- **4122.42–4123.44 s** Pero
+- **4123.44–4130.40 s** promesa de venta lo he visto. Sí, sí, dependiendo el contenido, si en esa promesa de venta que
+- **4130.40–4130.58 s** ellos
+- **4130.58–4137.06 s** establecen la obligación de celebrar en el futuro un contrato definitivo,
+- **4137.06–4142.46 s** un contrato de compra-venta, sí sería un contrato preparatorio, sí sería.
+- **4142.46–4145.58 s** Entonces, tiene que ver más con el contenido.
+- **4145.58–4159.54 s** Doctora María me dice, ¿la opción CID no es lo mismo? ¿Posición contractual y compensación?
+- **4159.54–4166.34 s** No. Son diferentes. Posición contractual es cuando una parte, el ejemplo es claro, el
+- **4166.34–4172.82 s** arrendatario sale, ingresa otro en su lugar, pero con consentimiento de la otra parte que
+- **4172.82–4179.04 s** es el arrendador. Ese es un caso de cesión de posición contractual. En caso de compensación
+- **4179.04–4186.92 s** es distinto, porque en compensación existen dos obligaciones entre las mismas personas
+- **4186.92–4192.08 s** que son recíprocamente acreedoras y deudoras y lo que hace es descontar una obligación de otra,
+- **4192.08–4201.36 s** ¿no? Compensar no lo veo que sea igual. Ah, respecto de la pregunta nueve. A ver,
+- **4201.36–4208.94 s** vuelve Lucho a la pregunta nueve. De la pregunta nueve. A ver. Ah, ya.
+- **4208.94–4214.54 s** ¿El contrato original se mantiene? El contrato original sí se mantiene. Entre a
+- **4216.92–4225.34 s** Pero el contrato se mantiene a con c, ¿no? Va a ser ahora, aquí en adelante, a con c.
+- **4225.34–4233.94 s** El último me dice el contrato continúa entre a y b. Eso no es correcto. ¿Por qué? Porque b ya
+- **4233.94–4246.53 s** no continúa en el contrato. ¿Bien? Porque el quien sale del contrato es b, y en su lugar ingresa
+- **4246.92–4256.68 s** Ahí se produjo lo que llaman cesión de posición contractual, que también le llaman cesión de arrendamiento,
+- **4256.68–4264.60 s** o que algunos le dicen contrato de traspaso, en la que su calidad de arrendatario lo cede.
+- **4264.60–4275.40 s** Entonces, el contrato va a seguir, en las mismas condiciones va a seguir, pero ya no b, sino c.
+- **4276.92–4277.96 s** Ahora en adelante.
+- **4280.16–4281.92 s** Bien, volvemos, Lucho, al siguiente.
+- **4290.88–4293.60 s** En relación al tercer pleno casatorio civil,
+- **4294.84–4298.68 s** la indemnización que le corresponde al cónyuge perjudicado
+- **4299.52–4303.48 s** como consecuencia del divorcio por la causal de separación de hecho
+- **4304.56–4306.72 s** señale la afirmación incorrecta.
+- **4306.92–4318.92 s** Hay que tener en consideración el caso que motivó el tercer pleno casatorio.
+- **4318.92–4325.76 s** El caso que motivó el tercer pleno casatorio se trata de una demanda de divorcio por la causal
+- **4325.76–4333.42 s** de separación de hechos, interpuesta por el cónyuge contra la cónyuge.
+- **4333.42–4333.63 s** Pero al momento de conducir el caso, se trata de una demanda de divorcio por la causal de separación
+- **4333.63–4333.98 s** de hechos, interpuesta por el cónyuge contra la cónyuge.
+- **4334.18–4348.86 s** Pero al momento de contestar la demanda, la cónyuge manifiesta que ella apoyó económicamente a
+- **4348.86–4359.88 s** su cónyuge durante un tiempo, ¿por qué? Porque él estudiaba para ser profesor.
+- **4359.88–4371.54 s** Y entonces ella, económicamente, lo apoyaba para que estudiara y sea profesor, a efectos de que
+- **4371.54–4378.99 s** el proyecto familiar, mientras ella trabajaba en la chacra, en la zona de Puno, trabajaba en el
+- **4378.99–4385.78 s** campo, entonces él se encarga de estudiar, prepararse, para luego trabajar.
+- **4385.78–4395.30 s** Quien se encarga del cuidado de los niños es ella, ella se queda con los niños.
+- **4395.30–4402.70 s** Quien asume toda la carga familiar es ella, él prácticamente, dice, hizo vida de soltero
+- **4402.70–4410.72 s** en una ciudad distinta, y que ahora, pasado el tiempo, pues quiere divorciarse por separación
+- **4410.72–4411.72 s** de hechos.
+- **4411.72–4423.80 s** En consecuencia, evalúan el caso y efectivamente la causal de divorcio se da, pero el tema
+- **4423.80–4432.50 s** analizando el caso establece que hay un desequilibrio económico, porque efectivamente él ya es
+- **4432.50–4439.48 s** profesor, es un profesional, ella no, ella sigue trabajando en el campo y sus condiciones
+- **4439.48–4441.10 s** económicas son precarias.
+- **4441.72–4447.98 s** Y además queda claramente establecido que ella sí contribuyó para el desenvolvimiento
+- **4447.98–4453.10 s** profesional de él inicialmente para sus estudios y ella sí se quedó con la carga familiar
+- **4453.10–4455.86 s** cuidando y manteniendo de los hijos.
+- **4455.86–4465.10 s** Entonces, esa situación de cónyuge perjudicada, que se evalúa en ese caso, amerita que le
+- **4465.10–4471.72 s** corresponde a ella una indemnización para restablecer de algún modo ese desempeño.
+- **4471.72–4481.97 s** Este equilibrio económico que existía, entonces ordenó al cónyuge demandante pagarle una suma a
+- **4481.97–4489.72 s** la cónyuge demandante, porque esa separación de hecho generó obviamente un afectado, una afectación,
+- **4489.72–4492.72 s** perjudicado en ese sentido.
+- **4492.72–4501.72 s** Entonces, el Pleno dice, y aquí vienen las alternativas y sobre eso vamos a girar.
+- **4502.94–4508.16 s** ¿La indemnización tiene por finalidad corregir un evidente desequilibrio económico?
+- **4508.46–4514.96 s** Perfecto, sí, en eso tiene por finalidad corregir un evidente desequilibrio económico.
+- **4515.00–4520.50 s** Y ahí, en ese caso, se advirtió que hay un evidente desequilibrio económico.
+- **4523.00–4528.00 s** ¿Su fundamento es la responsabilidad civil extracontractual? No.
+- **4528.00–4535.00 s** El Pleno dice no. No es su fundamento la responsabilidad civil extracontractual. ¿Por qué?
+- **4535.00–4541.00 s** Porque acá no vamos a evaluar como se evalúa un caso de responsabilidad civil.
+- **4541.00–4547.00 s** Acuérdense que la responsabilidad civil tiene sus propios elementos.
+- **4547.00–4555.40 s** Es más, la Corte Suprema, en reiteradas jurisprudencias, ha establecido que la responsabilidad
+- **4555.40–4560.00 s** civil tiene cuatro elementos que deben ser analizados por el juez.
+- **4560.00–4568.00 s** La conducta antijurídica, el daño, el nexo causal, criterios de imputación.
+- **4568.00–4572.00 s** Entonces, eso se analiza en un caso de responsabilidad civil.
+- **4572.00–4575.00 s** En casos de divorcio por separación de hecho, no.
+- **4575.00–4580.00 s** Hay que acreditar la causal, la separación de hecho como tal.
+- **4580.00–4583.00 s** Esa es la causa del cónyuge perjudicado.
+- **4583.00–4591.30 s** Hay que evaluar si hay cónyuge perjudicado en esa situación que es consecuencia de la separación
+- **4591.30–4592.00 s** de hecho.
+- **4592.00–4596.00 s** Entonces, ese es el análisis, distinto a un caso de responsabilidad civil.
+- **4596.00–4601.00 s** Entonces, el fundamento no va a ser un caso de responsabilidad civil extracontractual.
+- **4601.00–4606.08 s** Por lo tanto, acá no vamos a aplicar las normas de responsabilidad civil extracontractual 1969
+- **4606.08–4607.00 s** en adelante.
+- **4607.00–4609.00 s** Tampoco es contractual.
+- **4609.00–4616.00 s** Se fundamenta en la equidad y la solidaridad familiar. Sí, eso es correcto.
+- **4616.00–4622.00 s** Se fundamenta en la equidad y solidaridad familiar.
+- **4622.00–4631.54 s** En ese caso dice, así como hubo hay un interés familiar, ella te apoyó inicialmente, contribuyó
+- **4631.54–4637.00 s** al desarrollo de la familia, cuidando a los hijos, manteniendo un proyecto.
+- **4637.00–4644.42 s** Entonces, obviamente, tú ahora, dado que hay una cuestión de desequilibrio, corresponde tú
+- **4644.42–4648.00 s** ahora acudir en respaldo de esa situación.
+- **4648.00–4651.00 s** Entonces, hay una solidaridad que debe estar presente.
+- **4651.00–4658.19 s** Y la equidad, la equidad es tratar de ver el caso concreto y establecer en función al caso concreto
+- **4658.19–4664.00 s** el monto indemnizatorio, que ahí el juez va a tener que evaluar, va a tener que evaluar.
+- **4664.00–4670.60 s** Eso sí lo dice el Pleno. La indemnización tiene la naturaleza de una obligación legal, también
+- **4670.60–4680.00 s** lo dice el Pleno. Tiene la naturaleza de una obligación legal, 345-A, ahí está señalado.
+- **4680.00–4688.00 s** Esta indemnización, por lo tanto, el fundamento está en la ley, el fundamento está en la ley.
+- **4688.00–4693.00 s** En ese sentido, también lo sostiene el tercer pleno quesatorio.
+- **4693.00–4698.00 s** Pues dicho esto, señale la afirmación incorrecta.
+- **4698.00–4707.00 s** La respuesta sería B, D, B, B. B, D, B, B. En ese caso, es incorrecto.
+- **4710.00–4726.09 s** El matrimonio civil, no, el matrimonio, hace algún tiempo atrás, existía la tesis contractualista
+- **4726.09–4726.80 s** del matrimonio,
+- **4726.80–4737.92 s** entendiendo que el matrimonio es un contrato. No, actualmente, la tendencia es a afirmar la tesis
+- **4737.92–4739.80 s** institucional del matrimonio,
+- **4740.00–4750.74 s** en la cual consideran al matrimonio como una institución jurídica compleja en la que confluyen,
+- **4750.74–4759.14 s** obviamente, derechos, obligaciones, ¿no?, y por lo tanto, donde el aspecto personal es
+- **4759.14–4766.00 s** muy importante, ¿no?, porque la definición de matrimonio, mire usted, a diferencia del contrato,
+- **4766.00–4772.54 s** ¿cómo define el Código Civil contrato? Contrato es acuerdo entre dos o más partes para crear,
+- **4772.54–4779.12 s** regular, extinguir relaciones jurídicas patrimoniales. La patrimonialidad es muy
+- **4779.12–4785.02 s** importante en los contratos. Matrimonio, su definición es acuerdo de voluntad entre varón
+- **4785.02–4790.96 s** y mujer libres de impedimento para hacer vida en común. En principio, la definición de matrimonio
+- **4790.96–4795.94 s** no conlleve el ámbito patrimonial. En su ejercicio puede haber temas de régimen,
+- **4795.94–4803.40 s** patrimonial, sí, pero el matrimonio no es esa. Entonces, por lo tanto, el matrimonio no es
+- **4803.40–4807.82 s** actualmente o no se considera un contrato, ¿ya?, en ese caso.
+- **4816.28–4819.48 s** ¿Se podría considerar cónyuge perjudicado a la mujer que,
+- **4819.48–4822.16 s** pese a la separación, sigue teniendo el mismo nivel social?
+- **4825.88–4835.64 s** La idea de cónyuge perjudicado, el aspecto económico es un punto de referencia importante para
+- **4835.64–4842.09 s** establecer que hay cierto perjuicio, pero no necesariamente no, porque puede suceder que el ser
+- **4842.09–4851.73 s** cónyuge perjudicado puede ser por la afectación emocional de la separación, porque qué pasa si
+- **4851.73–4855.82 s** esa persona, esa mujer, por más que tiene el mismo nivel social,
+- **4855.82–4864.10 s** socioeconómico, la separación le ha generado una afectación emocional. Un juez podría considerar
+- **4864.10–4869.82 s** que sí, efectivamente, es cónyuge perjudicada, y ahí, independientemente del nivel que tenga,
+- **4869.82–4877.30 s** porque el pleno casatorio ha establecido que el juez tendrá que evaluar el tema de cónyuge perjudicado
+- **4877.30–4883.73 s** teniendo como referencia aspectos como, por ejemplo, el tema económico, por supuesto, pero no
+- **4883.73–4885.42 s** necesariamente eso.
+- **4885.76–4892.00 s** Aspectos como la afectación emocional y psicológica que produce la separación de hecho, porque
+- **4892.00–4897.14 s** eso mucho tiene que ver con la persona, puede ser que a una persona la separación de hecho le
+- **4897.14–4900.18 s** afecte tanto emocionalmente que a otro.
+- **4900.60–4907.93 s** No es lo mismo una separación de hecho de unos jóvenes de 20 años de edad, que recién se casaron
+- **4907.93–4914.46 s** hace un par de años cuando adquirieron mayoría de edad y ahora están separados de hecho,
+- **4915.70–4921.18 s** pero probablemente no les afecte tanto la separación de hecho, pero imagínese una separación de
+- **4921.18–4924.20 s** hecho respecto de una pareja de 40 años de matrimonio.
+- **4924.20–4930.90 s** Probablemente, ahí haya una cierta afectación. Entonces, estas cosas es lo que hay que evaluar,
+- **4930.90–4936.20 s** hay que evaluar aspectos como, por ejemplo, la manutención y la crianza de los hijos,
+- **4936.20–4943.54 s** porque más allá del aspecto socioeconómico, puede ser que ella, aún siendo o manteniendo el
+- **4943.54–4945.64 s** mismo nivel económico, se haya criado y se haya preocupado
+- **4945.64–4951.70 s** por el colegio de los niños, se hayan criado los niños y el que entiende y andando por ahí como
+- **4951.70–4952.64 s** si fuera soltero, ¿no?
+- **4952.64–4957.64 s** Entonces, ahí, por ejemplo, el juez puede advertir también que hay un cónyuge perjudicado,
+- **4957.64–4960.64 s** más allá de que tiene el mismo nivel económico.
+- **4960.64–4966.25 s** Por lo tanto, el tema económico es un punto en referencia, pero no es que necesariamente tenga
+- **4966.25–4967.64 s** que ser solo eso, ¿no?
+- **4967.64–4975.58 s** Bien. César presta diez mil soles a Juan y Javier.
+- **4975.58–4980.48 s** Contrato de mutuo que los celebran en un documento privado.
+- **4980.48–4988.10 s** Un contrato de mutuo, es válido hacerlo en documento privado, respecto al contrato de mutuo, la
+- **4988.10–4993.63 s** ley no me exige una formalidad esencial, una escritura pública, un contrato de mutuo
+- **4993.63–4997.14 s** básicamente se puede hacer un contrato de mutuo como en este caso.
+- **4997.14–5005.52 s** Ahora, para decir que los deudores son solidarios,
+- **5005.52–5009.36 s** tienen que estar expresamente señalados.
+- **5009.36–5018.08 s** Yo no puedo presumir que Juan y Javier son deudores solidarios. No puedo presumirlo.
+- **5018.08–5030.18 s** La solidaridad no se presume. Tiene que ser expreso.
+- **5030.18–5035.46 s** Perfecto. Entonces, si en el caso no me planteé
+- **5035.46–5040.98 s** que Juan y Javier son solidarios, yo no puedo pensar que son solidarios.
+- **5040.98–5047.10 s** Por lo tanto, la alternativa A y la alternativa B de la pregunta número 12 he descartados.
+- **5047.10–5057.18 s** Descartados. Porque aquí no hay solidaridad. Porque acuérdense, si César presta 10.000 soles
+- **5057.18–5063.34 s** a Juan y Javier y decimos que Juan y Javier son solidarios, por ejemplo,
+- **5065.40–5066.40 s** ¿Qué pasa ahí?
+- **5067.30–5075.56 s** Que César tiene el derecho de exigirle a cualquiera de los deudores el total, el total, ¿Cierto?
+- **5075.56–5082.46 s** Eso es la solidaridad, cualquiera paga el total, en eso consiste la solidaridad.
+- **5083.74–5090.37 s** Pero eso tiene que ponerse expresamente, entonces, si no se pone, no entiendo que es solidaridad,
+- **5090.37–5091.96 s** por eso descartado, ahí viene.
+- **5093.46–5095.34 s** ¿Cómo debo entender entonces?
+- **5095.34–5106.54 s** Que hay deudores mancomunados, que son deudores mancomunados, y cuando son deudores mancomunados,
+- **5106.54–5107.58 s** ¿cómo se obligan?
+- **5107.58–5116.78 s** En parte proporcional, acá hay dos deudores, por lo tanto los diez mil soles se dividen entre
+- **5116.78–5125.28 s** los dos en parte proporcional, cinco mil cada uno, se presume que hay igualdad, a menos que uno,
+- **5125.28–5132.17 s** al menos que el contrato diga que Juan asumirá el 60% de la deuda y Javier asumirá el 40% de la
+- **5132.17–5132.62 s** deuda.
+- **5132.62–5138.58 s** Puede pactarse, pero si no se pacta nada al respecto, se entiende que es igual,
+- **5138.58–5143.28 s** que Juan se obliga respecto a la mitad a cinco mil y Javier respecto a cinco mil.
+- **5143.28–5149.43 s** El contrato no tiene que decir expresamente que Juan se obliga a pagar cinco mil y Javier se
+- **5149.43–5150.28 s** obliga a pagar cinco mil.
+- **5150.28–5155.22 s** No, basta que diga diez mil soles a Juan y Javier sin decir nada y ya es
+- **5155.22–5160.28 s** mancomunado. Y ser mancomunado significa pagar cada uno la parte proporcional.
+- **5160.28–5167.54 s** Dicho esto, César puede, la alternativa C dice, César puede exigir el pago de cinco
+- **5167.54–5173.22 s** mil soles a Juan y cinco mil soles a Javier, correcto. No es correcto, puede hacerlo.
+- **5173.22–5179.62 s** En eso consiste. César debe interponer la demanda necesariamente
+- **5179.62–5185.16 s** contra Juan y Javier exigiéndole la totalidad a la objeción, falso, no necesariamente.
+- **5185.16–5192.22 s** Podría plantear solo la demanda a Juan. Tal vez, ¿qué pasa si César dice a Juan, págame
+- **5192.22–5199.34 s** lo que me debes? Juan le dice, bueno, toma tus cinco mil, ya, perfecto. No, pero son diez
+- **5199.34–5204.98 s** mil soles. No, cinco mil estoy obligado. El contrato es mancomunidad. Estoy obligado a
+- **5204.98–5211.46 s** cinco mil. Con eso me libero. Y los otros cinco mil, no, cóbrale a Javier, pues. Cóbrale
+- **5211.46–5216.38 s** a Javier, Javier te va a pagar los otros sin copia. En eso consiste la mancomunidad. Por eso,
+- **5216.38–5222.68 s** pensando, si uno piensa en función de los acreedores, por eso es más conveniente plantear,
+- **5222.68–5228.84 s** en caso de pluralidad de deudores, en caso que haya una pluralidad de deudores, decir que son,
+- **5228.84–5235.40 s** pues, deudores solidarios. Sería más conveniente para los acreedores, pensando en los acreedores,
+- **5235.40–5241.28 s** ¿no? Pero, pensando en los deudores, evidentemente la mancomunidad es favorable.
+- **5241.46–5251.38 s** Por eso, doce por ello es C. Doce es C. Doce C.
+- **5251.38–5257.54 s** Trece dice, ¿cuál es el tipo de obligación que se presenta en el caso concreto?
+- **5257.54–5261.58 s** ¿Obligación solidaria? No, descartado.
+- **5261.58–5267.68 s** ¿Obligación mancomunada? Sí. Sí, mancomunada es ese.
+- **5267.68–5276.96 s** ¿Obligación plural? No, cuando habla obligación plural, sí, en la doctrina se habla de obligación
+- **5276.96–5285.52 s** plural, en la doctrina, pero eso está referido más cuando hay pluralidad de prestaciones,
+- **5285.52–5297.66 s** varias prestaciones, ¿no?
+- **5297.68–5304.89 s** de turismo, y esa empresa de turismo se compromete a comprarme el pasaje aéreo, la estadía,
+- **5304.89–5311.42 s** alimentación, el paseo en los lugares turísticos, o sea, prácticamente se compromete a una
+- **5311.42–5313.66 s** serie de prestaciones, ¿no?
+- **5314.22–5316.74 s** Y yo simplemente quiero disfrutar el viaje.
+- **5317.74–5323.00 s** Entonces, por lo tanto, eso es plural, pero acá no se refiere a un tema de pluralidad de prestaciones,
+- **5323.00–5323.58 s** ¿no?
+- **5323.78–5325.00 s** Entonces, descartado.
+- **5325.76–5329.72 s** De obligación con pluralidad de sujetos, ¿podría ser eso?
+- **5329.92–5336.40 s** Alguien podría decir, sí, por ahí hay dos deudores, pluralidad de sujetos, sí, pero decir
+- **5336.40–5343.07 s** pluralidad de sujetos es muy extenso, es más amplio, porque pluralidad de sujetos involucra
+- **5343.07–5350.05 s** obligaciones mancomunadas y también involucra obligaciones solidarias, entonces involucraría a
+- **5350.05–5355.42 s** las dos, solidarias y mancomunadas, entonces creo que es muy extenso.
+- **5355.76–5362.96 s** Entonces, hay que ir a lo específico. Entonces, obligación mancomunada, lo concreto, donde cada
+- **5362.96–5368.91 s** deudor se obliga en la parte proporcional, cada deudor, diez mil entre dos, si hubiera tres,
+- **5368.91–5374.43 s** diez mil entre tres, si hubiera cuatro, diez mil entre cuatro, así opera la mancomunidad, y eso
+- **5374.43–5381.38 s** se presume, en cambio, la solidaridad no se presume, tiene que estar señalado expresamente en
+- **5381.38–5382.64 s** el contrato.
+- **5382.64–5391.32 s** Dicho esto, trece. Respuesta B de BB. Trece B de BB.
+- **5391.32–5397.66 s** Siguiente.
+- **5401.00–5409.39 s** María es propietaria de un terreno. Alberto construye en el terreno sabiendo perfectamente que
+- **5409.39–5412.00 s** le pertenece a María.
+- **5412.00–5419.52 s** Entendemos entonces que si sabe perfectamente que le pertenece a María, es una construcción de
+- **5419.52–5425.00 s** mala fe, de mala fe, bien, construcción de mala fe.
+- **5425.00–5435.31 s** Esta es una figura en derechos reales que se refiere a una figura que se llama cesión, accessión,
+- **5435.31–5441.00 s** en cuanto a la construcción en terrenos ajenos.
+- **5441.00–5446.00 s** Edificaciones en terrenos ajenos.
+- **5446.00–5455.74 s** Entonces, aquí, cuando hay un problema de edificaciones en terrenos ajenos, el tema es qué va a
+- **5455.74–5459.00 s** suceder con la edificación.
+- **5459.00–5462.00 s** Ese es el gran tema.
+- **5462.00–5468.38 s** No tanto qué va a pasar con el terreno, porque se entiende que el propietario, hay un propietario
+- **5468.38–5470.00 s** del terreno.
+- **5470.00–5476.22 s** Aquí no hay problema respecto a la propiedad del terreno, pero claro, si se demuestra claramente,
+- **5476.22–5484.94 s** claramente María es propietaria del terreno, ¿no? María tiene que demostrar que es propietaria
+- **5484.94–5494.40 s** del terreno, y si eso está claro, es propietaria del terreno, pues ahí el problema va a ser
+- **5494.40–5499.00 s** respecto de la edificación, o sea, ¿qué va a pasar con la edificación?
+- **5499.00–5503.00 s** ¿qué va a suceder con la edificación?
+- **5503.00–5506.00 s** Muy bien, entonces, eso es lo que hay que tener presente.
+- **5506.00–5517.00 s** Ahora, la buena fe y la mala fe en cuanto al que edifica, en cuanto al que construye.
+- **5517.00–5520.00 s** Bien, en cuanto al que construye.
+- **5520.00–5528.00 s** Si el que construye lo hace, como en el caso de mala fe, ahí hay opciones.
+- **5528.00–5532.00 s** hay opciones del propietario del suelo.
+- **5532.00–5539.00 s** Y ahí las opciones lo voy a ir explicando conforme voy explicando las alternativas.
+- **5539.00–5545.00 s** María puede optar entre hacer suyo lo edificado.
+- **5545.00–5551.19 s** Claro, hasta ahí bien, me quedo, señor juez, con lo edificado, porque la edificación fue de
+- **5551.19–5552.00 s** mala fe.
+- **5552.00–5557.00 s** Señor juez, yo soy propietario del terreno, aquí están las pruebas,
+- **5557.00–5562.00 s** y, por lo tanto, quiero que usted declare la titularidad sobre la edificación también.
+- **5562.00–5569.00 s** Bien, quedarme con lo construído, porque la edificación fue de mala fe.
+- **5569.00–5576.00 s** Correcto, ¿eh? Pero acá dice, para tal efecto debe pagar el valor de la edificación.
+- **5576.00–5582.12 s** No, cuando la construcción es de mala fe, no hay derecho, el que construye no tiene derecho a
+- **5582.12–5584.00 s** que yo le pague.
+- **5584.00–5586.00 s** Esa última parte, no.
+- **5586.00–5591.00 s** Si fuera de buena fe, ahí sí, hay que pagarle el valor de la edificación.
+- **5591.00–5594.00 s** Pero si es de mala fe, no.
+- **5594.00–5597.00 s** Por lo tanto, A, no es corrupto.
+- **5597.00–5601.00 s** ¿María puede optar a que se le pague el valor del terreno?
+- **5601.00–5603.00 s** No.
+- **5603.00–5605.00 s** Si fuera de buena fe, sí.
+- **5605.00–5609.00 s** Señor, pague usted el valor del terreno.
+- **5609.00–5611.00 s** Pueden con ello, María.
+- **5611.00–5613.00 s** Pero en este caso de mala fe, no.
+- **5613.00–5618.00 s** María puede exigir la demolición de lo edificado si le cruzaron.
+- **5618.00–5626.00 s** Tal vez tiene la opción también de, tal vez no le gusta la edificación, no quiere nada saber
+- **5626.00–5630.00 s** con la edificación, solicito, señor, la demolición de lo edificado.
+- **5630.00–5636.63 s** Y además puede solicitar una indemnización por daños y prejuicios. Acá dice, pero no podrá
+- **5636.63–5642.00 s** solicitar una indemnización. Falso, ese no podrá, no es correcto.
+- **5642.00–5646.90 s** La Junta puede plantear indemnización por daños y prejuicios.
+- **5646.90–5652.72 s** La demolición de lo edificado es opuesta del demandado, señor juez, que lo asuma el
+- **5652.72–5653.72 s** demandado.
+- **5653.72–5663.00 s** Entonces, en ese caso, es verdad, hasta la coma, pero después de la coma no es correcto.
+- **5663.00–5664.06 s** Pero malogró todo, ¿no?
+- **5664.06–5666.40 s** La alternativa sí.
+- **5666.40–5671.00 s** María puede hacer suyo lo edificado sin pago alguno, correcto.
+- **5671.00–5677.00 s** María puede hacer suyo lo edificado sin pago alguno, porque la construcción fue de mal fe.
+- **5677.00–5691.00 s** En ese caso, catorce, correcto, de, de dedo, catorce, de, de dedo, correcto.
+- **5691.00–5699.31 s** Dice, no, respecto al mismo caso, si la edificación de Alberto haya sido de buena fe, vamos a
+- **5699.31–5700.00 s** ver,
+- **5700.00–5706.33 s** Alberto, haya sido de buena fe. ¿Cuál sería la consecuencia? Asumiendo que fuera de buena fe, ¿María
+- **5706.33–5712.40 s** puede optar entre hacer suyo lo edificado sin pagar el valor de la edificación? Falso, pues,
+- **5712.40–5721.95 s** eso no, eso no es, eso no hay, sin pagar nada, no, pues, no, aquí sí hay que pagar, cuando es
+- **5721.95–5728.10 s** de buena fe hay que pagar. ¿María puede optar a que se le pague el valor del terreno? Eso,
+- **5728.10–5729.98 s** bueno, en ese sentido,
+- **5730.00–5737.22 s** no, en ese sentido, puede optar a que se le pague el valor del terreno, eso es correcto,
+- **5738.48–5744.16 s** tal vez, no quiere, entonces, no quiere, pues, pagar el valor del edificado, pero sí, el que
+- **5744.16–5745.86 s** construyó, que le pague el valor del terreno.
+- **5746.94–5751.65 s** ¿María puede exigir la demolición del edificado? No, eso es cuando hay mala fe, acá estamos
+- **5751.65–5753.12 s** hablando de buena fe.
+- **5754.32–5758.30 s** ¿María puede hacer suyo el edificado? No, hacer suyo,
+- **5759.60–5766.80 s** pero hacer suyo sin nada más, no, eso creo que ahí, no, pagando, pagando.
+- **5766.80–5774.10 s** Entonces, dicho esto, lo correcto sería B, lo correcto sería B de BB.
+- **5774.10–5783.10 s** Pero si se dan cuenta, en ningún caso cuando la edificación en un terreno ajeno,
+- **5783.10–5789.20 s** en ningún caso dicen que el que construye tiene derechos de propiedad,
+- **5789.20–5796.00 s** en ningún caso, en ningún caso dicen que el que construye ya tiene derechos reales, ¿no?
+- **5798.00–5804.20 s** A lo mucho, el que construye, de buena fe, tiene derecho a que le reembolsen lo que edificó.
+- **5805.60–5810.40 s** O tiene derecho a que el propietario del suelo le venga el terreno.
+- **5812.00–5815.00 s** Pero de ningún modo, la construcción...
+- **5818.80–5834.90 s** el propietario del suelo voluntariamente conceda la facultad que construya sobre su suelo, en
+- **5834.90–5843.19 s** cuyo caso estaríamos ante un caso de superficie, derecho de superficie, en el cual el propietario
+- **5843.19–5848.40 s** del suelo le concede el derecho a otro para que construya sobre ese suelo.
+- **5848.40–5854.70 s** Entonces, ese es el derecho de superficie, pero si no hay, entonces, no, pues, el solo
+- **5854.70–5860.20 s** construir, construir, levantar algo sobre un suelo ajeno, no es el derecho.
+- **5860.20–5865.33 s** A lo mucho, si es de buena fe, te da derecho a que te paguen el valor de la edificación o, en
+- **5865.33–5872.00 s** todo caso, tener la posibilidad de comprarle el terreno al propietario del suelo.
+- **5872.00–5878.00 s** Muy bien, 15B de Bede. Siguiente.
+- **5878.00–5896.40 s** Me está interesado lograr que un banco le preste 100,000 soles, pero en sus gestiones no ha
+- **5896.40–5898.00 s** tenido éxito.
+- **5898.00–5907.60 s** En estas circunstancias, ya que tiene conexiones con una entidad bancaria,
+- **5907.60–5917.23 s** promete a B que el Banco X se obligaría a prestarle los 100 mil soles, la palabra clave aquí
+- **5917.23–5928.02 s** obligaría, la palabra clave obligaría, quedando obligado a indemnizar a B con la suma de 10 mil
+- **5928.02–5931.60 s** soles en caso que el Banco no asume este compromiso.
+- **5931.60–5932.60 s** Claro.
+- **5932.60–5937.20 s** A se está comprometiendo, se está obligando frente a B
+- **5937.20–5944.84 s** a que X se obligaría a prestar, es un tema de gestión, ¿bien?, todo es gestión.
+- **5944.84–5955.16 s** Ahora, si no es fructífera la gestión, A asume, va a indemnizar por diez mil soles, ¿ya?
+- **5955.16–5966.80 s** Entonces, eso se llama, en derecho civil, lo que estaría haciendo A, comprometiéndose frente a
+- **5966.80–5976.20 s** respecto de una obligación de un tercero, en este caso es el banco.
+- **5976.20–5988.70 s** Esta operación consiste en lo que el Código Civil llama promesa de la obligación de un tercero,
+- **5988.70–5996.40 s** promesa de la obligación de un tercero. Entonces,
+- **5996.40–6003.60 s** en este caso 16, la respuesta sería B, porque es promesa de la obligación de un tercero.
+- **6004.64–6008.28 s** Acá lo descartado es la locación de servicios bancarios.
+- **6008.48–6012.08 s** Ah, es descartado, no, ahí no tiene nada que ver con eso.
+- **6014.28–6016.92 s** Aquí es una promesa.
+- **6016.92–6019.80 s** Donde A se compromete frente a B y decir, mira,
+- **6020.00–6023.20 s** yo voy a hacer que el banco sea obligado a emprestar.
+- **6024.96–6026.00 s** Y sí, y sí,
+- **6026.00–6031.36 s** y si, y si no tengo éxito en mi gestión, yo te voy a pagar diez mil soles por indemnización.
+- **6032.64–6035.80 s** Eso es promesa de obligación de un tercero.
+- **6037.84–6039.32 s** Bien, en eso consiste.
+- **6041.60–6043.48 s** Ya. Ahora.
+- **6044.64–6047.80 s** Alguien diría promesa del hecho de un tercero podría ser.
+- **6049.28–6052.68 s** Podría ser siempre y cuando pasa lo siguiente.
+- **6054.56–6055.60 s** Donde,
+- **6055.60–6059.16 s** donde A se obligue, se comprometa frente a B
+- **6061.24–6065.24 s** a que el banco le entregaría físicamente los cien mil.
+- **6065.60–6066.44 s** Entonces,
+- **6067.76–6072.60 s** el compromiso o la obligación es que el banco le entregue los cien mil.
+- **6073.00–6074.84 s** Eso es hecho de tercero.
+- **6074.84–6080.24 s** Pero acá yo me estoy simplemente obligando a que el banco se obligue a prestarte.
+- **6080.72–6084.20 s** Yo me comprometo a que el banco se obligue a prestarte. Significa esto.
+- **6084.56–6085.20 s** Esto es un tema
+- **6085.20–6087.60 s** de detalles acá, detalles.
+- **6088.88–6092.00 s** Vamos a imaginar que yo soy
+- **6092.00–6094.68 s** A, ya yo soy el que va a hacer la gestión.
+- **6096.16–6099.84 s** Yo me comprometo, yo me comprometo frente a la doctora Yajadi.
+- **6099.84–6102.32 s** Yajadi es la doctora que necesita el dinero,
+- **6103.40–6105.60 s** la que necesita el dinero.
+- **6106.28–6110.44 s** Entonces yo me comprometo frente a ella a yo gestionar al banco
+- **6110.92–6114.72 s** para que el banco se obligue a prestarle a ella cien mil.
+- **6115.20–6121.76 s** Y, en caso yo no consiga eso, yo le pago a la doctora Ayahayda diez mil soles por indemnización.
+- **6121.76–6124.08 s** Bien, así hemos acordado.
+- **6124.08–6131.23 s** Entonces, yo voy a hacer mis gestiones, hablo con los funcionarios del banco, y el banco dice,
+- **6131.23–6137.27 s** perfecto, nos comprometemos, nos obligamos, y el banco le remite una carta a la doctora Ayahayda
+- **6137.27–6141.24 s** y dice, señora Ayahayda, nosotros nos obligamos a prestarle tanto.
+- **6141.24–6145.16 s** Cumplí con eso mi promesa, ya cumplí.
+- **6145.16–6151.16 s** Ya cumplí el contrato, ya cumplí la promesa de obligación del tercero porque el banco se obligó.
+- **6151.16–6158.20 s** ¿Qué pasa si el día lunes la doctora Yahayda va al banco y ella dice,
+- **6158.20–6162.20 s** ya me remitieron una comunicación del banco que me van a prestar?
+- **6162.20–6167.52 s** Y ahí surge un tema administrativo, un tema burocrático y el funcionario del banco dice,
+- **6167.52–6175.12 s** no le podemos hacer el desembolso, señora Yahayda, por X razones.
+- **6175.12–6181.00 s** La doctora Yahayda viene contra mí y me reclama y me dice, oye, pero no me entregaron el dinero,
+- **6181.00–6192.28 s** no, pero yo, reclámame, reclámale al banco, yo me comprometí frente a ti que el banco se obligaría
+- **6192.28–6200.12 s** a entregarte la cantidad de dinero que estás pidiendo, ¿cierto?, sí, el banco se comunicó contigo
+- **6200.12–6205.08 s** asumiendo esa obligación, ¿sí o no?, sí, perfecto.
+- **6205.08–6207.76 s** ¿cumplí o no con eso?, cumplí con eso.
+- **6207.76–6212.48 s** Y el banco no te entregó el desembolso, no hizo el desembolso, problema con el banco,
+- **6212.48–6216.00 s** a quien le tienes que informar es al banco, no a mí.
+- **6216.00–6219.12 s** Entonces, ¿por qué?, porque mi obligación, ¿a dónde era?,
+- **6219.12–6223.60 s** el tercero asuma la obligación, y el tercero lo asumió.
+- **6223.60–6228.32 s** Ahora, si yo, mi obligación, te hubiera pedido,
+- **6228.32–6235.04 s** el banco te entregará 100.000 soles, ahí sí, pues, evidentemente,
+- **6235.04–6242.00 s** mi obligación, mi promesa, recién cumpliría cuando el banco te hace el desembolso de los
+- **6242.00–6249.52 s** cien mil, no cuando se obligue solamente, y si no te hace el desembolso, ahí yo te de
+- **6249.52–6259.80 s** indemnis. Entonces, el Código Civil habla de los dos, y también hace promesa de hecho
+- **6259.80–6265.00 s** de un tercero. La diferencia entre obligación y hecho es obvio, la obligación es simple
+- **6265.00–6271.96 s** que el banco asuma la obligación, ¿no? Y obviamente, pero cuando hablas de un hecho,
+- **6271.96–6277.94 s** ya es algo concreto, específico, y ahí puede también, en este caso es la obligación,
+- **6277.94–6282.58 s** se obligaría ante el, se obligaría, no se puede obligar frente a la autónoma.
+- **6282.58–6288.00 s** No. Señora, ya gai, la comunicación, acérquese al banco,
+- **6288.00–6294.96 s** nos obligamos a hacerle. Perfecto. Ya, con eso ya cumplí, mi gestión fue exitosa. Ya, después,
+- **6294.96–6300.66 s** si no se hizo el desembolso por alguna razón, ya eso no tiene, yo no tengo responsabilidad con
+- **6302.82–6309.87 s** los diez mil soles, en caso de que no, de que el gestión no tenga éxito, yo podría defenderme,
+- **6309.87–6314.40 s** en base a que yo sí cumplí con las gestiones que tuve.
+- **6315.00–6321.57 s** Entonces, de eso trata esta promesa de obligación de un tercero o del hecho de un tercero, en
+- **6321.57–6323.20 s** ese sentido.
+- **6323.20–6328.70 s** Dieciséis, por ende, es muy bien.
+- **6328.70–6333.20 s** Diecisiete, en la relación al mismo caso señale lo correcto.
+- **6333.20–6339.19 s** ¿La obligación de indemnizar del promitente es accesoria? No, acá no es que si yo, además de
+- **6339.19–6343.60 s** accesorio, sigue la suerte de lo principal, acá no.
+- **6343.60–6349.92 s** Este, ¿no se puede establecer un monto de indemnización anticipadamente? Falso, en este caso en
+- **6349.92–6357.00 s** concreto han estipulado un monto como indemnización anticipadamente, es decir, no es que recién,
+- **6357.00–6362.78 s** este, al final se va a hacer la liquidación de los posibles daños, no, acá no, acá ya estamos
+- **6362.78–6368.20 s** estableciendo de manera anticipada el monto indemnizatorio, es posible en este caso.
+- **6368.20–6372.20 s** ¿La obligación del promitente es una obligación de resultado?
+- **6372.20–6374.88 s** Sí, es una obligación de resultado.
+- **6374.88–6379.82 s** Aquí hay que tener el éxito, acá no es simple yo hice todo, no, no, no, acá no es que yo
+- **6379.82–6385.80 s** hiciste todo lo posible, no, acá lo conseguiste o no lo conseguiste, si lo conseguiste no hay
+- **6385.80–6390.14 s** problema, si no lo conseguiste, indemnízame con diez mil soles.
+- **6390.14–6395.34 s** La obligación de indemnización solo se aplica cuando existen daños, no, acá no, no tengo
+- **6395.34–6399.08 s** que probar el daño, simplemente el hecho que no tuviste éxito en la gestión y punto,
+- **6399.08–6401.56 s** me indemnizas por diez mil soles, tal como lo hemos pactado.
+- **6402.20–6410.58 s** Así funciona esta figura. Esta figura está regulada en el Código Civil, bien, ahí sí sería promesa
+- **6410.58–6415.20 s** de obligación o de un hecho de un tercero, ¿verdad?, en ese sentido.
+- **6420.20–6426.20 s** Bien, me dice, este, promesa de obligación del hecho de un tercero sería correcta.
+- **6426.20–6431.20 s** No, en este caso de, promesa de obligación del hecho de un tercero, no.
+- **6431.20–6437.20 s** La Ley Civil habla de promesa de obligación de un tercero o promesa del hecho de un tercero.
+- **6437.20–6441.20 s** Bien. Promesa de obligación de tercero o promesa de hecho de un tercero.
+- **6441.20–6445.20 s** Así menciona la ley. No habla de los dos en conjunción.
+- **6445.20–6450.20 s** ¿Ya? Promesa de hecho de un tercero podría existir, claro.
+- **6450.20–6453.20 s** Claro, por supuesto.
+- **6453.20–6458.20 s** Yo me comprometo frente a usted, vamos a suponer, ¿no?
+- **6458.20–6461.20 s** Usted me dice acá, ¿no?
+- **6461.20–6471.68 s** Por ejemplo, usted actualmente se está preparando para dar un examen a futuro, ¿no?, en poco
+- **6471.68–6472.20 s** tiempo.
+- **6472.20–6484.42 s** Y ocurre que ahorita necesita usted un especialista en derecho laboral, porque usted está
+- **6484.42–6487.20 s** buscando ser juez laboral, usted buscando una especialidad laboral.
+- **6487.20–6492.20 s** Entonces, usted es especialista en derecho laboral, alguien que la rompa, ¿no es cierto?
+- **6492.20–6502.20 s** Entonces, yo tengo un conocido, un amigo que es un trome en derecho laboral.
+- **6502.20–6511.20 s** Entonces, es más, es conocido, es catedrático universitario, es, de cierta manera, tiene renombre.
+- **6511.20–6516.20 s** Y yo, entonces, yo me comprometo frente a usted a que él le dicte la clase.
+- **6516.20–6523.98 s** Yo no le estoy diciendo que él asuma la obligación de adicto, no, no, no, yo le estoy diciendo
+- **6523.98–6530.71 s** yo me comprometo a edificar la clase, tantas horas, tal día, tantos días, me comprometo, y si
+- **6530.71–6534.20 s** no lo hace, yo le pago un muy potente.
+- **6534.20–6538.20 s** Eso es promesa de hecho de tercero.
+- **6538.20–6545.20 s** Ahí yo no voy a decir yo me comprometo a que él asuma la obligación de edificar la clase.
+- **6545.20–6552.70 s** Porque si yo lo digo en esos términos, yo me comprometo a que él asumirá la obligación,
+- **6552.70–6559.08 s** entonces, eso es obligación de un tercero, que finalmente él asume, pero si yo me comprometo
+- **6559.08–6564.78 s** a que él dicte la clase, es un hecho, dicte la clase, no es que se asuma una obligación,
+- **6564.78–6573.20 s** sino que dicte, que enseñe, y si no lo hace, yo le pago a usted, de eso trata esta figura.
+- **6575.20–6582.71 s** ¿Promesa de obligación o del hecho de un tercero? Claro, eso es, promesa de obligación o promesa
+- **6582.71–6588.93 s** del hecho de un tercero. No es que es la misma cosa, dicho de dos maneras diferentes, sino son
+- **6588.93–6590.20 s** dos situaciones distintas.
+- **6590.20–6596.52 s** Es mucho tiene que ver la forma como se puede establecer, ¿no? En ese sentido estamos hablando
+- **6596.52–6602.86 s** importante. Es lo que digo en el ejemplo que estoy diciendo, ¿no? Que estoy diciendo, ¿no es
+- **6602.86–6603.20 s** así?
+- **6603.20–6612.08 s** Es decir, no es lo mismo decir, yo me comprometo frente a usted a que este especialista se
+- **6612.08–6620.14 s** obligue a dictarle la clase, a decir, yo me comprometo frente a usted a que él le va a dictar
+- **6620.14–6621.20 s** la clase.
+- **6621.20–6624.20 s** Son diferentes, ¿no?
+- **6624.20–6630.78 s** Porque en ese sentido, yo me comprometo que este especialista se obligue frente a usted a que
+- **6630.78–6632.20 s** le dicte la clase.
+- **6632.20–6639.43 s** Y efectivamente, él se comunica con usted, doctor Alex, dice, yo me comprometo, sí, me voy a
+- **6639.43–6645.20 s** dictar la clase, señor Alex, no hay problema. Perfecto. Muy bien. Ya cumplí, ¿cierto?, mi gestión.
+- **6645.20–6651.40 s** Ya cumplí. Cumplí. Ahora, ¿qué pasa si ese especialista al día siguiente fallece y las clases
+- **6651.40–6658.13 s** no se dan nunca? ¿El doctor Alex me puede reclamar a mí? Oye, no cumplí. No, no, no me puede,
+- **6658.13–6660.10 s** ya cumplí la obligación.
+- **6661.20–6667.60 s** Claro, decir fallece es algo extremo, ¿no? Porque alguien podría alegar, pero ya es un tema de
+- **6667.60–6677.00 s** caso fortuito, ¿no? Pero digamos, el doctor, por ejemplo, el doctor dice, no, no puedo, se me
+- **6677.00–6682.55 s** complicó el horario, no puedo, tengo que enseñar en esta universidad, tengo que enseñar en otra
+- **6682.55–6684.30 s** universidad, no puedo.
+- **6684.30–6688.93 s** Entonces el doctor Alex viene donde mí y dice, pero doctor, él me tuvo, usted se comprometió a
+- **6688.93–6690.20 s** que él me iba a dictar.
+- **6690.20–6694.83 s** Pero él se obligó, ¿o no, doctor Alex? Se obligó, ¿o no? ¿Le habló con usted, o no? Sí, sí se
+- **6694.83–6700.98 s** compró. Entonces, yo cumplí, pues, mi gestión. ¿Qué más? Sí, pero no me dictó. No, pues, yo me
+- **6700.98–6706.20 s** comprometí a que él asumiera la obligada. En todo caso, reclámele a él, pero no a mí.
+- **6706.20–6712.98 s** En cambio, si yo hubiera dicho, yo me comprometo, doctor Alex, que él... Ahí es de hecho, de
+- **6712.98–6719.20 s** promesa del hecho del tercero. Ahí la cosa cambia. Ahí sí, pues, tiene que hacerse la clase.
+- **6719.20–6725.20 s** Si no lo hace, no hay cumplido, por lo tanto, me reclama a mí, yo le pago la indemnización.
+- **6725.20–6728.20 s** Entonces, de eso trata.
+- **6728.20–6731.20 s** Muy bien, en relación al mismo caso, señale lo correcto.
+- **6731.20–6740.20 s** Ya hemos dicho, este, la obligación del promitente es una obligación de resultado.
+- **6740.20–6744.20 s** Acá no es que yo hice todo lo posible, no.
+- **6744.20–6748.20 s** Es la cuestión. Tienes que conseguirlo.
+- **6748.20–6751.20 s** Bien, por lo tanto, sé, la respuesta es sí.
+- **6761.20–6768.20 s** En relación al proceso sobre mejor derecho de propiedad, señale la afirmación incorrecta.
+- **6770.20–6777.20 s** En principio, hay que recordar, no hay una base legal de un proceso de mejor derecho de propiedad,
+- **6777.20–6783.60 s** no hay una norma expresamente en el Código Civil que hable sobre acción de mejor derecho de
+- **6783.60–6784.20 s** propiedad,
+- **6784.20–6791.62 s** como si hay una norma expresa que habla sobre acción reivindicatoria, por ejemplo, 927 del Código
+- **6791.62–6792.20 s** Civil, ¿no?
+- **6792.20–6795.20 s** Pero no, de mejor derecho de propiedad no hay una norma.
+- **6795.20–6801.20 s** Pero el hecho de que en el Código Civil no haya norma expresa que diga mejor derecho de propiedad,
+- **6801.20–6806.20 s** eso no significa que no pueda darse, se puede dar, es más, se da,
+- **6806.20–6811.78 s** recurrente en los últimos años este proceso. El mejor derecho de propiedad es una denominación
+- **6811.78–6817.85 s** que se nos ha ocurrido a nosotros los abogados en la práctica y en el ejercicio, donde es un
+- **6817.85–6818.26 s** proceso
+- **6818.26–6823.72 s** donde se evalúa títulos de propiedad de ambas partes, donde el demandante afirma soy propietario,
+- **6823.72–6828.82 s** donde el demandado también afirma soy propietario del mismo bien, y entonces lo que se hace es
+- **6828.82–6829.00 s** una
+- **6829.00–6834.72 s** evaluación de títulos. Ese es el tema de mejor derecho de propiedad. Entonces, como no hay una
+- **6834.72–6840.96 s** norma específica, lo que acá se establece es, lo que se utiliza son las normas de oponibilidad.
+- **6840.96–6842.22 s** El
+- **6842.22–6847.92 s** Código Civil tiene normas de oponibilidad. Son aquellas normas que regulan preferencias,
+- **6847.92–6855.82 s** que regulan, establecen prelación, que establece, éste se prefiere frente a éste. Una norma de
+- **6855.82–6864.14 s** oponibilidad clásica es el 1135 del Código Civil, que habla de concurrencia de acreedores. ¿No?
+- **6864.14–6871.20 s** Acuérdese de ese caso donde yo vendo mi casa al doctor Alex y luego la misma casa se lo vendo a
+- **6871.20–6879.91 s** la doctora Yahayda y luego la misma casa se lo vendo a la doctora Elena y entonces la ley 1135
+- **6879.91–6881.58 s** dice a quién se prefiere.
+- **6881.58–6889.42 s** 1135 dice se prefiere a quien tenga derecho inscrito siempre que sea de buena fe y si ninguno
+- **6889.42–6893.56 s** tiene derecho inscrito, se prefiere a quien tenga documento
+- **6893.56–6901.06 s** de fecha cierta. Y si nadie tiene documento de fecha cierta, aquel que tenga documento más antiguo.
+- **6901.06–6909.10 s** Entonces, esas normas que regulan preferencias, que establecen relaciones, esas son normas de
+- **6909.10–6916.06 s** oponibilidad. El 2016 que habla de prioridad registral, el 2022 que habla de conflictos de
+- **6916.06–6922.64 s** derechos, el 2014 de la buena fe registral, son normas de oponibilidad. Y esas normas son los
+- **6922.64–6922.76 s** que
+- **6922.76–6926.52 s** nos ayudan a resolver temas de mejor derecho de propiedad.
+- **6927.20–6932.84 s** Entonces, dicho esto, ¿son las normas de oponibilidad que resuelven el conflicto vinculado al
+- **6932.84–6933.52 s** mejor derecho?
+- **6933.52–6935.40 s** Correcto, es correcto.
+- **6936.44–6940.96 s** En la doctrina también se suele llamar acción declarativa de dominio.
+- **6941.56–6947.64 s** Correcto, algunos profesores o algunos autores no le llaman mejor derecho de propiedad,
+- **6947.64–6951.48 s** sino le llaman acción declarativa de dominio.
+- **6951.96–6956.56 s** ¿Busca acreditar la titularidad de un bien,
+- **6956.56–6960.94 s** eliminando la incertidumbre acerca de quién es el propietario?
+- **6960.94–6962.94 s** Correcto, por supuesto.
+- **6962.94–6964.90 s** Bien, por supuesto.
+- **6964.90–6968.44 s** ¿El demandado necesariamente tiene que estar en posesión del bien?
+- **6968.44–6970.52 s** Eso último es falso.
+- **6970.52–6972.54 s** No necesariamente.
+- **6972.54–6973.98 s** ¿Por qué?
+- **6973.98–6975.98 s** Le pongo un ejemplo clásico.
+- **6975.98–6978.56 s** Clásico ejemplo.
+- **6978.56–6981.16 s** El doctor Alex
+- **6981.16–6983.56 s** es propietario
+- **6983.56–6986.96 s** con derecho inscrito
+- **6986.96–6990.80 s** y me transfiere la propiedad del bien inmueble.
+- **6990.80–6992.96 s** Yo lo compro.
+- **6992.96–6997.04 s** Contrato válido. Transferencia válida.
+- **6997.04–6999.84 s** Pero por alguna razón no lo inscribo.
+- **6999.84–7002.76 s** Por alguna razón no lo inscribo.
+- **7002.76–7005.88 s** Pero el hecho de no inscribir mi derecho
+- **7005.88–7009.32 s** no significa que no sea propietario,
+- **7009.32–7012.40 s** porque nadie puede decir que yo no tengo derecho de propiedad.
+- **7012.40–7016.40 s** Sí lo tengo, porque el registro no me da el derecho de propiedad.
+- **7016.40–7019.44 s** El derecho de propiedad me lo da el contrato.
+- **7019.44–7023.08 s** El registro publicita, pero no la constituye.
+- **7023.08–7028.08 s** Y además, porque nuestro sistema es declarativo, no es constitutivo.
+- **7028.08–7032.96 s** Entonces, por esa razón, la transferencia es válida.
+- **7032.96–7035.96 s** Pasan los años, es más, me entrega la posesión del bien.
+- **7035.96–7037.88 s** Yo estoy poseyendo el bien.
+- **7037.88–7039.88 s** Y además tengo el contrato.
+- **7041.48–7048.06 s** Pasan los años y el doctor Alex, aprovechándose que el bien seguía inscrito a su nombre, lo
+- **7048.06–7053.56 s** transfiere a otra persona, a la doctora Noemí, se lo transfiere a la doctora Noemí.
+- **7054.40–7060.16 s** La doctora Noemí lo compra y además de comprar, lo inscribe inmediatamente.
+- **7061.36–7064.24 s** Entonces, ahí surge un problema entre ella y yo.
+- **7065.32–7070.96 s** Ella tiene derecho inscrito, yo no lo tengo, pero tengo un título más antiguo y tengo la posesión
+- **7070.96–7071.52 s** encima.
+- **7073.28–7075.28 s** ¿Quién plantea mejor derecho de propiedad?
+- **7076.20–7079.04 s** ¿Lo puede plantear ella? Sí.
+- **7080.48–7082.84 s** ¿Lo puedo plantear yo? También.
+- **7084.96–7089.60 s** Entonces, para plantear mejor derecho de propiedad, no necesita que el demandado esté poseyendo.
+- **7090.56–7096.20 s** Porque incluso yo, que estando poseyendo el bien, puedo yo plantear mejor derecho de propiedad
+- **7096.20–7097.28 s** a la otra persona.
+- **7098.36–7103.52 s** Entonces, no es necesariamente estar en posesión, cosa que es diferente a una acción reivindicatoria.
+- **7103.52–7108.19 s** En una acción reivindicatoria sí es necesario que la asociación esté en posesión del bien,
+- **7108.19–7113.05 s** porque la acción reivindicatoria busca la restitución del bien, pero el mejor derecho de propiedad
+- **7113.05–7113.20 s** no.
+- **7114.76–7118.44 s** Lo más probable es que la doctora Noemí, teniendo derecho inscrito, pero no la posesión,
+- **7118.44–7122.76 s** solicita ella mejor derecho de propiedad y, además, la reivindicación del bien.
+- **7122.76–7126.16 s** Pero en el caso que yo plantee mejor derecho, yo voy a plantear mejor derecho,
+- **7126.16–7133.12 s** pero no voy a solicitar reivindicación porque no tengo nada que solicitar si yo tengo la posesión.
+- **7133.12–7138.08 s** Entonces, 18 señalen la afirmación incorrecta.
+- **7138.08–7145.00 s** En ese caso sería de dedo, de dedo.
+- **7148.44–7157.98 s** Muy bien. Siguiente. La autora Noemí me dice, disculpe, no es... Bueno, no se preocupe, a ver,
+- **7157.98–7163.60 s** el padre que no reconoció ni firmó el acta de nacimiento, ese hijo tiene hecho la maserita.
+- **7163.60–7173.14 s** Bueno, ahí lo que habrá que hacer es un proceso de filiación, primeramente, ¿no? Tratar de que
+- **7173.14–7184.36 s** haya un reconocimiento de esa persona para luego iniciar el tema de la herencia, porque si no
+- **7184.36–7190.78 s** hay eso previo, pues definitivamente no, ¿ya? Entonces, ahí hay que tener en cuenta eso, ¿ya?
+- **7190.78–7201.12 s** Las dos pruebas de una afiliación extramatrimonial, caso de hijo extramatrimonial, son una sentencia
+- **7200.30–7208.34 s** que lo declare como tal, o un reconocimiento voluntario por parte de los padres, ¿no? Esas son
+- **7208.34–7213.86 s** las pruebas. Entonces, habrá que hacer primero eso para luego pensar en la herencia.
+- **7215.00–7228.24 s** 19. El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores
+- **7228.24–7232.12 s** que, como órganos de segundo grado, ponen fin al proceso.
+- **7232.12–7236.12 s** Siempre que. Siempre que.
+- **7236.12–7244.52 s** Hay que recordar que el recurso de casación fue modificado
+- **7245.00–7256.12 s** en el año 2022, bien, hace unos años, pocos años atrás, y entonces se estableció que la casación
+- **7256.12–7264.52 s** procederá en ciertos casos, y vamos a ver en qué casos, y para ello vamos a explicar las alternativas.
+- **7266.14–7271.68 s** El recurso de casación procede contra las sentencias y autos expedidos por las salas
+- **7271.68–7281.70 s** superiores que como órganos de segundo grado ponen fin al proceso, siempre que en la sentencia
+- **7281.70–7288.48 s** o auto se discuta una pretensión mayor a las 200 unidades de referencia procesal, eso
+- **7288.48–7299.12 s** falso porque es 500 unidades de referencia procesal, siempre que sea mayor a 500 unidades
+- **7299.12–7301.12 s** de referencia procesal.
+- **7301.12–7307.18 s** Entonces, eso va a ser muy importante en aquellas pretensiones donde la cuantía es relevante,
+- **7307.18–7314.88 s** temas de indemnización, por ejemplo. Estoy calculando, ¿no? No tengo en la mano una calculadora,
+- **7314.88–7327.59 s** pero estoy calculando. La URP está a 535 hoy por 500 más de 250 mil soles, ¿no? O sea, que supere
+- **7327.59–7330.56 s** ese monto, procederá a casación. Si no supere ese monto, procederá a casación.
+- **7330.56–7336.24 s** Ese monto no va a proceder a casación, así definitivo, no va a proceder a casación, ¿ya?
+- **7336.64–7343.31 s** Entonces, tener en cuenta la cuantía, pero hay que tener presente, pues, en aquellas pretensiones
+- **7343.31–7345.14 s** donde la cuantía sea relevante.
+- **7346.98–7352.92 s** Segundo, que la pretensión sea inestimable en dinero, ahí sí, inestimable en dinero.
+- **7352.92–7359.92 s** Ahí va a ingresar nulidad de acto jurídico, mejor derecho de propiedad, ahí va a ingresar filiación,
+- **7360.00–7368.52 s** ahí va a ingresar temas de acción Pauliana, se va a ingresar ahí, porque sea inestimable en
+- **7368.52–7368.86 s** dinero,
+- **7368.86–7375.42 s** ¿no? Entonces, ahí va a ingresar divorcio, ¿no? Por causal específica, ¿no? Que la pretensión
+- **7375.42–7381.48 s** inestimable en dinero. Eso sí. el pronunciamiento de segunda instancia revoque la
+- **7381.48–7388.85 s** decisión de primera instancia. Correcto. Si revoca, sí. Si revoca, va a dar. Si confirma, no.
+- **7388.85–7389.44 s** Si
+- **7389.44–7396.00 s** confirma, no. No, si confirma, no va a dar. Cuatro, el pronunciamiento de segunda instancia
+- **7396.00–7400.88 s** anule la decisión de primera instancia. No, no, ahí no procede casación. Cuando anula,
+- **7400.88–7409.14 s** no. Cuando revoca, sí. La diferencia de anular y revocar es cuando se anula, se regresa. Cuando
+- **7409.14–7409.44 s** se
+- **7409.44–7418.08 s** revoca, no. Cuando se revoca, se reforma. Cuando se anula, se regresa y es por temas estrictamente
+- **7418.08–7424.75 s** procesales, por vicios estrictamente procesales. Cuando se revoca es por tema de fondo.
+- **7424.75–7425.96 s** Entonces,
+- **7425.96–7431.82 s** hay que tener en cuenta que cuando se anula no regresa, sino cuando revoca. Bien, entonces,
+- **7431.82–7443.26 s** en ese aspecto, procede en la 2 y 3. Procede en 2 y 3. La respuesta sería el C. La respuesta
+- **7443.26–7443.96 s** sería C.
+- **7445.78–7446.48 s** Muy bien.
+- **7448.08–7460.02 s** Dice, Luis presta un monto dinerario a Carlos, quien es el deudor principal, a efectos de
+- **7460.02–7461.62 s** garantizar dicho préstamo.
+- **7462.82–7467.08 s** Víctor constituye una garantía hipotecaria a favor de Luis.
+- **7468.06–7476.94 s** Ante el incumplimiento de Carlos, Luis decide iniciar un proceso de ejecución de la garantía
+- **7476.94–7477.52 s** real.
+- **7478.08–7481.52 s** Señale la afirmación correcta.
+- **7481.52–7492.53 s** Bueno, hay que tener claro aquí, ¿no?, los procesos de ejecución de garantías reales se dirigen
+- **7492.53–7497.32 s** contra el deudor principal y contra el garante hipotecario.
+- **7497.32–7505.98 s** Ambos el Código Procesal Civil los considera litisconsortes necesarios.
+- **7505.98–7514.58 s** Hay que recordar que la calidad de litisconsorcio necesarios significa que una demanda, en un
+- **7514.58–7518.98 s** caso así, tiene que dirigirse contra los dos.
+- **7518.98–7527.24 s** Si por alguna razón no se dirige contra uno de ellos, o no se le notifica válidamente a uno de
+- **7527.24–7533.98 s** ellos, el proceso no tendrá validez y al final se podría anular.
+- **7533.98–7544.17 s** Entonces, el emplazamiento a los dos es importante, más allá de la forma como ellos se presentan,
+- **7544.17–7551.74 s** porque ambos podrían presentarse al proceso o uno podría no hacerlo, pero más allá de cómo se
+- **7551.74–7557.92 s** presentan o más allá de lo que dicen, porque los argumentos de uno puede ser distinto al
+- **7557.92–7558.98 s** argumento del otro,
+- **7558.98–7566.48 s** entonces, más allá de los argumentos, lo importante acá es que ambos sean debidamente notificados
+- **7566.48–7573.74 s** para que el proceso de ejecución sea correcto, sea válido, porque ser litisconsorte necesario
+- **7573.74–7582.86 s** no significa que los dos digan lo mismo, porque, claro, en un caso así podrían ejercer defensas,
+- **7582.86–7588.80 s** podrían argumentar distinto, pero lo importante es que los dos estén debidamente
+- **7588.80–7594.50 s** notificados. Bien, entonces, en un caso así, ¿la demanda de ejecución se interpone sólo contra
+- **7594.50–7594.56 s** el
+- **7594.56–7598.74 s** garante hipotecario? No. ¿La demanda de ejecución se interpone sólo contra el deudor principal?
+- **7598.74–7599.12 s** No.
+- **7599.12–7603.74 s** ¿La demanda de ejecución se interpone contra el deudor principal y el garante en calidad de
+- **7603.74–7608.92 s** élite y consorte necesarios? Correcto. ¿La demanda de ejecución se interpone contra cualquiera
+- **7608.92–7609.08 s** de los
+- **7609.08–7613.80 s** obligados? No, contra los dos, no contra cualquiera. Acá es contra los dos. Bien,
+- **7613.80–7618.62 s** y en ese sentido es importante. ¿Por qué contra los dos? La lógica es ésta, ¿no?
+- **7618.62–7625.78 s** Porque el juez cuando expide el mandato ejecutivo, que en este caso se llama mandato, no es
+- **7625.78–7633.05 s** autoadmisorio, es un mandato, en el mandato el juez dice, ¿no?, admitimos la demanda y se ordena
+- **7633.05–7641.28 s** al demandado, se ordena a los demandados que paguen el monto establecido en la demanda bajo
+- **7641.28–7647.16 s** apercibimiento de iniciarse la ejecución forzada del bien.
+- **7648.44–7655.10 s** En principio, lo que se busca antes de iniciar la ejecución del bien, el remate del bien, en
+- **7655.10–7660.98 s** principio se busca el pago, porque es por eso se pide primero, ¿no?, se ordena el cumplimiento,
+- **7660.98–7668.80 s** le doy un plazo para que cumplan, bajo apercibimiento que en caso no cumplan, ¿no?, se inicia
+- **7668.80–7675.04 s** la ejecución forzada y que esa ejecución forzada básicamente iniciar el remate del bien.
+- **7675.04–7678.26 s** Entonces, por eso es que tiene que ir contra los dos.
+- **7678.26–7685.50 s** Eventualmente puede pagar el deudor directo, el deudor principal, puede también pagar el garante,
+- **7685.50–7692.42 s** la obligación a efecto de salvar su casa y que no se remate su casa, ¿no? y salvar el garante,
+- **7692.42–7699.42 s** poder pagar. Entonces, la idea es, y cuando el garante paga, pues es pago con subrogación,
+- **7699.42–7703.78 s** y se subroga y se convierte en acreedor respecto del deudor principal y puede
+- **7703.78–7708.08 s** dirigirse posteriormente contra el deudor principal. Entonces, pero es esa
+- **7708.08–7713.18 s** posibilidad, ¿no? Entonces, la respuesta, y este es un litis consorcio necesario
+- **7713.18–7720.90 s** determinado por ley, la ley lo establece, ¿no? Hay otros litis consortes necesarios
+- **7720.90–7725.42 s** que lo determina la propia naturaleza de la relación obligacional, la propia
+- **7725.42–7729.80 s** naturaleza del problema, ¿no? Un litis consorcio necesario que nace de la
+- **7729.80–7733.74 s** realidad, ¿no? Pero en este caso es un litis consorcio necesario que nace de la
+- **7733.74–7740.84 s** ley, mandato de ley. Ya, entonces, C, la respuesta en la número 20 es C. La respuesta en la
+- **7740.84–7742.42 s** número 20 es C.
+- **7743.80–7753.78 s** Muy bien, este, voy a repetir las alternativas, bien, el, bien, finalmente. La número uno, este,
+- **7753.78–7762.98 s** todos, la alternativa A. La número dos, señale la afirmación incorrecta, es la D, de dedo.
+- **7763.74–7771.78 s** La número tres, en relación al caso concreto, la respuesta es B, de bebé.
+- **7771.78–7777.78 s** Número cuatro, para ser válido, debe estar en escritura pública, C.
+- **7777.78–7784.78 s** Número cinco, señale la afirmación correcta, B, de bebé.
+- **7784.78–7789.78 s** Número seis, se puede decir B, de bebé.
+- **7789.78–7796.86 s** Número 7, señale la afirmación correcta, es C.
+- **7797.66–7802.86 s** Número 8, B, de bebé, subrogar al comprador.
+- **7804.00–7810.50 s** Número 9, con esta operación, es C, el contrato original se mantiene.
+- **7811.46–7818.32 s** Número 10, ahí habría que precisar, hay un error, hay un error material,
+- **7819.00–7824.70 s** contrato de sesión de posición contractual, ¿bien?, la alternativa C es correcta, pero hay que
+- **7824.70–7828.08 s** agregar sesión de posición contractual.
+- **7828.08–7848.22 s** Número 11, B de BB, número 12, C, ¿no?, anterior, C, número 13, B de BB, obligación mancomunada,
+- **7848.22–7860.16 s** número 14, la número 14, la 13B de BB, ya lo seguimos, número 14, señale la afirmación correcta
+- **7860.16–7873.10 s** de dedo, número 15, B de BB, número 16, esta operación consiste en un contrato de promesa de la
+- **7873.10–7877.26 s** obligación de un tercero, 16B de BB, 17,
+- **7877.26–7898.34 s** 17C, 17C, señale lo correcto, 18, afirmación incorrecta de dedo, 19C y número 20C.
+- **7898.34–7906.30 s** Muy bien, perfecto, muy bien doctores.
+- **7906.30–7913.18 s** Bien, muchas gracias por hoy, por su atención, por su presencia, su asistencia, bien, esperamos
+- **7913.18–7921.97 s** la siguiente semana volvernos a encontrar con otras preguntas, siempre orientándolos bien al
+- **7921.97–7930.19 s** tema civil y obviamente voy a tratar de siempre variar temas, obviamente, no, siempre buscar
+- **7930.19–7934.34 s** variar temas, muchísimas gracias a todos, muy amables, hasta la próxima.
+- **7936.30–7939.30 s** Subtitles by the Amara.org community
+
+## Repaso de claves
+
+- 11. B · 7828.08 s
+- 12. C · 7828.08 s
+- 13. B · 7828.08 s
+- 15. B · 7860.16 s
+
+## Solución por pregunta
+
+### Pregunta 1 · A
+
+Texto de la clase
+
+Número uno tiene que ver con el quinto pleno casatorio. Les comento brevemente lo que motivó el quinto pleno casatorio. Se trata de acuerdos tomados en una asociación. Bien, acuerdos que se toman en una asociación, que es una persona jurídica sin fin de lucro. Entonces, antes del Pleno, cuando los asociados no estaban conforme con dichos acuerdos, algunos iban por la nulidad de acto jurídico. Y otros iban por la impugnación de acuerdo asociativo conforme el artículo 92. Entonces, había una especie de dos vías, ¿no? De dos vías. Algunos utilizaban la vía de la nulidad del acto jurídico, porque cabe reconocer que los acuerdos asociativos, en el fondo, son actos jurídicos. Y, obviamente, al entender eso, pues, algunos asociados iban y planteaban nulidad de acto jurídico, ¿no? Y otros iban por la impugnación. Entonces, el Pleno, viendo ese panorama, ¿no?, ese panorama, es más, había otro detalle. El artículo 92 del Código Civil que regula la impugnación de acuerdo asociativo establece un plazo para interponer. Es un plazo relativamente corto, son 30 días si el acuerdo está inscrito, 60 días si el acuerdo no está inscrito, son plazos, y son plazos de caducidad, y lo dice el pleno. Entonces cuando los asociados no hacían nada en ese plazo y ya no podían hacer uso de la impugnación de acuerdos asociativos, entonces preguntaban ¿qué hacemos? Los abogados, como no pueden plantear en base al artículo 92 porque el plazo ya transcurrió, utilizaban la nulidad del acto jurídico como una alternativa. Porque el plazo prescriptorio en la nulidad sabemos que es 10 años, ¿no? Es amplio, es denso. Entonces, visto ese panorama, se da el quinto pleno casatorio. Y el quinto pleno casatorio establece que lo principal es que en caso de acuerdos asociativos, la demanda a interponer es la impugnación de acuerdo asociativo conforme al artículo 92 del Código Civil. Entonces, no es, en este caso así, no es la demanda nulidad de acto jurídico, no es lo que corresponde, ¿bien? Entonces, tenemos que ir al artículo 92, y el artículo 92 te dice, ¿quiénes interponen la demanda?, ¿en qué vía se tramita?, que es vía abreviado, ¿qué juez es competente?, ¿el juez civil?, ¿cuál es el plazo para interponer?, ahí te dice, 30 días si el acuerdo está inscrito, 60 días si no está inscrito. Entonces, y ahí te establece quiénes están legitimados a interponer la demanda. Entonces, la demanda en caso de acuerdos asociativos tiene que ver con la función del artículo noventa y dos. Entonces, dicho esto, número uno dice, conforme al quinto pleno casatorio, se encuentran legitimados para interponer el acuerdo asociativo, tal como señala el artículo noventa y dos del Código Civil, el asociado que asistió a la toma del acuerdo y dejó constancia de su oposición en el acta respectiva, sí, está legitimado, asistió a la toma del acuerdo y dejó constancia de su oposición en el acta respectivo, sí, está legitimado. Los asociados no concurrentes en el momento del acuerdo también están legitimados, entonces, hasta ahí uno y dos, ¿no?, hasta ahí uno y dos, entonces, ahí descartadísimo B, porque dos no lo ponen, ¿no?, por lo tanto, está descartado también C, porque no está el uno, entonces, así tienen que ir en función de una evaluación, tratar de también establecer las alternativas. Los asociados que fueron privados y legítimamente de emitir su voto también están legitimados, también están legitimados, y en el caso del asociado expulsado por el acuerdo impugnado también está legitimado. Entonces, todos están legitimados a interponer la demanda de impugnación de acuerdo asociativo. Bien, acuérdense la vía para interponer esto es vía abreviado el competente juez civil y el plazo para interponerse es 30 días si el acuerdo está inscrito y si el acuerdo no es inscribible 60 días para interponer la demanda y el pleno también ha señalado que ese plazo previsto en el artículo 92 del código civil son plazos de caducidad y como ustedes entenderán los plazos de caducidad son perentorios, no se interrumpen, vienen por lo tanto son plazos perentorios. En consecuencia, en la número 1 la respuesta es A, la respuesta es A.
+
+### Pregunta 2 · D
+
+Texto de la clase
+
+La número 2 En relación a la rescisión de contrato, señale la afirmación incorrecta. La rescisión deja sin efecto un contrato por causal existente al momento de celebrarlo. Eso es correcto, porque hay que recordar que la diferencia entre rescisión y resolución clásica es eso, ¿no? Mientras que la causa que motiva la rescisión está presente al momento de celebrar el contrato, en la resolución la causa está presente posterior a la celebración del contrato. Entonces, eso, en ese caso de la rescisión, es una causa presente al momento de celebrar el contrato. Hay que también precisar que el Código Civil, en caso de rescisión, señala causa, no dice vicio, no dice defecto, porque entienden que el contrato, en ese caso, es válido, ¿no? Entonces, no habla de un vicio, de un defecto, porque si fuera así, estaríamos hablando de una nulidad, por ejemplo. En consecuencia, la norma establece causa existente al momento de celebrarlo. La segunda discusión. La segunda dice, las causas que generan la rescisión lo establece la ley, eso también es correcto, porque las causas que motivan la rescisión, la ley lo tiene que precisar, no la ley, la ley tiene que señalar en qué situación, en qué circunstancia se presenta la rescisión. El Código Civil ha regulado la rescisión en tres situaciones, que yo les voy a decir el artículo. Bien, el artículo. Me comprometo en los próximos simulacros poner también casos concretos de rescisión, pero, digamos, la cuestión está en los artículos que hablan de rescisión en el Código Civil. A ver, el primero de ellos es el que tiene que ver con una figura que ustedes han escuchado en algún momento, seguramente, que es la figura de la lesión, y la rescisión por lesión, así lo establece el artículo 1447 del Código Civil. Entonces, ahí está la causa, la razón, la circunstancia por la cual se rescinde el contrato. La otra situación, a ver, está también previsto en el Código Civil referente a la venta de bien ajeno, que está señalado en el artículo 1539, ahí también mencionan la rescisión. También, este, el tercero sería lo que está previsto en el Código Civil, que es la venta de Eso es lo que he visto en el artículo 1574, referente a la compraventa sobre medida, ¿no? En 1575 es el artículo que se refiere a la rescisión concretamente en ese caso de compraventa sobre medida. Entonces, ¿eso qué quiere decir? Es la ley o el legislador el que ha previsto en determinada situación establecer la rescisión. La rescisión, las causas que lo motivan, no lo podemos pactar, no lo podemos establecer convencionalmente, crear, mejor dicho, constituir, crear nuevas causales para rescindir el contrato, no se puede. A diferencia en la resolución sí, en el caso de la resolución, las causas que pueden motivar una resolución de un contrato sí se podrían aportar, sí se podrían crear nuevas causales, además de las que la ley establece, se puede, ¿no?, pero en la rescisión no, la rescisión es un tema estrictamente legal, por eso B es correcto. Los efectos de la sentencia en la rescisión se retrotraen al momento de la celebración del contrato, eso también es correcto, porque en el caso que haya una sentencia que rescinda el contrato, sus efectos se retrotraen hasta el momento de la celebración. Eso, en términos concretos, términos prácticos, significa que las partes tienen que restituirse sus prestaciones, tienen que devolver lo que ejecutaron, lo que entregaron, tiene que restituirse, ese es el efecto práctico de esto, ¿no? Es como si el contrato no se hubiera ejecutado, ¿no? Entonces, esa es la lógica de la rescisión, los efectos se retrotraen hasta la celebración del contrato, ¿muy bien? Es la única manera, no hay otra. No puedo yo rescindir un contrato vía cartas notariales o rescindir un contrato extrajudicialmente, no. Se hace por sentencia. En el caso de un laudo arbitral también es posible, pero hay un convenio arbitral y además hay un proceso de arbitraje que finalmente deriva en un laudo arbitral que declara la rescisión del contrato. Ahí sí. Pero no se puede hacer vía comunicaciones privadas, ¿no? Como sí en la resolución. La resolución de un contrato se puede hacer mediante cartas notariales, pero la rescisión no. Entonces, esa es otra gran diferencia entre uno y otro, ¿no? Por ende, C también es correcto. La rescisión es un supuesto de invalidez, digamos, invalidez quiere decir que el contrato estructuralmente es defectuoso, no cumple con los elementos esenciales, los requisitos de validez del acto jurídico, previsto en el 140, que se refiere a la manifestación de voluntad, la capacidad del gente, el fin lícito, el objeto. Entonces, en este caso en concreto, la rescisión no es un supuesto de invalidez, aquí dice que es supuesto, es falso, porque la invalidez implica que el contrato no cumple con la estructura, no cumple con los requisitos de validez del acto jurídico. En la rescisión se parte de la premisa que el contrato sí cumple con los requisitos de validez del acto jurídico. Tan es así que si no se interpone aún habiendo lesión, aún habiendo esa figura de lesión, y la parte no lo plantea en el plazo que corresponde, no lo plantea la rescisión, el contrato seguirá produciendo efectos normales, ¿no? Ese contrato es válido y, por lo tanto, seguirá produciendo efectos. La única manera de que deje de producir efectos es planteando la demanda. No hay otra manera. Entonces, porque mientras no haya eso, el contrato seguirá produciendo efectos normales. Es un contrato válido, estructuralmente bien hecho y, por lo tanto, por eso se considera que no es supuesto de invalidez. Los supuestos de invalidez son dos. La nulidad, por un lado, y la anulabilidad, por otro lado, ¿no? Es más, si ustedes revisan el temario del profa de este año, en parte de generalidades del derecho civil encontrarán ineficacia estructural, ¿no? Y dentro de la ineficacia estructural, dos supuestos, nulidad y anulabilidad. Y por otro lado, hablan de ineficacia funcional, que es la propiamente cuando el contrato es válido, pero por alguna razón no produce efectos y entre ellos está la rescisión, la revocación, la rescisión, perdón, la resolución y todo ello. Por eso es que decir que la rescisión es un supuesto de invalidez no, no es correcto, ¿bien? Entonces, dicho esto, la número dos lo que me pide es señalar la afirmación incorrecta y, por lo tanto, la afirmación incorrecta es de dedo en ese caso, ¿bien? en ese sentido. El siguiente tiene que ver un caso. Juan vende un bien inmueble a Roberto. El bien está ocupado por Carlos. Una vez adquirido el bien inmueble, Roberto decide interponer una demanda de desalojo por ocupación precaria. Hay que tener en cuenta ese detalle, ¿no? La idea es, Juan le vende a Roberto, el Roberto es el actual propietario, pero el bien está ocupado por Carlos, ¿bien? Y una vez adquirido, Roberto interpone demanda de desalojo por precario. Debidamente notificado con la demanda, Carlos contesta, señalando que viene ocupando el bien en mérito a un contrato de anticresis celebrado con Juan. Hay que recordar que la anticresis es una garantía real, es una garantía real que recae sobre bienes inmuebles, inmuebles, y la característica principal de esa garantía real es la desposesión del bien, es decir, que si yo le digo al doctor, Carlos, en anticresis, mi casa, le tengo que entregar la posesión de mi casa. Entonces, él como acreedor anticrético tiene que estar en posesión de mi casa y yo tengo que salir de aquí. Entonces, ese es el anticresis, ¿no? A diferencia de la hipoteca, en la hipoteca no hay desposesión, no hay desplazamiento en la hipoteca. En el anticresis, sí hay una desposesión. Entonces, por eso dice, Carlos contesta señalando que viene ocupando el bien en mérito a un contrato de anticresis celebrado con Juan. Supuestamente Juan le debe plata y en cambio de ese dinero, pues le entregó en garantía el bien inmueble en anticresis, en virtud a un préstamo de dinero que le hizo con anterioridad. Para demostrar lo afirmado, Carlos presenta como medio probatorio el contrato de anticresis en un documento legalizado ante una notaría. Bueno, ahí lo que hay que recordar, el Código Civil en relación al contrato de anticresis establece una formalidad y dice claramente que el anticresis es por escritura pública bajo sanción de nulidad. No hay otra forma. Es un acto solemne. Es un acto formal. Por lo tanto, lo que está presentando Carlos como medio probatorio es un contrato nulo, un contrato de anticresis, pero nulo. Bien, porque no cumple la forma establecida por ley bajo sanción de nulidad. Entonces, ahí tenemos Carlos. Tenemos que recordar y aplicar lo que señala el cuarto pleno casatorio civil. Cuarto pleno casatorio civil establece que, si el juez del desalojo advierte que el título presentado por el demandado es manifiestamente nulo, porque es evidente acá, no hay duda, no puede decir que hay duda sobre la nulidad, dado que no cumple la formalidad establecida por ley bajo sanción de nulidad, entonces es una nulidad manifiesta, una nulidad evidente. Entonces, el cuarto pleno casatorio civil ha establecido, como precedente judicial vinculante, que el título manifiestamente nulo presentado por el demandado hace que el demandado sea un precario. Entonces, precario bajo el pleno también, entonces no es solamente aquel que no tiene título o el que tenía ofenecido, sino también aquel que tenga un título manifiestamente nulo. Y en el proceso de desalojo el juez puede declarar la nulidad del título del demandado y como consecuencia de esa nulidad, declarar fundada la demanda de desalojo, es lo que puede hacer el juez. Previo contradictorio, es decir, lo mínimo que se busca es que el juez le otorgue la posibilidad a Carlos para que se pronuncie o diga al respecto de la nulidad algo, ¿no? Para que pueda ejercer su derecho a defenderse sobre ese argumento. Entonces, previo contradictorio, el juez tiene la facultad de declarar la nulidad del título presentado por el demandado por un vicio manifiesto en el proceso de desalojo. Cuarto pleno casatorio, bien, en ese sentido. Dicho esto, dicho esto, tres, dicho eso, tres, vamos a ver. Carlos no es precario porque tiene un título que justifica su posesión. El cuarto pleno casatorio dice que sí es precario, por lo tanto A no es correcto. Bien, Carlos tiene un título manifiestamente nulo, por ello es precario. Sí, tiene un título manifiestamente nulo. Aquí ese es un tema. ¿Qué es nulidad manifiesta? Lo define el noveno pleno casatorio. Noveno pleno casatorio dice nulidad manifiesta es aquella donde el vicio se advierte claramente, evidente, inmediatamente perceptible. Esa es la nulidad manifiesta. Por lo tanto, puede ser declarado en un proceso de cognición. Entonces, en ese caso B es correcto. Carlos tiene un título viciado. Sí, bueno, viciado sí lo tiene, pero suficiente para impedir el desalojo, en este caso no, en este caso al tener un vicio. Si es que el vicio, por decir, no, si el juez tiene dudas respecto a la existencia del vicio, por lo tanto dicen, puede ser, no, pero no es evidente, no es tan claro, pero el juez tiene la duda, ¿no es cierto? En ese caso yo le recomendaría que no declare la nulidad, declare la nulidad cuando esté convencido claramente que el vicio existe. Si tiene duda, no. La duda favorece al contrato. Principio de conservación de los actos jurídicos. La duda favorece al contrato. Entonces, mantenga usted el contrato si es que usted tiene duda. Porque si hay evidente, clarísimo, no hay inobjetable, ahí sí, declare nulo en ese proceso previo contradictorio. Carlos tiene un título válido mientras no se declare lo contrario. En este caso es un título nulo, manifiesto. Bien, no es válido porque la ley claramente dice que en caso de anticresis debe ser por escritura pública bajo sanción de nulidad. Por lo tanto, tres, la respuesta es B, debe vivir. Carlos tiene un título manifiestamente nulo, por ello es precario. Cuatro, en relación al contrato de anticresis, para ser válido debe estar en, bueno, ahí sí queda claro que documento privado no, definitivamente ha descartado. Documento de fecha cierta, bueno, la escritura pública, ahí por ejemplo, miren ustedes, decir documento de fecha cierta es muy extenso, porque claro, la escritura pública en el fondo también es documento de fecha cierta, eso sin duda, pero decir documento de fecha cierta es muy amplio, porque podría estar un documento legalizado con firmas ante un notario, nada más, no, nada más, entonces, tampoco, no, no, no corresponde, porque en el caso del anticresis es una formalidad específica, concreta, bien, por lo tanto, escritura pública bajo sanción de nulidad. Marcar documento público también es muy amplio, porque documento público, ¿la escritura pública es un documento público? Sí, sí, sí, la escritura pública es un documento público conforme al Código Procesal Civil, pero documento público es muy extenso, porque documento público, el Código Procesal Civil lo define de esta manera, dice, es todo aquel otorgado por funcionario público en ejercicio de sus funciones, y además se considera documento público las que emita el notario como la escritura pública, ¿no? Entonces, en ese sentido. Es muy extenso la definición de documento público que da el Código Procesal Civil. Pero en este caso del anticresis es una formalidad concreta, específica, y en ese sentido es escritura pública. La respuesta sería C. La respuesta sería C, ¿bien? La número 4, siguiente. Antes de avanzar al siguiente, hay una pregunta, creo que pertinente, en función de una pregunta anterior, ¿no?, la doctora Yejaida me dice, ¿cuál es el plazo para pedir una rescisión y una resolución? Esa es una pregunta pertinente, una pregunta también importante, declaratoria, y creo que esa es la idea de las preguntas, que puedan ayudarnos a explicar algo más de lo que ya explicamos, ¿no?, para hacerlo un poquito más, darle un mayor contenido, ante esa pregunta, la respuesta es, depende de la causa que lo motiva, porque no hay un plazo único de rescisión, no existe un plazo único de resolución. El plazo dependerá de la causa que lo motiva. Por ejemplo, si yo planteo rescisión por lesión, tengo que sujetarme al plazo que plazo de caducidad. Si yo planteo rescisión por compra-venta de bien ajeno, ahí no existe un plazo específico. Entonces, me someto al plazo genérico de prescripción de 10 años, la acción personal prescribida a los 10 años. Igual pasa con la resolución. Si yo planteo resolución por incumplimiento de contrato, no existe un plazo específico, y ahí me tendré que someter al plazo general, la acción personal prescribida a los 10 años. La acción personal prescribida a los 10 años. Pero si yo planteo resolución por excesiva onerosidad de la prestación, que es una figura que está en contratos, hay un plazo específico, tres meses, desde el momento que se produce el acontecimiento que lo motiva. Entonces, el plazo para plantear uno u otro depende de la causa que lo motiva. Bien, entonces, ahí hay que tener en cuenta ese tema. Daniel es copropietario de un bien inmueble ocupado por Luis. Daniel decide interponer una demanda de desalojo por ocupante precario. Al contestar la demanda, Luis alega que viene ocupando el bien a título de propiedad porque tiene una posesión por más de diez años, por lo que ya habría adquirido el bien por prescripción adquisitiva. Bueno, este es un tema que también fue desarrollado en el cuarto pleno casatorio. Ahí también se ha desarrollado este punto. Es un tema muy recurrente en la práctica judicial, en la práctica legal, porque hay una demanda de una persona que afirma ser de una persona que afirma ser propietario dirigida a un poseedor a quien considera propietario, pero este poseedor dice yo tengo ya aquí más de 10 años, tengo 15 años, 20 años y ya el bien es mío por prescripción. adquisitiva. Entonces, en ese escenario, el pleno ha establecido algunas reglas que sería bueno tenerlas presente y esas reglas las voy a explicar conforme voy explicando las alternativas, ¿bien?
+
+### Pregunta 3 · B
+
+Texto de la clase
+
+Dice, en relación al caso en concreto señale la afirmación correcta. No puede interponer la demanda uno solo, bueno, esta es una alternativa que, en realidad, es importante también tenerla presente, que si bien no tiene la prescripción adquisitiva, pero se importa en base a la copropiedad, ¿no? No puede interponer la demanda uno solo de los copropietarios, debiendo interponer todos los copropietarios. Esa afirmación no es correcta. No es correcta porque hay un artículo en el Código Civil 979 que cualquier copropietario puede ejercer acciones en defensa del bien común el bien común es el bien de todos los copropietarios por ende no es necesario que la demanda la interpongan todos no no puede plantear cualquiera si quieren hacer todos también no hay problema pero una demanda interpuesta por uno de ellos, hay legitimidad para obrar. A veces en la práctica legal, cuando hay casos de copropiedad, no solamente vinculado a desalojos, sino también a reivindicaciones, lo plantea un copropietario y el demandado cuestiona la legitimidad del copropietario, incluso plantean excepciones de falta de legitimidad. El demandante diciendo que solo. Pero esas excepciones o esos argumentos que el demandado plantea no prosperan. Y no prosperan porque hay una norma clara en el Código Civil 979. Dice claramente cualquier copropietario puede ejercer excepciones en defensa del bien común. Por lo tanto, A, no es correcto. B, la sola alegación del demandado de haber adquirido la propiedad por prescripción no será suficiente para impedir el desalojo. Eso es correcto. Eso es correcto. El Pleno Casatorio señala en un precedente judicial 5.6 del IV Pleno Casatorio Civil que es la sola afirmación del demandado, no su sola afirmación, no acompaña ninguna sentencia que lo declara propietario, ninguna nota notarial, ni ninguna resolución administrativa, ni nada nada, simplemente su sola afirmación, no yo soy propietario porque tengo la posesión más de 15 años, su sola afirmación, la sola alegación no es suficiente para impedir el desalojo. Igual se va a desalojar. Ya lo ha establecido el cuarto pleno acusatorio civil. Bien, es correcto. Sí. ¿Corresponde al juez del desalojo declarar la propiedad por prescripción adquisitiva? No, no corresponde. El juez del desalojo no va a declarar la propiedad por prescripción adquisitiva. Lo que tendrá que hacer en todo caso el demandado es otro proceso en la que pueda plantear una prescripción adquisitiva en el supuesto que el demandado haya interpuesto una demanda de prescripción adquisitiva se suspenderá el desalojo no podrían caminar en paralelo si podrían caminar en paralelos y en ese caso qué sucede el pleno casatorio ha dado una solución en caso que haya sentencias contradictorias porque claro tener dos procesos en paralelo es posible que haya fallos contradictorios al final entonces el pleno casatorio dice si el poseedor ya tiene sentencia firme de prescripción adquisitiva ya le declararon propietario con sentencia está claro entonces y el desalojo todavía no se ejecuta entonces tendría que solicitar la inejecución de la sentencia del desalojo que no se ejecute la sentencia de la inejecutabilidad de la sentencia el desalojo es lo que tiene que hacer dice no si el desalojo no se ejecuta ahora me pongo en la posición si el desalojo ya se hubiera ejecutado porque es posible dado que es sumarísimo y la prescripción adquisitiva es abreviado si el desalojo ya se hubiera ejecutado y sale posteriormente la sentencia de prescripción adquisitiva firme en el que se declara propietario el poseedor el poseedor ahora propietario puede solicitar la restitución del bien entonces los roles se invierten ahora él solicitará la restitución del bien entonces eso es lo que ha señalado el precedente, sí, el propietario casatorio, Civil. Entonces, dicho esto, en relación señale la afirmación correcta, la respuesta es B, bien, en ese sentido, B, la respuesta es B, B, B, B, es correcto, muy bien. 6, teniendo presente el caso de desalojo, se puede decir, acuérdense una cosa que les digo, una cosita, en los concursos, estoy advirtiendo en los últimos años, en los últimos exámenes de concurso público, está esta tendencia a poner un caso, como el que hemos puesto hace un momento, poner un caso, y sobre ese caso hacer dos preguntas. Normalmente la primera está vinculada con el caso mismo. Y la segunda está vinculada con el tema del caso. La segunda suele ser más teórica. En cambio, la primera suele ser más práctica. Entonces, en el presente es ese estilo de preguntar. Entonces, y ojo, si me plantean un caso y sobre ese caso giran dos preguntas, ustedes tienen que tener en cuenta que las respuestas en ambas tienen que tener relación, porque no se podría contradecir. Porque si se contradice, imagínese ya en una de ellas está mal. O puede ser que las dos estén mal. Hay que tener mucho, mucho sentido en tratar de ver las dos preguntas. Entonces, seis, teniendo presente el caso de desalojo, se puede decir, en un desalojo el derecho en disputa es la posesión como hecho y no el derecho a poseer. Eso también ha sido desarrollado en el cuarto pleno casatorio civil. Eso también fue desarrollado. Y el cuarto pleno casatorio civil ha señalado que lo que se debate en un desalojo, lo que está en tela de juicio en un desalojo, es el derecho a poseer, el derecho a la posesión. Bien, eso es lo que se discute en el desalojo, no la posesión fáctica como hecho. Le pongo un ejemplo, le pongo un ejemplo. Esa es la gran diferencia con los interdictos, esa es la gran diferencia con los interdictos. En los interdictos, que también se protege la posesión, se protege más la posesión como hecho. En cambio, en el desalojo es la posesión como derecho. Por eso es que en los interdictos no te exigen título. Basta posesión efectiva. En cambio, en el desalojo sí te exigen qué derecho tienes, qué derecho, cuál es tu título, en qué justificas tu posesión. Por eso es el derecho a poseer. En un interdicto es distinto, porque, por ejemplo, si yo soy poseedor de esta casa y a mí alguien me saca a la fuerza mis bienes, a la fuerza, empujones, toda mi familia y los inmuebles afuera, yo puedo plantear interdicto y le digo al señor juez, señor juez, mira, yo he tenido la posesión de esa casa, tengo como aprobarlo. Y me han despojado arbitrariamente sin mandato judicial, tengo como aprobarlo. Suficiente para ganar en en el interdicto. Si el juez me dijera, a ver qué derechos tiene sobre sobre la casa, yo le puedo decir al juez, eso no tiene nada que ver, señor juez. A usted no le interesa saber qué derechos tengo sobre la casa, lo importante que yo tenía la posesión y que fui despojado de ella. Porque en el interdicto, ¿qué se protege? ¿qué se protege, señor? La posesión fáctica, la posesión tal cual, no el derecho. Por eso no se pide el título. En cambio, en el desalojo sí, ¿no? ¿Qué derecho tiene usted, señor? ¿Cuál es su título? ¿Qué es lo que justifica su posesión? Entonces, el cuarto pleno casatorio ha señalado que lo que se debate en el desalojo, lo que se discute en el desalojo, es el derecho a poseer, ¿bien? No la posesión como hecho. A, no es correcto, porque ahí me hablan de posesión como hecho. B, en un desalojo el derecho en disputa es el derecho a poseer, correcto. B, es correcto. En un desalojo el derecho en disputa es el derecho de propiedad. No, no está en el debate la propiedad, es el desalojo con la acción reivindicatoria. En una acción reivindicatoria sí es importante evaluar la propiedad, tan es así que hay jurisprudencia que una acción reivindicatoria se puede debatir el mejor derecho de propiedad. Piensa que eso es impensable en un desalojo. No se puede debatir ese tema. En un desalojo hay, bueno, es un error material, ¿no? Debe decir en. En un desalojo el derecho en disputa es indistintamente el derecho de posesión y de propiedad. No, no es indistinto. Es el derecho a poseer lo que se entela de juicio en un desalojo, lo que se debate en el desalojo, ¿no? Por eso es importante evaluar el título, ¿no? Es como el juez le dice, a ver, demandante, en un desalojo dice, ¿no? Demandante, ¿qué derechos tiene usted sobre este derecho? Señor, yo soy propietario del bien. Ah, bueno, está bien. A ver, demandado, ¿cuál es tu título? ¿En qué te basas? ¿En qué te sustenta? ¿En qué justificas tu posesión? Ese es derecho a posesión, título. Muy bien, entonces, seis, se puede decir, lo correcto en ese caso es B, también. B, B, B es lo correcto. Seis, bien. Doctora Elena me pregunta, ¿qué es, en qué consiste contrato anticrético, contrato de mutuo? Ah, bueno, doctora, mire, el contrato de mutuo es un contrato de préstamo, préstamo, El préstamo de dinero es un mutuo dinerario, ¿no?, porque el mutuo, el mutuo es un contrato en la cual yo, mutuante, le presto a usted, mutuataria, un bien consumible, fungible, consumible, para que usted lo consuma y luego me lo devuelva, ¿no?, en el plazo acordado, ¿no? Entonces, en la misma cantidad, calidad o especie. El mutuo es respecto de bienes consumibles, por ejemplo, puede ser mutuo, yo le presto 50 kilos de arroz, eso es mutuo. Pero el dinero también es, préstamo de dinero también es mutuo porque es bien fungible, yo le entrego el dinero y usted me tiene que devolver en la misma cantidad. Entonces, en ese sentido es un mutuo, es préstamo. El anticresis es una garantía, justamente para asegurar ese préstamo. Y aquí la garantía, lo peculiar de la garantía es que yo, a diferencia de la hipoteca, que solamente se inscribe en el registro que hay una hipoteca sobre esta casa garantizando una deuda, En el anticresis yo le entrego la posesión de mi casa para que usted, como acreedora, posee mi casa y se vaya haciendo pago con los frutos que genera la casa. Entonces, esa es la cuestión en el caso del anticresis. Muy bien. Pedro y Pablo deciden adquirir en su propiedad un bien inmueble. Tiempo después, Pedro decide vender el 50% de los derechos que tiene respecto al bien a Juan. Por ello, Pedro y Juan celebran un contrato de compraventa por el cual Pedro vende el 50% del bien inmueble y Juan paga el precio de $50,000. Sin embargo, Pablo no está de acuerdo con dicha transferencia, Claro, es lógico que un copropietario, a veces cuando uno constituye una copropiedad con otra persona, es porque hay cierto grado de afinidad, conoces a la otra persona, hay confianza en la otra persona, y constituyen una copropiedad, en cierta manera hay un vínculo de amistad, una cercanía, ¿no es así? Y a veces cuando sucede que uno de ellos transfiere los derechos y acciones a un tercero, el otro se dice, pero, ¿este tercero quién es? Este tercero no lo conozco. Entonces, ahí viene el problema. ¿Qué puede hacer Pablo en este caso? Pablo, ¿qué puede hacer en este caso? Pablo, uno pregunta, ¿Pablo podría impedir que el otro copropietario, si Pedro quiere vender su 50%, el copropietario puede impedir que lo venda? No, no se puede impedir. ¿Por qué? Porque un copropietario tiene acceso y tiene la libertad de transferir esos derechos. Salvo que haya pacto de indivisión. Salvo que haya pacto de indivisión. Pero en una copropiedad normal no hay ese pacto de indivisión. Tiene que ser expreso y adecuado. Lo siento. Pero lo normal no. Entonces, si, si, por ejemplo, la doctora Yajaida es mi copropietaria y ella tiene cincuenta por ciento, yo tengo cincuenta por ciento, y si ella quiere venderse cincuenta por ciento, ¿qué no le voy a impedir? No puedo, en principio no le puedo impedir porque tiene el derecho de transferirlo. Lo que sí puedo hacer, y ahí viene el tema, ¿no? Existe la posibilidad de ejercer una demanda que se llama retrato, el derecho de retrato, el derecho de retrato. Entonces, cuando Pablo se entera de la transferencia, toma conocimiento de la transferencia del 50% de Pedro a Juan. Pablo tiene un plazo de 30 días, es un plazo corto, 30 días, plazo de caducidad también, 30 días. ¿Para qué? Para interponer una demanda que se llama retracto. ¿Y qué permite el retracto? El retracto permite que Pablo ingrese en el ser Juan en el contrato de compra-venta. Entonces, eso quiere decir, el retracto no busca dejar sin efecto el contrato. El retracto no pretende resolver el contrato, ni declararlo nulo, ni rescindirlo, ni resolverlo, no, no. La compraventa celebrada es válida. Es válida. No hay problema. Entonces, la única posibilidad es que Pablo, al plantear retracto, sustituya en el contrato a Juan. Pero no es que simplemente lo sustituya a Juan, sino que a Juan le tendrá que devolver lo que pagó. ¿Cuánto pagó Juan por el 50% de Pedro? 50.000 dólares. Entonces, esos 150.000 dólares tendrán que ser depositados por Pablo. Ese es el retracto, esa es la situación, tendrá el dinero para hacer el retracto, porque el retracto no es simplemente decir, quiero sustituir, el juez va a decir, muy bien, señor Pep, señor Pablo, ¿usted quiere sustituir a Juan? Sí, perfecto, entonces tiene que ser un depósito de 50.000 dólares. Ah, no, el precio me parece muy caro, no, acá no estamos discutiendo cuánto el valor, acá no, no vamos a discutir si le parece caro o le parece barato, acá lo concreto es que Juan pagó 50.000 dólares, entonces, como pagó, usted tiene que depositar lo que pagó. Entonces, así funciona el retracto, ¿no? El retracto, en cierta manera, le da preferencia al copropietario, pero, pero para ejercerlo, obviamente, tiene que devolverle,
+
+### Pregunta 4 · B
+
+Texto de la clase
+
+pues, al comprador lo que pagó su comprador, porque el comprador, en realidad, es un contrato válido, o sea, el comprador está comprando algo que legalmente está bien, comprando el 50% de lo que le corresponde a Pedro, entonces, si el otro copropietario quiere ejercer el relato, bueno, hazlo, pero, obviamente, sabes perfectamente que tienes que reembolsar lo que pagó el comprador, y para eso tendrás que tener el dinero, ¿no?, en ese caso, ¿no?
+
+### Pregunta 5 · B
+
+### Pregunta 6 · A
+
+### Pregunta 7 · C
+
+Texto de la clase
+
+Entonces, en ese sentido, en ese aspecto, hay que tener en cuenta, ¿ya?, en relación al caso planteado, señale la afirmación correcta. Pablo no puede interponer ninguna demanda, falso, sí puede, al menos una. Pablo puede plantear la demanda de nulidad del contrato porque no prestó su consentimiento, no, no, no. Acá, en principio, la transferencia fue sobre los 50 por hora. ¿Qué hubiera pasado si es que Pedro transfiere la totalidad del bien? Si transfiere la totalidad del bien sin el consentimiento del otro copropietario, ahí sí podríamos hablar de un tema de nulidad, ahí sí, porque la transferencia es sobre la totalidad, ¿no? Porque el Código Civil dice que para transmitir, en caso de copropiedad, que la transferencia sea la totalidad del bien, tiene que ser por unanimidad, pero en este caso no es la transferencia sobre la totalidad, la transferencia es respecto del cincuenta y por ciento, por lo tanto, en ese sentido, no es un tema de nulidad, ¿bien? Pablo puede interponer la demanda buscando sustituir al comprador, claro, ese es el retroacto, en eso consiste, buscando sustituir al comprador, eso es correcto. Pablo puede plantear la demanda de resolución del contrato por no respetar su preferencia. Resolución, acá no hay ningún tema de resolución. Y además, ninguna norma en el Código Civil me dice que para que Pedro venda sus derechos, le tiene que dar primero al otro copropietario, o le tiene que dar preferencia primero al otro copropietario. No. A veces, mucha gente cree que sí, que sí, ¿no? Por algún momento, tal vez, alguien lo ha dicho y, por lo tanto, la gente piensa que sí, pero eso legalmente no hay. Ahora, si quieres darle preferencia, bueno, dale preferencia, pero no, no es que legalmente tengas que hacerlo. Entonces, no hay aquí un tema de resolución de contrato. En consecuencia, la afirmación correcta en la número 7 es C.
+
+### Pregunta 8 · C
+
+Texto de la clase
+
+8. En relación al caso de ejercer Pablo el derecho de retracto, ¿tiene como finalidad? Bueno, esto ya es simplemente reiterar lo que ya dijimos antes, anteriormente, en otros términos, pero es lo mismo, es lo mismo. Resolver el contrato de compraventa, no. Subrogar al comprador es lo mismo que decir sustituir al comprador. A veces lo van a encontrar como subrogar o a veces lo van a encontrar como sustituir. Pero subrogar al comprador, al comprador, no al vendedor, al comprador. Entonces B es correcto. ¿Declarar la ineficacia del contrato en relación a Pablo? No, acá no hay un tema de ineficacia. ¿Indemnizar a Pablo por el daño causado? En principio, acá no hay ningún daño, pero tampoco no hay ningún comportamiento antijurídico, porque ustedes saben que en responsabilidad civil no basta que haya daño, sino que además ese daño tiene que ser consecuencia de una conducta antijurídica, de un comportamiento legalmente no permitido. Entonces acá no, acá el copropietario tiene derecho a transferir su derechos. Entonces, no hay problema, ¿no? Entonces, en E8, básicamente, reitera lo que hemos puesto en el 7, y 8 es B de BB. Subrogar al comprador. Subrogar al comprador. A. Arrienda una casa a B por el plazo de dos años por una renta mensual de mil soles, que el arrendatario B le pagará los 15 días de cada mes. A los pocos días de celebrado el contrato, ve con autorización de A cede su calidad de arrendatario a C. Claro, eso sí, ¿no? El arrendatario se puede ceder a un tercero, pero con autorización del arrendador. No se puede hacer, no es válido hacerlo si es que no hay autorización del arrendador. Tiene que autorizar el arrendador. Bien. Con esta operación se ha producido, la primera dice innovación subjetiva, la segunda habla de innovación objetiva. Primero, recordar, innovación es extinguir una obligación creando una segunda obligación, extinguir un primer contrato creando un segundo contrato, esa es novar, novación, bien, entonces, cuando un caso me plantea la novación, el caso me tiene que decir Que se extingue una obligación primigenia y a su vez se está constituyendo y se está creando una nueva obligación. Eso es novar, en eso consiste innovación. El caso por ninguna parte me dice, se está dejando sin efecto, o se está creando una nueva, por ninguna parte. Entonces, no es un tema de innovación. Innovación sería un caso así, por ejemplo, yo a la doctora Elena le debo cinco mil dólares porque ella me ha prestado dinero, un contrato de mutuo, de dinero. Ella es la mutuante, yo soy mutuatario. Y le tengo que devolver los cinco mil dólares en un plazo de seis meses, con los intereses putados. Así celebramos el contrato. Esa es la primera relación obligacional. Ese es el contrato, el primigenio, ¿cierto? Mutuo. Pero llega un momento, a los tres meses, por eso, yo voy a hablar con ella y le digo a la doctora Elena, doctora Elena, mire, tengo problemas de liquidez, no le voy a poder pagar, pero tengo cierto servicio que yo le puedo ofrecer y usted necesita de esos servicios, no sé si eso depende de usted, es un acuerdo, es un contrato, es un acuerdo, no es unilateral. Entonces yo le digo, ¿no? ¿Qué le parece que extinguimos este contrato de mutuo y creamos otro contrato por el cual me obligo a realizar determinados servicios o prestaciones a favor suyo? Por ejemplo, yo tengo una empresa que se dedica a a brindar asesoría contable, jurídica, y ella tiene una empresa de negocio, obviamente, que necesita servicios de asesoría contable y jurídica, y por lo tanto, digo, entonces, la doctora dice, perfecto, ya no hay problema. Entonces, ¿qué hacemos? Celebramos un contrato y decimos, ¿no? Con este nuevo contrato, en la cual el señor Elmer Capcha y su empresa se obligan a brindar asesoría técnica, jurídica con mi empresa y dejamos sin efecto el contrato que tuvimos anteriormente entre él y yo. Esa es una innovación, porque estamos constituyendo una nueva obligación, y con esa nueva estamos dejando sin efecto la anterior. Esa es una obligación. Y en el ejemplo que estoy mencionando, sería una innovación objetiva. ¿Por qué? Porque los sujetos son los mismos. Ella y yo. Lo que cambia es el objeto de la obligación, que antes era suma de dinero, cinco mil dólares, ahora es prestación de servicios. Entonces, cambia. Puede cambiar el objeto, pero también puede cambiar los sujetos. Entonces, en ese sentido, la innovación siempre implica constituir una nueva obligación dejando nueva obligación, dejando sin efecto la anterior obligación. Bien. El ejemplo innovación objetiva. Puede haber innovación subjetiva también. Por ejemplo, a ver, la doctora Elena, le debo cinco minutos. Ella es la creadora, mutuante, seis meses para pagarle, devolverle su dinero y los intereses que hemos pactado. A los cinco meses, ella viene a buscarme, me dice, Elmer, mire, está por vencer el préstamo que te hice, faltó un mes, pero ese préstamo, Elmer, se lo vas a pagar a Yajaida, que es amiga mía, y Yajaida es la que va a cobrarte, pero vas a firmar un nuevo contrato con ella. Ah, ya no hay problema, doctora. Muy bien, entonces, la doctora Yajaida viene, entonces, en ese nuevo contrato, entonces, yo, deudo, me obligo a pagar cinco mil dólares a Yajaida, y en ese contrato decimos que este contrato deja sin efecto el anterior contrato que tenía yo con Elena. Por ende, ya no le debo a Elena nada y ahora quien le debo es a Yajaida. Entonces, eso es novación subjetiva, porque hay cambio de sujeto, cambio de sujeto. Entonces, la novación puede ser subjetiva u objetiva. Subjetiva es cambio de sujetos, objetiva es cambio de prestación, ¿no? Pero siempre constituimos una nueva obligación dejando sin efecto la anterior obligación. Ahora, la pregunta es, en este caso, ¿podemos decir que hay una anovación? ¿Podemos decir que se está dejando sin efecto un contrato interior creando un nuevo contrato? No, para mí no hay por ningún lado innovación. Descartado A y descartado B. ¿El contrato original se mantiene? Sí. El contrato original se mantiene, lo único que cambia es que el arrendatario ya no será, este, ya no será B, el arrendatario ya no será B, ahora el arrendatario será C, nada más, nada más, pero el contrato se mantiene en todo lo demás, va a pagar la renta, el mismo plazo, no, eso es el mismo monto, no hay problema, en ese sentido, el contrato sigue. Aquí no se está dejando sin efecto el contrato, el contrato sigue, se mantiene, la respuesta es C, descartamos, el último, el contrato continúa entre A y B, no, pues B ya salió, ya el contrato no continúa con B, ya es descartado, de plano, entonces, en este caso, la respuesta es C, la respuesta es C, el contrato original se mantiene. Este convenio es un, este convenio se refiere a esta operación que realiza, este, la cual cede la calidad de arrendatario, ve a otra persona, ¿no? Es un contrato descartado, contrato preparatorio, descartado, porque el contrato preparatorio es algo así. El día de hoy, la doctora Elena y yo celebramos un contrato preparatorio obligándonos a celebrar en el futuro otro contrato, entonces, nos obligamos hoy a celebrar en el futuro otro contrato, por alguna razón hoy no celebramos un contrato de compraventa, por ejemplo, por alguna razón, pero nos obligamos a que en seis meses vamos a celebrar el contrato de compraventa, en eso consiste un contrato preparatorio, aquí por ningún lado es un contrato preparatorio, descartado. Descartado también contrato de compensación, acá no hay compensación, la compensación es esta. La doctora Elena me debe 500 dólares que yo le presté, ella es ahora deudora y yo soy acreedor, 500 dólares, un préstamo que le hice. Devolución 31 de enero, mañana vence, mañana me tiene que devolver los 500 dólares que yo le presté. Mañana ella viene con los 500 dólares, me dice, aquí están tus 500 dólares, yo le digo, doctora, acuérdese que en diciembre, a mediados de diciembre, usted me prestó 50 dólares para la movilidad, acuérdese. Ah, ¿verdad? Sí, te presté. Ah, muy bien, de esos 500 dólares, 50, y págueme usted la diferencia. Eso es compensación, descontar una obligación de otra obligación entre personas recíprocamente acreedoras y deudoras. Entonces, en ese sentido, lo que va a hacer simplemente pagarme 450 dólares y con eso se extinguen ambas obligaciones. Yo era acreedor de 500 dólares, ella es deudor de 500 dólares. A su vez, ella era acreedora de 50 y yo era deudor de 50. Entonces, ahí se compensan, se compensan, descontamos una de otra. Eso consiste, aquí por ningún lado hay un tema de compensación. Por lo tanto, descartado. Lo que uno puede decir es contrato de cesión de derechos, contrato de posición contractual. Aquí lo que corresponde es un contrato de posición contractual. ¿Por qué? Porque, ¿quién sale del contrato? Un arrendatario, el que está obligado a pagar renta. El que sale del contrato. ¿Quién ingresa? Usted ingresa en el lugar. Una autorización de quién? Del arrendador. Ahí se ve que es sesión de posición contractual. Contrato de sesión de posición contractual. Ahí hay un error material, Lucho. La alternativa C debe decir contrato de sesión de posición contractual. Eso debe decir. Pero a quienes marcaron C, dale la respuesta correcta, C. Porque ahí la respuesta es C. Pero ahí debe decir sesión de posición contractual. ¿Ok? ¿Ya? Ahora, sesión de derechos, no. Sesión de derechos, este, lo que cedes es de ellos. No, no ceden tribunas, no ceden obligaciones. En la sesión de derechos normalmente se ve en casos de de créditos, ¿no? El el acreedor cede su derecho a un tercero y no necesita consentimiento del deudor, no necesita autorización del deudor para hacer una sesión de derechos. La sesión de bilateral, bilateral, no es bilateral. La sesión de posesión contractual sí es trilateral, es decir, acuerdo de tres. El B sale, se ingresa, pero el arrendador que es A está de acuerdo. A está de acuerdo, porque si A no estuviera de acuerdo, no se podría producir la sesión de posesión contractual. Entonces, ahí la respuesta es sí. Hay un tema de sesión de posesión contractual. Una promesa de venta es igual a un contrato preparatorio. En la práctica legal, en la práctica contractual, sí he visto documentos que dicen promesa de venta. He visto compra-venta, compromiso para contratar, que es el término legal. Compromiso para contratar. He visto promesa de venta también, como te. Más allá de la denominación que le ponen las partes, lo importante es el contenido. Es el contenido. La naturaleza de un contrato lo da el contenido más que el título que le pone. Más, si me ponen promesa de venta, pero del contenido se advierte el compromiso de ambis partes de celebrar en el futuro. Eso es contrato preparatorio más allá que me pongan promesa de venta nada más, ¿no? Entonces, pero el término legal, por ejemplo, en el caso de el contrato preparatorio hay dos modalidades. Es el compromiso para contratar es uno y el contrato de opción es el otro, ¿no? Pero promesa de venta lo he visto. Sí, sí, dependiendo el contenido, si en esa promesa de venta que ellos establecen la obligación de celebrar en el futuro un contrato definitivo, un contrato de compra-venta, sí sería un contrato preparatorio, sí sería. Entonces, tiene que ver más con el contenido. Doctora María me dice, ¿la opción CID no es lo mismo? ¿Posición contractual y compensación? No. Son diferentes. Posición contractual es cuando una parte, el ejemplo es claro, el arrendatario sale, ingresa otro en su lugar, pero con consentimiento de la otra parte que es el arrendador. Ese es un caso de cesión de posición contractual. En caso de compensación es distinto, porque en compensación existen dos obligaciones entre las mismas personas que son recíprocamente acreedoras y deudoras y lo que hace es descontar una obligación de otra, ¿no? Compensar no lo veo que sea igual. Ah, respecto de la pregunta nueve. A ver, vuelve Lucho a la pregunta nueve.
+
+### Pregunta 9 · C
+
+Texto de la clase
+
+De la pregunta nueve. A ver. Ah, ya. ¿El contrato original se mantiene? El contrato original sí se mantiene. Entre a Pero el contrato se mantiene a con c, ¿no? Va a ser ahora, aquí en adelante, a con c. El último me dice el contrato continúa entre a y b. Eso no es correcto. ¿Por qué? Porque b ya no continúa en el contrato. ¿Bien? Porque el quien sale del contrato es b, y en su lugar ingresa Ahí se produjo lo que llaman cesión de posición contractual, que también le llaman cesión de arrendamiento, o que algunos le dicen contrato de traspaso, en la que su calidad de arrendatario lo cede. Entonces, el contrato va a seguir, en las mismas condiciones va a seguir, pero ya no b, sino c. Ahora en adelante. Bien, volvemos, Lucho, al siguiente. En relación al tercer pleno casatorio civil,
+
+### Pregunta 10 · C
+
+### Pregunta 11 · B
+
+Texto de la clase
+
+la indemnización que le corresponde al cónyuge perjudicado como consecuencia del divorcio por la causal de separación de hecho señale la afirmación incorrecta. Hay que tener en consideración el caso que motivó el tercer pleno casatorio. El caso que motivó el tercer pleno casatorio se trata de una demanda de divorcio por la causal de separación de hechos, interpuesta por el cónyuge contra la cónyuge. Pero al momento de conducir el caso, se trata de una demanda de divorcio por la causal de separación de hechos, interpuesta por el cónyuge contra la cónyuge. Pero al momento de contestar la demanda, la cónyuge manifiesta que ella apoyó económicamente a su cónyuge durante un tiempo, ¿por qué? Porque él estudiaba para ser profesor. Y entonces ella, económicamente, lo apoyaba para que estudiara y sea profesor, a efectos de que el proyecto familiar, mientras ella trabajaba en la chacra, en la zona de Puno, trabajaba en el campo, entonces él se encarga de estudiar, prepararse, para luego trabajar. Quien se encarga del cuidado de los niños es ella, ella se queda con los niños. Quien asume toda la carga familiar es ella, él prácticamente, dice, hizo vida de soltero en una ciudad distinta, y que ahora, pasado el tiempo, pues quiere divorciarse por separación de hechos. En consecuencia, evalúan el caso y efectivamente la causal de divorcio se da, pero el tema analizando el caso establece que hay un desequilibrio económico, porque efectivamente él ya es profesor, es un profesional, ella no, ella sigue trabajando en el campo y sus condiciones económicas son precarias. Y además queda claramente establecido que ella sí contribuyó para el desenvolvimiento profesional de él inicialmente para sus estudios y ella sí se quedó con la carga familiar cuidando y manteniendo de los hijos. Entonces, esa situación de cónyuge perjudicada, que se evalúa en ese caso, amerita que le corresponde a ella una indemnización para restablecer de algún modo ese desempeño. Este equilibrio económico que existía, entonces ordenó al cónyuge demandante pagarle una suma a la cónyuge demandante, porque esa separación de hecho generó obviamente un afectado, una afectación, perjudicado en ese sentido. Entonces, el Pleno dice, y aquí vienen las alternativas y sobre eso vamos a girar. ¿La indemnización tiene por finalidad corregir un evidente desequilibrio económico? Perfecto, sí, en eso tiene por finalidad corregir un evidente desequilibrio económico. Y ahí, en ese caso, se advirtió que hay un evidente desequilibrio económico. ¿Su fundamento es la responsabilidad civil extracontractual? No. El Pleno dice no. No es su fundamento la responsabilidad civil extracontractual. ¿Por qué? Porque acá no vamos a evaluar como se evalúa un caso de responsabilidad civil. Acuérdense que la responsabilidad civil tiene sus propios elementos. Es más, la Corte Suprema, en reiteradas jurisprudencias, ha establecido que la responsabilidad civil tiene cuatro elementos que deben ser analizados por el juez. La conducta antijurídica, el daño, el nexo causal, criterios de imputación. Entonces, eso se analiza en un caso de responsabilidad civil. En casos de divorcio por separación de hecho, no. Hay que acreditar la causal, la separación de hecho como tal. Esa es la causa del cónyuge perjudicado. Hay que evaluar si hay cónyuge perjudicado en esa situación que es consecuencia de la separación de hecho. Entonces, ese es el análisis, distinto a un caso de responsabilidad civil. Entonces, el fundamento no va a ser un caso de responsabilidad civil extracontractual. Por lo tanto, acá no vamos a aplicar las normas de responsabilidad civil extracontractual 1969 en adelante. Tampoco es contractual. Se fundamenta en la equidad y la solidaridad familiar. Sí, eso es correcto. Se fundamenta en la equidad y solidaridad familiar. En ese caso dice, así como hubo hay un interés familiar, ella te apoyó inicialmente, contribuyó al desarrollo de la familia, cuidando a los hijos, manteniendo un proyecto. Entonces, obviamente, tú ahora, dado que hay una cuestión de desequilibrio, corresponde tú ahora acudir en respaldo de esa situación. Entonces, hay una solidaridad que debe estar presente. Y la equidad, la equidad es tratar de ver el caso concreto y establecer en función al caso concreto el monto indemnizatorio, que ahí el juez va a tener que evaluar, va a tener que evaluar. Eso sí lo dice el Pleno. La indemnización tiene la naturaleza de una obligación legal, también lo dice el Pleno. Tiene la naturaleza de una obligación legal, 345-A, ahí está señalado. Esta indemnización, por lo tanto, el fundamento está en la ley, el fundamento está en la ley. En ese sentido, también lo sostiene el tercer pleno quesatorio. Pues dicho esto, señale la afirmación incorrecta. La respuesta sería B, D, B, B. B, D, B, B. En ese caso, es incorrecto. El matrimonio civil, no, el matrimonio, hace algún tiempo atrás, existía la tesis contractualista del matrimonio, entendiendo que el matrimonio es un contrato. No, actualmente, la tendencia es a afirmar la tesis institucional del matrimonio, en la cual consideran al matrimonio como una institución jurídica compleja en la que confluyen, obviamente, derechos, obligaciones, ¿no?, y por lo tanto, donde el aspecto personal es muy importante, ¿no?, porque la definición de matrimonio, mire usted, a diferencia del contrato, ¿cómo define el Código Civil contrato? Contrato es acuerdo entre dos o más partes para crear, regular, extinguir relaciones jurídicas patrimoniales. La patrimonialidad es muy importante en los contratos. Matrimonio, su definición es acuerdo de voluntad entre varón y mujer libres de impedimento para hacer vida en común. En principio, la definición de matrimonio no conlleve el ámbito patrimonial. En su ejercicio puede haber temas de régimen, patrimonial, sí, pero el matrimonio no es esa. Entonces, por lo tanto, el matrimonio no es actualmente o no se considera un contrato, ¿ya?, en ese caso. ¿Se podría considerar cónyuge perjudicado a la mujer que, pese a la separación, sigue teniendo el mismo nivel social? La idea de cónyuge perjudicado, el aspecto económico es un punto de referencia importante para establecer que hay cierto perjuicio, pero no necesariamente no, porque puede suceder que el ser cónyuge perjudicado puede ser por la afectación emocional de la separación, porque qué pasa si esa persona, esa mujer, por más que tiene el mismo nivel social, socioeconómico, la separación le ha generado una afectación emocional. Un juez podría considerar que sí, efectivamente, es cónyuge perjudicada, y ahí, independientemente del nivel que tenga, porque el pleno casatorio ha establecido que el juez tendrá que evaluar el tema de cónyuge perjudicado teniendo como referencia aspectos como, por ejemplo, el tema económico, por supuesto, pero no necesariamente eso. Aspectos como la afectación emocional y psicológica que produce la separación de hecho, porque eso mucho tiene que ver con la persona, puede ser que a una persona la separación de hecho le afecte tanto emocionalmente que a otro. No es lo mismo una separación de hecho de unos jóvenes de 20 años de edad, que recién se casaron hace un par de años cuando adquirieron mayoría de edad y ahora están separados de hecho, pero probablemente no les afecte tanto la separación de hecho, pero imagínese una separación de hecho respecto de una pareja de 40 años de matrimonio. Probablemente, ahí haya una cierta afectación. Entonces, estas cosas es lo que hay que evaluar, hay que evaluar aspectos como, por ejemplo, la manutención y la crianza de los hijos, porque más allá del aspecto socioeconómico, puede ser que ella, aún siendo o manteniendo el mismo nivel económico, se haya criado y se haya preocupado por el colegio de los niños, se hayan criado los niños y el que entiende y andando por ahí como si fuera soltero, ¿no? Entonces, ahí, por ejemplo, el juez puede advertir también que hay un cónyuge perjudicado, más allá de que tiene el mismo nivel económico. Por lo tanto, el tema económico es un punto en referencia, pero no es que necesariamente tenga que ser solo eso, ¿no? Bien. César presta diez mil soles a Juan y Javier. Contrato de mutuo que los celebran en un documento privado. Un contrato de mutuo, es válido hacerlo en documento privado, respecto al contrato de mutuo, la ley no me exige una formalidad esencial, una escritura pública, un contrato de mutuo básicamente se puede hacer un contrato de mutuo como en este caso. Ahora, para decir que los deudores son solidarios, tienen que estar expresamente señalados. Yo no puedo presumir que Juan y Javier son deudores solidarios. No puedo presumirlo. La solidaridad no se presume. Tiene que ser expreso. Perfecto. Entonces, si en el caso no me planteé que Juan y Javier son solidarios, yo no puedo pensar que son solidarios. Por lo tanto, la alternativa A y la alternativa B de la pregunta número 12 he descartados.
+
+### Pregunta 12 · C
+
+Texto de la clase
+
+Por lo tanto, la alternativa A y la alternativa B de la pregunta número 12 he descartados. Descartados. Porque aquí no hay solidaridad. Porque acuérdense, si César presta 10.000 soles a Juan y Javier y decimos que Juan y Javier son solidarios, por ejemplo, ¿Qué pasa ahí? Que César tiene el derecho de exigirle a cualquiera de los deudores el total, el total, ¿Cierto? Eso es la solidaridad, cualquiera paga el total, en eso consiste la solidaridad. Pero eso tiene que ponerse expresamente, entonces, si no se pone, no entiendo que es solidaridad, por eso descartado, ahí viene. ¿Cómo debo entender entonces? Que hay deudores mancomunados, que son deudores mancomunados, y cuando son deudores mancomunados, ¿cómo se obligan? En parte proporcional, acá hay dos deudores, por lo tanto los diez mil soles se dividen entre los dos en parte proporcional, cinco mil cada uno, se presume que hay igualdad, a menos que uno, al menos que el contrato diga que Juan asumirá el 60% de la deuda y Javier asumirá el 40% de la deuda. Puede pactarse, pero si no se pacta nada al respecto, se entiende que es igual, que Juan se obliga respecto a la mitad a cinco mil y Javier respecto a cinco mil. El contrato no tiene que decir expresamente que Juan se obliga a pagar cinco mil y Javier se obliga a pagar cinco mil. No, basta que diga diez mil soles a Juan y Javier sin decir nada y ya es mancomunado. Y ser mancomunado significa pagar cada uno la parte proporcional. Dicho esto, César puede, la alternativa C dice, César puede exigir el pago de cinco mil soles a Juan y cinco mil soles a Javier, correcto. No es correcto, puede hacerlo. En eso consiste. César debe interponer la demanda necesariamente contra Juan y Javier exigiéndole la totalidad a la objeción, falso, no necesariamente. Podría plantear solo la demanda a Juan. Tal vez, ¿qué pasa si César dice a Juan, págame lo que me debes? Juan le dice, bueno, toma tus cinco mil, ya, perfecto. No, pero son diez mil soles. No, cinco mil estoy obligado. El contrato es mancomunidad. Estoy obligado a cinco mil. Con eso me libero. Y los otros cinco mil, no, cóbrale a Javier, pues. Cóbrale a Javier, Javier te va a pagar los otros sin copia. En eso consiste la mancomunidad. Por eso, pensando, si uno piensa en función de los acreedores, por eso es más conveniente plantear, en caso de pluralidad de deudores, en caso que haya una pluralidad de deudores, decir que son, pues, deudores solidarios. Sería más conveniente para los acreedores, pensando en los acreedores, ¿no? Pero, pensando en los deudores, evidentemente la mancomunidad es favorable. Por eso, doce por ello es C. Doce es C. Doce C.
+
+### Pregunta 13 · B
+
+Texto de la clase
+
+Trece dice, ¿cuál es el tipo de obligación que se presenta en el caso concreto? ¿Obligación solidaria? No, descartado. ¿Obligación mancomunada? Sí. Sí, mancomunada es ese. ¿Obligación plural? No, cuando habla obligación plural, sí, en la doctrina se habla de obligación plural, en la doctrina, pero eso está referido más cuando hay pluralidad de prestaciones, varias prestaciones, ¿no? de turismo, y esa empresa de turismo se compromete a comprarme el pasaje aéreo, la estadía, alimentación, el paseo en los lugares turísticos, o sea, prácticamente se compromete a una serie de prestaciones, ¿no? Y yo simplemente quiero disfrutar el viaje. Entonces, por lo tanto, eso es plural, pero acá no se refiere a un tema de pluralidad de prestaciones, ¿no? Entonces, descartado. De obligación con pluralidad de sujetos, ¿podría ser eso? Alguien podría decir, sí, por ahí hay dos deudores, pluralidad de sujetos, sí, pero decir pluralidad de sujetos es muy extenso, es más amplio, porque pluralidad de sujetos involucra obligaciones mancomunadas y también involucra obligaciones solidarias, entonces involucraría a las dos, solidarias y mancomunadas, entonces creo que es muy extenso. Entonces, hay que ir a lo específico. Entonces, obligación mancomunada, lo concreto, donde cada deudor se obliga en la parte proporcional, cada deudor, diez mil entre dos, si hubiera tres, diez mil entre tres, si hubiera cuatro, diez mil entre cuatro, así opera la mancomunidad, y eso se presume, en cambio, la solidaridad no se presume, tiene que estar señalado expresamente en el contrato. Dicho esto, trece. Respuesta B de BB. Trece B de BB. Siguiente. María es propietaria de un terreno. Alberto construye en el terreno sabiendo perfectamente que le pertenece a María. Entendemos entonces que si sabe perfectamente que le pertenece a María, es una construcción de mala fe, de mala fe, bien, construcción de mala fe. Esta es una figura en derechos reales que se refiere a una figura que se llama cesión, accessión, en cuanto a la construcción en terrenos ajenos. Edificaciones en terrenos ajenos. Entonces, aquí, cuando hay un problema de edificaciones en terrenos ajenos, el tema es qué va a suceder con la edificación. Ese es el gran tema. No tanto qué va a pasar con el terreno, porque se entiende que el propietario, hay un propietario del terreno. Aquí no hay problema respecto a la propiedad del terreno, pero claro, si se demuestra claramente, claramente María es propietaria del terreno, ¿no? María tiene que demostrar que es propietaria del terreno, y si eso está claro, es propietaria del terreno, pues ahí el problema va a ser respecto de la edificación, o sea, ¿qué va a pasar con la edificación? ¿qué va a suceder con la edificación? Muy bien, entonces, eso es lo que hay que tener presente. Ahora, la buena fe y la mala fe en cuanto al que edifica, en cuanto al que construye. Bien, en cuanto al que construye. Si el que construye lo hace, como en el caso de mala fe, ahí hay opciones. hay opciones del propietario del suelo. Y ahí las opciones lo voy a ir explicando conforme voy explicando las alternativas. María puede optar entre hacer suyo lo edificado. Claro, hasta ahí bien, me quedo, señor juez, con lo edificado, porque la edificación fue de mala fe. Señor juez, yo soy propietario del terreno, aquí están las pruebas, y, por lo tanto, quiero que usted declare la titularidad sobre la edificación también. Bien, quedarme con lo construído, porque la edificación fue de mala fe. Correcto, ¿eh? Pero acá dice, para tal efecto debe pagar el valor de la edificación. No, cuando la construcción es de mala fe, no hay derecho, el que construye no tiene derecho a que yo le pague. Esa última parte, no. Si fuera de buena fe, ahí sí, hay que pagarle el valor de la edificación. Pero si es de mala fe, no. Por lo tanto, A, no es corrupto. ¿María puede optar a que se le pague el valor del terreno? No. Si fuera de buena fe, sí. Señor, pague usted el valor del terreno. Pueden con ello, María. Pero en este caso de mala fe, no. María puede exigir la demolición de lo edificado si le cruzaron. Tal vez tiene la opción también de, tal vez no le gusta la edificación, no quiere nada saber con la edificación, solicito, señor, la demolición de lo edificado. Y además puede solicitar una indemnización por daños y prejuicios. Acá dice, pero no podrá solicitar una indemnización. Falso, ese no podrá, no es correcto. La Junta puede plantear indemnización por daños y prejuicios. La demolición de lo edificado es opuesta del demandado, señor juez, que lo asuma el demandado. Entonces, en ese caso, es verdad, hasta la coma, pero después de la coma no es correcto. Pero malogró todo, ¿no? La alternativa sí. María puede hacer suyo lo edificado sin pago alguno, correcto. María puede hacer suyo lo edificado sin pago alguno, porque la construcción fue de mal fe. En ese caso, catorce, correcto, de, de dedo, catorce, de, de dedo, correcto.
+
+### Pregunta 14 · D
+
+### Pregunta 15 · B
+
+Texto de la clase
+
+Dice, no, respecto al mismo caso, si la edificación de Alberto haya sido de buena fe, vamos a ver, Alberto, haya sido de buena fe. ¿Cuál sería la consecuencia? Asumiendo que fuera de buena fe, ¿María puede optar entre hacer suyo lo edificado sin pagar el valor de la edificación? Falso, pues, eso no, eso no es, eso no hay, sin pagar nada, no, pues, no, aquí sí hay que pagar, cuando es de buena fe hay que pagar. ¿María puede optar a que se le pague el valor del terreno? Eso, bueno, en ese sentido, no, en ese sentido, puede optar a que se le pague el valor del terreno, eso es correcto, tal vez, no quiere, entonces, no quiere, pues, pagar el valor del edificado, pero sí, el que construyó, que le pague el valor del terreno. ¿María puede exigir la demolición del edificado? No, eso es cuando hay mala fe, acá estamos hablando de buena fe. ¿María puede hacer suyo el edificado? No, hacer suyo, pero hacer suyo sin nada más, no, eso creo que ahí, no, pagando, pagando. Entonces, dicho esto, lo correcto sería B, lo correcto sería B de BB. Pero si se dan cuenta, en ningún caso cuando la edificación en un terreno ajeno, en ningún caso dicen que el que construye tiene derechos de propiedad, en ningún caso, en ningún caso dicen que el que construye ya tiene derechos reales, ¿no? A lo mucho, el que construye, de buena fe, tiene derecho a que le reembolsen lo que edificó. O tiene derecho a que el propietario del suelo le venga el terreno. Pero de ningún modo, la construcción... el propietario del suelo voluntariamente conceda la facultad que construya sobre su suelo, en cuyo caso estaríamos ante un caso de superficie, derecho de superficie, en el cual el propietario del suelo le concede el derecho a otro para que construya sobre ese suelo. Entonces, ese es el derecho de superficie, pero si no hay, entonces, no, pues, el solo construir, construir, levantar algo sobre un suelo ajeno, no es el derecho. A lo mucho, si es de buena fe, te da derecho a que te paguen el valor de la edificación o, en todo caso, tener la posibilidad de comprarle el terreno al propietario del suelo. Muy bien, 15B de Bede. Siguiente. Me está interesado lograr que un banco le preste 100,000 soles, pero en sus gestiones no ha tenido éxito. En estas circunstancias, ya que tiene conexiones con una entidad bancaria, promete a B que el Banco X se obligaría a prestarle los 100 mil soles, la palabra clave aquí obligaría, la palabra clave obligaría, quedando obligado a indemnizar a B con la suma de 10 mil soles en caso que el Banco no asume este compromiso. Claro. A se está comprometiendo, se está obligando frente a B a que X se obligaría a prestar, es un tema de gestión, ¿bien?, todo es gestión. Ahora, si no es fructífera la gestión, A asume, va a indemnizar por diez mil soles, ¿ya? Entonces, eso se llama, en derecho civil, lo que estaría haciendo A, comprometiéndose frente a respecto de una obligación de un tercero, en este caso es el banco.
+
+### Pregunta 16 · B
+
+Texto de la clase
+
+Esta operación consiste en lo que el Código Civil llama promesa de la obligación de un tercero, promesa de la obligación de un tercero. Entonces, en este caso 16, la respuesta sería B, porque es promesa de la obligación de un tercero. Acá lo descartado es la locación de servicios bancarios. Ah, es descartado, no, ahí no tiene nada que ver con eso. Aquí es una promesa. Donde A se compromete frente a B y decir, mira, yo voy a hacer que el banco sea obligado a emprestar. Y sí, y sí, y si, y si no tengo éxito en mi gestión, yo te voy a pagar diez mil soles por indemnización. Eso es promesa de obligación de un tercero. Bien, en eso consiste. Ya. Ahora. Alguien diría promesa del hecho de un tercero podría ser. Podría ser siempre y cuando pasa lo siguiente. Donde, donde A se obligue, se comprometa frente a B a que el banco le entregaría físicamente los cien mil. Entonces, el compromiso o la obligación es que el banco le entregue los cien mil. Eso es hecho de tercero. Pero acá yo me estoy simplemente obligando a que el banco se obligue a prestarte. Yo me comprometo a que el banco se obligue a prestarte. Significa esto. Esto es un tema de detalles acá, detalles. Vamos a imaginar que yo soy A, ya yo soy el que va a hacer la gestión. Yo me comprometo, yo me comprometo frente a la doctora Yajadi. Yajadi es la doctora que necesita el dinero, la que necesita el dinero. Entonces yo me comprometo frente a ella a yo gestionar al banco para que el banco se obligue a prestarle a ella cien mil. Y, en caso yo no consiga eso, yo le pago a la doctora Ayahayda diez mil soles por indemnización. Bien, así hemos acordado. Entonces, yo voy a hacer mis gestiones, hablo con los funcionarios del banco, y el banco dice, perfecto, nos comprometemos, nos obligamos, y el banco le remite una carta a la doctora Ayahayda y dice, señora Ayahayda, nosotros nos obligamos a prestarle tanto. Cumplí con eso mi promesa, ya cumplí. Ya cumplí el contrato, ya cumplí la promesa de obligación del tercero porque el banco se obligó. ¿Qué pasa si el día lunes la doctora Yahayda va al banco y ella dice, ya me remitieron una comunicación del banco que me van a prestar? Y ahí surge un tema administrativo, un tema burocrático y el funcionario del banco dice, no le podemos hacer el desembolso, señora Yahayda, por X razones. La doctora Yahayda viene contra mí y me reclama y me dice, oye, pero no me entregaron el dinero, no, pero yo, reclámame, reclámale al banco, yo me comprometí frente a ti que el banco se obligaría a entregarte la cantidad de dinero que estás pidiendo, ¿cierto?, sí, el banco se comunicó contigo asumiendo esa obligación, ¿sí o no?, sí, perfecto. ¿cumplí o no con eso?, cumplí con eso. Y el banco no te entregó el desembolso, no hizo el desembolso, problema con el banco, a quien le tienes que informar es al banco, no a mí. Entonces, ¿por qué?, porque mi obligación, ¿a dónde era?, el tercero asuma la obligación, y el tercero lo asumió. Ahora, si yo, mi obligación, te hubiera pedido, el banco te entregará 100.000 soles, ahí sí, pues, evidentemente, mi obligación, mi promesa, recién cumpliría cuando el banco te hace el desembolso de los cien mil, no cuando se obligue solamente, y si no te hace el desembolso, ahí yo te de indemnis. Entonces, el Código Civil habla de los dos, y también hace promesa de hecho de un tercero. La diferencia entre obligación y hecho es obvio, la obligación es simple que el banco asuma la obligación, ¿no? Y obviamente, pero cuando hablas de un hecho, ya es algo concreto, específico, y ahí puede también, en este caso es la obligación, se obligaría ante el, se obligaría, no se puede obligar frente a la autónoma. No. Señora, ya gai, la comunicación, acérquese al banco, nos obligamos a hacerle. Perfecto. Ya, con eso ya cumplí, mi gestión fue exitosa. Ya, después, si no se hizo el desembolso por alguna razón, ya eso no tiene, yo no tengo responsabilidad con los diez mil soles, en caso de que no, de que el gestión no tenga éxito, yo podría defenderme, en base a que yo sí cumplí con las gestiones que tuve. Entonces, de eso trata esta promesa de obligación de un tercero o del hecho de un tercero, en ese sentido. Dieciséis, por ende, es muy bien.
+
+### Pregunta 17 · C
+
+Texto de la clase
+
+Diecisiete, en la relación al mismo caso señale lo correcto. ¿La obligación de indemnizar del promitente es accesoria? No, acá no es que si yo, además de accesorio, sigue la suerte de lo principal, acá no. Este, ¿no se puede establecer un monto de indemnización anticipadamente? Falso, en este caso en concreto han estipulado un monto como indemnización anticipadamente, es decir, no es que recién, este, al final se va a hacer la liquidación de los posibles daños, no, acá no, acá ya estamos estableciendo de manera anticipada el monto indemnizatorio, es posible en este caso. ¿La obligación del promitente es una obligación de resultado? Sí, es una obligación de resultado. Aquí hay que tener el éxito, acá no es simple yo hice todo, no, no, no, acá no es que yo hiciste todo lo posible, no, acá lo conseguiste o no lo conseguiste, si lo conseguiste no hay problema, si no lo conseguiste, indemnízame con diez mil soles. La obligación de indemnización solo se aplica cuando existen daños, no, acá no, no tengo que probar el daño, simplemente el hecho que no tuviste éxito en la gestión y punto, me indemnizas por diez mil soles, tal como lo hemos pactado. Así funciona esta figura. Esta figura está regulada en el Código Civil, bien, ahí sí sería promesa de obligación o de un hecho de un tercero, ¿verdad?, en ese sentido. Bien, me dice, este, promesa de obligación del hecho de un tercero sería correcta. No, en este caso de, promesa de obligación del hecho de un tercero, no. La Ley Civil habla de promesa de obligación de un tercero o promesa del hecho de un tercero. Bien. Promesa de obligación de tercero o promesa de hecho de un tercero. Así menciona la ley. No habla de los dos en conjunción. ¿Ya? Promesa de hecho de un tercero podría existir, claro. Claro, por supuesto. Yo me comprometo frente a usted, vamos a suponer, ¿no? Usted me dice acá, ¿no? Por ejemplo, usted actualmente se está preparando para dar un examen a futuro, ¿no?, en poco tiempo. Y ocurre que ahorita necesita usted un especialista en derecho laboral, porque usted está buscando ser juez laboral, usted buscando una especialidad laboral. Entonces, usted es especialista en derecho laboral, alguien que la rompa, ¿no es cierto? Entonces, yo tengo un conocido, un amigo que es un trome en derecho laboral. Entonces, es más, es conocido, es catedrático universitario, es, de cierta manera, tiene renombre. Y yo, entonces, yo me comprometo frente a usted a que él le dicte la clase. Yo no le estoy diciendo que él asuma la obligación de adicto, no, no, no, yo le estoy diciendo yo me comprometo a edificar la clase, tantas horas, tal día, tantos días, me comprometo, y si no lo hace, yo le pago un muy potente. Eso es promesa de hecho de tercero. Ahí yo no voy a decir yo me comprometo a que él asuma la obligación de edificar la clase. Porque si yo lo digo en esos términos, yo me comprometo a que él asumirá la obligación, entonces, eso es obligación de un tercero, que finalmente él asume, pero si yo me comprometo a que él dicte la clase, es un hecho, dicte la clase, no es que se asuma una obligación, sino que dicte, que enseñe, y si no lo hace, yo le pago a usted, de eso trata esta figura. ¿Promesa de obligación o del hecho de un tercero? Claro, eso es, promesa de obligación o promesa del hecho de un tercero. No es que es la misma cosa, dicho de dos maneras diferentes, sino son dos situaciones distintas. Es mucho tiene que ver la forma como se puede establecer, ¿no? En ese sentido estamos hablando importante. Es lo que digo en el ejemplo que estoy diciendo, ¿no? Que estoy diciendo, ¿no es así? Es decir, no es lo mismo decir, yo me comprometo frente a usted a que este especialista se obligue a dictarle la clase, a decir, yo me comprometo frente a usted a que él le va a dictar la clase. Son diferentes, ¿no? Porque en ese sentido, yo me comprometo que este especialista se obligue frente a usted a que le dicte la clase. Y efectivamente, él se comunica con usted, doctor Alex, dice, yo me comprometo, sí, me voy a dictar la clase, señor Alex, no hay problema. Perfecto. Muy bien. Ya cumplí, ¿cierto?, mi gestión. Ya cumplí. Cumplí. Ahora, ¿qué pasa si ese especialista al día siguiente fallece y las clases no se dan nunca? ¿El doctor Alex me puede reclamar a mí? Oye, no cumplí. No, no, no me puede, ya cumplí la obligación. Claro, decir fallece es algo extremo, ¿no? Porque alguien podría alegar, pero ya es un tema de caso fortuito, ¿no? Pero digamos, el doctor, por ejemplo, el doctor dice, no, no puedo, se me complicó el horario, no puedo, tengo que enseñar en esta universidad, tengo que enseñar en otra universidad, no puedo. Entonces el doctor Alex viene donde mí y dice, pero doctor, él me tuvo, usted se comprometió a que él me iba a dictar. Pero él se obligó, ¿o no, doctor Alex? Se obligó, ¿o no? ¿Le habló con usted, o no? Sí, sí se compró. Entonces, yo cumplí, pues, mi gestión. ¿Qué más? Sí, pero no me dictó. No, pues, yo me comprometí a que él asumiera la obligada. En todo caso, reclámele a él, pero no a mí. En cambio, si yo hubiera dicho, yo me comprometo, doctor Alex, que él... Ahí es de hecho, de promesa del hecho del tercero. Ahí la cosa cambia. Ahí sí, pues, tiene que hacerse la clase. Si no lo hace, no hay cumplido, por lo tanto, me reclama a mí, yo le pago la indemnización. Entonces, de eso trata. Muy bien, en relación al mismo caso, señale lo correcto. Ya hemos dicho, este, la obligación del promitente es una obligación de resultado. Acá no es que yo hice todo lo posible, no. Es la cuestión. Tienes que conseguirlo. Bien, por lo tanto, sé, la respuesta es sí.
+
+### Pregunta 18 · D
+
+Texto de la clase
+
+En relación al proceso sobre mejor derecho de propiedad, señale la afirmación incorrecta. En principio, hay que recordar, no hay una base legal de un proceso de mejor derecho de propiedad, no hay una norma expresamente en el Código Civil que hable sobre acción de mejor derecho de propiedad, como si hay una norma expresa que habla sobre acción reivindicatoria, por ejemplo, 927 del Código Civil, ¿no? Pero no, de mejor derecho de propiedad no hay una norma. Pero el hecho de que en el Código Civil no haya norma expresa que diga mejor derecho de propiedad, eso no significa que no pueda darse, se puede dar, es más, se da, recurrente en los últimos años este proceso. El mejor derecho de propiedad es una denominación que se nos ha ocurrido a nosotros los abogados en la práctica y en el ejercicio, donde es un proceso donde se evalúa títulos de propiedad de ambas partes, donde el demandante afirma soy propietario, donde el demandado también afirma soy propietario del mismo bien, y entonces lo que se hace es una evaluación de títulos. Ese es el tema de mejor derecho de propiedad. Entonces, como no hay una norma específica, lo que acá se establece es, lo que se utiliza son las normas de oponibilidad. El Código Civil tiene normas de oponibilidad. Son aquellas normas que regulan preferencias, que regulan, establecen prelación, que establece, éste se prefiere frente a éste. Una norma de oponibilidad clásica es el 1135 del Código Civil, que habla de concurrencia de acreedores. ¿No? Acuérdese de ese caso donde yo vendo mi casa al doctor Alex y luego la misma casa se lo vendo a la doctora Yahayda y luego la misma casa se lo vendo a la doctora Elena y entonces la ley 1135 dice a quién se prefiere. 1135 dice se prefiere a quien tenga derecho inscrito siempre que sea de buena fe y si ninguno tiene derecho inscrito, se prefiere a quien tenga documento de fecha cierta. Y si nadie tiene documento de fecha cierta, aquel que tenga documento más antiguo. Entonces, esas normas que regulan preferencias, que establecen relaciones, esas son normas de oponibilidad. El 2016 que habla de prioridad registral, el 2022 que habla de conflictos de derechos, el 2014 de la buena fe registral, son normas de oponibilidad. Y esas normas son los que nos ayudan a resolver temas de mejor derecho de propiedad. Entonces, dicho esto, ¿son las normas de oponibilidad que resuelven el conflicto vinculado al mejor derecho? Correcto, es correcto. En la doctrina también se suele llamar acción declarativa de dominio. Correcto, algunos profesores o algunos autores no le llaman mejor derecho de propiedad, sino le llaman acción declarativa de dominio. ¿Busca acreditar la titularidad de un bien, eliminando la incertidumbre acerca de quién es el propietario? Correcto, por supuesto. Bien, por supuesto. ¿El demandado necesariamente tiene que estar en posesión del bien? Eso último es falso. No necesariamente. ¿Por qué? Le pongo un ejemplo clásico. Clásico ejemplo. El doctor Alex es propietario con derecho inscrito y me transfiere la propiedad del bien inmueble. Yo lo compro. Contrato válido. Transferencia válida. Pero por alguna razón no lo inscribo. Por alguna razón no lo inscribo. Pero el hecho de no inscribir mi derecho no significa que no sea propietario, porque nadie puede decir que yo no tengo derecho de propiedad. Sí lo tengo, porque el registro no me da el derecho de propiedad. El derecho de propiedad me lo da el contrato. El registro publicita, pero no la constituye. Y además, porque nuestro sistema es declarativo, no es constitutivo. Entonces, por esa razón, la transferencia es válida. Pasan los años, es más, me entrega la posesión del bien. Yo estoy poseyendo el bien. Y además tengo el contrato. Pasan los años y el doctor Alex, aprovechándose que el bien seguía inscrito a su nombre, lo transfiere a otra persona, a la doctora Noemí, se lo transfiere a la doctora Noemí. La doctora Noemí lo compra y además de comprar, lo inscribe inmediatamente. Entonces, ahí surge un problema entre ella y yo. Ella tiene derecho inscrito, yo no lo tengo, pero tengo un título más antiguo y tengo la posesión encima. ¿Quién plantea mejor derecho de propiedad? ¿Lo puede plantear ella? Sí. ¿Lo puedo plantear yo? También. Entonces, para plantear mejor derecho de propiedad, no necesita que el demandado esté poseyendo. Porque incluso yo, que estando poseyendo el bien, puedo yo plantear mejor derecho de propiedad a la otra persona. Entonces, no es necesariamente estar en posesión, cosa que es diferente a una acción reivindicatoria. En una acción reivindicatoria sí es necesario que la asociación esté en posesión del bien, porque la acción reivindicatoria busca la restitución del bien, pero el mejor derecho de propiedad no. Lo más probable es que la doctora Noemí, teniendo derecho inscrito, pero no la posesión, solicita ella mejor derecho de propiedad y, además, la reivindicación del bien. Pero en el caso que yo plantee mejor derecho, yo voy a plantear mejor derecho, pero no voy a solicitar reivindicación porque no tengo nada que solicitar si yo tengo la posesión. Entonces, 18 señalen la afirmación incorrecta. En ese caso sería de dedo, de dedo. Muy bien. Siguiente. La autora Noemí me dice, disculpe, no es... Bueno, no se preocupe, a ver, el padre que no reconoció ni firmó el acta de nacimiento, ese hijo tiene hecho la maserita. Bueno, ahí lo que habrá que hacer es un proceso de filiación, primeramente, ¿no? Tratar de que haya un reconocimiento de esa persona para luego iniciar el tema de la herencia, porque si no hay eso previo, pues definitivamente no, ¿ya? Entonces, ahí hay que tener en cuenta eso, ¿ya? Las dos pruebas de una afiliación extramatrimonial, caso de hijo extramatrimonial, son una sentencia que lo declare como tal, o un reconocimiento voluntario por parte de los padres, ¿no? Esas son las pruebas. Entonces, habrá que hacer primero eso para luego pensar en la herencia.
+
+### Pregunta 19 · C
+
+Texto de la clase
+
+19. El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores que, como órganos de segundo grado, ponen fin al proceso. Siempre que. Siempre que. Hay que recordar que el recurso de casación fue modificado en el año 2022, bien, hace unos años, pocos años atrás, y entonces se estableció que la casación procederá en ciertos casos, y vamos a ver en qué casos, y para ello vamos a explicar las alternativas. El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores que como órganos de segundo grado ponen fin al proceso, siempre que en la sentencia o auto se discuta una pretensión mayor a las 200 unidades de referencia procesal, eso falso porque es 500 unidades de referencia procesal, siempre que sea mayor a 500 unidades de referencia procesal. Entonces, eso va a ser muy importante en aquellas pretensiones donde la cuantía es relevante, temas de indemnización, por ejemplo. Estoy calculando, ¿no? No tengo en la mano una calculadora, pero estoy calculando. La URP está a 535 hoy por 500 más de 250 mil soles, ¿no? O sea, que supere ese monto, procederá a casación. Si no supere ese monto, procederá a casación. Ese monto no va a proceder a casación, así definitivo, no va a proceder a casación, ¿ya? Entonces, tener en cuenta la cuantía, pero hay que tener presente, pues, en aquellas pretensiones donde la cuantía sea relevante. Segundo, que la pretensión sea inestimable en dinero, ahí sí, inestimable en dinero. Ahí va a ingresar nulidad de acto jurídico, mejor derecho de propiedad, ahí va a ingresar filiación, ahí va a ingresar temas de acción Pauliana, se va a ingresar ahí, porque sea inestimable en dinero, ¿no? Entonces, ahí va a ingresar divorcio, ¿no? Por causal específica, ¿no? Que la pretensión inestimable en dinero. Eso sí. el pronunciamiento de segunda instancia revoque la decisión de primera instancia. Correcto. Si revoca, sí. Si revoca, va a dar. Si confirma, no. Si confirma, no. No, si confirma, no va a dar. Cuatro, el pronunciamiento de segunda instancia anule la decisión de primera instancia. No, no, ahí no procede casación. Cuando anula, no. Cuando revoca, sí. La diferencia de anular y revocar es cuando se anula, se regresa. Cuando se revoca, no. Cuando se revoca, se reforma. Cuando se anula, se regresa y es por temas estrictamente procesales, por vicios estrictamente procesales. Cuando se revoca es por tema de fondo. Entonces, hay que tener en cuenta que cuando se anula no regresa, sino cuando revoca. Bien, entonces, en ese aspecto, procede en la 2 y 3. Procede en 2 y 3. La respuesta sería el C. La respuesta sería C. Muy bien.
+
+### Pregunta 20 · B
+
+Texto de la clase
+
+Dice, Luis presta un monto dinerario a Carlos, quien es el deudor principal, a efectos de garantizar dicho préstamo. Víctor constituye una garantía hipotecaria a favor de Luis. Ante el incumplimiento de Carlos, Luis decide iniciar un proceso de ejecución de la garantía real. Señale la afirmación correcta. Bueno, hay que tener claro aquí, ¿no?, los procesos de ejecución de garantías reales se dirigen contra el deudor principal y contra el garante hipotecario. Ambos el Código Procesal Civil los considera litisconsortes necesarios. Hay que recordar que la calidad de litisconsorcio necesarios significa que una demanda, en un caso así, tiene que dirigirse contra los dos. Si por alguna razón no se dirige contra uno de ellos, o no se le notifica válidamente a uno de ellos, el proceso no tendrá validez y al final se podría anular. Entonces, el emplazamiento a los dos es importante, más allá de la forma como ellos se presentan, porque ambos podrían presentarse al proceso o uno podría no hacerlo, pero más allá de cómo se presentan o más allá de lo que dicen, porque los argumentos de uno puede ser distinto al argumento del otro, entonces, más allá de los argumentos, lo importante acá es que ambos sean debidamente notificados para que el proceso de ejecución sea correcto, sea válido, porque ser litisconsorte necesario no significa que los dos digan lo mismo, porque, claro, en un caso así podrían ejercer defensas, podrían argumentar distinto, pero lo importante es que los dos estén debidamente notificados. Bien, entonces, en un caso así, ¿la demanda de ejecución se interpone sólo contra el garante hipotecario? No. ¿La demanda de ejecución se interpone sólo contra el deudor principal? No. ¿La demanda de ejecución se interpone contra el deudor principal y el garante en calidad de élite y consorte necesarios? Correcto. ¿La demanda de ejecución se interpone contra cualquiera de los obligados? No, contra los dos, no contra cualquiera. Acá es contra los dos. Bien, y en ese sentido es importante. ¿Por qué contra los dos? La lógica es ésta, ¿no? Porque el juez cuando expide el mandato ejecutivo, que en este caso se llama mandato, no es autoadmisorio, es un mandato, en el mandato el juez dice, ¿no?, admitimos la demanda y se ordena al demandado, se ordena a los demandados que paguen el monto establecido en la demanda bajo apercibimiento de iniciarse la ejecución forzada del bien. En principio, lo que se busca antes de iniciar la ejecución del bien, el remate del bien, en principio se busca el pago, porque es por eso se pide primero, ¿no?, se ordena el cumplimiento, le doy un plazo para que cumplan, bajo apercibimiento que en caso no cumplan, ¿no?, se inicia la ejecución forzada y que esa ejecución forzada básicamente iniciar el remate del bien. Entonces, por eso es que tiene que ir contra los dos. Eventualmente puede pagar el deudor directo, el deudor principal, puede también pagar el garante, la obligación a efecto de salvar su casa y que no se remate su casa, ¿no? y salvar el garante, poder pagar. Entonces, la idea es, y cuando el garante paga, pues es pago con subrogación, y se subroga y se convierte en acreedor respecto del deudor principal y puede dirigirse posteriormente contra el deudor principal. Entonces, pero es esa posibilidad, ¿no? Entonces, la respuesta, y este es un litis consorcio necesario determinado por ley, la ley lo establece, ¿no? Hay otros litis consortes necesarios que lo determina la propia naturaleza de la relación obligacional, la propia naturaleza del problema, ¿no? Un litis consorcio necesario que nace de la realidad, ¿no? Pero en este caso es un litis consorcio necesario que nace de la ley, mandato de ley. Ya, entonces, C, la respuesta en la número 20 es C. La respuesta en la número 20 es C. Muy bien, este, voy a repetir las alternativas, bien, el, bien, finalmente. La número uno, este, todos, la alternativa A. La número dos, señale la afirmación incorrecta, es la D, de dedo. La número tres, en relación al caso concreto, la respuesta es B, de bebé. Número cuatro, para ser válido, debe estar en escritura pública, C. Número cinco, señale la afirmación correcta, B, de bebé. Número seis, se puede decir B, de bebé. Número 7, señale la afirmación correcta, es C. Número 8, B, de bebé, subrogar al comprador. Número 9, con esta operación, es C, el contrato original se mantiene. Número 10, ahí habría que precisar, hay un error, hay un error material, contrato de sesión de posición contractual, ¿bien?, la alternativa C es correcta, pero hay que agregar sesión de posición contractual.
