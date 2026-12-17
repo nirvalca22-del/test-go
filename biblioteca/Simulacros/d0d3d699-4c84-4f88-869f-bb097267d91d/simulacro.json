@@ -1,7 +1,7 @@
 {
   "id": "d0d3d699-4c84-4f88-869f-bb097267d91d",
-  "updated": "2026-12-17T10:12:24.385Z",
-  "created": "2026-12-17T10:12:24.385Z",
+  "updated": "2026-12-17T10:44:59.682Z",
+  "created": "2026-12-17T10:44:59.682Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-04",
@@ -525,8 +525,8 @@
             "texto": "Se realice antes de expedir sentencia."
           }
         ],
-        "respuesta_correcta": "D",
-        "explicacion_detallada": "Según la doctrina y la exposición de la clase, la tesis de desvinculación sólo puede plantearse una vez concluida la fase probatoria y antes de dictar sentencia, por lo que la condición es que se realice antes de expedir sentencia (opción D).",
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "Según la exposición, la tesis de desvinculación solo procede cuando se trata de delitos homogéneos que protegen el mismo bien jurídico, sin modificar los hechos ni requerir nueva actividad probatoria.",
         "audio_inicio_segundos": 5148.35,
         "audio_fin_segundos": 5284.38
       }
@@ -835,8 +835,16 @@
         "proveedor": "groq",
         "extracto": true
       },
+      "estimated": [
+        "key"
+      ],
+      "conflict": {
+        "key": [
+          "B",
+          "D"
+        ]
+      },
       "crosscheck": {
-        "key": true,
         "text": true,
         "audio": true
       }
@@ -846,31 +854,46 @@
     "entries": [
       {
         "place": 1,
-        "score": null,
+        "score": 20,
         "points": 20,
-        "name": "Melina",
-        "at": 3768.28
+        "name": "Melina Miguel",
+        "at": 3750.22
       },
       {
         "place": 2,
-        "score": null,
+        "score": 19,
         "points": 19,
-        "name": "Ronnie",
-        "at": 3770.42
+        "name": "Ronnie Chamorro",
+        "at": 3756.42
+      },
+      {
+        "place": 3,
+        "score": 18,
+        "points": 18,
+        "name": "Flor",
+        "at": 3760.68
+      },
+      {
+        "place": 3,
+        "score": 18,
+        "points": 18,
+        "name": "Gina Arcana",
+        "at": 3764.34
       },
       {
         "place": 4,
-        "score": null,
+        "score": 17,
         "points": 17,
         "name": "Flor Guerrero",
         "at": 3779.52
       }
     ],
-    "at": 3768.28,
-    "end": 3791.52,
-    "basis": "nota",
+    "at": 3750.19,
+    "end": 3784.14,
+    "basis": "aciertos",
     "max": 20,
-    "pointsPerCorrect": null
+    "pointsPerCorrect": 1,
+    "origin": "ia"
   },
   "duration": 7400.756813,
   "assets": [
@@ -879,15 +902,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 20. Verificación cruzada: 10 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 13, 15. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1555 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.536 s, extracción 0.049 s, transcripción 0.026 s, análisis 60.837 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "note": "Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 20. Verificación cruzada: 9 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 13, 15, 20. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1555 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.617 s, extracción 0.046 s, transcripción 0.036 s, análisis 61.672 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:12:24.163Z",
+    "at": "2026-12-17T10:44:59.548Z",
     "timings": {
-      "lectura": 0.536,
-      "extraccion": 0.049,
-      "transcripcion": 0.026,
-      "analisis": 60.837,
-      "total": 61.4
+      "lectura": 0.617,
+      "extraccion": 0.046,
+      "transcripcion": 0.036,
+      "analisis": 61.672,
+      "total": 62.4
     },
     "segments": {
       "provided": 0,

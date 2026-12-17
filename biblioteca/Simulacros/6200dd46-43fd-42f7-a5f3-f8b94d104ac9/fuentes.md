@@ -1318,7 +1318,6 @@
 - **7913.18–7921.97 s** la siguiente semana volvernos a encontrar con otras preguntas, siempre orientándolos bien al
 - **7921.97–7930.19 s** tema civil y obviamente voy a tratar de siempre variar temas, obviamente, no, siempre buscar
 - **7930.19–7934.34 s** variar temas, muchísimas gracias a todos, muy amables, hasta la próxima.
-- **7936.30–7939.30 s** Subtitles by the Amara.org community
 
 ## Repaso de claves
 

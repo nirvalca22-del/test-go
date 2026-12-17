@@ -1422,6 +1422,15 @@ Texto de la clase
 
 Señale que afirmación no es correcta. La disposición de conclusión de investigación preparatoria es un acto declarativo que por sí mismo afecta o limita el derecho a constituirse en actor civil. La respuesta es no. Necesita que el agraviado sea notificado. La eficacia de la disposición de formalización de investigación preparatoria para restringir el derecho a constituirse en actor civil opera desde que fue notificado eso es cierto para acreditar la legitimidad de quien se constituye como actor civil basta la acreditación ineludible del parentesco con el occiso y la vocación sucesoria si no te piden que ofrezcas testamento o declaración judicial de sucesión o notarial no basta que acredites que eres pariente y que tengas vocación sucesoria si superada la etapa intermedia del juzgamiento hasta la ejecución aparece otra persona con un mejor derecho sucesorio tendrá que ingresar doctores, bajo la extromisión o sustitución procesal? Bueno, la que no correspondía era la A.
 
+## Ranking anunciado en la clase
+
+- Puesto 1 · John Hualpa · 18 aciertos · Nota 18
+- Puesto 1 · Rocío Estación · 18 aciertos · Nota 18
+- Puesto 2 · Noemí · 17 aciertos · Nota 17
+- Puesto 2 · Tania · 17 aciertos · Nota 17
+- Puesto 3 · Diana Chokse · 16 aciertos · Nota 16
+- Puesto 3 · Maribel Huiza · 16 aciertos · Nota 16
+
 ## Diapositiva 1
 
               Sábado 15/2/25

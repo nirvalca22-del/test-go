@@ -1755,14 +1755,11 @@
 - **7833.74–7839.50 s** es un criterio que la jurisprudencia viene siguiendo en nuestro país. Muy bien, doctores,
 - **7839.50–7844.20 s** creo que hemos acabado con todas las preguntas. Sí, perfecto. Muy bien, doctores, muchas
 - **7845.00–7852.56 s** Nos vemos entonces en la siguiente semana. Cuídense mucho. Gracias, doctores. Gracias.
-- **7875.00–7875.40 s** CC por Antarctica Films Argentina
-- **7905.00–7934.98 s** CC por Antarctica Films Argentina
 
 ## Tramos sin texto reconocido
 
 - 6838.54–6854.72 s
-- 7852.56–7875.00 s
-- 7875.40–7905.00 s
+- 7852.56–7938.74 s
 
 ## Repaso de claves
 
@@ -1908,6 +1905,14 @@ muy bien en la 19 doctores en la 19 dice si los testigos ofrecidos por Carla fue
 Texto de la clase
 
 y 20 doctores de acuerdo a la última modificación del recurso de casación el recurso de casación es modificado por la ley 32.130 en tres aspectos uno que este recurso de casación puede proceder ahora contra resoluciones que deniegan el sobreseguimiento autos que deniegan el sobreseguimiento acuérdense que antes de esta modificación procedía contra sentencias absolutorias condenatorias autos de sobreseguimiento autos que revocan la condena condicional la refundición de penas y la con la sumatoria de penas pero no autos que denigran el sobreseguimiento ahora está contemplada esta posibilidad en el sentido después de que se haya dado el sobreseguimiento por ejemplo en control del requerimiento acusatorio se haya por el juez sobreseguido el fiscal apele y de repente se niegue este sobreseguimiento en segunda instancia pues cabría irnos en casación también se incorpora una nueva causal que no estaba prevista que es el que el juez digamos el tribunal que se pronunció lo haya hecho contra casos contra lo resuelto en casos similares afectando la previsibilidad de la justicia y la igualdad en la aplicación de la ley siempre que favorezca el imputado. Está condicionado a que sea en favor del imputado. Y, finalmente, que procede la casación contra sentencias a pena privativa efectiva. Se tiene que invocar cualquiera de las causales del 429, inobservancia del debido proceso, el contraponerse a lo resuelto en casos semejantes, el ir contra la doctrina jurisprudencial, el interpretar incorrectamente la ley, el aplicar incorrectamente la ley. Pero en estos casos de sentencias a pena efectiva, si bien es cierto, se exigen las causales que hemos mencionado, pues no se exigen los requisitos de procedibilidad porque no pasan, en estos casos, la casación no pasa por el filtro de una Simplemente no hay esta votación de calificación cuando se trate de estas sentencias a pena privativa efectiva. En base a ello respondemos la 20 y dice, de acuerdo con la última modificatoria del recurso de No se requiere un examen de procedencia, no se requiere, por lo tanto, una calificación cuando se trata de sentencias que imponen pena privativa de libertad efectiva. Por lo tanto, en la 20 la respuesta correcta es la D.
+
+## Ranking anunciado en la clase
+
+- Puesto 1 · César Colchado · Nota 19
+- Puesto 2 · Álex Gaspar · Nota 18
+- Puesto 2 · Flor Guerrero · Nota 18
+- Puesto 2 · María Guamán · Nota 18
+- Puesto 3 · Gina Arcana · Nota 17
 
 ## Diapositiva 1
 

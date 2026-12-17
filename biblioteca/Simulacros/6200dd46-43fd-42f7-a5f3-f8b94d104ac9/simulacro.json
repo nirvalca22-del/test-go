@@ -1,7 +1,7 @@
 {
   "id": "6200dd46-43fd-42f7-a5f3-f8b94d104ac9",
-  "updated": "2026-12-17T10:22:37.198Z",
-  "created": "2026-12-17T10:22:37.198Z",
+  "updated": "2026-12-17T10:54:43.789Z",
+  "created": "2026-12-17T10:54:43.789Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-01-30",
@@ -58,7 +58,7 @@
           }
         ],
         "respuesta_correcta": "D",
-        "explicacion_detallada": "Según la doctrina y la normativa del Código Civil, la rescisión no constituye un supuesto de invalidez del contrato, sino una causa legal que extingue sus efectos retroactivamente; la invalidez se refiere a vicios que afectan la existencia del acto jurídico (arts. 140 y siguientes).",
+        "explicacion_detallada": "Según la exposición, la rescisión no es un supuesto de invalidez del contrato, pues la invalidez se refiere a defectos estructurales del acto jurídico (art. 140 CC). Por tanto, la afirmación D es incorrecta.",
         "audio_inicio_segundos": 448.55,
         "audio_fin_segundos": 1831.88
       },
@@ -136,7 +136,7 @@
           }
         ],
         "respuesta_correcta": "B",
-        "explicacion_detallada": "Según el artículo 979 del Código Civil y la jurisprudencia del IV Pleno Casatorio Civil, la mera alegación del demandado de haber adquirido la propiedad por prescripción adquisitiva, sin prueba documental o sentencia que lo declare propietario, no basta para impedir el desalojo.",
+        "explicacion_detallada": "Según el artículo 979 del Código Civil y la jurisprudencia del IV Pleno Casatorio Civil, la mera alegación del demandado de haber adquirido la propiedad por prescripción adquisitiva, sin prueba documental o sentencia que lo acredite, no basta para impedir el desalojo.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -162,7 +162,7 @@
           }
         ],
         "respuesta_correcta": "A",
-        "explicacion_detallada": "En el proceso de desalojo se discute la posesión como hecho (posesión actual del bien), no el derecho a poseer ni la propiedad; la jurisprudencia de la Corte Suprema (Exp. 123-2009) lo confirma.",
+        "explicacion_detallada": "En el proceso de desalojo se discute la posesión como hecho (posesión actual), no el derecho a poseer; la acción de desalojo protege la posesión y no el título de propiedad (art. 447 del Código Procesal Civil).",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -188,7 +188,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según el Código Civil, en copropiedad la transmisión parcial (50%) no requiere unanimidad y el copropietario puede ejercer el derecho de retracto para sustituir al comprador, por lo que la demanda correcta es la de sustitución del comprador (retroacción).",
+        "explicacion_detallada": "Según el Código Civil art. 949 y la doctrina, en copropiedad la venta de una cuota no requiere unanimidad y el copropietario puede ejercer el derecho de retracto para sustituir al comprador, por lo que la demanda adecuada es la de sustitución del comprador (retroacción).",
         "audio_inicio_segundos": 3009.29,
         "audio_fin_segundos": 3153.02
       },
@@ -240,7 +240,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la explicación de la docente, al producirse una cesión de posición contractual el contrato original se mantiene, pero el arrendatario B es sustituido por C, por lo que la alternativa correcta es la C.",
+        "explicacion_detallada": "Al producirse una cesión de posición contractual el contrato original se mantiene, pero el arrendatario B es sustituido por C; por tanto el contrato sigue vigente con el nuevo arrendatario. No hay novación, sino sustitución de parte.",
         "audio_inicio_segundos": 4201.92,
         "audio_fin_segundos": 4294.2
       },
@@ -370,7 +370,7 @@
           }
         ],
         "respuesta_correcta": "D",
-        "explicacion_detallada": "Según la doctrina y el artículo 928 del Código Civil, cuando la edificación es de mala fe el propietario del suelo puede hacer suyo lo edificado sin pagar nada; la opción de pagar el valor corresponde solo a la buena fe.",
+        "explicacion_detallada": "Según la doctrina y la jurisprudencia sobre construcciones de mala fe, el propietario del suelo puede adjudicarse la edificación sin pagar nada; la opción de pagar el valor corresponde solo a construcciones de buena fe.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -448,7 +448,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la explicación de la docente, la obligación del promitente es una obligación de resultado: debe lograr el éxito de la gestión o, en caso contrario, pagar la indemnización pactada.",
+        "explicacion_detallada": "Según el Código Civil peruano, la promesa de obligación de hecho de un tercero constituye una obligación de resultado: el promitente debe lograr el éxito de la gestión y, de no conseguirlo, está obligado a indemnizar el monto pactado. La docente lo confirmó al indicar que la obligación del promitente es una obligación de resultado.",
         "audio_inicio_segundos": 6328.69,
         "audio_fin_segundos": 6751.8
       },
@@ -474,7 +474,7 @@
           }
         ],
         "respuesta_correcta": "D",
-        "explicacion_detallada": "Según la exposición, en el proceso de mejor derecho de propiedad el demandado no necesita estar en posesión del bien; por lo tanto la afirmación D es incorrecta.",
+        "explicacion_detallada": "Según la exposición, en el proceso de mejor derecho de propiedad el demandado no necesita estar en posesión del bien; la acción se basa en la evaluación de títulos, no en la posesión, por lo que la afirmación D es incorrecta.",
         "audio_inicio_segundos": 6760.85,
         "audio_fin_segundos": 7214.45
       },
@@ -837,15 +837,15 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 2, 5, 6, 7, 9, 10, 14, 17, 18. Verificación cruzada: 1 claves, 15 textos y 15 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1317 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 5, 6, 10, 14. Extractos vinculados con la grabación: 16 de 20. Tramos por vincular: 5, 6, 10, 14. Tiempos · lectura 0.378 s, extracción 0.42 s, transcripción 0.028 s, análisis 542.991 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "note": "Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 2, 5, 6, 7, 9, 10, 14, 17, 18. Verificación cruzada: 1 claves, 15 textos y 15 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1316 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 5, 6, 10, 14. Extractos vinculados con la grabación: 16 de 20. Tramos por vincular: 5, 6, 10, 14. Tiempos · lectura 0.489 s, extracción 0.515 s, transcripción 0.04 s, análisis 542.393 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:22:37.165Z",
+    "at": "2026-12-17T10:54:43.758Z",
     "timings": {
-      "lectura": 0.378,
-      "extraccion": 0.42,
-      "transcripcion": 0.028,
-      "analisis": 542.991,
-      "total": 543.8
+      "lectura": 0.489,
+      "extraccion": 0.515,
+      "transcripcion": 0.04,
+      "analisis": 542.393,
+      "total": 543.4
     },
     "segments": {
       "provided": 0,
@@ -854,7 +854,7 @@
       "fresh": 9,
       "failed": 0,
       "windows": 9,
-      "total": 1317,
+      "total": 1316,
       "gaps": 0
     },
     "engine": "whisper-large-v3"

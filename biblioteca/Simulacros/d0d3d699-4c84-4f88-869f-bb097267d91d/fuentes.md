@@ -1686,7 +1686,7 @@ Texto de la clase
 
 pregunta 19 es una pregunta compleja porque en realidad hay dos preguntas en qué forma se dieron los hechos y dónde ocurrieron los hechos y todo lo ha juntado entonces es una pregunta compleja donde lo que hará el juez es ordenar que se reformule entonces compleja y que se reformule con lo cual en la 19 la respuesta correcta sería la de compleja y que se reformule
 
-### Pregunta 20 · D
+### Pregunta 20 · B
 
 Texto de la clase
 
@@ -1694,9 +1694,11 @@ bien 20 es una condición para considerar cuando el juez plantea la tesis de des
 
 ## Ranking anunciado en la clase
 
-- Puesto 1 · Melina · Nota 20
-- Puesto 2 · Ronnie · Nota 19
-- Puesto 4 · Flor Guerrero · Nota 17
+- Puesto 1 · Melina Miguel · 20 aciertos · Nota 20
+- Puesto 2 · Ronnie Chamorro · 19 aciertos · Nota 19
+- Puesto 3 · Flor · 18 aciertos · Nota 18
+- Puesto 3 · Gina Arcana · 18 aciertos · Nota 18
+- Puesto 4 · Flor Guerrero · 17 aciertos · Nota 17
 
 ## Diapositiva 1
 

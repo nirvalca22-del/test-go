@@ -1,7 +1,7 @@
 {
   "id": "5042c352-5062-4596-8130-74ba7344a4d6",
-  "updated": "2026-12-17T10:11:47.954Z",
-  "created": "2026-12-17T10:11:47.954Z",
+  "updated": "2026-12-17T10:44:20.999Z",
+  "created": "2026-12-17T10:44:20.999Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-01-28",
@@ -834,7 +834,51 @@
       }
     }
   },
-  "ranking": null,
+  "ranking": {
+    "entries": [
+      {
+        "place": 1,
+        "score": null,
+        "points": 19,
+        "name": "César Colchado",
+        "at": 6386.56
+      },
+      {
+        "place": 2,
+        "score": null,
+        "points": 18,
+        "name": "Álex Gaspar",
+        "at": 6392.76
+      },
+      {
+        "place": 2,
+        "score": null,
+        "points": 18,
+        "name": "Flor Guerrero",
+        "at": 6392.76
+      },
+      {
+        "place": 2,
+        "score": null,
+        "points": 18,
+        "name": "María Guamán",
+        "at": 6392.76
+      },
+      {
+        "place": 3,
+        "score": null,
+        "points": 17,
+        "name": "Gina Arcana",
+        "at": 6404.96
+      }
+    ],
+    "at": 6386.21,
+    "end": 6416.01,
+    "basis": "nota",
+    "max": 20,
+    "pointsPerCorrect": null,
+    "origin": "ia"
+  },
   "duration": 7938.739938,
   "assets": [
     "audio",
@@ -842,15 +886,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 20 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Transcripción analizada: 1755 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 3 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.954 s, extracción 0.416 s, transcripción 0.052 s, análisis 0.988 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 20 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Transcripción analizada: 1753 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 2 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.689 s, extracción 0.042 s, transcripción 0.041 s, análisis 1.301 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:11:47.919Z",
+    "at": "2026-12-17T10:44:20.862Z",
     "timings": {
-      "lectura": 0.954,
-      "extraccion": 0.416,
-      "transcripcion": 0.052,
-      "analisis": 0.988,
-      "total": 2.4
+      "lectura": 0.689,
+      "extraccion": 0.042,
+      "transcripcion": 0.041,
+      "analisis": 1.301,
+      "total": 2.1
     },
     "segments": {
       "provided": 0,
@@ -859,8 +903,8 @@
       "fresh": 9,
       "failed": 0,
       "windows": 9,
-      "total": 1755,
-      "gaps": 3
+      "total": 1753,
+      "gaps": 2
     },
     "engine": "whisper-large-v3"
   },

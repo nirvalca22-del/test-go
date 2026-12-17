@@ -1,7 +1,7 @@
 {
   "id": "77b58f34-ec48-4002-9cd3-d041f249b6b2",
-  "updated": "2026-12-17T10:35:48.625Z",
-  "created": "2026-12-17T10:35:48.625Z",
+  "updated": "2026-12-17T11:04:46.223Z",
+  "created": "2026-12-17T11:04:46.223Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-15",
@@ -1242,9 +1242,93 @@
         "points": null,
         "name": "Andrea Cornelio Montero",
         "at": 8886.4
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Esmeralda Aguirre",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Barrantes",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Milagro Chonta",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Miriam Camayo",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Hermes Toledo",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Mari A.",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Mirta Cruz",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Stalin Molotov",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Abimael Guzmán Reynoso",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Ingrid Mendoza",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Melisa Roca",
+        "at": 8895.36
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": null,
+        "name": "Zahira Suárez",
+        "at": 8895.36
       }
     ],
-    "at": 8843.98,
+    "at": 8851.3,
     "end": 8900.36,
     "basis": "aciertos",
     "max": 30,
@@ -1258,15 +1342,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 7 claves, 26 textos y 26 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 4, 17. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1959 tramos con marcas de tiempo. Texto de clase por vincular: 18. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 18. Tiempos · lectura 11.604 s, extracción 0.421 s, transcripción 0.036 s, análisis 1.73 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 7 claves, 26 textos y 26 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 4, 17. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1959 tramos con marcas de tiempo. Texto de clase por vincular: 18. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 18. Tiempos · lectura 11.651 s, extracción 0.428 s, transcripción 0.036 s, análisis 2.161 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:35:48.583Z",
+    "at": "2026-12-17T11:04:46.175Z",
     "timings": {
-      "lectura": 11.604,
-      "extraccion": 0.421,
+      "lectura": 11.651,
+      "extraccion": 0.428,
       "transcripcion": 0.036,
-      "analisis": 1.73,
-      "total": 13.8
+      "analisis": 2.161,
+      "total": 14.3
     },
     "segments": {
       "provided": 0,

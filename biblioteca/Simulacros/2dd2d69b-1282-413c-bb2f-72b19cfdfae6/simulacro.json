@@ -1,7 +1,7 @@
 {
   "id": "2dd2d69b-1282-413c-bb2f-72b19cfdfae6",
-  "updated": "2026-12-17T10:29:11.789Z",
-  "created": "2026-12-17T10:29:11.789Z",
+  "updated": "2026-12-17T11:02:54.377Z",
+  "created": "2026-12-17T11:02:54.377Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-01-25",
@@ -32,7 +32,7 @@
           }
         ],
         "respuesta_correcta": "B",
-        "explicacion_detallada": "Según el art. 1° de la LPAG, la norma se aplica a todas las entidades públicas y a personas jurídicas privadas que prestan servicios públicos, por lo que la primera afirmación es falsa. El artículo 2° establece que los procedimientos especiales no pueden imponer condiciones menos favorables que la LPAG, por lo que la segunda es verdadera. La LPAG no regula el procedimiento disciplinario, que está previsto en normas específicas (p. ej., Ley del Régimen Disciplinario), de ahí que la tercera sea falsa. Finalmente, la ley reconoce derechos a los administrados e impone obligaciones a la administración, confirmando la cuarta afirmación como verdadera.",
+        "explicacion_detallada": "Según el art. 1° de la LPAG la norma se aplica a todas las entidades públicas y a personas jurídicas privadas que presten servicios públicos, por lo que la primera afirmación es falsa. El principio de igualdad de trato en procedimientos especiales establece que no pueden imponer condiciones menos favorables que la LPAG, por lo que la segunda es verdadera. La LPAG no regula el procedimiento disciplinario interno de las entidades (esto corresponde a normas especiales), de modo que la tercera es falsa. Finalmente, la ley reconoce derechos a los administrados e impone obligaciones a la administración, por lo que la cuarta es verdadera.",
         "audio_inicio_segundos": 142.18,
         "audio_fin_segundos": 739.79
       },
@@ -58,7 +58,7 @@
           }
         ],
         "respuesta_correcta": "D",
-        "explicacion_detallada": "Según la Ley N.º 27444, art. 35 y 38, los procedimientos a instancia de parte relacionados con recursos naturales (p.ej., recursos hidrobiológicos) están sujetos al silencio administrativo negativo; por tanto, la aplicación del silencio positivo (opción C) es inválida. Además, el plazo mínimo para interponer recursos es de 15 días hábiles (art. 219) y la documentación prohibida (art. 48) impide exigir copia legalizada del DNI (opción B). Así, la única disposición compatible con la LPAG es la tramitación del permiso como procedimiento de evaluación previa (opción D).",
+        "explicacion_detallada": "Según la Ley N.º 27444, art. 35 y 38, los procedimientos a instancia de parte sobre recursos naturales (p.ej. recursos hidrobiológicos) están sujetos al silencio administrativo negativo; por tanto la opción C es inválida. El plazo mínimo para recursos administrativos es de 15 días hábiles (art. 219), de modo que la opción A es inválida. El art. 48 prohíbe exigir copias legalizadas de documentos como el DNI, así como el DL 1246 complementario, por lo que la opción B es inválida. La única disposición compatible con la LPAG es la tramitación del permiso como procedimiento de evaluación previa (opción D).",
         "audio_inicio_segundos": 739.27,
         "audio_fin_segundos": 1147.2
       },
@@ -110,7 +110,7 @@
           }
         ],
         "respuesta_correcta": "A",
-        "explicacion_detallada": "Según la Ley N.º 27444, art. 4 y art. 5, el principio de debido procedimiento obliga a la administración a notificar al administrado de forma clara y precisa sobre la tramitación del procedimiento, garantizando su derecho a la información y a la defensa.",
+        "explicacion_detallada": "Según la Ley N.º 27444, art. 4 y 5, el principio de debido procedimiento obliga a la administración a notificar al administrado de forma clara y precisa sobre la tramitación del procedimiento, garantizando su derecho a la información y a la defensa.",
         "audio_inicio_segundos": 1583.45,
         "audio_fin_segundos": 2110.98
       },
@@ -240,7 +240,7 @@
           }
         ],
         "respuesta_correcta": "A",
-        "explicacion_detallada": "La autoridad no aplicó el principio de presunción de veracidad, que obliga a considerar como ciertos los documentos presentados (correo electrónico) salvo prueba en contrario, según el art. 1° y 2° de la Ley 27444 y la jurisprudencia vinculante del Tribunal Constitucional sobre la carga de la prueba en el proceso administrativo.",
+        "explicacion_detallada": "Según el principio de presunción de veracidad (art. 2° de la Ley 27444), los documentos presentados por la parte deben considerarse ciertos salvo prueba en contrario; la autoridad no lo aplicó al exigir acuse de recibo.",
         "audio_inicio_segundos": 3178.52,
         "audio_fin_segundos": 3429.92
       },
@@ -266,7 +266,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la Ley del Procedimiento Administrativo General (Ley N.º 27444), el principio de eficacia implica que los sujetos del procedimiento deben prevalecer la finalidad del acto sobre formalismos (III); el principio de participación obliga a las autoridades a brindar condiciones para que los administrados accedan a la información (I); y el principio de simplicidad exige que los trámites sean sencillos, eliminando complejidades innecesarias (II). La docente confirmó que la respuesta correcta es la alternativa C (III‑I‑II).",
+        "explicacion_detallada": "Según la Ley del Procedimiento Administrativo General (Ley N.º 27444), el principio de eficacia se relaciona con que los sujetos del procedimiento deben prevalecer la finalidad sobre formalismos (III); el principio de participación implica que la autoridad debe facilitar el acceso a la información a los administrados (I); y el principio de simplicidad exige que los trámites sean sencillos, eliminando complejidades innecesarias (II). Por ello la secuencia correcta es III‑I‑II, correspondiente a la alternativa C.",
         "audio_inicio_segundos": 3429.4,
         "audio_fin_segundos": 3760.84
       },
@@ -762,7 +762,7 @@
         "respuesta_correcta": "B",
         "explicacion_detallada": "",
         "audio_inicio_segundos": 10271.68,
-        "audio_fin_segundos": 10319.8
+        "audio_fin_segundos": 10378.34
       },
       {
         "id": 30,
@@ -787,8 +787,8 @@
         ],
         "respuesta_correcta": "A",
         "explicacion_detallada": "",
-        "audio_inicio_segundos": null,
-        "audio_fin_segundos": null
+        "audio_inicio_segundos": 10378.34,
+        "audio_fin_segundos": 10662.18
       }
     ]
   },
@@ -1225,7 +1225,7 @@
       "kind": "explanation",
       "audioRange": {
         "start": 10271.68,
-        "end": 10319.8
+        "end": 10378.34
       },
       "crosscheck": {
         "text": true,
@@ -1233,7 +1233,18 @@
       }
     },
     "30": {
-      "keySlide": 29
+      "keySlide": 29,
+      "audioRange": {
+        "start": 10378.34,
+        "end": 10662.18
+      },
+      "transcript": "Señalar qué afirmación no es correcta. Uy, aquí sí tengo, doctores, que ir uno por uno. La de suetudo. Esto sí fue nuevo para mí, doctores. Yo siempre hablaba él de suetudo. Hasta que la inteligencia artificial me lo corrigió, verifiqué y sí, doctores. Es como es la brochure. No, no, no, no es el brochure, no, no, es la brochure. ¿Es la de su etudo o es uso de una ley determinada? Ah, no, esta es la falsa. Esta es la falsa. No, señor. Esta es la falsa. Bien, pero, doctores, a veces, hasta en ciertos ámbitos, estos no lo saben. ¿Presentas tu escrito? Oigan, señores, miren, mi defendido, como una persona aforada, ha sido un alto funcionario. Por lo tanto, su caso lo ve la Fiscalía Suprema y lo ve la Corte Suprema. Si esta norma ha sido así, por lo tanto, debieran ser fiscales supremos titulares y jueces supremos titulares quienes lo ven. Y te contesta, sí, justamente teníamos una directiva de esa manera del año 2012, pero por el paso del tiempo y su desuso ha quedado derogada. Por amor a Dios, doctores, por amor a Dios. No, la desuetud o el desuso de la norma no implica su derogación. La derogación puede ser tácita, pero no por el desuso, porque hay otra norma que la contradice. Bien doctores, y luego van a encontrar ustedes acá las respuestas Bien doctores, y acá van a encontrar el recuerdo de los canales No se olviden, hoy día ha salido en el canal de GACAL Cómo se cuenta el plazo de prescripción administrativo Esto que la anterior junta no sabía Ya había prescrito y seguía investigando jueces y fiscales Y también doctores, el flash jurídico Que seguramente es un tema de especialidad de Anita Lo van a poder hablar el día lunes que tiene la clase Anita, que viene a hacer este tema de los beneficios penitenciarios. Ha salido en tribuna constitucional como flash jurídico. Vamos con las últimas preguntas, doctores. ¿En qué caso se aplica la vacacia o sentencia? Doctor Estefani, cuando el Tribunal Constitucional considera que la declaración de inconstitucionalidad de esa sentencia va a causar una inseguridad jurídica. Ese hueco, ese vacío es peligroso. Queda criterio del tribunal, doctor. Sí, doctor Iván, cómo no. Un abrazo, un abrazo hasta el norte, doctor. Sí, es una bendición tener estos doctores los sábados. Bien. Y por acá, me parece por acá, no sea que me olvide de alguien. También hay dos preguntas por este lado. La doctora Esmeralda. Muy bien. Doctora, norma con rango de ley es porque en el segundo nivel, la segunda categoría, como dice el tribunal, ahí aparece. Entonces basta que aparezca allí, pero doctora, otra cosa es fuerza de ley. Correcto, la fuerza de ley es que alcance doctora a todo el país y a todos los ciudadanos, como una ley orgánica, como una ley ordinaria, como un decreto de urgencia. En cambio, la ordenanza municipal o la ordenanza regional tienen categoría de ley, rango de ley, pero no tienen fuerzas. ¿De acuerdo, doctora? Bien, y por último, diferencia entre ley escrita, ahí está, doctora, que está ya, existe la ley, y ley estricta, es decir, doctora, que sea una ley que tenga que interpretarse siempre de manera restrictiva, que son las líneas, doctora, que, por ejemplo, restringen derechos fundamentales. Ahí tiene que aplicarse la ley de una manera estricta. Por eso, doctora, hay alguna cosa que no conocen algunos operadores de justicia. Que, doctora, hay un derecho fundamental a la pluralidad de instancias. Y si la norma procesal no regula la operación, se tiene que interpretar que sí se puede operar. Lamentablemente, doctora, algunos operadores de justicia con alto rango, con aranjo colorido en su cinta, dicen no, es improcedente porque no aparece en el código. No, la restricción de derechos es una ley estricta. ¿De acuerdo? Bien, doctores, muchísimas gracias por haber participado, por como dice el doctor Iván, por este sábado académico, intelectual, a todo dar. Vamos por buen camino, doctores, seguimos con fuerza para nuestros objetivos profesionales. Muchísimas gracias a nombre de las 20 personas que hacen acá, doctores, un bendecido fin de semana para todos. Gracias Lucho por el apoyo. Permiso.",
+      "origin": "recording",
+      "kind": "explanation",
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
     }
   },
   "ranking": {
@@ -1241,16 +1252,59 @@
       {
         "place": 1,
         "score": 28,
-        "points": null,
-        "name": "tenía",
-        "at": 4276.62
+        "points": 18.76,
+        "name": "Elena",
+        "at": 4189.34
+      },
+      {
+        "place": 2,
+        "score": 27,
+        "points": 18.09,
+        "name": "Miriam Camayo",
+        "at": 4235.3
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": 17.42,
+        "name": "Gaspar Reymundo",
+        "at": 4263.46
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": 17.42,
+        "name": "Alfaro Ávanoz",
+        "at": 4263.46
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": 17.42,
+        "name": "Arcana Guerra",
+        "at": 4263.46
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": 17.42,
+        "name": "Magrante Becerra",
+        "at": 4263.46
+      },
+      {
+        "place": 3,
+        "score": 26,
+        "points": 17.42,
+        "name": "Santos Gomero",
+        "at": 4263.46
       }
     ],
-    "at": 4276.62,
-    "end": 4288.62,
+    "at": 4189.04,
+    "end": 4270.38,
     "basis": "aciertos",
     "max": 30,
-    "pointsPerCorrect": null
+    "pointsPerCorrect": 0.67,
+    "origin": "ia"
   },
   "duration": 10673.655875,
   "assets": [
@@ -1259,15 +1313,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 0 claves, 0 textos y 1 audios (marcados como estimados; confírmalos en Revisar evidencia). Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 1, 2, 4, 9, 10. Verificación cruzada: 5 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 14. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2156 tramos con marcas de tiempo. Texto de clase por vincular: 21, 30. Extractos vinculados con la grabación: 28 de 30. Tramos por vincular: 21, 30. Tiempos · lectura 2.095 s, extracción 0.122 s, transcripción 0.049 s, análisis 302.465 s. Tramos de voz · 0 reutilizados de caché, 12 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: completó 0 claves, 1 textos y 2 audios (marcados como estimados; confírmalos en Revisar evidencia). Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 1, 2, 4, 9, 10. Verificación cruzada: 5 claves, 28 textos y 28 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 14. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2156 tramos con marcas de tiempo. Texto de clase por vincular: 21. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 21. Tiempos · lectura 2.112 s, extracción 0.405 s, transcripción 0.042 s, análisis 363.963 s. Tramos de voz · 0 reutilizados de caché, 12 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:29:11.516Z",
+    "at": "2026-12-17T11:02:54.333Z",
     "timings": {
-      "lectura": 2.095,
-      "extraccion": 0.122,
-      "transcripcion": 0.049,
-      "analisis": 302.465,
-      "total": 304.7
+      "lectura": 2.112,
+      "extraccion": 0.405,
+      "transcripcion": 0.042,
+      "analisis": 363.963,
+      "total": 366.5
     },
     "segments": {
       "provided": 0,

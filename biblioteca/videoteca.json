@@ -137,6 +137,20 @@
     "calidad": "whisper-large-v3"
   },
   {
+    "numero": 11,
+    "nombre": "11) Simulacro Temas Generales (08-02-25)",
+    "fecha": "2025-02-08",
+    "origen": "Drive",
+    "simulacro": "2dd4c590-94f4-4d67-88ad-f01b6b3986b8",
+    "archivos": {
+      "11) SIMULACRO TEMAS GENERALES  (08.02.25).mp4": "11) SIMULACRO TEMAS GENERALES  (08.02.25).mp4",
+      "11) SIMULACRO TEMAS GENERALES PPT (08.02.25).pdf": "11) SIMULACRO TEMAS GENERALES PPT (08.02.25).pdf",
+      "11) SIMULACRO TEMAS GENERALES PREGUNTAS (08.02.25).pdf": "11) SIMULACRO TEMAS GENERALES PREGUNTAS (08.02.25).pdf"
+    },
+    "preguntas": 30,
+    "calidad": "whisper-large-v3"
+  },
+  {
     "numero": 12,
     "nombre": "12) Simulacro Constitucional (15-02-25)",
     "fecha": "2025-02-15",

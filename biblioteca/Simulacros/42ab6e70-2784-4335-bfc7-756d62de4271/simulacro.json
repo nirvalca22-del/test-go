@@ -1,7 +1,7 @@
 {
   "id": "42ab6e70-2784-4335-bfc7-756d62de4271",
-  "updated": "2026-12-17T10:23:43.744Z",
-  "created": "2026-12-17T10:23:43.744Z",
+  "updated": "2026-12-17T10:55:29.404Z",
+  "created": "2026-12-17T10:55:29.404Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-13",
@@ -593,15 +593,15 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Verificación cruzada: 1 claves, 2 textos y 2 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1561 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 4 de 20. Tramos por vincular: 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0.342 s, extracción 0.397 s, transcripción 0.031 s, análisis 1.014 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 1 claves, 2 textos y 2 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1561 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 4 de 20. Tramos por vincular: 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0.362 s, extracción 0.234 s, transcripción 0.038 s, análisis 0.968 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:23:43.702Z",
+    "at": "2026-12-17T10:55:29.159Z",
     "timings": {
-      "lectura": 0.342,
-      "extraccion": 0.397,
-      "transcripcion": 0.031,
-      "analisis": 1.014,
-      "total": 1.8
+      "lectura": 0.362,
+      "extraccion": 0.234,
+      "transcripcion": 0.038,
+      "analisis": 0.968,
+      "total": 1.6
     },
     "segments": {
       "provided": 0,

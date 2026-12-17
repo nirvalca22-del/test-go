@@ -2146,6 +2146,18 @@ Treinta y última, doctores, para pasar a la pregunta. Doctores, esto lo hemos v
 - Puesto 2 · Carmen Alfaro Dávanos · 27 aciertos
 - Puesto 2 · June Mesa Mendoza · 27 aciertos
 - Puesto 3 · Andrea Cornelio Montero · 26 aciertos
+- Puesto 3 · Esmeralda Aguirre · 26 aciertos
+- Puesto 3 · Barrantes · 26 aciertos
+- Puesto 3 · Milagro Chonta · 26 aciertos
+- Puesto 3 · Miriam Camayo · 26 aciertos
+- Puesto 3 · Hermes Toledo · 26 aciertos
+- Puesto 3 · Mari A. · 26 aciertos
+- Puesto 3 · Mirta Cruz · 26 aciertos
+- Puesto 3 · Stalin Molotov · 26 aciertos
+- Puesto 3 · Abimael Guzmán Reynoso · 26 aciertos
+- Puesto 3 · Ingrid Mendoza · 26 aciertos
+- Puesto 3 · Melisa Roca · 26 aciertos
+- Puesto 3 · Zahira Suárez · 26 aciertos
 
 ## Diapositiva 1
 
