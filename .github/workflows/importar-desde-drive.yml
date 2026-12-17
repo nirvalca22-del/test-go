@@ -14,6 +14,10 @@ on:
         description: 'Solo revisar los ZIP de Drive, sin importar'
         type: boolean
         default: false
+      reprocesar_biblioteca:
+        description: 'Volver a procesar los simulacros ya importados que tienen audio sin texto o claves vacías (no importa clases nuevas)'
+        type: boolean
+        default: false
       probar_ultimo_tramo:
         description: 'Solo probar Whisper con los tramos sin texto de las clases ya importadas, sin importar ni guardar nada'
         type: boolean
@@ -167,10 +171,13 @@ jobs:
         env:
           WHISPER_CLI: ${{ github.workspace }}/.whisper-bin/whisper-cli
           PYTHON: python
-        run: mkdir -p .drive-cache && node scripts/importar-desde-drive.mjs
+          REPROCESAR: ${{ inputs.reprocesar_biblioteca == true && 'si' || 'no' }}
+        run: |
+          if [ "$REPROCESAR" = si ]; then node scripts/reprocesar-biblioteca.mjs; exit; fi
+          mkdir -p .drive-cache && node scripts/importar-desde-drive.mjs
 
       - name: Conservar lo extraído que falta importar
-        if: always() && steps.config.outputs.listo == 'si'
+        if: always() && steps.config.outputs.listo == 'si' && inputs.reprocesar_biblioteca != true
         uses: actions/cache/save@v4
         with:
           path: .drive-cache
@@ -178,12 +185,14 @@ jobs:
 
       - name: Guardar los simulacros nuevos
         if: always() && steps.config.outputs.listo == 'si'
+        env:
+          COMMIT_MSG: ${{ inputs.reprocesar_biblioteca == true && 'Biblioteca vuelta a procesar en la nube' || 'Importación automática desde Drive' }}
         run: |
           git config user.name "TEST-GO"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ ! -d biblioteca ]; then echo "Sin simulacros nuevos."; exit 0; fi
           git add biblioteca
           if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
-          git commit -m "Importación automática desde Drive"
+          git commit -m "${COMMIT_MSG:-Importación automática desde Drive}"
           for intento in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1

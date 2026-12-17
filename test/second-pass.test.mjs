@@ -182,3 +182,26 @@ test('un hallazgo del agente con confianza alta queda confirmado sin pedir valid
   assert.equal(sources[2].estimated,undefined);
   assert.equal(evidenceStatus({sources,exam:{preguntas:questions}},questions[1]).key,'verificado');
 });
+
+test('sin Anthropic, Groq sugiere las claves que faltan una por una, con el extracto de la clase', async () => {
+  const questions=[
+    {id:1,enunciado:'¿Cuál es el plazo de prescripción de la acción penal ordinaria?',alternativas:[{letra:'A',texto:'Igual al máximo de la pena'},{letra:'B',texto:'Diez años'}],respuesta_correcta:'',explicacion_detallada:''},
+    {id:2,enunciado:'Pregunta con clave',alternativas:[{letra:'A',texto:'x'},{letra:'B',texto:'y'}],respuesta_correcta:'A',explicacion_detallada:''},
+    {id:3,enunciado:'Pregunta dudosa',alternativas:[{letra:'A',texto:'x'},{letra:'B',texto:'y'}],respuesta_correcta:'',explicacion_detallada:''}
+  ];
+  const transcript=[{start:100,end:110,text:'hablemos de la prescripción de la acción penal ordinaria, el plazo es igual al máximo de la pena'}];
+  const asked=[];
+  const providers={analysisReady:false,groqKeys:async(system,user)=>{
+    asked.push(user);
+    return user.includes('Pregunta 1')?{clave:'a',sustento:'Artículo 80 del Código Penal.',confianza:'alta'}:{clave:'B',sustento:'',confianza:'baja'};
+  }};
+  const sources={};
+  const done=await suggestKeys({questions,sources,providers,transcript});
+  assert.deepEqual(done,[1]);
+  assert.equal(asked.length,2);
+  assert.match(asked[0],/Extracto de la clase[\s\S]*máximo de la pena/);
+  assert.equal(questions[0].respuesta_correcta,'A');
+  assert.equal(sources[1].keySource,'analisis');
+  assert.equal(sources[1].aiKey.proveedor,'groq');
+  assert.equal(questions[2].respuesta_correcta,'');
+});
