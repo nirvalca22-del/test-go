@@ -143,6 +143,8 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
       }
       stats.failed++;
       warning=error.message;
+      // En la nube queda en el registro por qué falló el tramo; en la app no se muestra.
+      if(process.env.GITHUB_ACTIONS) console.error('  Tramo '+Math.round(start)+'–'+Math.round(end)+' s sin transcribir: '+error.message+(error.detail?' ('+error.detail+')':''));
       if(/credencial|modelo|facturaci[oó]n|l[ií]mite de uso/.test(warning)) stop=true;
     }
   }

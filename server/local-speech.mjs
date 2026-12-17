@@ -15,6 +15,13 @@ const bytes=190085487;
 const checksum='ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb';
 const url='https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin';
 
+// Motivo técnico de un fallo de Whisper (código de salida, señal o el final de su salida de error), para el registro.
+function why(error){
+  const tail=String(error?.stderr||'').trim().split('\n').slice(-3).join(' | ');
+  return [error?.code!=null&&'código '+error.code,error?.signal&&'señal '+error.signal,error?.killed&&'detenido por tiempo',
+    tail||error?.message].filter(Boolean).join(' · ').slice(0,400);
+}
+
 export function readWhisperJson(result){
   const segments=[],words=[];
   for(const row of result.transcription||[]){
@@ -88,7 +95,7 @@ export function localTranscriber(env){
       return readWhisperJson(JSON.parse(await readFile(output+'.json','utf8')));
     }catch(error){
       if(signal?.aborted) throw signal.reason;
-      throw new JobError('El motor local no pudo transcribir este tramo de la grabación.',502);
+      throw Object.assign(new JobError('El motor local no pudo transcribir este tramo de la grabación.',502),{detail:why(error)});
     }finally{await rm(output+'.json',{force:true});}
   }
   return {prepare,speech,concurrency:workers};

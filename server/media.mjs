@@ -22,7 +22,8 @@ async function tool(name,args,signal){
         'No se encontró el motor de audio. Abre TEST-GO desde el acceso directo de la instalación actualizada.':
         'Instala FFmpeg y FFprobe en el servidor para importar MP4 o MP3.',503);
     }
-    throw new JobError('No se pudo leer el archivo. Comprueba que el MP4 o MP3 se reproduzca.');
+    throw Object.assign(new JobError('No se pudo leer el archivo. Comprueba que el MP4 o MP3 se reproduzca.'),
+      {detail:[name,error.code!=null&&'código '+error.code,error.killed&&'detenido por tiempo',String(error.stderr||'').trim().slice(-300)].filter(Boolean).join(' · ')});
   }
 }
 

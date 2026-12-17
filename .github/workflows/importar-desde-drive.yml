@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
       probar_ultimo_tramo:
-        description: 'Solo probar Whisper con el último tramo de cada clase ya importada, sin importar'
+        description: 'Solo probar Whisper con los tramos sin texto de las clases ya importadas, sin importar ni guardar nada'
         type: boolean
         default: false
 
@@ -58,6 +58,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Instalar ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Recuperar Whisper y su modelo
@@ -68,8 +71,12 @@ jobs:
             .modelos
           key: whisper-${{ env.WHISPER_VERSION }}-small-q5_1
           fail-on-cache-miss: true
-      - name: Probar el último tramo de cada clase
-        run: bash scripts/probar-ultimo-tramo.sh
+      - name: Probar los tramos sin texto de cada clase
+        env:
+          WHISPER_CLI: ${{ github.workspace }}/.whisper-bin/whisper-cli
+          WHISPER_MODEL: ${{ github.workspace }}/.modelos/ggml-small-q5_1.bin
+        run: |
+          node scripts/probar-ultimo-tramo.mjs
 
   importar:
     if: ${{ inputs.solo_revisar != true && inputs.probar_ultimo_tramo != true }}
