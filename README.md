@@ -1,6 +1,18 @@
-# TEST-GO 1.0.1
+# TEST-GO 1.0.2
 
 Nace a partir de SIMULA-GO 2.12.0, con todo su código. Las secciones «Novedades» anteriores a 1.0.0 cuentan la historia de SIMULA-GO.
+
+## Novedades de 1.0.2 · Simulacros de la nube en la PC y claves con Groq
+
+- **La PC trae los simulacros de la nube.** Al abrirse y cada 30 minutos, la app de escritorio copia los simulacros que la
+  importación en la nube dejó en el repositorio (con su audio, uno a la vez). Lo revisado a mano en la PC no se reemplaza.
+  `TESTGO_NUBE=off` lo apaga.
+- **Claves sugeridas con Groq gratis.** Sin clave de Anthropic, una clave de Groq (secret `GROQ_API_KEY` en GitHub) sugiere
+  las claves que la clase no dijo, pregunta por pregunta, con un extracto de la clase y respetando el límite gratis por minuto.
+  Quedan marcadas como sugeridas. En la nube el audio lo sigue transcribiendo Whisper.
+- **Se recupera el final de cada clase.** El último tramo de audio de casi todas las clases quedaba sin transcribir por un error
+  en el tiempo límite; ya se corrigió. En Actions, «Importar desde Drive» con «reprocesar_biblioteca» vuelve a procesar los
+  simulacros ya importados sin cambiar las claves que ya tenían.
 
 ## Novedades de 1.0.1 · Videoteca con poco disco
 

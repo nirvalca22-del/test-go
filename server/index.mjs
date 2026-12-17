@@ -18,6 +18,7 @@ import {createAccounts} from './accounts.mjs';
 import {createDrive,readInvitation} from './drive.mjs';
 import {categories} from '../public/categories.js';
 import {createFolderSync,findDriveFolder} from './folder-sync.mjs';
+import {createCloudLibrary} from './nube.mjs';
 import {createLive} from './live.mjs';
 import {verifiedFile} from './verified.mjs';
 import {evidenceStatus,reviewSummary,KEY_SOURCES,TOPICS,normalizeMeta} from './review.mjs';
@@ -31,7 +32,7 @@ const assets=new Set(['index.html','style.css','app.js','audio.js','quiz.js','de
 const jobPath=/^\/api\/jobs\/([\da-f-]{36})(?:\/(media|questionnaire|presentation|transcript|start))?$/i;
 const examPath=/^\/api\/exams\/([\da-f-]{36})(?:\/(audio|transcripcion|progreso|reprocesar|extracto|revision)(?:\/(ranking|\d{1,3}))?)?$/i;
 const formats={media:['.mp4','.mp3'],questionnaire:['.pdf'],presentation:['.ppt','.pptx','.pdf'],transcript:['.md']};
-const appVersion='1.0.1';
+const appVersion='1.0.2';
 const dataFolder=fileURLToPath(new URL('../data',import.meta.url));
 
 async function payload(req){
@@ -115,6 +116,9 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
   useProfiles(repository.root);
   const accounts=createAccounts(env.APP_PASSWORD||'1234',{file:join(repository.root,'claves.json')});
   const live=createLive();
+  // Simulacros importados en la nube: la app de escritorio los trae al abrirse y cada 30 minutos.
+  const cloud=createCloudLibrary({repository,env,onChange:()=>{live.change();drive.schedule?.();folder.schedule?.();},
+    log:text=>console.log(text)});
   drive.onSynced?.(()=>live.change());
   folder.onPulled?.(()=>live.change());
   // Con la carpeta de Drive para escritorio activa, la PC del creador no usa además la API (evita duplicados).
@@ -688,13 +692,13 @@ export function makeServer({env=process.env,providers=createProviders(env),proce
     json(res,error.status||500,{error:error instanceof JobError?error.message:'No se pudo completar la solicitud.'});
   }));
   server.requestTimeout=20*60*1000;
-  server.on('listening',()=>{void resumeJobs();inbox.start();folder.start();setTimeout(()=>void videoteca.resume(),15000).unref?.();});
+  server.on('listening',()=>{void resumeJobs();inbox.start();folder.start();if(env.SAA_INSTANCE||env.TESTGO_NUBE) cloud.start();setTimeout(()=>void videoteca.resume(),15000).unref?.();});
   server.inbox=inbox;
   server.videoteca=videoteca;
   const close=server.close.bind(server);
   server.close=(callback)=>{live.close();return close(callback);};
   server.on('close',()=>{
-    clearInterval(sweep);
+    clearInterval(sweep);cloud.stop();
     inbox.stop();
     videoteca.close();
     live.close();
