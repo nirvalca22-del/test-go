@@ -1,6 +1,6 @@
 {
   "id": "afe94eb4-b4ff-4c5d-9852-b7f0b97f6a82",
-  "updated": "2026-12-17T03:27:15.193Z",
+  "updated": "2026-12-17T03:53:18.081Z",
   "created": "2026-12-16T23:54:44.137Z",
   "group": "diario",
   "meta": {
@@ -645,15 +645,15 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 0 claves, 3 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 5 textos y 5 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 3. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1799 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 2, 6, 8, 10, 12, 13, 14, 15, 16, 18, 19, 20. Texto de clase por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 8 de 20. Tramos por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Tiempos · lectura 0 s, extracción 0.036 s, transcripción 0.011 s, análisis 361.944 s.",
+  "note": "Segunda revisión: completó 0 claves, 3 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 5 textos y 5 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 3. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1799 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 2, 6, 8, 10, 12, 13, 14, 15, 16, 18, 19, 20. Texto de clase por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 8 de 20. Tramos por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Tiempos · lectura 0 s, extracción 0.038 s, transcripción 0.013 s, análisis 723.067 s.",
   "processing": {
-    "at": "2026-12-17T03:27:15.191Z",
+    "at": "2026-12-17T03:53:18.079Z",
     "timings": {
       "lectura": 0,
-      "extraccion": 0.036,
-      "transcripcion": 0.011,
-      "analisis": 361.944,
-      "total": 362
+      "extraccion": 0.038,
+      "transcripcion": 0.013,
+      "analisis": 723.067,
+      "total": 723.1
     },
     "segments": {
       "provided": 0,
