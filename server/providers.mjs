@@ -160,7 +160,7 @@ export function createProviders(env=process.env,fetcher=fetch){
   const groqPace=Math.max(0,Number(env.TESTGO_GROQ_FICHAS_MINUTO)||7000);
   const sent=[];
   async function askGroq(system,user,signal){
-    const estimate=Math.ceil((system.length+user.length)/3.2)+1500;
+    const estimate=Math.ceil((system.length+user.length)/3.2)+3000;
     for(;;){
       const now=Date.now();
       while(sent.length&&now-sent[0].at>60000) sent.shift();
@@ -171,12 +171,12 @@ export function createProviders(env=process.env,fetcher=fetch){
     sent.push({at:Date.now(),tokens:estimate});
     const result=await send('Groq','https://api.groq.com/openai/v1/chat/completions',{
       method:'POST',headers:{Authorization:'Bearer '+groqKey,'Content-Type':'application/json'},
-      body:JSON.stringify({model:env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',max_completion_tokens:2500,
-        reasoning_effort:'medium',temperature:0.2,response_format:{type:'json_object'},
+      body:JSON.stringify({model:env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',max_completion_tokens:4000,
+        reasoning_effort:env.GROQ_ANALYSIS_EFFORT||'low',temperature:0.2,response_format:{type:'json_object'},
         messages:[{role:'system',content:system},{role:'user',content:user}]})
     },signal,fetcher,patience);
-    const content=result.choices?.[0]?.finish_reason==='stop'?result.choices[0].message?.content:null;
-    if(!content) throw new JobError('Groq no terminó de responder esta pregunta.',502);
+    const choice=result.choices?.[0],content=choice?.finish_reason==='stop'?choice.message?.content:null;
+    if(!content) throw new JobError('Groq no terminó de responder esta pregunta ('+(choice?.finish_reason||'sin respuesta')+').',502);
     try{return JSON.parse(content);}
     catch{throw new JobError('Groq devolvió una respuesta sin formato válido.',502);}
   }

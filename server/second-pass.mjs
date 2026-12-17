@@ -430,6 +430,8 @@ export function excerptFor(q,source,transcript=[],limit=5000){
   return text.length>limit?text.slice(0,limit):text;
 }
 const groqSystem=keySystem+` Recibes una sola pregunta y, si existe, un extracto de la transcripción automática de la clase donde se resolvió: si la docente dice o deja clara la respuesta, respétala; la transcripción puede tener errores de reconocimiento. Responde solo con un objeto JSON {"clave":"letra","sustento":"texto breve","confianza":"alta|media|baja"}.`;
+// En GitHub Actions deja en el registro qué respondió Groq en cada pregunta.
+const note=message=>{if(process.env.GITHUB_ACTIONS) console.log(message);};
 async function suggestWithGroq({open,sources,transcript,providers,signal,report}){
   const done=[];
   for(const [index,q] of open.entries()){
@@ -444,11 +446,13 @@ async function suggestWithGroq({open,sources,transcript,providers,signal,report}
     catch(error){
       if(signal?.aborted||!(error instanceof JobError)) throw error;
       // Sin cuota o sin credencial no tiene sentido seguir con las demás; otro fallo solo salta esta pregunta.
+      note('  Groq, pregunta '+q.id+': '+error.message+(error.status?' ('+error.status+')':''));
       if(/credencial|l[ií]mite de uso|facturaci[oó]n/.test(error.message)) break;
       continue;
     }
     const key=String(row?.clave||'').trim().toUpperCase().replace(/[^A-Z]/g,'').slice(0,1);
     const confidence=['alta','media','baja'].includes(row?.confianza)?row.confianza:'baja';
+    note('  Groq, pregunta '+q.id+': clave '+(key||'ninguna')+', confianza '+confidence+(excerpt?', con extracto de la clase':', sin extracto'));
     if(q.respuesta_correcta||confidence==='baja'||!q.alternativas.some(o=>o.letra===key)) continue;
     q.respuesta_correcta=key;
     if(!q.explicacion_detallada&&row.sustento) q.explicacion_detallada=String(row.sustento).slice(0,1200);
