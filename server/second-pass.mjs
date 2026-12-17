@@ -446,7 +446,7 @@ async function suggestWithGroq({open,sources,transcript,providers,signal,report}
     catch(error){
       if(signal?.aborted||!(error instanceof JobError)) throw error;
       // Sin cuota o sin credencial no tiene sentido seguir con las demás; otro fallo solo salta esta pregunta.
-      note('  Groq, pregunta '+q.id+': '+error.message+(error.status?' ('+error.status+')':''));
+      note('  Groq, pregunta '+q.id+': '+error.message+(error.status?' ('+error.status+')':'')+(error.detail?' — '+error.detail:''));
       if(/credencial|l[ií]mite de uso|facturaci[oó]n/.test(error.message)) break;
       continue;
     }

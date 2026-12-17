@@ -40,7 +40,10 @@ async function send(provider,url,options,signal,fetcher=fetch,patience=0){
     }catch(error){
       if(signal?.aborted) throw signal.reason;
       if(attempt===0&&error.name!=='TimeoutError') continue;
-      throw new JobError('No se pudo conectar con '+provider+'. Verifica la conexión y vuelve a intentar.',502);
+      const failure=new JobError('No se pudo conectar con '+provider+'. Verifica la conexión y vuelve a intentar.',502);
+      // Detalle técnico para los registros (sin datos de la solicitud): tipo de error y código de red.
+      failure.detail=[error.name,error.message,error.cause?.code,error.cause?.message].filter(Boolean).join(' · ').replace(/(gsk_|sk-)[A-Za-z0-9_-]+/g,'[clave]').slice(0,300);
+      throw failure;
     }
     if(response.ok){
       try{return await response.json();}
