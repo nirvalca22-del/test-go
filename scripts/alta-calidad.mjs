@@ -84,7 +84,7 @@ const planned=async number=>{
 };
 
 // Vocabulario del cuestionario para orientar a Whisper: los términos jurídicos que más se repiten.
-const STOP=new Set('aquella aquellas aquellos aunque cuando cuales cualquier desde donde durante entonces respecto mediante siguiente siguientes conforme correcta correctas incorrecta incorrectas alternativa alternativas respuesta respuestas pregunta preguntas ninguna ninguno todas todos tiene tienen puede pueden debe deben siempre nunca establece señala indica sobre entre contra hasta otras otros parte forma caso casos dicho dicha mismo misma'.split(' '));
+const STOP=new Set('aquella aquellas aquellos aunque cuando cuales cualquier desde donde durante entonces respecto mediante siguiente siguientes conforme correcta correctas incorrecta incorrectas alternativa alternativas respuesta respuestas pregunta preguntas ninguna ninguno todas todos pagina página egacal señale señala marque indique afirmacion afirmación afirmaciones incorrecto correcto considerar puesto enunciado enunciados opcion opción tiene tienen puede pueden debe deben siempre nunca establece señala indica sobre entre contra hasta otras otros parte forma caso casos dicho dicha mismo misma'.split(' '));
 export function vocabulary(text,subject){
   const counts=new Map();
   for(const word of String(text||'').match(/\p{L}{6,}/gu)||[]){
@@ -94,7 +94,7 @@ export function vocabulary(text,subject){
   }
   const terms=[...counts].filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,40).map(([word])=>word);
   let prompt='Clase de resolución del simulacro de '+(subject||'Derecho')+' para el examen de la Junta Nacional de Justicia del Perú. '+
-    'El docente explica cada pregunta con el Código Penal, el Código Procesal Penal, la Constitución y la jurisprudencia.';
+    'El docente explica cada pregunta con la ley, la doctrina y la jurisprudencia peruana.';
   if(terms.length) prompt+=' Términos: '+terms.join(', ')+'.';
   return prompt.slice(0,700);
 }
