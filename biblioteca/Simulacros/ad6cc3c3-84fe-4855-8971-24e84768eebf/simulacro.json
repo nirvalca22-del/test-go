@@ -1,0 +1,1221 @@
+{
+  "id": "ad6cc3c3-84fe-4855-8971-24e84768eebf",
+  "updated": "2026-12-17T10:34:40.018Z",
+  "created": "2026-12-17T10:34:40.018Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-02-01",
+    "tema": "Derecho Constitucional"
+  },
+  "exam": {
+    "titulo_simulacro": "10) Simulacro Constitucional (01-02-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "Señale la afirmación incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La prescripción es una causa de extinción de la responsabilidad penal fundada en la acción del tiempo sobre los acontecimientos humanos o la renuncia del Estado al ius punendi, debido a que el tiempo transcurrido borra los efectos de la infracción, existiendo apenas memoria social de ésta. Es decir, mediante la prescripción se limita la potestad punitiva del Estado, dado que se extingue la posibilidad de investigar un hecho criminal y, con él, la responsabilidad del supuesto autor o autores del delito investigado."
+          },
+          {
+            "letra": "B",
+            "texto": "La prescripción, desde un punto de vista general, es la institución jurídica mediante la cual, por el transcurso del tiempo, la persona adquiere derechos o se libera de obligaciones. Y, desde la óptica penal, es una causa de extinción de la responsabilidad criminal fundada en la acción del tiempo sobre los acontecimientos humanos o la renuncia del Estado al ius punendi, debido a que el tiempo transcurrido borra los efectos de la infracción, existiendo apenas memoria social de la misma."
+          },
+          {
+            "letra": "C",
+            "texto": "De acuerdo con lo establecido en la ley penal procesal, la prescripción es un medio para librarse de las consecuencias penales y civiles de una infracción o una condena penales por efecto del tiempo y en las condiciones exigidas por la ley."
+          },
+          {
+            "letra": "D",
+            "texto": "El Tribunal distingue entre prescripción de la persecución penal, referida a la prohibición de iniciar o continuar con la tramitación de un proceso penal, y la prescripción de ejecución penal, que excluye la ejecución de una sanción penal si ha transcurrido un plazo determinado. Asimismo, realiza diversas precisiones sobre los plazos de prescripción."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 105.48,
+        "audio_fin_segundos": 619.64
+      },
+      {
+        "id": 2,
+        "enunciado": "El presupuesto para la aplicación del principio de proporcionalidad será siempre:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La necesidad de establecer los límites internos de un derecho."
+          },
+          {
+            "letra": "B",
+            "texto": "La presencia de dos principios constitucionales en conflicto y una decisión que afecta alguno de los dos principios o bienes constitucionales."
+          },
+          {
+            "letra": "C",
+            "texto": "La aplicación de medidas estatales."
+          },
+          {
+            "letra": "D",
+            "texto": "Más de una es correcta."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 618.93,
+        "audio_fin_segundos": 1102.46
+      },
+      {
+        "id": 3,
+        "enunciado": "Sobre el test de proporcionalidad, relacione correctamente: I. Subprincipio de idoneidad o de adecuación. II. Subprincipio de necesidad. III. Subprincipio de proporcionalidad estricto sensu.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Toda injerencia en los derechos fundamentales debe ser apta o capaz para fomentar un objetivo constitucionalmente legítimo. En otros términos, este subprincipio supone la legitimidad constitucional del objetivo y, la suficiencia de la medida utilizada."
+          },
+          {
+            "letra": "B",
+            "texto": "Para que una injerencia en los derechos fundamentales sea necesaria, no debe existir ningún otro medio alternativo que revista, por lo menos, la misma aptitud para alcanzar el objetivo propuesto y que sea más benigno con el derecho afectado. Se trata de una comparación de la medida adoptada con los medios alternativos disponibles, y en la cual se analiza, por un lado, la idoneidad equivalente o mayor del medio alternativo; y, por otro, su menor grado de intervención en el derecho fundamental."
+          },
+          {
+            "letra": "C",
+            "texto": "Para que una injerencia en los derechos fundamentales sea legítima, el grado de realización del objetivo de intervención debe ser por lo menos equivalente o proporcional al grado de afectación del derecho fundamental. Se trata, por tanto, de la comparación de dos intensidades o grados: la realización del fin de la me-dida examinada y la afectación del derecho fundamental. a) IA – IIC – IIIB. b) IB – IIA – IIIC. c) IC – IIB – IIIA."
+          },
+          {
+            "letra": "D",
+            "texto": "IA – IIB – IIIC."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1101.92,
+        "audio_fin_segundos": 1384.06
+      },
+      {
+        "id": 4,
+        "enunciado": "Señale la figura que no está regulada en el orden constitucional peruano:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La inconstitucionalidad por omisión."
+          },
+          {
+            "letra": "B",
+            "texto": "La revocatoria y remoción de autoridades."
+          },
+          {
+            "letra": "C",
+            "texto": "Las funciones del vicepresidente de la República."
+          },
+          {
+            "letra": "D",
+            "texto": "Más de una no está regulada en el ordenamiento constitucional."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1384.06,
+        "audio_fin_segundos": 1714.2
+      },
+      {
+        "id": 5,
+        "enunciado": "El canon interpretativo que le permite al Tribunal Constitucional realizar, legítimamente, el control constitucional de las resoluciones judiciales ordinarias está compuesto por: I. Examen de suficiencia. II. Examen de coherencia. III. Examen de razonabilidad.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "I y II."
+          },
+          {
+            "letra": "B",
+            "texto": "II y III."
+          },
+          {
+            "letra": "C",
+            "texto": "I y III."
+          },
+          {
+            "letra": "D",
+            "texto": "Todas."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1713.61,
+        "audio_fin_segundos": 2230.84
+      },
+      {
+        "id": 6,
+        "enunciado": "El Tribunal Constitucional ha explicado que las restricciones implícitas, a diferencia de las explícitas, resultan mucho más complejas en cuanto a su delimitación, aunque no, por ello, inexistentes o carentes de base constitucional. Se trata de vincular el derecho reconocido (en este caso la libertad de tránsito) con otros derechos o bienes constitucionalmente relevantes, a fin de poder determinar, dentro de una técnica de ………. cuál de todos ellos es el que, en los supuestos de preservación de la seguridad ciudadana, en los cuales se admite que, bajo determinados parámetros de razonabilidad y proporcionalidad, es posible limitar de desplazamiento. (Exp. 03482-2005-PHC/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "libre determinación."
+          },
+          {
+            "letra": "B",
+            "texto": "ius movendi et ambulandi."
+          },
+          {
+            "letra": "C",
+            "texto": "razonamiento jurídico."
+          },
+          {
+            "letra": "D",
+            "texto": "ponderación."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2230.84,
+        "audio_fin_segundos": 2441.71
+      },
+      {
+        "id": 7,
+        "enunciado": "El ………. ha sido incorporado en el artículo 2.17º de la Carta Fundamental, que reconoce los derechos de participación “en forma individual o asociada, en la vida política, económica, social y cultural de la Nación”. Dicho artículo prescribe también que “los ciudadanos tienen, conforme a ley, los derechos de elección, de remoción o revocación de autoridades, de iniciativa legislativa y de referéndum”. Asimismo, el artículo 31º de la Constitución Política de 1993 dispone que “los ciudadanos tienen derecho a participar en los asuntos públicos mediante referéndum; iniciativa legislativa; remoción o revocación de autoridades y demanda de rendición de cuentas”. (Exp. 00001-2022-PI/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Reforma constitucional."
+          },
+          {
+            "letra": "B",
+            "texto": "Plebiscito."
+          },
+          {
+            "letra": "C",
+            "texto": "Mutación constitucional."
+          },
+          {
+            "letra": "D",
+            "texto": "Referéndum."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 8,
+        "enunciado": "Señale el conjunto de derechos fundamentales que aparecen expresamente en el artículo 2º de la Constitución Política:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "A la no incriminación, a la salud, a la pensión y al trabajo."
+          },
+          {
+            "letra": "B",
+            "texto": "A la educación, acceso a la función pública, protección al consumidor y juez imparcial."
+          },
+          {
+            "letra": "C",
+            "texto": "A la tutela jurisdiccional, al debido proceso, al acceso a la justica ya los recursos impugnatorios."
+          },
+          {
+            "letra": "D",
+            "texto": "Ninguna corresponde al artículo 2º."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 9,
+        "enunciado": "El Tribunal Constitucional reconoce tres tipos de derechos fundamentales desde el punto de vista de su existencia como tales:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Explícitos, implícitos y nuevos."
+          },
+          {
+            "letra": "B",
+            "texto": "Políticos, sociales y culturales."
+          },
+          {
+            "letra": "C",
+            "texto": "Humanos, fundamentales y constitucionales."
+          },
+          {
+            "letra": "D",
+            "texto": "Primera, segunda, tercera y cuarta generación."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2441.56,
+        "audio_fin_segundos": 2515.2
+      },
+      {
+        "id": 10,
+        "enunciado": "Sobre los derechos de configuración legal, qué criterio NO corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los derechos fundamentales cuya configuración requiera de la asistencia de la ley no carecen de un contenido per se inmediatamente exigible a los poderes públicos."
+          },
+          {
+            "letra": "B",
+            "texto": "En tales supuestos, la ley se convierte en un requisito sine qua non para la culminación de la delimitación concreta del contenido directamente atribuible al derecho fundamental."
+          },
+          {
+            "letra": "C",
+            "texto": "Estos derechos fundamentales tienen un carácter jurídico abierto, ello significa que se trata de derechos ‘en blanco’, expuestos a la discrecional regulación del legislador."
+          },
+          {
+            "letra": "D",
+            "texto": "Por medio el principio de ‘libre configuración de la ley por el legislador’, por el cual es llamado a definir la política social del Estado social y democrático de derecho."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "información importante. Si la incorrecta es la letra C, si la incorrecta, doctores, miren la cantidad de datos que sigan, porque los demás son correctas. Los derechos fundamentales cuya configuración requiera de la asistencia de ley no carecen de un contenido per se inmediatamente exigible a los poderes públicos. No, primero se tienen que regular. En tales supuestos, la ley se convierte en un requisito sine qua non",
+        "audio_inicio_segundos": 4127.44,
+        "audio_fin_segundos": 4158.66
+      },
+      {
+        "id": 11,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El derecho al debido proceso también se titulariza en el seno de un procedimiento disciplinario realizado ante una persona jurídica de derecho privado."
+          },
+          {
+            "letra": "B",
+            "texto": "El derecho fundamental al debido proceso es un derecho que ha de ser observado en todo tipo de procesos y procedimientos, cualquiera que fuese su naturaleza."
+          },
+          {
+            "letra": "C",
+            "texto": "Las asociaciones no están dispensadas de observar el estricto respeto del derecho fundamental al debido proceso, sea en sus manifestaciones de derecho de defensa, doble instancia, motivación resolutoria u otro atributo fundamental, debiéndolo incorporar a la naturaleza especial del proceso particular que establezcan; a efectos de garantizar un adecuado ejercicio de la facultad sancionadora que poseen."
+          },
+          {
+            "letra": "D",
+            "texto": "El Tribunal Constitucional ha señalado que el derecho al debido proceso es un derecho cuyas potestades sólo se titularizan en el seno de un proceso judicial, y no se extienden, en general, a cualquier órgano del Estado que ejerza funciones de carácter materialmente jurisdiccional."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 12,
+        "enunciado": "(…) comporta la obligación positiva y negativa del Estado de otorgar en la mayor medida posible –esto es dentro de las posibilidades jurídicas y fácticas– las condiciones mínimas para el goce de los derechos sociales en general y del derecho a la pensión en particular (Exp. 10087-2005-PA/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Derechos fundamentales."
+          },
+          {
+            "letra": "B",
+            "texto": "Derechos autoaplicativos."
+          },
+          {
+            "letra": "C",
+            "texto": "Derechos progresivos."
+          },
+          {
+            "letra": "D",
+            "texto": "Derechos legales."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 13,
+        "enunciado": "(…) es una garantía del justiciable frente a la arbitrariedad judicial y garantiza que las resoluciones judiciales no se encuentren justificadas en el mero capricho de los magistrados, sino en datos objetivos que proporciona el ordenamiento jurídico o los que se deriven del caso. (Exp. 03943-2006-PA/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Derecho a la motivación."
+          },
+          {
+            "letra": "B",
+            "texto": "Congruencia procesal"
+          },
+          {
+            "letra": "C",
+            "texto": "Derecho a la tutela procesal efectiva."
+          },
+          {
+            "letra": "D",
+            "texto": "Doble instancia."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 14,
+        "enunciado": "(…), supone la capacidad de toda persona para autodeterminarse de acuerdo con sus convicciones y creencias en el plano de la fe religiosa, así como para la práctica de la religión en todas sus manifestaciones, individuales o colectivas, tanto públicas como privadas, con libertad para su enseñanza, culto, observancia y cambio de religión (cfr. Declaración Universal de Derechos Humanos, artículo 18º).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Libertad de creencia."
+          },
+          {
+            "letra": "B",
+            "texto": "Libertad religiosa."
+          },
+          {
+            "letra": "C",
+            "texto": "Libertas de conciencia."
+          },
+          {
+            "letra": "D",
+            "texto": "Libertad de expresión."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 15,
+        "enunciado": "(…), el secreto bancario forma parte del contenido constitucionalmente protegido del ………., y su titular es siempre el individuo o la persona jurídica de derecho privado que realiza tales operaciones bancarias o financieras. En la medida en que tales operaciones bancarias y financieras forman parte de la vida privada, su conocimiento y acceso sólo pueden levantarse “a pedido del juez, del Fiscal de la Nación o de una Comisión Investigadora del Congreso con arreglo a ley y siempre que se refiera al caso investigado”. (Exp. 01219-2003-HD/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "derecho de acceso a la información pública."
+          },
+          {
+            "letra": "B",
+            "texto": "derecho a la vida privada."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho a la tranquilidad."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la intimidad."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "de la intimidad. Entonces el género, doctores, es el derecho a la intimidad. Y tiene varias manifestaciones que no te estén firmando, que no te estén musmeando. El derecho secreto de las comunicaciones es el derecho a tu intimidad. El derecho a tu secreto bancario es tu derecho a la intimidad. Por eso, doctores, atención, por eso, doctores, tiene que ser muy fuerte, atención, doctores, tiene que ser muy fuerte, muy fuerte, la razón por la que tú como",
+        "audio_inicio_segundos": 2515.25,
+        "audio_fin_segundos": 4128.14
+      },
+      {
+        "id": 16,
+        "enunciado": "Al lado de la dimensión colectiva, el ………. tiene una dimensión individual, cuyos titulares son las víctimas, sus familias y sus allegados. El conocimiento de las circunstancias en que se cometieron las violaciones de los derechos humanos y, en caso de fallecimiento o desaparición, del destino que corrió la víctima por su propia naturaleza, es de carácter imprescriptible. Las personas, directa o indirectamente afectadas por un crimen de esa magnitud, tienen derecho a saber siempre, aunque haya transcurrido mucho tiempo desde la fecha en la cual se cometió el ilícito, quién fue su autor, en qué fecha y lugar se perpetró, cómo se produjo, por qué se le ejecutó, dónde se hallan sus restos, entre otras cosas. (…).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "derecho a la verdad."
+          },
+          {
+            "letra": "B",
+            "texto": "derecho de información."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho de petición."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la paz."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "único que da es el derecho a la verdad. Por eso se da con violaciones gravísimas. Se da con ejecuciones extrajudiciales. Se da con desapariciones forzadas. Pocos son los derechos fundamentales que tienen dos. El derecho a la igualdad, por ejemplo, doctor. El derecho a la igualdad necesita otro. Siempre necesita otro parámetro para poder comparar. Si me están discriminando, no. Otro parámetro. Correcto. Los demás son solos. Acá tiene una dimensión colectiva y una dimensión individual. Derecho a la verdad. Pregunta número 16, doctor, en la letra A. Miren",
+        "audio_inicio_segundos": 5365.87,
+        "audio_fin_segundos": 5504.01
+      },
+      {
+        "id": 17,
+        "enunciado": "El ………. es uno de aquellos derechos que forma parte del contenido de otro. En concreto, del derecho a la libertad de trabajo, reconocido en el artículo 2°, inciso 15, de la Constitución. Como tal, garantiza que una persona pueda ejercer libremente la profesión para la cual se ha formado, como un medio de realización personal.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "derecho a la libertad de empresa."
+          },
+          {
+            "letra": "B",
+            "texto": "derecho al libre ejercicio de la profesión."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho al trabajo."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la igualdad de oportunidades."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "es universal. La respuesta es la letra B. El derecho al libre ejercicio de la profesión está dentro de la libertad de trabajo. Bien. El derecho, doctores, debe ser la profesión donde existe la mayor cantidad de profesionales que se dedican a otra cosa. A otra cosa. Nota también, doctores, la inmensa cantidad de abogados que somos. Dieciocho. Otra vez, ahora, salvo el derecho a la vida, todos los demás derechos son sociales, económicos y culturales. Correcto. Salvo el derecho a la vida, todos los demás tienen, doctores, estas características.",
+        "audio_inicio_segundos": 5504.01,
+        "audio_fin_segundos": 5713.2
+      },
+      {
+        "id": 18,
+        "enunciado": "En función a la interpretación oficial del Comité de Derechos Económicos, Sociales y Culturales de la ONU, y con base en una interpretación desde la Constitución peruana, este Tribunal Constitucional entiende que el ………. es una posición jurídica de derecho subjetivo que faculta a su titular a obtener una prestación positiva por parte del Estado, a fin de que este le provea o le haga accesibles los medios suficientes y adecuados que satisfagan sus requerimientos alimenticios de manera sostenible, cuando su titular se encuentre en una situación de vulnerabilidad que le impida satisfacerlos por sí mismo. (…).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "derecho a la alimentación."
+          },
+          {
+            "letra": "B",
+            "texto": "derechos a la salud."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho al agua potable."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la vida."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5712.46,
+        "audio_fin_segundos": 5794.92
+      },
+      {
+        "id": 19,
+        "enunciado": "(…), éste involucra uno de los requisitos indispensables del principio del debido proceso y la tutela jurisdiccional efectiva, en tanto garantiza una limpia y equitativa contienda procesal a que tienen derecho los justiciables y constituye también un deber de los jueces velar por el cumplimiento de tales garantías, es por ello que ante las situaciones en las que se cuestione la imparcialidad de los magistrados existen las instituciones de la inhibición y la recusación (…).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Ne bis in ídem."
+          },
+          {
+            "letra": "B",
+            "texto": "derecho a la igualdad procesal."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho a ser juzgado por un juez imparcial."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la inmediación."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5794.92,
+        "audio_fin_segundos": 6033.22
+      },
+      {
+        "id": 20,
+        "enunciado": "(…), cabe recordar que el ………. es protegido a través del proceso de habeas corpus por disposición del artículo 33º, inciso 1 del Nuevo Código Procesal Constitucional. Este derecho protege la incolumidad personal, es decir, la inviolabilidad de la persona humana, ya sea su faceta moral, psíquica o física. En este último caso, garantiza la inviolabilidad de la persona contra toda clase de intervención en el cuerpo de un ser humano que carezca del consentimiento de su titular. El Estado debe garantizar ello. (Exp. 01936-2017-PHC/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "derecho a no ser objeto de ejecución extrajudicial."
+          },
+          {
+            "letra": "B",
+            "texto": "derecho a no ser sometido a tortura."
+          },
+          {
+            "letra": "C",
+            "texto": "derecho a la integridad personal."
+          },
+          {
+            "letra": "D",
+            "texto": "derecho a la libertad personal."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6033.22,
+        "audio_fin_segundos": 6129.63
+      },
+      {
+        "id": 21,
+        "enunciado": "(…) el objeto del amparo contra resoluciones judiciales firmes es la defensa frente al «manifiesto agravio a la ………., que comprende el acceso a la justicia, la ejecución de las resoluciones y el debido proceso», (…).",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "debido proceso."
+          },
+          {
+            "letra": "B",
+            "texto": "tutela procesal efectiva."
+          },
+          {
+            "letra": "C",
+            "texto": "tutela jurisdiccional efectiva."
+          },
+          {
+            "letra": "D",
+            "texto": "administración de justicia."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6129.3,
+        "audio_fin_segundos": 6668.34
+      },
+      {
+        "id": 22,
+        "enunciado": "Cuando el Tribunal Constitucional se pronuncia en un proceso de control abstracto, confirmando la constitucionalidad de una ley:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Los Jueces están impedidos de aplicar dicha ley."
+          },
+          {
+            "letra": "B",
+            "texto": "Los Jueces no pueden ejercer el control difuso con relación a dicha ley."
+          },
+          {
+            "letra": "C",
+            "texto": "Los Jueces pueden ejercer el control difuso, pero en todos los casos deben consultarlo a la Corte Suprema."
+          },
+          {
+            "letra": "D",
+            "texto": "Los Jueces del Poder Judicial antes de ejercer el control difuso consultan al propio Tribunal Constitucional."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6668.39,
+        "audio_fin_segundos": 6743.74
+      },
+      {
+        "id": 23,
+        "enunciado": "(…), actualmente la declaratoria de inconstitucionalidad no se restringe únicamente a los preceptos derivados de la misma norma cuestionada, que haya sido materia del contradictorio, sino que se extiende a aquellas otras normas que se encuentren ligadas por conexión o consecuencia, evidentemente, aun cuando no hayan sido materia del petitorio. (Exp. 00012-2005-PI/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Infracción por el fondo."
+          },
+          {
+            "letra": "B",
+            "texto": "Infracción indirecta."
+          },
+          {
+            "letra": "C",
+            "texto": "Infracción directa."
+          },
+          {
+            "letra": "D",
+            "texto": "Infracción por conexión."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6743.08,
+        "audio_fin_segundos": 7034.59
+      },
+      {
+        "id": 24,
+        "enunciado": "(…), la potestad de los Tribunales o Cortes Constitucionales de diferir los efectos de sus sentencias de acuerdo a la naturaleza de los casos que son sometidos a su conocimiento, constituye en la actualidad un elemento de vital importancia en el Estado Constitucional, pues se difiere con el objeto de evitar los efectos destructivos que podría generar la eficacia inmediata de una sentencia que declara la inconstitucionalidad de una ley, tendiéndose a aplazar o suspender los efectos de esta. (Exp. 00005-2007-PI/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Erga omnes."
+          },
+          {
+            "letra": "B",
+            "texto": "Distinguishing."
+          },
+          {
+            "letra": "C",
+            "texto": "Overruling."
+          },
+          {
+            "letra": "D",
+            "texto": "Vacatio sententiae."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7034.34,
+        "audio_fin_segundos": 7088.99
+      },
+      {
+        "id": 25,
+        "enunciado": "Mediante el ………., la Constitución Política del Estado ha confiado al Tribunal Constitucional el control de constitucionalidad de las leyes y las normas con rango de ley. En él, quien cuenta con legitimación para interponer la demanda, prima facie, no persigue la tutela de intereses subjetivos, sino “la defensa de la Constitución” como norma jurídica suprema. No obstante, aun cuando se trata de un proceso fundamentalmente objetivo, es decir, un proceso en el que se realiza un juicio de compatibilidad abstracta entre 2 fuentes de distinta jerarquía (“Por un lado, la Constitución, que actúa como parámetro (...); y, por otro, la ley o las normas con rango de ley, que constituyen las fuentes sometidas a ese control”), (…). (Exp. 00020-2005-PI/TC y Exp. 00021-2005-PI/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "proceso de acción popular."
+          },
+          {
+            "letra": "B",
+            "texto": "proceso de amparo."
+          },
+          {
+            "letra": "C",
+            "texto": "proceso de cumplimiento."
+          },
+          {
+            "letra": "D",
+            "texto": "proceso de inconstitucionalidad."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7088.99,
+        "audio_fin_segundos": 7117.32
+      },
+      {
+        "id": 26,
+        "enunciado": "A estas vías también se les llama DIVERGENTES O CONCURENTES. Se entiende por vías paralelas a todo proceso legal u ordinario distinto al proceso constitucional de amparo, mediante el cual se puede obtener la protección del derecho constitucional amenazado o vulnerado. Ahora el inciso 2 del artículo 7º del Nuevo Código Procesal Constitucional le menciona con una nueva nomenclatura: ………. Es vía PARALELA al amparo todo remedio idóneo que tiene el agraviado para sostener su pretensión jurídica ante la autoridad competente. Las existencias de estas vías paralelas o concurrentes, como pueden ser los procesos judiciales ordinarios o especiales, cierran la posibilidad al amparo, puesto que si la ley ha establecido procedimientos hábiles no se puede remplazar a cualquiera de ellos mediante la elección de la acción de amparo.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Vía Previa."
+          },
+          {
+            "letra": "B",
+            "texto": "Vía Administrativa."
+          },
+          {
+            "letra": "C",
+            "texto": "Vía Igualmente Satisfactoria."
+          },
+          {
+            "letra": "D",
+            "texto": "Proceso Contencioso Administrativo."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "distinto del amparo. Todo proceso legal es vía igualmente satisfactoria. Yo sé, el proceso contencioso administrativo es uno de ellos. Puede ser el contencioso administrativo la vía igualmente satisfactoria. Puede ser el proceso laboral. Puede ser el proceso civil. Pero me dicen todo proceso es vía igualmente satisfactoria. Bien. Todo esto, doctores, tenemos y tienen una información, una información importante.",
+        "audio_inicio_segundos": 7118.57,
+        "audio_fin_segundos": 7191.11
+      },
+      {
+        "id": 27,
+        "enunciado": "(…) se fundamenta en la necesidad de brindar a la Administración la posibilidad de revisar sus propios actos, a efectos de posibilitar que el administrado, antes de acudir la sede jurisdiccional, pueda en esa vía solucionar, de ser el caso, la lesión de sus derechos e intereses legítimos. (Exp. 02833-2006-PA/TC)",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Agotamiento de la vía previa."
+          },
+          {
+            "letra": "B",
+            "texto": "Recurrir a la vía igualmente satisfactoria."
+          },
+          {
+            "letra": "C",
+            "texto": "Plazo de prescripción."
+          },
+          {
+            "letra": "D",
+            "texto": "Órgano competente. CASO Marianella Mamani Mayta interpuso demanda de Amparo contra la Corte Superior de Justicia de Lambayeque por la vulneración del Derecho a la Tutela Procesal Efectiva, al Debido Proceso, a Probar y a la Motivación, solicitando la nulidad de la Resolución 5, del 18 de agosto de 2022, emitida por el Juzgado de Paz Letrado Civil de Chiclayo que declaró fundada en parte la demanda y la Resolución 9, del 29 de octubre de 2023, emitida por el Sétimo Juzgado Civil de Chiclayo de la Corte Superior de Justicia de Lambayeque, que confirmó la sentencia apelada, sentencias recaídas en el Proceso de Obligación de Dar Suma de Dinero. Señaló que la segunda instancia se limitó a reproducir lo señalado en la sentencia de primera instancia para desestimar su pretensión de pago de la contraprestación por los servicios que prestó a favor de la empresa Consultora y Constructora SRL, omitiendo valorar los medios probatorios que ofreció en la demanda y en el Recurso de Apelación. Asimismo, a efecto de no valorar los medios probatorios ofrecidos en el Recurso de Apelación la sentencia de segunda instancia (Resolución 9) estableció que no es posible el ofrecimiento de medios probatorios en los procesos sumarísimos, conforme al artículo 559°, inciso 3, del Código Procesal Civil. Sin embargo, a la fecha de emisión de la Resolución 9 el artículo 559° del Código Procesal Civil había sido modificado por el artículo 2° de la Ley 30293, que entró en vigor a los treinta días hábiles después de su publicación."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7190.37,
+        "audio_fin_segundos": 7760.94
+      },
+      {
+        "id": 28,
+        "enunciado": "Usted es juez constitucional, ¿Cómo resolvería el caso presentado?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Rechazo liminar de la demanda"
+          },
+          {
+            "letra": "B",
+            "texto": "Improcedente"
+          },
+          {
+            "letra": "C",
+            "texto": "Fundada"
+          },
+          {
+            "letra": "D",
+            "texto": "Infundada"
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 29,
+        "enunciado": "¿Ante qué tipo de Amparo estamos?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Amparo subsidiario"
+          },
+          {
+            "letra": "B",
+            "texto": "Amparo residual"
+          },
+          {
+            "letra": "C",
+            "texto": "Amparo Político"
+          },
+          {
+            "letra": "D",
+            "texto": "Amparo contra leyes"
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 8109.6,
+        "audio_fin_segundos": 8305.1
+      },
+      {
+        "id": 30,
+        "enunciado": "¿Cuánto es el plazo de prescripción que ha tenido el demandado para presentar la demanda?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "60 días"
+          },
+          {
+            "letra": "B",
+            "texto": "30 días"
+          },
+          {
+            "letra": "C",
+            "texto": "90 días"
+          },
+          {
+            "letra": "D",
+            "texto": "Es imprescriptible"
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "keySlide": 44,
+      "transcript": "La pregunta número uno, doctores, cuando tenemos esto de aquí, ya saben, doctores, una de estas, tenemos que establecer siempre una metodología. Aquí, doctores, ¿cómo no va a ser esto? O sea, a ver, miren esta pregunta, ¿cómo no va a ser una pregunta compleja, doctores? ¿Cómo no va a ser una pregunta difícil? Entonces, ¿qué es lo que tenemos que hacer? Seguir una determinada metodología, doctores. Primer, saber qué cosa me piden. Me están pidiendo la incorrecta. Eso tenerlo claro. Doctores, ustedes me van a dar la razón. Va a haber casos en que tú respondes, tú conoces, pero era la incorrecta y marcaste la correcta, o viceversa. Entonces, doctores, primero, qué cosa es lo que me piden. Y anotar, me piden la incorrecta. Punto número uno. Punto número dos, doctores, es derecho constitucional penal. De acuerdo, recuerden ustedes, doctores, digo, pero si todavía no he leído. Sí, pero recuerden lo que nos da la práctica. Nos da una medida periférica. La A comienza con la prescripción, la B comienza con la prescripción, la C dice la prescripción, la D el tribunal distingue entre prescripción de la persecución penal. Entonces, es el tema de la prescripción. Y la prescripción, entonces, doctores, primero, ¿verdad? Estamos hablando de derecho constitucional penal. Si el derecho penal, doctores, busca sancionar aquella conducta antijurídica, el derecho constitucional busca todo aquello que pueda limitar esa capacidad del Estado. Por eso existe la prescripción. Porque no se puede estar investigando de una manera, doctores, ad infinitum. Establece. Entonces, obviamente, si yo lo veo desde el ámbito penal, señores, la prescripción me puede... Oye, pero prescripción genera impunidad. No. Tienes que ponerte del otro lado. Y en el otro lado, señores, hay una persecución que, señores, lo tiene un tiempo que definitivamente tenemos jueces dedicados, fiscales, doctores dedicados y que, sin embargo, las audiencias se dan muy lejanas en la fecha y los procesos siguen dando, por mucho buen trabajo que haya de parte de parte del juez, del fiscal. Pero, señores, ya eso es un tema del Estado y esta responsabilidad estatal de no dar todos los recursos no tiene por qué, doctores, recaer en la persona. Entonces, de nuevo, yo estoy, doctores, en la metodología. Lo primero, saber que me preguntan la incorrecta. O sea, va a haber tres verdaderas y una que es falsa. Cuando me preguntan la incorrecta, doctores, yo tengo que distinguir claramente por qué es falsa. Número dos, señores, es derecho constitucional penal, busca el equilibrio entre el fin estatal y los derechos fundamentales. Y me toca la prescripción, límite en el tiempo del poder punitivo. De tal manera yo ya ingreso no a leer con ojos de penalista, sino a leer con ojos de constitucionalista, porque es derecho constitucional penal y es una la prescripción. Recuerden ustedes que la prescripción, doctores, no es que no sea culpable. Simplemente, señores, pasó el tiempo. Estos son muy sabios en la justicia norteamericana. Una cosa es la declaración de inocencia, y otra es la declaración de no culpable. No es lo mismo. ¿De acuerdo? La inocencia te libera de cualquiera. El no culpable no. Simplemente, o sea, hay indicios, hay cosa, eh, todo. Y entonces aquí es donde viene el desarrollo. Vamos a pasar, doctores, a la lectura, y ahora sí, pero con esas premisas. No, doctores, por favor, ustedes están haciendo un esfuerzo enorme, un esfuerzo enorme, doctores, por estar acá los días sábados, los martes, los jueves, casi todos están los tres días de semana. ¿Correcto? Casi todos están los tres días de semana. Entonces, doctores, no puedes tú comenzar a leer uno por uno, porque eso lo van a hacer todos. ¿Se han dado cuenta, doctores? Hay 527 centros que te preparan para lo mismo. Salen, a veces, doctores, dictan magistrados. A veces salen los mismos magistrados invitando. Por ahí sale uno que se cree el Capitán Amelio. Señores, hay 527 preparando. Entonces, señores, a ver, vamos a enseñarles la afirmación, comienzan leyendo la A a la B. No, doctores. Tiene que haber otra metodología. Tiene que haber otra metodología, más inteligente, más efectiva. Yo con él. Me pide la incorrecta. Es derecho constitucional penal y me pide la prescripción, que siempre existe porque es promine. Ahora sí. Dice, la prescripción es una causa de extinción de la responsabilidad penal fundada en la acción del tiempo sobre los acontecimientos. ¿Se dan cuenta, doctores? ¿Cómo es que tú vas a determinar esta lectura del sello? O sea, basta que doctores una palabrita, una palabrita y te hace falsa toda. Entonces, tú tienes que leer de una manera, doctores, con mucha concentración y eso te desgasta. Hagamos una cosa más inteligente, doctores. Comencemos a leer por la que menos líneas tiene. Comencemos leyendo, comencemos leyendo, doctores, la que menos me va a cansar. En este caso, la letra C. De acuerdo, de acuerdo con lo establecido en la ley procesal, la prescripción es un medio para librarse de las consecuencias penales o civiles de una infracción. ¿Es eso, doctores? O una condena penal es por efecto del tiempo. Es para eso, es para librarse. Doctora, acá está la incorrecta. La incorrecta, doctores, es la letra C. Miren, doctores, porque me pide la incorrecta. Ahora, yo sé que no es fácil establecer esto, pero, doctores, ya luego podemos leer, pero ya sabiendo que tenemos, o sea, lo que leamos en la A, en la B, en la D, para que sea incorrecta, tiene que ser más escandaloso. O sea, ¿por qué existe la prescripción? Ah, para librarse de responsabilidad. No. Es que el transcurso es, señores, que la persecución del delito, la acción penal no puede hacerse ad infinitum. Ergo, tiene que haber un límite en el tiempo. Y acá no. Y, doctores, está claro. Por eso, doctores, miren entonces qué interesante, así es, doctor, qué interesante, doctores, poder realizar esto. Entonces, esa es la metodología. Repito, la idea cuál es, doctores? La idea es que te sobre tiempo. La idea es que al final te quedas, ajá, si la C significa casi lo mismo que las otras porque es falsa. Por eso, doctor, porque es casi lo mismo. No es lo mismo. No es lo mismo. Todo acá en la A, doctor Flores, en la B y en la D, fíjese, doctor, que me está hablando en términos jurídicos. A ver, la letra D. El tribunal distingue entre la prescripción de la persecución penal, refería a la prohibición de iniciar o continuar, y la prescripción de ejecución, que excluye la ejecución de una sanción penal, se ha transcurrido en plazo, realicé la cuenta, doctor, que es una, es, está todo ordenado y está todo, doctor, es diferencial, acá no, la prescripción es un medio para librarse de las consecuencias penales, no, no es eso, doctor, la prescripción tiene otra finalidad, aquí está, la prescripción es una causa de extinción de la responsabilidad penal, fundada en la acción del tiempo sobre el acontecimiento, eso es, no es para librarse. La prescripción, desde un punto de vista general, es la institución jurídica mediante el cuerpo del transcurso del tiempo. La persona adquiere derechos o se libera obligaciones, y desde la óptica penal es una causa de extinción de la responsabilidad criminal fundada en la acción. ¿Se da cuenta, doctor? Acá no, es un medio para librarse de las consecuencias. Ahí eso, doctor, la convierte en falsa. La uno, entonces, doctor, es la letra, la letra C. Bien.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 105.48,
+        "end": 619.64
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "keySlide": 44,
+      "transcript": "Pregunta número dos. Seguimos, doctores. Pregunta número dos. Vamos a ver acá. El presupuesto para la aplicación del principio de proporcionalidad. Será siempre. A ver, doctores, ¿no? El presupuesto para la aplicación del principio de proporcionalidad. Cuando tú aplicas eso, ¿cuál es el presupuesto? Y entonces, doctores, lo que, perdón, lo que yo tengo que hacer es esto. ¿Qué me dice el principio de proporcionalidad o de ponderación? ¿Qué es lo que me dice, doctores? Este es, mientras mayor es el sacrificio de un derecho fundamental o valor constitucional, más satisfacción debe lograrse respecto del otro en comparación. ¿Correcto, doctores? Para eso se establece. Doctores, cuando se establece el tema de la proporcionalidad es porque hay dos derechos o dos valores constitucionales o un derecho y un valor constitucional que de pronto no entra a los dos en un espacio. Yo tengo que privilegiar uno u otro. Entonces, doctores, ya no queda a mí me gusta, pero que me piache. Yo preferiría, no, Robert Alexy crea el test de proporcionalidad para reducir al mínimo la posibilidad de discrecionalidad. Está muy bien, están los dos y a mí me parece, no es como a ti te parece. Bien, entonces, doctores, efectivamente tiene que haber, primero, tiene que haber esto entre dos bienes jurídicos constitucionalmente relevantes. Ese es un primer presupuesto. Bienes jurídicos constitucionalmente relevantes. No es que, doctores, el test de proporcionalidad o el test de ponderación se aplique en cada momento. Siempre no. Correcto. Y, ojo, constitucionalmente relevantes. A ver, doctores, aquí en el alcalde preparamos, doctores, también, cuando viene el examen de la Junta Nacional de Justicia, preparamos en el estudio del caso, que, doctores, si ustedes visualizan, en el vídeo van a ver, doctores, que no es nada objetivo, que mientras a una persona a los 20 minutos exactos le cortan, a otro le dan 27, que mientras a uno le hacen preguntas incisivas, a otro prácticamente le sugieren la respuesta. ¿De acuerdo? Es una excelente etapa. Para mí, el aporte más importante de la Junta Nacional de Justicia es el estudio del caso. Me parece genial. Pero, doctores, la evaluación no son ni los mismos docentes ni son los mismos criterios. Y ahí toma un grado de subjetividad total. Un grado de subjetividad total. Eso es lo que mata, doctor. Y luego también, esa preparación del caso está a cargo de Anita. Y luego a mi cargo está la preparación para la entrevista. Y en la entrevista, por ejemplo, doctores, se me dice, a ver, dígame usted, cuénteme usted todo a esta pregunta, doctores, no me estoy saliendo del tema, sino que quiero aterrizar acá. Cuéntenme usted un problema, un dilema ético que haya tenido. Ah, sí, un dilema ético. Una vez yo estaba ahí y entonces vino y él, él, él lo recibía. El litigante me dijo este doctor, ¿qué puedo hacer por usted para que esto sea? Entonces, ¿cuál es el dilema ético ahí? Dilema ético, doctores, son entre dos cosas valiosas. Si tú tienes un dilema en que te ofrecen dinero para acelerar un caso y por otro lado está tu deber, ¿hay qué dilema ético hay, doctores? El dilema ético es entre dos cosas valiosas. Ese es el dilema ético. Fíjense, ¿saben qué? A mí me ofrecieron llevarme, soy aquí juez superior y me dijeron que por mis resoluciones, todo ello, me iban a llevar de juez supremo provisional. Pero por otro lado, yo había preparado durante seis meses para tener un equipo, para reunirnos, para tener allí el despacho en mi distrito judicial del interior del país. Entonces, ¿dónde? ¿Me voy acá? ¿Dejo esto que he iniciado, que es una cultura de trabajo por lo cual estamos al día, o me voy a la Corte Suprema donde también me dicen que tengo la capacidad? Ese es un dilema ético entre dos cosas valiosas. Doctores, el test de proporcionalidad tiene que ser dos bienes jurídicos constitucionalmente relevantes. Tienen que ser dos derechos fundamentales o un derecho fundamental y un valor constitucional. Allí es donde viene recién la ponderación. ¿Y para qué, doctores? Para reducir el margen de discrecionalidad. Para reducir el margen de discrecionalidad. A ver, doctores. Sabiendo esto, ¿qué tenemos? La necesidad de establecer los límites internos de un derecho. Nada tiene que ver esto. La aplicación de medidas estatales. Nada tiene que ver esto. Más de una es correcta. No puede ser. ¿Por qué? ¿Para qué? La A nada tiene que ver. La C nada tiene que ver. Y solamente me queda la B. La respuesta es la B. Pero, doctores, salvo que te falte tiempo, vamos a leer la letra B. la presencia de dos principios constitucionales en conflicto y una decisión que afecta a alguno de los dos principios o bienes constitucionales. Y ahí está. No importa. Sacrifica. Si con ese sacrificio vas a obtener el mayor. Cuando se dio el terremoto de Pisco, señores de Ica, restringieron la libertad de tránsito. Aquí teníamos a un practicante que tenía a toda su familia en Ica como locos. Como locos salieron, y luego me decía el doctor Guido, me dice, no me dejan pasar. Señores, ¿por qué? Porque había personas muertas, el cadáver, había el derecho a la salud pública. Un valor constitucional contra tu libertad de tránsito. Allí es donde viene, doctores, la ponderación. Bien, ¿qué, doctores, en el profa? Ponderación total. Pregunta, doctores, de manera permanente. Bien. Continuamos entonces, doctores. Vamos a ver. ¿Los límites internos de un derecho, doctores, me dan? No es que haya límites internos. Es una, es, doctora, una, una, una propuesta inventada. No es que haya límites internos y límites externos. No. Lo que hay, doctora, lo que hay, hay un derecho, ¿no?, límites internos, o sea, al interior del derecho. No. Lo que hay, doctora, son límites intrínsecos y límites externos. Los límites intrínsecos vienen con el propio derecho y los límites extrínsecos son los que señala la ley, ¿de acuerdo? Cuando la ley me dice, oye, mira, ¿sabes qué? No puedes tú, tú eres extranjero, no puedes tener propiedades a menos de 50 kilómetros de la frontera, ese es un límite extrínseco, porque me lo dice la ley. Pero también el derecho de propiedad tiene un límite intrínseco. Que es que mi propiedad yo la tengo que administrar con responsabilidad, no porque sea mío, lo voy a dejar que se destruya, no, no, no, no, no es ilimitado. Entonces ahí a eso se refiere. Bien. Seguimos, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 618.93,
+        "end": 1102.46
+      },
+      "pdfNote": "TEMAS GENERALES",
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "keySlide": 44,
+      "transcript": "Pregunta número tres. Seguimos con el test de proporcionalidad, ¿de acuerdo? Esto, doctores, tenemos que llegar a dominarlo. Seguimos con el test de proporcionalidad, me dice relacione correctamente, ¿ya? Entonces, doctores, tiene idoneidad, necesidad y proporcionalidad, ese es el orden. Primero tengo que ver si la medida es idónea, segundo, si la medida es necesaria y tercero, si la medida es proporcional, ¿ya? Entonces tiene que ver, doctores, con esa característica. Entonces, ¿aquí qué es lo que se da, doctores? Aquí yo tengo que ver cuál de ellas, ¿cuál de ellas, doctora, es la que va a cuadrar? ¿Cuál de ellas es la que va a ser? ¿Correcto? Entonces, doctores, ¿qué va? ¿Cuál hemos marcado allí, doctores? Doctores, aquí es cada oveja con su pareja. Uno con A, dos con B y tres con C. Acá la respuesta, doctores, es la letra D. Vamos a analizarla, vamos a analizarla. Idoneidad u adecuación. Toda injerencia en los derechos fundamentales debe ser apto o capaz para fomentar un objetivo constitucionalmente legítimo. En otros términos, este subprincipio supone la legitimidad constitucional del objetivo y la suficiencia de la medida utilizada. ¿Correcto, doctores? Ya, fíjense cómo la terminología, en la teoría del derecho no es la adecuada, no es la mejor terminología, y eso también tiene que ver. Si ustedes revisan el artículo 18 del Código Procesal Constitucional habla de la medida cautelar, la medida cautelar y la suspensión del acto lesivo. No tiene sentido, no tiene sentido, porque, doctores, en un amparo no debe haber medida cautelar. La medida cautelar, es asegurativa. Me quedo con tu auto, me quedo con tu auto hasta que termine el proceso y cuando diga que tú eres el deudor y me diga no tengo con qué pagarte, entonces yo me cobro con el auto. Esa es la medida cautelar. Lo que se pide en un amparo es una sentencia anticipada. Si hay un profesor, un magistrado, un ex magistrado del Tribunal Constitucional, que luego por un tema de plagio fue suspendido como profesor en la universidad, entonces plantea su demanda de amparo y plantea una medida cautelar. Oigan, ahora que ya no soy magistrado, el único medio de vida que tengo en mi cátedra universitaria, ¿pretendo la medida cautelar para qué? Para seguir dictando. No está asegurando nada. Eso nada tiene que ver con asegurar la futura sentencia. Lo que está pidiendo, oye, lo que me vas a dictar cuando salga la sentencia, díctamelo ahora, porque es urgente. Entonces, doctores, es una sentencia anticipada. Por eso el 18, ¿no? La medida cautelar, la suspensión del acto adhesivo, no. Entonces, doctores, la redacción a veces tiene mucho que ver. Y cuando sean preguntas de teoría del derecho, de argumentación jurídica, doctores, la redacción va a ser, Guido, no me salió, no he entendido a uno, sigue con la otra. No es que la uno tenga que encontrarle, no, vamos con la dos. Para que una injerencia en los derechos fundamentales sea necesaria, ya está, doctores, no debe existir ningún otro tipo de medio alternativo. Esta está más clara, la última. Para que la injerencia de los derechos fundamentales sea legítima, el grado de realización del objetivo debe ser por lo menos equivalente o proporcional al grado de afectación del derecho. La proporcionalidad propiamente dicha. Esto de acá, doctores, esto de acá es para todo lo que es proporcionalidad. Mientras mayor es el sacrificio de un derecho fundamental o valor constitucional, más satisfacción debe lograrse. Así se define. Y claro, si luego se vuelve a repetir como un subprincipio idoneidad, necesidad, proporcionalidad, esta pasa acá. Bien, doctores. Ir para eso, ir para eso. Seguimos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1101.92,
+        "end": 1384.06
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "keySlide": 44,
+      "transcript": "Pregunta número cuatro. Pregunta número cuatro. Señale la figura que no está regulada en el orden constitucional peruano. Algunas veces, doctores, me dicen, oye Guido, mira, la pregunta es codiguera. No, me parece que no. Me parece, doctores, que la pregunta no es codiguera. Cuidado, doctores, porque no es una pregunta que yo lo tengo que saber. No, no, no, no. Me parece, doctores, que yo debo de conocer qué instituciones están, me dicen, no está regulada en el orden jurídico peruano. Y, doctores, tiene una novedad. Miren, la letra D. Más de una no está regulada en el constitucional. Doctores, cambia la figura. Cambia la figura. Totalmente. Porque quiere decir que pueden haber dos o hasta tres respuestas. Tú apenas encuentres dos, las demás no te interesa. Porque si hice más de una, puede ser dos o puede ser tres. Si tú encontraste dos, marca la letra D. Doctores, no nos piden el porqué. Nos piden que en esa cartulina que te dan con circulitos, ahí con tu lápiz mongol, número dos, ¿ah? Tu lápiz mongol, algunas doctoras se acuerdan de su ex, ahí con tu lápiz mongol, ahí marques exactamente lo que corresponde. Nada más. No el porqué. Que tú, por seguridad, lo ha perfecto. Pero si tienes el tiempo. A ver, la inconstitucionalidad por misión no lo tenemos, doctores. Por eso es que los magistrados del Tribunal Constitucional, la Constitución, te dice cinco años y se quedan ocho. El defensor del pueblo cinco años, señores. Walter Gutiérrez se quedó seis. Y después estaba la Junta. Esa es la inconstitucionalidad por omisión. El artículo 149 de la Constitución regula la justicia comunal en la forma como señala la ley. Hasta ahora no hay ley. Esa es inconstitucionalidad por omisión. No la tenemos. No la tenemos. La revocatoria y remoción de autoridad. Uy, Guido, ahí sí me agarraste. Déjala. Déjala. Sigue. ¿Qué te vas a quedar? Tienes que comenzar con las que salen así. Tienes que saber dar un examen. Tercero, las funciones del vicepresidente de la República. Eso no está, doctores. El vicepresidente, doctores, recuerden, los vicepresidentes no existen en el ordenamiento jurídico, no existen en el escalafón estatal. Yo recuerdo, doctores, en el año 2006. ¿Cuánto tiempo había pasado? 2006. Había terminado el gobierno de Toledo. Y había un vicepresidente, Raúl Díez Canseco, que renunció por un tema penoso. Y luego el otro vicepresidente era este empresario David Weisman. Y él sale de Toledo y él concede una entrevista quejándose. Y diciendo, Alejandro nunca siquiera me dio una oficina. Bueno señor, se le va a perdonar porque usted es ingeniero, pero el vicepresidente no tiene oficina, el vicepresidente no tiene auto, el vicepresidente no tiene sueldo, los vicepresidentes solamente están para dar equilibrio a la plancha presidencial, solamente para eso. Alan García candidateó a los 35 años, su primer vicepresidente era Luis Alberto Sánchez, para aquellos que decían que era demasiado joven. A Lourdes Flores se le acusaba de ser la candidata de los ricos. Llevó como segundo vicepresidente a un líder sindical como Risco. Esa es la vicepresidenta. El dueño de Perú Libre no podía candidatear porque estaba siendo procesado por el gobierno regional de Junín. Entonces, señores, fue Castillo y Serrón fue como vicepresidente. Para eso sirven las vicepresidencias. No reciben sueldo. Por eso siempre vas a ver que los vicepresidentes, uno es congresista y el otro es ministro. Siempre, para que puedan recibir un sueldo. Si no, doctores, no aparecen. Por lo tanto, no está en la FUNO, no tiene función de ser vicepresidente. Por lo tanto, doctores, Guido, pero a la vez no me recuerdo, no es necesario. No tenemos ni inconstitucionalidad por omisión, ni función de la vicepresidencia. La respuesta es la letra D. Y pasas a la siguiente. Ahora sí, como estamos preparándonos, doctores, como estamos preparándonos, dice la revocatoria y remoción de autoridades. Sí, doctores, sí está regular. Sí está regular. Está en los derechos de participación ciudadana. Pero, repito, irrelevante para contestar la pregunta.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1384.06,
+        "end": 1714.2
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "keySlide": 44,
+      "transcript": "Bien. Pregunta número cinco ahora. Ajá. Miren, doctores. Miren, esta sí es una pregunta muy difícil. Así que se han sacado puntaje bajo, doctores, no interesa. Muy difícil. Porque no te dan, muchas veces no te dan todos los datos, todos los datos que debieran, que debieran dar. No, no te los dan. A ver, doctores. El canon interpretativo que le permite al Tribunal Constitucional realizar legítimamente el control de las resoluciones judiciales ordinarias está compuesta por, ojo, doctores, no me piden el orden. Cuidado. Ahí yo ya tengo una ventaja. Me piden, no es que si es el orden fuera 3-2-1, 2-3-1, 1-2-3, no. Me piden cuál de ellos es. Y, doctores, para un control de las resoluciones judiciales siempre, examen de suficiencia, examen de coherencia y examen de razonabilidad. Examen de suficiencia. ¿Se ha vulnerado un derecho fundamental de manera tan grave en el proceso originario que vale la pena revisarlo mediante un amparo? Sí. Listo. Examen de coherencia, Examen de coherencia. Ese derecho fundamental que se le ha vulnerado de manera grave tiene que ver directamente con la sentencia, o sea, la vulneración de ese derecho se relaciona, es coherente con la sentencia, cosa que si no se hubiera vulnerado, la sentencia hubiera sido otra. Sí, pasa. Y por último, la razonabilidad. Te han vulnerado un derecho fundamental. El derecho fundamental tiene que ver con la decisión y el perjuicio que te han causado. ¿Hasta dónde cortan? Hasta la segunda instancia, hasta la primera instancia, hasta que parta. Razonabilidad. Por lo tanto, doctores, todas. Esos son los criterios que se tienen en cuenta. Recuerden eso, doctores, por favor. Recuerden eso muy bien. Recuerden eso muy bien, doctores. Cuando hay un amparo, cuando hay un habeas corpus contra resoluciones judiciales, examen de suficiencia. Tiene que haber una vulneración ostensible, nítida, clara. Oye, mira, la verdad, Guido, tiene, este, su polo es azul noche. Azul noche. Negro, totalmente, no, no es azul noche, porque sí, en realidad, yo me pongo acá y... No, no, eso no te lo reciben, se prefiere la cosa juzgada, para que te reciban tiene que haber una violación, una violación grande, examen de suficiencia. Dos, habiendo la violación, pero si la violación no tiene que ver con el resultado, tampoco lo revisan. Y por último, hay una violación grave, tiene que ver con el resultado. El principio de minimalismo, cuando para cortar el proceso, para declarar la nulidad, siempre es lo menos posible, lo menos posible. Por ello, recuerden siempre, doctores, la revisión constitucional de las resoluciones judiciales. Cuando hablamos, doctores, cuando hablamos de esta revisión constitucional de las resoluciones judiciales, miren, doctores, primero, que no en todos los países hay doctores amparo contra las resoluciones judiciales. No. Hay en el Perú. ¿Por qué hay en el Perú? Porque el Perú ha abrazado la tesis amplia de la protección de los derechos fundamentales. ¿De acuerdo? No hay doctores, no hay otro país como el Perú que proteja todo. Absolutamente todo. El amparo normalmente es contra la Administración Pública. Normalmente protege contratos del Ejecutivo. De todo tipo de gobierno. Gobierno central, gobierno regional, gobierno local. La Administración Pública. No. Aquí también hay amparo contra leyes. Guido, pero si tenemos un proceso de inconstitucionalidad. Sí, pero el proceso de inconstitucionalidad es por la ley en abstracto. El amparo contra leyes es porque te vulnera a ti, en concreto. Hay amparo contra la ley. Hay amparo contra resoluciones judiciales. Esto no le gusta mucho. A primera hora, doctores, tenía una consulta aquí en el estudio, a las 8 de la mañana. Primera hora, primerísima hora, en la cual, doctores, viene y hay un juez constitucional del interior del país que declaró fundado un habeas corpus contra resolución de judiciales. Doctores, se le han ido con todo, no solamente el juez, sino también la sala. ¿Por qué? Si es un criterio jurisdiccional. Entonces, doctor, cuando venía a explicarlo, porque ya está ya el caso para llegar al Consejo Ejecutivo del Poder Judicial, y ahí es donde se tiene que hacer, doctores, la defensa. Sí, pero la de acá me tiene bronca, el de acá, y es que su esposa de este, el que es el juez, y su esposa es abogada, o aquel juez es... Oigan, doctores, ahí uno se da cuenta que está mal el diseño, está mal el dibujo, doctores, está mal el dibujo. Han colocado al increíble Hall en Disney. Está mal. Revisión de resoluciones constitucionales. Esto lo tiene que ver directamente el Tribunal Constitucional, por eso en vez de siete que sean nueve. Dos salas de tres para ver lo que están viendo y una nueva sala de tres que vea solamente contra resoluciones judiciales. Normalmente, doctores, el juez no va a resolver contra el colega, contra el que está al lado en la oficina. No va a resolver contra la sala, esa sala donde a veces el presidente le dice, oye, mira, sube, sube, sube, provisionalmente eres superior. Y en el Perú procede. Esto no procede en otros países por todas esas vicisitudes que les digo, doctores. Entonces tenemos acá la tesis amplia. Acá se pueden cuestionar vía amparo todos actos de autoridad en ejercicio. Pero hay que saber, hay que conocer, ¿no? Y protegen todos los derechos fundamentales. Y en el caso del amparo y el habeas corpus contra la resolución judicial, doctores, son procesos residuales. ¿Por qué residual? ¿Por qué el nombre, doctores, por qué el nombre residual? Porque lo último que le queda a un ciudadano, el último residuo que le queda para la protección de sus derechos, viene a ser ese tema. Bien, entonces, doctores, han derrotado, para que proceda el amparo contra resoluciones judiciales, han derrotado a la cosa juzgada y han derrotado a la naturaleza urgente del amparo. Un amparo contra resoluciones judiciales no va a ser rápido, doctores. Hay que revisar todo un proceso. Y acá está mal escrito, doctores, acá hay una X, hay una X. Esta es excepcionalísima. O sea, doctores, la revisión constitucional de resolución es excepcionalísima. Por eso es que te exigen estas tres cosas. La suficiencia, que la vulneración sea evidente. La coherencia, que esa vulneración tenga que ver con que la sentencia te haya sido desfavorable. Y la razonabilidad, aquí uno de los doctores me dice, la razonabilidad, ¿cómo no, doctor? La razonabilidad tiene que ver hasta dónde anulo el anterior proceso. No es que lo declaro nulo. No es que lo declaro nulo y que vuelva a comenzar de la demanda. No. Por eso se tiene que ser razonable el declarar anulidad. ¿Hasta dónde? ¿Hasta qué etapa? Hay que tratar de salvar lo más que se pueda. Esa es la razonabilidad. Bien. Doctores, continuamos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1713.61,
+        "end": 2230.84
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "keySlide": 44,
+      "transcript": "Pregunta número 6. Miren. Ya sabemos qué hacemos, doctores, con este tipo de preguntas. Y ya sabemos, cuando es una pregunta de mucho texto me voy primero a las alternativas. Segundo, como tengo una mirada panorámica, señores, veo que acá falta. O sea, acá hay que completar. Me dice técnica D, técnica de libre determinación, técnica de ius movendia ambulante, técnica de razonamiento jurídico, técnica de ponderación. ¿Doctores, hay técnica de libre, hay técnica de libre determinación? Eso no, eso no es una técnica. ¿Hay técnica ius movendia ambulante? Es decir, la capacidad que yo tengo para transitar por el territorio nacional, ¿hay eso? Técnica del razonamiento jurídico, puede ser, aunque es muy general. Y técnica de la ponderación, que entra, la puede ser. Se dan cuenta, sin leer, doctores. Sin leer. Eso es lo que hay que buscar, doctores. Eso es lo que nos hace más efectivos. Hacía muchos años, 20 por lo menos, Sinedine Zidane, el notable futbolista francés, hizo derecho de autor sobre sobre lo que viene a ser el control orientado. Es decir, no solamente le daban un pelotazo, y no solamente paraba la pelota, sino que al momento de parar ya sacaba una ventaja sobre el rival que lo estaba marcando. Dos cosas en una. El jugador normal que hace, para la pelota y mientras el otro lo viene a marcar tiene que girar, no. Él desde el momento que ya, en vez de pararla, señores, ya la ponía en un lugar que se sacaba. El control orientado. Eso es lo que tú tienes que hacer acá. Sacarte alternativas. Ahora sí, tengo entre razonamiento jurídico y ponderación. Ahora sí voy a leer. Teniendo en cuenta, doctores, que aquí está donde dice una técnica de y esa oración comienza en la cuarta línea. Se trata de vincular el derecho reconocido. Por lo tanto, todo lo primero, doctores, es distracción. Mire, doctores, comencemos. Se trata de vincular el derecho reconocido, en este caso la libertad de tránsito, con otros derechos o bienes constitucionalmente relevantes, a fin de poder determinar, dentro de una técnica, cuál de todos ellos es técnica de ponderación. Claro, como dice Libertad de Tránsito, hay gente que pone Yusmo Bendi y al volante. No. Libre determinación, no. Técnica de razonamiento, no, esto es preciso. La ponderación es parte del razonamiento jurídico. Preciso. Entonces se trata de vincular un derecho reconocido,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2230.84,
+        "end": 2441.71
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "keySlide": 44
+    },
+    "8": {
+      "keySlide": 44
+    },
+    "9": {
+      "keySlide": 44,
+      "transcript": "la libertad de tránsito con otros derechos. ¿Qué tengo que hacer? Ponderar. Tengo que ponderar. Y ahí será. Ahora, doctores, se dan cuenta que hemos empezado de... ¿Qué hacían leyendo desde el comienzo? El Tribunal Constitucional ha explicado que las restricciones implícitas, a diferencia de las explícitas, resultan mucho más complejas en cuanto a su delimitación, aunque no por ello inexistentes o carentes de base constitucional. ¿Para qué me sirve Efecto de la Respuesta? Suena feo. Utilitarismo. Suena feo. Pero, doctores, es lo que se tiene que hacer acá. Porque no es feo. Suena feo, pero es inteligente. Este es el desarrollo. Bien. Entonces, doctores, esa técnica vamos. Esa técnica vamos. Bien, siguiente, doctores, pregunta número, pregunta número siete. A ver, doctores, la pregunta número siete. Otra vez tengo que completar. Gracias, Lucho. Lucho acaba de mandarme, doctores, los resultados. Terminando,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2441.56,
+        "end": 2515.2
+      }
+    },
+    "10": {
+      "keySlide": 44,
+      "transcript": "información importante. Si la incorrecta es la letra C, si la incorrecta, doctores, miren la cantidad de datos que sigan, porque los demás son correctas. Los derechos fundamentales cuya configuración requiera de la asistencia de ley no carecen de un contenido per se inmediatamente exigible a los poderes públicos. No, primero se tienen que regular. En tales supuestos, la ley se convierte en un requisito sine qua non",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4127.44,
+        "end": 4158.66
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 44
+    },
+    "12": {
+      "keySlide": 44
+    },
+    "13": {
+      "keySlide": 44
+    },
+    "14": {
+      "keySlide": 44
+    },
+    "15": {
+      "keySlide": 44,
+      "transcript": "doctores, la pregunta número quince, ¿les parece? A la mitad vemos los resultados. A ver, doctores, ¿reforma constitucional? Pero observen, ¿el? ¿el reforma constitucional? ¿el plebiscito sí? ¿el mutación constitucional? ¿el reforma constitucional, el mutación? No, imposible. Por lo tanto, se va reforma y se va mutación constitucional. El plebiscito o el referéndum, listo. En guam, doctores, solamente con la concordancia. Ahora bien, plebiscito y referéndum, doctores, plebiscito y referéndum, son dos instituciones de la democracia directa. Nosotros lo que tenemos mayormente es democracia indirecta. Elegimos a nuestros representantes, ¿correcto? Elegimos, doctores, a nuestro presidente, en este caso nuestra presidente, y elegimos a nuestro congreso. Ellos nos representan. Nosotros los hemos elegido, ¿correcto? Nosotros los hemos elegido. Y ya en la democracia directa, cuando tú no eliges, tú mismo decides que viene a ser el plebiscito y el referéndum. Entonces, doctores, me parece que acá puede haber este tema relacionado, doctores, a... Fíjense cómo, cuánta teoría necesito. Vamos a ver primero, vamos a ver primero, ya he eliminado, vuelvo en esto, no, vuelvo en esto, porque, doctores, atención. Atención, doctores, miren acá, miren acá, pregunta 7, yo ya me desmarqué y solamente me queda entre el plebiscito y referéndum, solamente me queda acá, pero, doctores, como estamos acá estudiando, como estamos aquí estudiando, doctores, hay que saber qué cosa hay, en el examen no, en el examen, en el examen ya me olvidé de eso y pasé. Por favor, muchas gracias. Y pasé a la siguiente pregunta. Ya, vamos a hacer, estamos en el examen, nos interesa el plebiscito de referéndum, ya después volvemos, entonces el plebiscito de referéndum está acá, doctores, mecanismos de democracia, la indirecta, que es la indirecta simple e indirecta derivada, ¿cuál es la indirecta simple? Eliges al presidente, ¿cuál es la indirecta simple? Eliges al congresista. Y la indirecta derivada es cuando eligen los que tú elegiste. Tú elegiste al Congreso elige a los magistrados del Tribunal Constitucional. Indirecta derivada. Mira, claro. Con lo cual, doctores, con lo cual, ustedes, yo sé, ustedes me dirán, Guido, estás sangrando por la herida. Guido, es una posición muy personal y yo los entiendo, doctores, yo los entiendo. Es más, los comprendo. No estoy acá para debatir, no estoy acá para eso, doctores. Pero, por ejemplo, la Constitución dice que la justicia nace del pueblo. Por lo tanto, doctores, los jueces tienen que ser elegidos, más que los fiscales. Fiscal finalmente es una parte procesal, pero los jueces tienen que ser elegidos. No pueden ser elegidos de manera directa, tienen que ser elegidos de manera indirecta. Por eso es que elegían señores de diferentes... ahora no, ahora eligen personas. El presidente del Poder Judicial, él o la fiscal de la nación, el defensor, etcétera, etcétera, etcétera. Eligen a quienes van a elegir. Y doctores, ahí no está representada la población. Se dan cuenta. La justicia emana del pueblo. ¿Por qué? Porque los jueces van a ser, no de manera directa, como en Bolivia, como en México, que quieren que... No, no, no, no, sino que algunos que representen a toda la sociedad lo elijan. Pero bueno, doctores, es lo que se ha determinado y es lo que hay. Entonces, indirecta simple, indirecta derivada, el defensor del pueblo, el tribunal constitucional, el Contralor General de la República. Esto es lo que tenemos, democracia indirecta. Y hay la democracia directa. Ya no elegimos a ningún representante, doctores. No elegimos a ningún representante, nosotros mismos tomamos la decisión. Y aquí viene, plebiscito, referéndum, remoción, revocación. Muy bien, entonces, doctores, ¿qué tengo acá? El plebiscito es una consulta popular, se consulta a la ciudadanía sobre un tema del Poder Ejecutivo. En cambio, el referéndum se consulta a la ciudadanía por un tema del Poder Legislativo. Por eso el plebiscito, como es una consulta al Ejecutivo, el plebiscito, doctores, está ligado a las dictaduras. En cambio, el referéndum no. El referéndum está ligado a las democracias. Tanto así, doctores, que nuestra Constitución no dice plebiscito, dice referéndum. ¿Bien, doctores? ¿De acuerdo? Esa es la diferencia. Nunca vas a encontrar, salvo que te pregunten por la definición, pero nunca vas a encontrar una institución en la democracia que se llame plebiscito. No, se va a llamar referéndum. Y luego viene la remoción y la revocación. La remoción, doctores, la remoción viene a ser, doctores, el apartamiento del cargo. Queda removido del cargo. Correcto. Pero luego otro que está dentro del mismo asume. La revocación no. La revocación es que a todos se les revoque el poder. Pero esto solamente es a nivel de autoridades locales. El previsito del referéndum es a nivel nacional. La remoción y la revocación es a nivel local. Esos son mecanismos de democracia directa que, doctores, son los mecanismos excepcionales. Son los mecanismos excepcionales. Bien, entonces, doctores, vamos a la pregunta. ¿Qué me dicen? Aquí está. ¿Qué me dicen? Él ha sido incorporado en el artículo 2.17 de la Carta Fundamental, que reconoce los derechos de participación en forma individual o asociada en la vida política, económica y cultural de la Nación. Dicho artículo prescribe también que los ciudadanos tienen, conforme a ley, los derechos de elección, remoción y revocación de autoridades a iniciativa legislativa y de referéndum. Bueno, señores, no hay en la Constitución Previsito la respuesta de referéndum. La número 7, doctores, la letra D. Bien, ahora. Pero había también, doctores, reforma y mutación. En el examen no nos interesa para nada. De acuerdo, doctores, tú ya pasaste a la siguiente pregunta. Tienes que ganar tiempo. Ajá, así es, doctor, así es, doctor Juan Iván, ¿no? Y eso, doctores, que nos hayamos equivocado acá, fantástico, doctores, al contrario, el objetivo es otro. Muy bien. Y esto ingresa en las llamadas modificaciones constitucionales. Doctores, en las modificaciones constitucionales tenemos la enmienda, la reforma y la mutación. Eso es lo que indica la doctrina. Pero ahora, doctores, en las modificaciones constitucionales, la Constitución regula sólo la reforma en el Perú. Sin embargo, la enmienda y la reforma son casi iguales. Las da el Congreso y está regulada en los textos constitucionales. La diferencia es en el grado de modificación. Cuando la Constitución se modifica de una pequeña manera, solamente mínimamente, a eso se llama enmienda. Que de 120 pasen a 130 congresistas, eso es enmienda. Que a las comunidades campesinas y nativas ahora se le agregue el pueblo afroperuano, eso es enmienda. En cambio, la reforma es una modificación grande, es una modificación grave. Que de un parlamento unicameral se pase a un parlamento bicameral, esa es una reforma. Sin embargo, doctores, si nosotros tenemos la reforma, si la reforma puede hacer un cambio grande, si la reforma puede hacer un cambio grave, señores, el que puede lo más puede lo menos. Por lo tanto, la reforma también comprende a la enmienda. La enmienda en el Perú está dentro de la reforma. Acá tenemos la reforma y tú puedes hacer un cambio leve, la enmienda, o puede ser un cambio grave, la reforma. Y la otra es la mutación constitucional. La mutación constitucional, mientras en la enmienda y en la reforma. Mientras en la enmienda y en la reforma. Son cambios que tú los notas en el texto. Le añades, le quitas. En la mutación el texto permanece intacto. El texto permanece intacto. Y lo que se va a modificar es solamente la interpretación. Si el artículo cuarto te dice, el Estado protege la familia y promueve el matrimonio, y por lo que está en la opinión consultiva 24 del año 2017, se acepta el matrimonio, no es contra la Convención, el matrimonio entre personas de la misma orientación sexual, matrimonio igualitario, como quieran llamarlo, doctores, no va a ser necesaria reformar la Constitución. La Constitución va a seguir diciendo el Estado protege a la familia y promueve el matrimonio. Pero ahora, al momento de interpretar matrimonio, se va a comprender matrimonio igualitario. Esa es la mutación. ¿Quién la hace? El supremo intérprete de la Constitución. Y no está regular. La hace el supremo intérprete de la Constitución y no está regular. Bien, doctores, entonces ya tenemos. Y, doctores, ¿por qué hay estas modificaciones? Porque hay un cambio, doctores. Una cosa es la ideología de quienes, doctores, hicieron la Constitución y luego pasan los años y quienes hicieron la Constitución es el Poder Constituyente. Correcto. Y el Poder Constituyente luego desaparece. Correcto. Luego desaparece. Luego desaparece. Bien, doctores, luego desaparece. Y queda el Congreso, que va a tener, bajo ciertas características, va a poder reformar. Pero ese Congreso, doctores, no guarda lo mismo que el Poder Constituyente. El año pasado, doctores, el año 2024, en el mes de marzo, se hizo la reforma más grande de la Constitución peruana. Se modificaron 53 artículos. Más de la cuarta parte de la Constitución se modificó. Se creó, señores, que el Parlamento era bicameral. Señores, en el año 93, una de las razones por las cuales se cierra el Congreso, una de las razones del golpe de Estado, fue justamente el Parlamento bicameral. Y lo que convenía era el unicameral. Treinta años después, se cambia. El mismo partido político, con otro nombre, pero las mismas personas del partido político que señores dijo que la bicameralidad era negativa y que había que hacer un Parlamento unicameral, es el mismo partido político. ¿Se llama Cambio 90 o se llama Fuerza Popular? Señores, no. Ahora volvemos a la bicameralidad. ¿Por qué? Porque veníamos de una reforma constitucional en la cual está prohibida la reelección de congresistas. Entonces, para que no se note, oye, dan marcha atrás para hacer reelectos, ahora establecen el Parlamento bicameral. Y claro, está prohibida la reelección de congresistas, pero ya no son congresistas, ahora son diputados y senadores, entonces pueden volver a postular. Doctores, cada uno lo hace según su interés. Y doctores, yo veo que de alguna forma hay un escándalo, ¿no? Doctores, cuando ya son cosas que definitivamente salen de un estándar, seguro que son cuestionables. Pero doctores, siempre ha sido así. O sea, siempre se busca, doctores, alguna conveniencia. O se ve desde el punto de vista. Por eso, doctores, yo quería traerles estas dos imágenes, ¿no? El que aparece a la izquierda es Fernando Palomo, una de las voces más autorizadas, la voz más reconocida sobre narración de los partidos de la Champions, de los partidos del torneo de clubes de Europa. Y fue despedido de ESPN hace ya algunos meses. El que aparece al otro lado, al lado derecho, es Julio Maldonado, más conocido como Maldini, el youtuber más exitoso en fútbol. Y él trabaja para Movistar. Y señores, cuando cambia el formato de la Champions, es decir, ya no se va a hacer por grupos, cambia el formato, señores, él, que había sido despedido de ESPN, está en contra del cambio de formato, porque la entidad que lo había despedido es una entidad auspiciadora. Y Maldini está a favor, porque Movistar también es una entidad auspiciadora. Cada uno, doctores, lo ve desde su punto de vista. Cada uno lo ve desde su punto de vista. Ese es el desarrollo que se valora. Miren, doctores, qué característica tan particular. Por eso es que se dan las reformas. Por eso es que se dan las mutaciones. Y, doctores, evidentemente, la elección. Hay mecanismos. ¿Qué quiere decir, doctores? Que fue algo equívoco cuando esto se establece, un equívoco. Bien, entonces, doctores, nuevamente la pregunta número siete, la respuesta, doctores, es la letra D, el referéndum. Hay una pregunta sobre la número uno, la prescripción, al final, doctora, para no estar regresando. Sí, al final, doctora, vemos ahí su inquietud, con el mayor gusto. Pregunta número ocho, a ver doctores, pregunta número ocho, interesante también, señale el conjunto de derechos fundamentales que aparecen expresamente en el artículo segundo de la Constitución Política. Doctores, ¿saben por qué la pregunta es interesante? Porque el artículo segundo es el artículo más extenso de la Constitución, es el más largo de la Constitución. Hace una verdadera lista, una verdadera lista, doctores, de derechos fundamentales. Te preguntan cuáles no están ahí. Nuevamente, ¿verdad? Alguien puede decir, Guido, hay que saberse la Constitución. No, doctores, no es así. La Constitución peruana tiene un enorme error en la redacción. A los primeros derechos, a los que aparecen en el artículo número dos, se llaman los derechos civiles y políticos. Y dice derechos fundamentales, o sea, debió tener todos allí. Y no solamente están los derechos civiles y políticos. Derecho a la vida, derecho a la igualdad, derecho a la libertad, etcétera. Y luego, otros derechos fundamentales, doctores, están por toda la Constitución. Eso es lo que tenemos que recordar. Por ejemplo, doctor, el derecho a la salud, a la pensión, al trabajo, ese derecho, los derechos económicos, sociales, culturales, DESCA, derechos económicos, sociales, culturales y ambientales, están por otro lado, no están en el artículo segundo. También pertenecen al DESCA la educación, También pertenecen al DESCA la educación, acceso a la función pública, protección al consumidor, está en otro lado, no está en el artículo 2º. Y también, doctores, lo que es tutela jurisdiccional, debido, proceso, eso está en el 139 de la Constitución. Son garantías de la administración de justicia. Doctores, ninguno corresponde al artículo segundo. De nuevo, doctores, ¿por qué la pregunta? La pregunta es, doctores, la pregunta es, doctores, porque el artículo segundo, el artículo segundo, doctores, es el artículo más largo de la Constitución y tiene el tema de los derechos fundamentales. Una lista de derechos fundamentales, pero no todos. Por ejemplo, los derechos laborales están entre el artículo 22 y el artículo 29. Por ejemplo, el debido proceso, la cosa, eso está en el artículo 139. Ninguno corresponde al artículo segundo. Me dice un doctor que no se entendió la diferencia entre plebiscito y referéndum. ¿Plebiscito y referéndum qué tienen en común, doctor? Le preguntan a la ciudadanía. Es una consulta al pueblo, pero en el plebiscito la consulta la hace el Poder Ejecutivo, el gobernante, sobre un acto político, y en cambio en el referéndum lo hace el Congreso sobre una ley. Esa es la diferencia. Por eso los dictadores, Julio César, Napoleón, hicieron plebiscitos, le consultaron al pueblo, puedo quedarme en el poder, puedo asumir la dictadura, como habían salvado los países de la invasión, eran genios militares, lo hicieron, en cambio, el plebiscito no, perdón, el referéndum no, por eso plebiscito no aparece, doctor, plebiscito no aparece dentro de lo que viene a ser, doctor, el tema de las constituciones, lo que aparece es referéndum, bien, entonces, doctores, la 8, la letra D, ninguna corresponde. Pregunta número 9, doctores, vamos con la número 9. ¿Qué viene a ser, doctores, la número 9? La número 9 viene a ser, doctores, el tema referente a los derechos fundamentales. El Tribunal Constitucional reconoce tres tipos de derechos fundamentales, desde el punto de vista de su existencia como tales. A ver, doctores, vamos a ver. Esta pregunta, en primer lugar, aparece, doctores, como una pregunta compleja, porque las cuatro alternativas, doctores, son clasificaciones de derechos humanos. Las cuatro. Explícitos, implícitos, nuevos, políticos, sociales, culturales, derechos humanos, derechos fundamentales, derechos constitucionales, derechos de primera, segunda, tercera y cuarta generación. Todas son clasificaciones válidas de derechos humanos. Entonces, ¿dónde está, doctores? ¿Dónde está? Está, doctores, en la premisa. El Tribunal Constitucional reconoce. O sea, ¿cuál de estas...? Las cuatro son clasificaciones. Pero me preguntan por las que ha creado el Tribunal Constitucional. No, Guido, ¿me puede decir este...? No, no recuerdo. Perfecto. Entonces, sigue leyendo. Reconoce tres tipos de derechos fundamentales desde el punto de vista de su existencia como tales. Entonces, doctores, son explícitos, implícitos y nuevos. Esa es la forma. No puede ser desde su existencia, políticos, sociales, no, no, eso es por la naturaleza del derecho. No pueden ser derechos humanos, fundamentales, no, doctores. Finalmente, lo mismo. Derechos humanos, derechos fundamentales, derechos constitucionales. Derechos fundamentales y derechos constitucionales es exactamente lo mismo. Y así se llaman a nivel nacional. En cambio, derechos humanos es el nombre que se le da a nivel supranacional, a nivel internacional. Y primera, segunda, tercera, cuarta generación es según van apareciendo en la historia. Derechos de primera generación aparecen a finales del siglo XVIII, con la independencia norteamericana, con la revolución francesa, derecho a la vida, la libertad. Luego viene derecho de segunda generación, a inicios del siglo XX, con la constitución mexicana, con la constitución de Weimar, la constitución de Alemania, derecho a la huelga, derecho a los trabajadores. Luego los derechos de tercera generación, después de la Segunda Guerra Mundial, los derechos de tercera generación, derecho a la paz, derecho al medio ambiente. Y recientemente, a finales del siglo XX, los derechos de cuarta generación, los derechos de tecnología. Los cuatro son, pero ¿qué me pregunta, doctor? Me preguntan de su existencia como tales. Los que están escritos con nombre propio en la Constitución, explícitos. Los que no están en la Constitución, pero se derivan de los que están, implícitos. ¿De acuerdo? Y por último, doctores, aquellos que no están, aquellos que no están, ¿cierto? doctores, pero que se van creando vía la jurisprudencia, el derecho a la verdad, el derecho al olvido digital, el derecho a la esperanza, señores, son nuevos, ¿correcto? Los políticos sociales y culturales de acuerdo a su naturaleza, a su naturaleza, si es de naturaleza política, naturaleza social. Bien, doctores, llegamos a la tercera parte del simulacro. Preguntas número 10. Sobre los derechos de configuración legal, ¿qué criterio no corresponde? A ver, doctores. Sobre los derechos de configuración legal, o sea, derechos fundamentales que tienen que estar señalados en la norma, señálenlo incorrecto. Para eso, doctores, primero, la metodología. Para esta pregunta, ¿a qué corresponde? Primero, corresponde a derecho constitucional. Tengo que darlo con esa medida. Segundo, ¿qué parcela del derecho constitucional? Me está hablando de los derechos fundamentales. ¿Cuál es la tipología predominante? Ya hemos dicho explícitos, implícitos y nuevos. Correcto. Y ahora, ¿el contenido de los derechos fundamentales, su contenido? Nosotros cogemos y hacemos un corte en los derechos fundamentales. Va a haber un contenido esencial que no lo puede tocar el legislador. Por eso, cuando hay la vulneración del contenido esencial de un derecho fundamental, contenido esencial de un derecho fundamental, entonces, doctores, cuando se da esa figura, cuando se da esa figura, contenido esencial, amparo. El contenido no esencial, entonces, sí, el legislador puede disponer. Y solamente algunos derechos tienen el contenido adicional. Por ejemplo, las pensiones, ¿no? Que otro, vamos a dar un bono por tal, un bono por tal. Ahora, doctores, cuando yo tengo ya esto, en la teoría, ya me puedo ir a la práctica. ¿Qué criterio no corresponde? Y comienzo a leer. Y doctores, observen la letra, observen la letra C. Estos derechos fundamentales tienen un carácter jurídico abierto. Ello significa que se trata de derechos en blanco expuestos a la discrecional regulación del legislador. Nunca, doctor. Nunca hay derechos fundamentales en blanco. Siempre hay un contenido esencial que el legislador debe respetar. Por eso me piden la que no corresponde, la respuesta a la letra C. ¿Cómo ha agregado, doctores? Seguro no ahora. Terminamos, almorzar, descansar, qué sé yo, pero luego vuelvan al simulacro. Porque en el simulacro, doctores, se están llevando una información importante. Si la incorrecta es la letra C, si la incorrecta, doctores, miren la cantidad de datos que sigan, porque los demás son correctas. Los derechos fundamentales cuya configuración requiera de la asistencia de ley no carecen de un contenido per se inmediatamente exigible a los poderes públicos. No, primero se tienen que regular. En tales supuestos, la ley se convierte en un requisito sine qua non para la culminación de la ley, por medio del principio de libre configuración de la ley por el legislador, por el cual es llamado a definir la política de la ley. Señores, pregunta dificilísimo, pero que nunca se queda a la total discrecionalidad del legislador. Por lo tanto, doctores, la pregunta número 10, la respuesta, la letra, la letra C, ya con su metodología. 11. Ajá. Debido proceso, debido proceso. Derecho de defensa, doble instancia, también es debido proceso. En tribunales, debido proceso. Listo, doctores. Y me piden la que no corresponde. Entonces, primero, el tema es debido proceso. Me piden la falsa. ¿Qué tengo que saber yo antes que cualquier cosa, doctores? Esto. Tengo que saber que el debido proceso tiene dos manifestaciones. En el ámbito jurisdiccional, donde se sigue llamando debido proceso, debido proceso judicial, debido proceso arbitral, debido proceso militar, porque hay jurisdicción arbitral y jurisdicción militar. Pero luego, doctores, luego, el debido proceso se extiende al ámbito administrativo, al ámbito parlamentario y al ámbito corporativo particular. Y ahí, doctores, ahí ya no se llama debido proceso, porque no es un proceso. El proceso termina en cosa juzgada. Aquí es debido procedimiento administrativo, debido procedimiento parlamentario, debido procedimiento corporativo particular. A nivel administrativo, obviamente, doctores, no todas las características del debido proceso tienen que darse en el debido procedimiento. No todas. Por ejemplo, no hay juez natural. Por ejemplo, no siempre hay pluralidad de instancias, pero sí hay derecho de defensa. Hay debida motivación de las resoluciones. ¿Queda claro? Si tú vienes del interior del país, vienes de Pacasmayo. Y acá en Lima hay un club Pacasmayo que junta a todos los pacasmayinos que habitan acá en Lima y porque resulta que te visten envuelto en un escándalo de naturaleza sexual íntima. Vienen y te apartan del club. Un momentito. Mi debido proceso corporativo particular. ¿Por qué me han...? No, porque ha salido este IN. Esa es una noticia. Se ha verificado cuál es la forma objetiva que se ha dado. No te pueden separar así nomás. Por eso, señores, bien. Ahora, una vez que yo ya tengo esto, doctores, ya me puedo ir acá. Ya me puedo ir acá. ¿Y qué cosa me voy a encontrar? Dice, el Tribunal Constitucional ha señalado que el derecho al debido proceso es un derecho cuyas potestades sólo se utilizan en el seno de un proceso judicial y no se extienden en general. No, sí se extiende. Por lo tanto, doctores, la que no corresponde es la ley. Ahora, cuando vuelvas más tarde a tu simulacro, si tú ya no es con un afán de evaluación, tú le quitas el solo, y le quitas el no, y tienes cuatro datos sobre el debido proceso. El derecho al debido proceso también se titulariza en el seno de un procedimiento disciplinario de derecho privado. El derecho fundamental al debido proceso es un derecho que ha de ser observado en procesos y procedimientos. Las asociaciones no están dispensadas a observarlo, por lo tanto, la única incorrecta es la electoral. Se convierte igualmente en dato. Pregunta número 11, respuesta a la letra D. ¡Doce! Ajá. Derechos fundamentales, derechos autoaplicativos, derechos progresivos, derechos legales. Miren, doctores, esa característica que ahí se tiene. ¿No? Ahora, aquí ¿qué tenemos? Derechos fundamentales, estás en el ámbito constitucional, muy difícilmente te van a hablar de los derechos legales, ¿de acuerdo? Entonces doctores, quitamos derechos legales. Ahora, los derechos fundamentales pueden ser autoaplicativos, si es que inmediatamente se exigen, o derechos progresivos, el derecho a la salud, a la educación, el Estado te lo va dando de a poco. Ahora sí, con esto ya puedo, doctores, ir y buscar responder, ¿correcto? ¿Qué me dice? Comporta la obligación. La obligación positiva y negativa del estado de otorgar en la mayor medida posible, esto es, dentro de sus posibilidades jurídicas y fácticas, las condiciones mínimas para el goce de los derechos sociales, derechos, señores, derechos progresivos. Derechos progresivos. Hay pocos lugares en el Perú donde hay hospitales. Hay pocos lugares en el Perú donde hay hospitales con todo. Se está construyendo un gran hospital en Matucana, ¿no? Pero, señores, ahí, ahí, si no, señores, ¿qué pasa? Tú estás, por decirte, ¿no?, en la provincia de Grau, en el departamento de Apurima, tienen que traslarte hasta Lima, para que puedas encontrar un oso comio con todo ello. Claro, son los derechos progresivos, el Estado de a poco los va a dar. Bien, ¿y cuáles son? Son los derechos económicos, sociales y culturales, ¿de acuerdo? Los derechos progresivos son los derechos sociales, económicos, culturales y ambientales. El ambiental, por ejemplo, doctor, no se puede garantizar un medio ambiente equilibrado y sano. Te paras un rato, te paras una hora en la esquina de Abancay, con colmena, en el parque universitario, con tu camisa blanca y a la media hora ahí es ploma. No se te puede garantizar el ambiente. Hay una sentencia de la Corte Interamericana de Derechos Humanos de 223 páginas contra la Oroña, contra el Perú por el tema de la Oroña, y siguen como si no hubiera ocurrido nada. Entonces se te va dando de a poco. A eso se llama derecho progresivo, derecho progresivo. ¿Qué más tenemos? Siguiente, doctores, siguiente. Pregunta número 13. Es una garantía del justiciable. ¿Cuál? El derecho a la motivación, congruencia procesal, derecho a la tutela procesal efectiva, doble instancia. Todas son garantías, pero cuidado, el derecho a la motivación, la congruencia procesal y la doble instancia es el debido proceso. La tutela procesal efectiva es otra cosa, una cosa es el debido proceso y otra cosa es la tutela procesal efectiva que es acceso a la justicia, el que yo encuentre siempre algo donde demandar y luego señores, luego del acceso a la justicia, el tema referente a, el tema referente, doctores, a la ejecución de la resolución. Voy a ver cuál de ellos. Es una garantía justiciable frente a la arbitrariedad judicial, correcto, por lo tanto ya hay un juez, chao, derecho a la tutela procesal efectiva. Chao, doble instancia, dice, justificada en el mero capricho de los magistrados, sino en datos objetivos, o sea, no es que ya yo resolví porque me gusta, porque quiero, no, no, no, es el derecho a la motivación. La trece, doctores, la letra, esa es la garantía que se tiene, y además, esa garantía, por más que, doctores, la sentencia te sea adversa, el hecho que la haya motivado, permite a la defensa la impugnación. O sea, ¿por qué se va a impugnar? Justamente por esta característica. ¿Vamos bien, doctores? Miren qué importante es, qué importante es este desarrollo. Catorce. Algunas de las libertades. Ahora vienen preguntas, doctores, sobre derechos fundamentales. Varias preguntas. De tal manera que tú tienes el derecho fundamental allí y tienes luego su definición. Por eso, doctores, no basta. Tómense un descanso, doctores, es sábado, son días, y después, doctores, vuelvan al simulacro. Yo creo, doctores, que más se aprende de los datos que da el simulacro que de las preguntas que se responden. Bien, vamos a ver entonces. Libertad de creencia. Libertad religiosa. Libertad de conciencia. Libertad de expresión. Doctores, se sale, toda se relaciona. Eso indica, doctores, que hay una, eso indica, doctores, que hay una dificultad. Porque, doctores, ¿cuál es la diferencia entre la libertad de creencia y la libertad religiosa? Este último, doctores, escándalo que hubo de esta obra de la tal María Maricón. Señores, es la libertad de expresión, pero, por el otro lado, atenta contra la libertad religiosa. Libertad religiosa no es solamente el que yo quedo el poder decir, ¿sabe qué? ¿Creo o no creo en Dios? No, tengo la libertad de decirlo. Tengo la libertad, doctores, de hacer el culto que yo quiera. Cuando Momés Salah, el gran delantero egipcio, doctores, mete un gol en el Liverpool, se pone las rodillas a adorar a Allah porque quiere expresarlo. Hay otros que no, que dicen que la religiosidad es interna, pero sí hay un derecho que te respeten. Entonces, miren, la libertad de creencia con la religiosa, uy, es género especie. Yo puedo creer en muchas cosas. Una de esas cosas es que creo en Dios. La libertad de conciencia. ¿Se dan cuenta? Aquí tenemos, doctores, una pregunta compleja. Entonces, a leer con mucha atención. Supone la capacidad de toda persona para autodeterminarse de acuerdo a sus convicciones y creencias en el plano de la fe religiosa. Listo, doctores. Me quedo con creencia y me quedo con libertad religiosa. Las otras se van. Así como para la práctica de la religión. Es más específico, doctores. Se acabó la respuesta a la letra B. Miren, doctores, qué importante es. Pero primero lo debo detener. ¿Todo esto de dónde ha sido sacado? De la Declaración Universal de los Derechos Humanos, artículo decimoctavo. Miren. Bien. Ah, me preguntan por el principio de congruencia. Sí, doctor, tiene razón. Yo me lo me lo salté. ¿No? ¿Cómo dice la gente? ¿Cómo habla la gente? Me he salteado. No dice me he saltado, ¿no? Me he salteado. Mira curiosidad, esa gente no come un lomo saltado, sino un lomo salteado, ¿no? Ahí está. Y, señores, observen acá. El principio de congruencia procesal, señores, tiene que ver en la exigencia para que en un proceso se resuelva sobre lo pedido. Por eso es que tienen esa estructura, doctor Flores, doctores todos en general, por eso es que tienen esa estructura, la demanda y la sentencia. Por eso este es el acto procesal con el que empieza el proceso y este es el acto procesal con el que termina. La demanda tiene fundamentos de hecho. La sentencia tiene parte expositiva de esos hechos. La demanda tiene fundamentos de derecho. La sentencia tiene parte considerativa. La demanda tiene un petitorio. La sentencia tiene una decisión sobre ese petitorio. Pero como además hay que defender el derecho de defensa, no es solamente el fundamento de hecho de derecho y el petitorio de la demanda, sino de la contestación de la demanda. A eso se llama principio de congruencia, doctor. Si yo me excedo ultrapetita, extrapetita, si yo en lugar de exceder, en lugar de excederme, señores, me reduzco, me pidieron dos cosas, doy una, me pronuncio sobre una, sí, terapéutico. Bien, principio de congruencia, procesal. Quince, doctores, llegamos a la mitad. Después de esta pregunta, doctores, vemos los horrores, digo, los resultados, ¿sí? Después de esta pregunta. Vamos a ver acá. A ver, lo primero, doctores, ¿qué logro ver? De primera, que acá me habla el secretario bancario, que acá, inmediatamente, en la siguiente línea, tengo que completar y me habla del derecho al acceso a la información pública, me habla del derecho a la vida privada, me habla del derecho a la tranquilidad y me habla del derecho a la intimidad. Miren, doctores, vamos a ver, el secreto bancario forma parte del contenido constitucionalmente protegido ¿de qué derecho? El derecho de acceso a la información pública no, porque son mis cuentas y soy yo el que tengo el secreto bancario. Por lo tanto, chau, pertenece a la vida privada, puede ser, pero no hay un derecho fundamental a la vida privada. Mejores derechos fundamentales a la intimidad. Y si bien es cierto que es un derecho, hay un derecho fundamental a la tranquilidad también. Señores, acá el secreto bancario es parte de la intimidad. Entonces el género, doctores, es el derecho a la intimidad. Y tiene varias manifestaciones que no te estén firmando, que no te estén musmeando. El derecho secreto de las comunicaciones es el derecho a tu intimidad. El derecho a tu secreto bancario es tu derecho a la intimidad. Por eso, doctores, atención, por eso, doctores, tiene que ser muy fuerte, atención, doctores, tiene que ser muy fuerte, muy fuerte, la razón por la que tú como juez lo que le estás diciendo es que se quite la ropa. Estás afectando el derecho a la intimidad. No alegremente, no, levantar el secreto bancario, no, tienen que haber acciones contundentes. El secreto de la comunicación es igual, tiene que haber alguna contundencia de eso. A ver, ¿qué cosa hay? Si no, doctores. Es parte de tu intimidad. Correcto. Por lo tanto, la quince, la letra D. Doctores, tengo acá a Lucho, como le contaba, me ha enviado los resultados, me ha enviado los resultados, entonces, este, aquí viene el término, a ver, ¿dónde estamos? ¿dónde estamos? Aquí está Lucho. A ver, doctores. ¿Ha participado, doctores? A ver. Diez doctores menos de los que yo tengo acá. Diez doctores menos. Seguramente no han podido entrar, doctores, se entiende. Lo importante es que estén acá. El primer lugar, sobre treinta preguntas correctas, lo tiene la doctora Esmeralda Aguirre. Veintisiete correctas. Doctora, el examen también. Disculpen, doctora. Es el término. Siempre utilizado, doctores, en un ámbito coloquial, siempre por la confianza que usted nos brinda. Un examen jodido con preguntas, doctores, treinta preguntas así, veintisiete correctas. ¿Qué tiene que hacer la doctora Aguirre? Tiene que ver qué se equivocó, por qué se equivocó en aquello. Tiene que ver, doctores, la pregunta que acertó, pero la acertó de otra forma. O sea, no por el camino que se debe. Pudo haberla aceptado por un error. Pudo marcar el referéndum, pero su razonamiento era otro. Yo sé lo que importa es la respuesta el día del examen. Ah, no, aquí era referéndum, pero era por esto otro. Ahí recién toma sentido el simulacro, doctores. Valoren este esfuerzo económico y de tiempo que hacen. ¿Por qué creen, doctores, que en la parte teórica hay tres veces, por cada magistrado que hay en simulacro, hay tres en la parte teórica? Digo, no todos van al profa. Correcto. Pero sobre todo, doctores, por el costo. El costo es mayor. Lleva tiempo, doctores, preparar el examen. Doctores, muy difícilmente hay un power point que siempre lo establece. Hay que cargarla sin elegancia y todo ello. Entonces, doctores, valoren ese esfuerzo. Ay, mira, saqué tantos puntajes. No, tienes que volver. Tienes que volver. ¿Sí? Seguimos, doctores. ¿Qué más? En segundo lugar, muy buen puntaje. En segundo lugar, con una pregunta menos, nada más, 26 de El doctor Carey y el doctor Mesa Mendoza. Y ahí, nada más, con una pregunta menos, el doctor Carlos Más Abimael Castro y el doctor Walter Santo Gómez. Miren, doctores, una pregunta de constitucional. O sea, yo entiendo que ustedes tienen su especialidad. Y luego, vamos a abrir el PDF, aquí, doctores. Y luego, miren, ahí está, 27, 26, 25. Aquí, doctores, con 24, hay una cantidad enorme de doctores. Andrea Cornelio, Hermes León, el doctor Iván Bogbodich, la doctora Miriam Gamayo. Ahí, con uno menos, Mónica López, Elena, Idalia. Vienen pegaditos, doctores, pegaditos. Muy buena performance. Un examen muy difícil, como va a ser el examen de todos los sábados, doctores, tienen, tienen, doctores, hora y media, tres minutos por pregunta. Bien. Seguimos. Vamos entrando, doctores, a la segunda parte, segunda y última parte.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2515.25,
+        "end": 4128.14
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 44,
+      "transcript": "Pregunta número 16, otro derecho fundamental, fíjense, doctores, cómo reconocemos los derechos fundamentales, otro derecho fundamental, derecho a la verdad, un derecho fundamental que hasta hace poco era nuevo, ya no es nuevo, porque, Guido, ¿cuánto tiempo tiene que pasar? No es por el tiempo que pase, es porque ya lo reconoce la norma. Entonces ya lo reconoce el Código Procesal Constitucional, entonces ya de nuevo es explícito. Derecho a la información, derecho a la petición, derecho a la paz, ¿ya? paz. Creo que cada uno se va definiendo, doctores, por esas características. Vamos a dar la lectura entonces. Ah, muy bien, doctor, perfecto. 22 correctas. Equivale, doctor, 22 correctas, equivale a 70 puntos. A prueba. ¿Ya? Regla de 3 nada más, doctor. Regla de 3. El número de correctas lo multiplica por 2 y lo divide entre 3. Y eso es lo que sale. ¿Ya? Muy bien. Aquí, doctores, pregunta número 16. A ver. Al lado de la dimensión colectiva, él tiene una dimensión individual. Doctores, el único derecho fundamental que tiene una dimensión colectiva, que la sociedad tiene que saber qué pasó, y tiene una dimensión individual. Si la persona es un desaparecido, tiene que saberlo su familia. Si la persona es un sobreviviente, tiene que saber qué ocurrió. El único que da es el derecho a la verdad. Por eso se da con violaciones gravísimas. Se da con ejecuciones extrajudiciales. Se da con desapariciones forzadas. Pocos son los derechos fundamentales que tienen dos. El derecho a la igualdad, por ejemplo, doctor. El derecho a la igualdad necesita otro. Siempre necesita otro parámetro para poder comparar. Si me están discriminando, no. Otro parámetro. Correcto. Los demás son solos. Acá tiene una dimensión colectiva y una dimensión individual. Derecho a la verdad. Pregunta número 16, doctor, en la letra A. Miren cómo vamos definiendo los derechos fundamentales.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5365.87,
+        "end": 5504.01
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 44,
+      "transcript": "17. Otra vez, doctores. Otro derecho fundamental acá. Derecho a la libertad de empresa. Derecho al trabajo. Derecho al libre ejercicio de la profesión. Derecho a la igualdad de oportunidades. Salvo la libertad de empresa, doctores, la B, la C y la D van en el mismo orden. Ejerzo la profesión. Al ejerzo de profesión estoy trabajando. Al estar trabajando tengo igualdad de condiciones. La libertad de empresa como que se va. Pero ya sé de qué se trata. El, dice, es uno de aquellos derechos que forma parte del contenido del otro. Correcto. En concreto, forma parte dentro del derecho a la libertad de trabajo. Correcto, doctores. Entonces, ¿no? Está dentro del derecho a la libertad de trabajo. Reconocido en el artículo segundo como tal garantiza, aquí está la definición, por lo tanto, doctores, chao libertad de empresa. La libertad de empresa no está dentro del derecho al trabajo, correcto, chao derecho al libre ejercicio de la profesión, no está dentro de la libertad de trabajo, al contrario, yo porque ejerzo libremente mi profesión, escojo este trabajo y aquí no, aquí me dan el derecho continente, que es el derecho a la libertad de trabajo y dentro se encuentra esto, o queda derecho al trabajo o queda, señores, a la igualdad de oportunidades, ¿correcto? Derecho al trabajo o igualdad de oportunidades. Ah, no, el derecho a la libertad de trabajo. No, no, no, doctores, tienen razón. El derecho al libre ejercicio en la profesión sí está. No, yo lo decía al revés, ahí fue un error. No es que yo, doctores, ejerzo mi libertad, mi libre profesión y trabajo, no. Yo escojo mi trabajo y si quiero, ejerzo el libre ejercicio de la profesión. Doctores, el dueño del barruinto, Allena Victoria, es abogado y en su trabajo no está ejerciendo. Bien, miren, doctores, las características. No es que porque esa sea tu profesión, no. Entonces, el derecho al libre ejercicio está dentro de la libertad de trabajo. Tú en la libertad de trabajo puedes ejercer o no puedes ejercer tu profesión. El derecho al trabajo también. Pero es muy difícil, doctores. Dentro de la libertad de trabajo, el derecho al trabajo. Y el derecho a la igualdad de oportunidades. Entonces vamos bien. Garantiza que una persona puede ejercer libremente la profesión. Me parece que está claro la respuesta a la ley. Lo que pasa es que también te menciona trabajo. Y luego el derecho a igualdad de oportunidades es universal. La respuesta es la letra B. El derecho al libre ejercicio de la profesión está dentro de la libertad de trabajo. Bien. El derecho, doctores, debe ser la profesión donde existe la mayor cantidad de profesionales que se dedican a otra cosa. A otra cosa. Nota también, doctores, la inmensa cantidad de abogados que somos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5504.01,
+        "end": 5713.2
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 44,
+      "transcript": "Dieciocho. Otra vez, ahora, salvo el derecho a la vida, todos los demás derechos son sociales, económicos y culturales. Correcto. Salvo el derecho a la vida, todos los demás tienen, doctores, estas características. Entonces, veamos, a ver. En función a la interpretación oficial del Comité de Derechos Económicos, Sociales y Culturales... Chao, se va la vida. Se va el derecho a la vida. Y con base en una interpretación desde la Constitución peruana, este Tribunal Constitucional entiende que el derecho a la alimentación, a la salud o al agua potable es una posición jurídica de derecho subjetivo que faculta a su titular a obtener una prestación positiva por parte del Estado a fin de que éste le provea o le haga accesibles los medios suficientes adecuados que satisfagan sus requerimientos alimenticios. Listo, doctores. Derecho a la alimentación. Bien. Continuamos. Creo que no hay mucho, simplemente una lectura atenta e ir descartando algunas cosas.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5712.46,
+        "end": 5794.92
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 44,
+      "transcript": "Pregunta 19. Otra vez, neviciniden. Lo que ya ha sido resuelto no puede volverse sobre ello. Está prohibido. No es el derecho al neviciniden. El derecho a la prohibición del neviciniden. Derecho a la igualdad procesal. Derecho de ser juzgado por un juez imparcial. Derecho a la inmediación. Vamos a ver entonces acá, doctores. Sí, vamos a ver. ¿Qué me dice? Este involucra uno de los requisitos indispensables del principio del debido proceso y la tutela jurisdiccional efectiva. Si me dicen, doctores, que es un requisito indispensable, se va el nevis in idem. Se va el derecho de inmediación. ¿Qué es indispensable? La igualdad de las partes y la imparcialidad del juez. Eso es lo que yo tengo, doctor. Yo digo de lograr la capacidad de ir leyendo e ir quedándome con menos alternativas. No hagas lo que hacen todos, señores. Comienzan a leer y a descartar. ¿Qué mérito tiene? ¿Para qué estás acá sacrificando tu sábado? Pudiendo, doctores, estar en tu maestría, en tu doctorado, jugando pelota, durmiendo, pudiendo estar con tu pareja, que Dios sabe dónde estará. Entonces, señores, ¿para qué? Si vamos a resolver igual. Entonces, doctores, ya vamos. Requisito indispensable. Ya van a llamar, déjenlo, doctores, aprueben su examen y van a ver cómo, doctores, vienen mejores tiempos. ¿De acuerdo? Vienen mejores tiempos. Sí, sí, doctora. Lo importante es que es buena gente y trabajador. Estás diciendo que es un monstruo. Pero, doctora, vamos, vamos, ¿ya? Acá. Vamos. Entonces, requisito del debido proceso y la tutela. En tanto, se garantiza una limpia y equitativa contienda procesal. Los dos. Igualdad y juez imparcial. A que tienen derecho los justiciables. Y constituye también un deber de los jueces velar por el cumplimiento de la garantía. Hasta ahora van las dos. Es por ello que ante las situaciones en las que se cuestione la imparcialidad aquí. Listo. Derecho a ser juzgado por un juez imparcial. Perfecto, señor. La inhibición y las recuestas. Perfecto. Aquí se está cuestionando su competencia, no por razón objetiva. Se está cuestionando su competencia por razón totalmente subjetiva. ¿Bien, doctores? Claro, muy bien. El doctor señala lo contrario. Aquí me dice equitativa. Correcto. Y me dice por qué no es igualdad procesal. Porque también recuerde, doctores, que hasta acá, hasta las garantías comprende a las dos. Igualdad y juez imparcial. Si me dice equitativa contienda, es porque el juez es imparcial. ¿De acuerdo, doctor? O sea, mientras el juez sea imparcial, garantizo. Ese es el triángulo ese que hizo Clorenda, ¿no? Si aquel juez es imparcial, las partes son iguales. Pero si el juez deja de ser imparcial, entonces comienza la desigualdad procesal, por eso. Y, doctor, lo que define que la respuesta sea la C y no la B, se cuestiona en la imparcialidad de los magistrados. Y todavía me mencionan la inhibición y la recusación. Bien, doctor, de la trampa que estaba en esto. Bien, veinte, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5794.92,
+        "end": 6033.22
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 44,
+      "transcript": "Pregunta número veinte. Seguimos con derechos procesales. Un juez, un fiscal, tiene que ser procesalista. No tiene sentido, doctores, que no lo sea. Bien, vamos entonces acá con el desarrollo. Vamos entonces acá con el desarrollo. Miren. Derecho a no ser objeto de ejecución extrajudicial, azuque grave. Derecho a no ser sometido a tortura. Derecho a la integridad personal. Derecho a la libertad personal. Correcto. Todos estos derechos son protegidos por el habeas corpus. Es la vida. Y la libertad. Entonces, doctores, yo comienzo a analizar a ver acá. Entonces, cabe recordar que él es protegido a través del proceso de habeas corpus por disposición de el artículo trigésimo tercero, inciso primero, del nuevo código procesal constitucional. O sea, está regulado. Hasta ahora sé que se ha protegido por el habeas corpus y que está en el código. Aquí está la respuesta. Este derecho protege la incolumnidad personal. Incólume. No me toca ni lo moral, ni lo psíquico, ni lo físico. Eso se llama integridad personal. La veinte de la letra C. Bien, doctores. Vamos, teniendo. Continuamos. Continuamos, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6033.22,
+        "end": 6129.63
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "21": {
+      "keySlide": 44,
+      "transcript": "Pregunta número veintiuno. El objeto del amparo contra resolución de judiciales firmes. Ajá. Ya hemos dicho, doctores, es el amparo residual. Y ese amparo residual, doctores, es porque aquí el Perú tenemos una protección amplia de los derechos fundamentales. Pero requiere de magistrados, doctores, como ustedes, para que no rechacen liminarmente una demanda si el código te prohíbe rechazarla liminarmente. Para que tú, si conformas una saga constitucional y ves que la resolución que ha hecho el juez es nula, no la regreses, porque no se trata de un tema civil, se trata de derecho fundamental y declara nula, y tú resuelve. ¿Para qué vas a regresar? Ya tú resuelve. Eso se necesita, doctores. Eso se necesita. Vamos acá entonces, doctores. Entonces, tenemos que saber la teoría. Todos ustedes están en la parte teórica. Ahí está. Amparo contra resoluciones judiciales. Está en el artículo noveno del Código Procesal Constitucional. ¿Y qué dice, doctores? Dice que se da cuando, de manera evidente, se vulnere la tutela procesal efectiva. Correcto, la tutela procesal efectiva. Eso es lo que dice. ¿Y qué cosa es la tutela procesal efectiva? La tutela procesal efectiva es la sumatoria de la tutela jurisdiccional efectiva más el debido proceso. Entonces, qué cosa es la tutela jurisdiccional efectiva? Qué cosa es la tutela jurisdiccional efectiva? Es el acceso a la justicia. El que yo encuentre siempre un juzgado, me voy a Carango, Sierra de Lima, a comprar las manzanas más ricas que hay en el país. Y señores, allí, con todo lo chiquitito que es, señores, su placita y dos calles alrededor, tiene un juzgado. Acceso a la justicia. Y luego, lo que se ha resuelto en la sentencia se cumpla, se ejecute, por eso su apellido de efectiva. Antes se llamaba solamente tutela jurisdiccional, que encuentres un juez. Pero ¿qué pasa si dicta sentencia y no se cumple tutela jurisdiccional efectiva? Más el debido proceso, que es un derecho fundamental continente, el debido proceso está premiado de otros ocho derechos fundamentales. fundamentales, juez natural, derecho de defensa, plazo razonable, prueba, motivación de resolución, pluralidad de instancias, todo eso es debido proceso. Y cuando yo lo sumo, es tutela, procesal, efectiva. Allí procede el amparo contra resoluciones judiciales. Por lo tanto, doctores, ¿me pueden vulnerar la tutela jurisdiccional efectiva o me pueden vulnerar el debido proceso? Eso es lo que me dice. Ahora sí, ya puedo responder la 21. Manifiesto agravio, dice el artículo noveno, doctores. O sea, no es que te vulneren un derecho fundamental. La vulneración tiene que ser manifiesta. ¿Bien, doctores? La vulneración puede ser manifiesta. El doctor me pregunta cuál es la diferencia entre tutela, jurisdiccional, efectiva y administración de justicia. Gran pregunta, doctor. Gran pregunta. Doctores, no hay administración de justicia. En rigor, doctores, poder ejecutivo, poder administrativo, poder legislativo, poder regiferante, poder judicial, poder jurisdiccional. ¿Cómo se va a hablar de la administración de la justicia? Administra el ejecutivo. La administración de justicia es el Ministerio de Justicia. Administrar. Oye, ¿dónde falta el Centro de Conciliación? Acá. ¿Dónde faltan defensores? Acá. Esa es administración de justicia. Con el Poder Judicial no puede haber, no puede haber administración de justicia, doctores. ¿Administro justicia? ¿Cómo es que administro justicia? No, es que doy a cada uno lo que le corresponde, no. ¿Y qué pasa si el superior revoca? Tú estabas administrando injusticia y él administra justicia. No hay, doctor. Es una palabra que ha quedado, doctores, del virreinato. Del virreinato, doctores. Mi gran maestro de historia, don Jorge Basombrío, que en paz descanse y de Dios goce, señalaba, señores, que en el virreinato, señores, el órgano judicial era la real audiencia, la real, en nombre del rey, la real audiencia. Eran los oidores los que escuchaban. Tú te estabas dirigiendo al representante del rey. Por eso es que señores iban con su mejor traje. Eso ha quedado hasta ahora. ¿No te parece absurdo que con 32 grados centígrados y 98% de humedad tengas que ir a los juzgados, no con tu camisa, en la corbata ajustada, manga larga, porque nunca se utiliza corbata con manga corta, sino cholaso y encima tu saco y encima tu medalla, que algunos colegios profesionales ponen una medalla, señores, de tres kilos y medio. Llevas una criatura recién nacida. ¿No te has preguntado por qué es absurdo? Porque falta de respeto. ¿Qué falta de respeto, señores? El respeto es preparar tu caso, el respeto es no mentir, el respeto es estudiar derecho, no la pilcha. Entonces, cuando se daba eso, el Poder Judicial estaba… no había Poder Judicial. Si era una monarquía España, entonces ahí es la Administración de Justicia, porque el Ejecutivo era a veces del Poder Judicial. Ya luego viene la Constitución de Cádiz de 1812, con las ideas de Montesquieu y señor Ejecutivo, y se paga el Judicial. De tal manera que Administración de Justicia, doctores, es una obsolescencia, un término incorrecto. ¿De acuerdo? En todo caso, doctor, usted me dirá, sí, Guido, pero lo seguimos utilizando. Perfecto. En todo caso, la Administración de Justicia se refiere, doctor, a todo el Poder Judicial. Y la tutela jurisdiccional es el acceso que tú tengas. Entonces, doctores, dice, con manifiesto agravio, ¿a qué? Al debido proceso, sí. A la tutela jurisdiccional efectiva, también. Pero, doctores, se marca una nada más. Y la que me contienen los dos es aprobada. Debido proceso, sí. Tutela jurisdiccional efectiva, también. Pero no puede ser A y C. Tiene que haber una. Y la que pongan todos, la 21, doctora, es la letra. Ahí está. Ahí está. Miren, doctores, qué importante. Miren, doctores, qué importante. Que lo mismo, doctores, el mismo razonamiento, porque el fiscal también es magistrado. ¿No se dan cuenta que el fiscal, doctores, también es una parte procesal? ¡Claro! Porque la persecución del delito todo tiene que estar en manos del Estado. Entonces, doctores, para que no sea un particular más interesado, lo que se sabe es que debe tener una determinada formación. Por eso la Academia de la Magistratura es, señores, para jueces y para fiscales, porque la potestad la tiene el fiscal en todos los demás procesos, señores. Son otras dos partes particulares y es por eso que la igualdad de armas se da en el proceso penal, porque arriba tienes al juez y al frente tienes al fiscal. Los dos tienen potestades estatales. El particular no. Por eso el particular es que pide la igualdad de armas. ¿Bien, doctores? Eso ayuda a entender el sistema. Seguimos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6129.3,
+        "end": 6668.34
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "22": {
+      "keySlide": 44,
+      "transcript": "Pregunta número 22. Pregunta número 22. Cuando el Tribunal Constitucional se pronuncia en un proceso de control abstracto, ¿cuál es el control abstracto? El proceso de inconstitucionalidad. ¿Por qué abstracto? Porque no es que la ley viole el derecho de una persona en particular, sino la ley en sí es inconstitucional. Entonces, muy bien. Ha llegado un proceso de inconstitucionalidad. Y el Tribunal Constitucional se pronuncia confirmando la constitucionalidad de la ley, o sea, infundada la demanda. Confirma la constitucionalidad de ley, infundada la demanda. ¿Qué pasa? Los jueces están impedidos de aplicar dicha ley. Al contrario, si te están diciendo que es constitucional, los jueces tienen que aplicarla. B. Los jueces no pueden ejercer control difuso. Ya no, porque se estableció el control concentrado. Esa es la respuesta. ¿Los jueces pueden ejercer el control difuso? No, si estamos diciendo que no. Los jueces del Poder Judicial, antes de ejercer el control difuso, consultan. No, no hay un mecanismo de consulta del Poder Judicial al Tribunal Constitucional. La respuesta, doctores, es la letra B. 22, la B.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6668.39,
+        "end": 6743.74
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "23": {
+      "keySlide": 44,
+      "transcript": "23, doctores, me están hablando de una infracción. Me están hablando de una infracción. Bien, doctores, me están hablando de una infracción, pero yo no sé si la infracción es por el fondo, es indirecta, directa o por conexión. Entonces, doctores, estos ya solo ya me están hablando ¿de qué cosa? Del proceso de inconstitucionalidad. La inconstitucionalidad, doctores, puede ser por la forma. Aprobaron una ley orgánica con mayoría simple. La ley orgánica se aprueba por mayoría calificada. Inconstitucionalidad por la forma, no hay acá. Inconstitucionalidad por el fondo. Se hizo bien el procedimiento, pero se vulneró un derecho fundamental o un valor constitucional. Otra clasificación directa e indirecta. La directa, doctores, es cuando la Constitución claramente te dice algo en el texto y tú haces una ley contra ese texto. Generalmente no hay así. Hay que ser muy caradura. La Constitución te dice una cosa y haces otra. Lo que hay es la infracción indirecta. La Constitución dice algo y se hace una ley de desarrollo constitucional y esa ley es inconstitucional. No contra la Constitución, sino contra la ley que lo desarrolla. Indirecta. Y, señores, ¿qué pasa cuando tú llevas a la inconstitucionalidad una ley? Pero esa ley tiene su reglamento. El reglamento los ve el Poder Judicial en Acción Popular. Entonces, si el Tribunal Constitucional está conociendo la inconstitucionalidad de una ley y esa ley tiene un reglamento, ¿el Tribunal Constitucional podrá ver la legalidad y constitucionalidad y el reglamento? Claro que sí. Argumento a fortiori. El que puede lo más, puede lo menos. Conoce una ley, no va a conocer un reglamento. Entonces, ahí la infracción será por conexión. Eso es lo que debo tener acá. Ahora sí, por eso siempre con las alternativas. Actualmente la declaratoria de inconstitucionalidad no se restringe únicamente a los preceptos derivados de la misma norma cuestionada. Por lo tanto, puede ser indirecta o puede ser por conexión. Que haya sido materia del contradictorio, sino que se extiende a aquellas otras normas que se encuentran ligadas. Listo, doctores. Ahí está. Infracción por conexión. 23, doctores, la letra D. La letra ¡Ajá! Ya sabemos todas palabras en latín. Erga omnes, general, para todos. Distinguishing. Cuando, doctores, no te distinguishing, cuando no te... No te aplica en el precedente que has solicitado. ¿Por qué? Porque te has equivocado. Porque el demandante dijo, aplíqueme ese precedente. No, no, no funca, no calza. No va acá, es otro. Y luego viene el overruling. El overruling es el cambio en la jurisprudencia, el cambio en el giro total. A eso se llama overruling. Y la vacatio sententiae es cuando tú has declarado la inconstitucionalidad de una norma en un proceso de inconstitucionalidad, pero la sentencia no tiene efectos inmediatos. Si tú le das efectos inmediatos a esa sentencia, entonces queda un hueco, queda una oquedad. Es muy peligrosa. Entonces, ¿qué hace? Le das un tiempo al legislador para que haga una ley que la reemplace. Mientras tanto, la sentencia que declara la inconstitucionalidad todavía se suspende. Vacatio sententiae. Tiene la misma lógica que la vacatio leyes. Exactamente la misma lógica. Ahora sí, con esto ya puedo yo ir, doctor, aquí en el ámbito del desarrollo. Por eso, doctor, estoy explicando. Estoy explicando el distinguishing, acabo de decirlo, he explicado una por una. A ver, de nuevo, doctor, en el distinguishing, el demandante dice aplíquenme este precedente, aplíquenme este precedente y el juez le dice no, porque ese precedente no tiene que ver con su caso, no le puedo aplicar, no es que a eso se llama distinguishing, el distinguir, y en cambio el overruling es que había este precedente y ahora el tribunal da otro precedente. Bien, entonces, doctores, ahora sí me voy a la pregunta.",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 6743.08,
+        "end": 7034.59
+      },
+      "conflict": {
+        "key": [
+          "D",
+          "B"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "24": {
+      "keySlide": 44,
+      "transcript": "¿La potestad de los tribunales o cortes constitucionales de diferir los efectos de sus sentencias? Listo, doctores, vacáseos sentenciantes, porque tú ya tienes las alternativas. Pero si tú lees, vas a tener que leer hasta el final, porque no sabes de qué se trata. Puede ser que a mitad o al final de camino te digan otra cosa. Miren, doctores, qué importante, la 25, doctores, la han tenido que contestar todos. Si estamos diciendo que es la pregunta más difícil, doctores, estamos diciendo que es la más difícil, esta, doctores, el examen ha sido difícil, esta tiene que ser la más fácil. Miren, doctores, esta tiene que ser la más fácil, porque es reconocer un proceso, si es de acción popular, de amparo, de cumplimiento o de inconstitucionalidad.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7034.34,
+        "end": 7088.99
+      }
+    },
+    "25": {
+      "keySlide": 44,
+      "transcript": "Entonces me dice que mediante ese proceso la Constitución ha confiado al Tribunal Constitucional el control de constitucionalidad y las leyes y normas con rango ley. Se acabó. Ha confiado al Tribunal Constitucional. Se va a acción popular, porque la acción popular es del Poder Judicial. Se va a amparo y cumplimiento, porque esto tiene que ver con derechos fundamentales. La ley, doctores, repito, han tenido que marcarla todos.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7088.99,
+        "end": 7117.32
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "26": {
+      "keySlide": 44,
+      "transcript": "Pregunta número 26. Vías, vía previa, vía administrativa, vía igualmente satisfactoria, proceso contencioso administrativo. Doctores, vía previa y vía administrativa es lo mismo. No pueden ver dos alternativas, los dos se van. Me queda vía igualmente satisfactoria o proceso contencioso administrativo. En estas vías también se le llama vías divergentes o concurrentes. Se entiende por vías paralelas a todo proceso legal u ordinario distinto del amparo. Todo proceso legal es vía igualmente satisfactoria. Yo sé, el proceso contencioso administrativo es uno de ellos. Puede ser el contencioso administrativo la vía igualmente satisfactoria. Puede ser el proceso laboral. Puede ser el proceso civil. Pero me dicen todo proceso es vía igualmente satisfactoria. Bien. Todo esto, doctores, tenemos y tienen una información, una información importante. Seguimos, doctores.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 7118.57,
+        "end": 7191.11
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "27": {
+      "keySlide": 44,
+      "transcript": "Pregunta número 27. Otra vez. Agotamiento de la vía previa. Recurrir a la igualmente satisfactoria, plazo de prescripción, órgano competente. Vamos a ver qué dice. Se fundamenta en la necesidad de brindar a la administración la posibilidad de revisar sus propios actos. Correcto. O sea, me han vulnerado un derecho y luego yo presento mi reclamo. Tengo que haber ahí, dando, no me voy de frente al amparo. Le tengo que dar la posibilidad de revisar sus propios actos a efecto de posibilitar que el administrado, antes de acudir al Poder Judicial, pueda solucionar. Agotamiento de la vía previa. No me habla nada de plazo, no me habla el órgano competente. Me habla de que le doy la oportunidad a la administración de hacerlo. Agotamiento de la vía previa. No puede ser vía igualmente satisfactoria porque no me habla de ningún tipo de proceso. Continuamos. Caso, doctores, y con esto terminamos. Bien, luego de terminar contestamos las preguntas pendientes. Vamos a ver, doctores, acá, miren, miren este desarrollo que se tiene. Un caso con tres preguntas. Caso con tres preguntas. Bien, a ver, doctores, vamos a ver acá, tenemos que entender, pero ya saben, si, doctores, cuando tenía diez líneas, ocho líneas, comienzo por las alternativas. Aquí hay treinta líneas en el caso. Voy a ver primero qué me preguntan. Usted es juez constitucional. ¿Cómo resolvería el caso presentado? Listo, tengo que soplarme todo el caso. Y ver cuál de estas tres alternativas es. Guido, otra vez, son cuatro, son tres. Guido, A, B, C, D, cuatro, tres, porque, doctor, el Código Procesal Constitucional prohíbe el rechazo liminar de la demanda. Claro, la Primera Sala Constitucional de Lima no se ha dado cuenta, porque siguen rechazando liminarmente, y son tres. No se han dado cuenta, no se han enterado. Hay, doctores, que le avisen. Pero está prohibido el rechazo liminar de la demanda, está prohibido. Por lo tanto, es improcedente fundar e infundar, no hay otra cosa. ¿Está muy bien, doctores? Dos. ¿Qué me dice la segunda pregunta? ¿Ante qué tipo de amparo estamos? Ajá. Entonces, doctores, miren. Bueno, yo lo veo. Puede ser un amparo, puede ser un amparo subsidiario. Si es que, doctores, es el amparo que tengo que agotar la vía previa, tengo que ver una vía igualmente satisfactoria, tengo 60 días. Lo presentan del juez constitucional, o puede ser un amparo residual, el amparo contra resoluciones judiciales. Entonces, doctores, el amparo contra resoluciones judiciales, ya no tengo que agotar la vía previa, tengo que agotar la vía judicial. Ya no tengo 60 días, tengo 30 días. Ya no lo presento al juez, lo presento a la sala. El amparo político, la novedad, la última modificatoria del 5 de noviembre pasado, doctores, el amparo político. Para que ya no se vuelva a dar las barbaridades que se dieron en los juzgados constitucionales de Lima. Ese abogado de apellido Ayala que presentó la demanda de amparo contra la elección de magistrado del Tribunal Constitucional. Tienes un familiar médico, ingeniero, o a veces sin profesión, pero que tiene sentido común. Explícale cuándo procede el amparo y dile este amparo. Lo que presentó ese abogado ha pedido a Ayala, director de ética del ilustre Bicentenario Colegio de Abogados de Lima. Y la persona sin ser abogado te va a decir, y si el amparo procede por la vulneración de un derecho fundamental, ¿qué derecho fundamental se le puede violar a un abogado con la elección de magistrados del Tribunal Constitucional? Por eso se cree el amparo político. Porque hubo un juez o una juez, desconozco, que lo otorgó, que recibe la medida cautelar. Estos señores que están en el Tribunal Constitucional no hubieran sido elegidos, porque había una primera elección. Lo mismo con la elección del Defensor del Pueblo. El Sindicato de Trabajadores de la Defensoría del Pueblo y jueces constitucionales tenemos, en algunos casos, brillantes, en otros casos, doctores, no tienen perdón de Dios. Si el demandante es un sindicato, solamente se pueden afectar derechos laborales. ¿Quién le puede afectar la elección del defensor del pueblo? ¿Qué? ¿Porque va a ser su jefe? ¿Ese es un derecho laboral? Es un acto exclusivo y excluyente del Congreso. También hubo un juez que detuvo. No iba a salir, señores, Josué Gutiérrez. Era otro. Eso de allí se llama amparo político. Eso sale por sentido común, ¿no? No, se ha tenido que regular. Por eso, doctores, los necesitamos en la Judicatura, en la Fiscalía. Necesitamos jueces que sepan más que las partes. Necesitamos fiscales objetivos, que persigan el delito, no la persona, que para resolver miren la ley, no miren lo que va a decir la República, el Comercio, Perú 21, Expreso. No. Vamos, doctores. Les espera todo eso. No hay nada más frustrante para un litigante que la justicia. Que tengas que estar en manos de alguien que no sabe derecho. Seguimos. Y el amparo contra leyes. Ya saben, ¿no? Un amparo imprescriptible. Es imprescriptible. Porque tú no sabes cuándo la ley te va a afectar ese derecho fundamental. Yo, doctora, estoy completamente alejado de la labor, por ejemplo, de desinministrar equipos médicos. Yo no entiendo nada de eso. Pero, doctora, ¿qué pasa si la vida me lleva a eso? A esa actividad. Y yo descubro que la ley es inconstitucional. Y la ley tiene 25 años de vigente. Igual yo puedo presentar porque la ley me vulnera el derecho fundamental. Y dependiendo de ese tipo de amparo, una vez que lo reconozca, voy a saber el plazo. Voy a saber el plazo. Si es subsidiario, 60 días. Si es político, 60 días. Si es contra resoluciones judiciales, 30. Si es contra leyes imputadas. Si es imprescriptible. No hay 90 días. 90 días es el plazo de prescripción para presentar tu demanda en el contencioso administrativo. Otra vez tres alternativas. Ahora sí, conociendo esto, doctores, conociendo esto, ya puedo, doctores, ir acá. Marianela Mamani Maita interpuso demanda de amparo contra la Corte Superior de Justicia de Lambayeque por la vulneración del derecho a la tutela procesal efectiva al debido proceso, aprobar y a la motivación, solicitando la nulidad de la resolución 5. Otra vez, distractores, ¿qué más te da el número de la resolución? Por lo tanto, es amparo contra resoluciones judiciales. Y la 29 me preguntaba qué tipo de amparo es, amparo residual. Y la 30 me preguntaba aquí, qué plazo, 30 días. Entonces, doctores, ese es el negocio, en que, doctores, contestemos en el menor tiempo posible. Las que no puedas contestar de inmediato, déjalas, márcalas. Un circulito, las que han marcado todo, ya está seguro, ha revisado. Las que estás en duda, la A o la C. La A o la C. Un triángulo. Las que no saben nada, las que estás perdido, un cuadrado. A esa vuelves al final, y ahí comienzas. Aquí, doctores, ¿qué más da? Imagínate que sean los últimos tres minutos para dar el examen, y termina con el caso. Si tú comenzabas leyendo el caso, señores, no respondes ninguna. Pero, como has comenzado por las preguntas, rápidamente has distinguido que es un amparo contra... Ya contestaste la 29 de la 30, listo, se recoge en el examen. Contestaste dos de tres. ¿Cómo no va a ser negocio? Ahora tienes un tiempito más. Ya saben, doctor, amparo contra resolución del judicial. Si me piden",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 7190.37,
+        "end": 7760.94
+      },
+      "pdfNote": "Por tanto, se aplicó una norma que no se encontraba vigente al momento de la emisión de la Resolución 9, no existiendo norma que prohíba el ofrecimiento de medios probatorios en el Recurso de Apelación. El Procurador Público del Poder Judicial contestó la demanda solicitando que sea declarada improcedente o infundada, por cuanto, las resoluciones judiciales cuestionadas se encuentran debidamente motivada y fueron emitidas dentro de los parámetros legales correspondientes y en el marco de un proceso regular. Asimismo, que la demandante pretende el reexamen de las decisiones cuestionadas, en el extremo que desestimó la demanda, al no encontrarse de acuerdo con el criterio jurisdiccional de los jueces emplazados. Además, se busca desnaturalizar el objeto de las acciones de garantía, convirtiendo el Proceso de Amparo como una suprainstancia jurisdiccional que revise las resoluciones judiciales cuestionadas, lo cual excede las competencias de la justicia constitucional Finalmente, que el objetivo real de la demandante es hacer valer un nuevo medio probatorio de manera extemporánea, lo cual es contrario al artículo 374° del Código Procesal Civil.",
+      "conflict": {
+        "key": [
+          "A",
+          "C"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "28": {
+      "keySlide": 44,
+      "transcript": "en la 28, improcedente, fundada, infundada, tengo que irme a los argumentos. ¿De quién? del demandante. Entonces me dice, señaló que la segunda instancia se limitó a reproducir lo señalado en la sentencia de primera instancia para desestimar su pretensión de pago de la contraprestación por los servicios a favor de la consultora Santa Rosa de Lima, omitiendo valorar los medios probatorios que ofreció en la demanda y el recurso de apelación. Este es el caso que se ha dado, doctor. He cambiado los datos, claro está. Se ha dado, doctor, y con el caso del amparo de Ollantumala. Igual que resolvió el juez, rechazo adivinado. Igual la sala, idéntico, copy page. Y además, doctor, asimismo, a efecto de no valorar los medios probatorios ofreciéndose en el recurso de apelación. O sea, la segunda instancia no lo valoró. Estableció que no es posible el ofrecimiento de medios probatorios en los procesos sumarísimos, conforme al artículo 559, inciso 3 del Código Procesal Civil. Ofreció medios y no se enteró de algo, doctores. No se enteró que había una ley, el juzgado, la ley 30.293, que sí permite, modifica el Código Procesal Civil y en algunos casos sí permite la presentación de medios probatorios y que entre de vigencia los 30 días. ¿Cómo puede ser, doctores, que no se enteren de los cambios? ¿Cómo puede ser, doctores, que resuelvan sin tener un ordenamiento jurídico actualizado? Por tanto, se aplicó una norma que no se encontraba vigente. Es una desgracia esto, señores. Es real. Cambio de datos, señor. Por eso el nombre, por eso. Cambio de datos. A ver, ¿qué dice el procurador público del Poder Judicial? Pobre, ¿no? A veces tiene que defender lo indefendible, ¿no? Contestó la demanda solicitando que sea declarado. Esto hace mucho, por Dios, doctor. Por Dios. Improcedente o infundada. A ver, doctores. Yo estoy postulando, en algún momento se me pasó por la cabeza, a la Escuela de Oficiales de la Fuerza Aérea. O me declaran, doctores, inapto o desaprobado. Pero no puede ser inapto o desaprobado. ¿Inapto por qué? Inapto porque tengo un tabique desviado y una fosa nasal completamente cancelada. Y yo necesito un trabajo pulmonar completo. O porque soy corto de vista. O porque tengo un problema congénito en la columna. O porque mido 1,70 y se necesita 1,75. Eso es inapto. O sea, ni siquiera entro a concursar. Y otra cosa es que me desaprueben. Conteste Cultura General todo, pero no pasé la prueba de natación. Justamente no puedo mantenerme mucho tiempo bajo el agua por el problema que tengo en las fosas nasales. Entonces eso es desaprobado. Pero es uno u otro. Si soy inapto por la talla, no puedo pedir que me declaren desaprobada. No. Que pido que sea improcedente o infundada. Por amor a Dios, señores. Por amor a Dios. Y es gente que cobra puntual, señores, y que cobra bonificación. Pero es una... ¿Cómo vas a pedir tú? ¿Se declara improcedente o infundada? Nada. Si estás convencido que es improcedente, justifica por qué no. No, improcedente. Y si por allí no declara el improcedente, declara infundada. Piénsese esa, doctores. Del Estado, del Poder Judicial. Señores, por cuanto las resoluciones judiciales cuestionadas se encuentran debidamente motivadas y fueron emitidas dentro de los parámetros legales, ¿y dónde está la demostración? Lo dicen nada más. Así mismo que la demandante pretende el reexamen de las decisiones en el extremo que desestimó la demanda al no encontrarse de acuerdo con el criterio jurisdiccional. No, no, no. La contestación de la demanda es responder uno a uno lo que dice el otro. El otro está diciendo que hiciste un copy-paste y que no valoraste su prueba. Además busca desnaturalizar. Este es el gran tema, señor. Este es el gran problema que tenemos, doctores, a nivel que se van en otras cosas. Finalmente, que el objetivo real de la demandante es hacer valer un nuevo medio probatorio de manera extemporánea, lo cual es contrario al artículo 374. Sí, pero ha habido una modificación que sí te permite. ¿De acuerdo? Por lo tanto, doctores, aquí la respuesta es fundárala. Y, doctores, no se olvide, no es que, doctores, le da la razón y resuelve, no. Simplemente el proceso se retrotrae para que vuelvan. Eso es lo importante. No es que un habeas corpus, doctores, diga que es inocente. El habeas corpus dice que en tu proceso penal se ¿De acuerdo? No es que un amparo, no. Señores, ahí está. Y luego tenemos aquí las respuestas de las 30 preguntas. Doctores, continuamos. Continuamos el día lunes con el tema referente a lo que viene a ser la estructura y contenido de la Constitución. Bien, con la mayoría de los que desean, doctores, muchísimas gracias. Un fortísimo abrazo. Quedo contestando algunas preguntas. Me pregunta la doctora Stephanie una vez democracia indirecta y directa. Así es. La democracia, doctora, es la posibilidad de elegir. Es indirecta cuando elegimos al representante, a gente que haga las cosas por nosotros. Como somos millones, no podemos hacerlas de manera directa, entonces elegimos a nuestro representante. Y en cambio la democracia directa es cuando nosotros decidimos el plebiscito, el referéndum, lo que estamos. No estamos eligiendo a nadie para que tome la decisión, nosotros estamos decidiendo. ¿Bien, doctora? Muy bien, doctor Vedón. Esto es algo que, doctores, todavía algunos profesores de procesal constitucional siguen repitiendo. Dicen amparo subsidiario o amparo residual. No es oh, son dos cosas distintas. El amparo subsidiario es cuando tú no tienes una vía igualmente satisfactoria, por eso lo que te queda es el amparo, el amparo subsidia. Y, en cambio, el amparo residual es el amparo contra resoluciones judiciales. La preparación para la Junta, doctor, salvo que acá el profa no coloca derechos humanos, no coloca procesal constitucional, doctor, coloca simplemente derecho constitucional y ahí dentro hay derechos humanos y procesal constitucional es exactamente lo mismo. Es exactamente la misma preparación, doctor. De acuerdo, es exactamente la misma preparación, bien, así como la venimos desarrollando, aquí había algunas preguntas, en la pregunta, la doctora Miriam me decía la prescripción penal no necesariamente importa que la responsabilidad civil de carga, esta sería otra, muy bien, doctor, muy bien, doctora, no, porque me está hablando de la prescripción en general, claro que sí, ven, yo les hablaba en la clase, doctores, de que ustedes, alguien había podido llegar a la respuesta por otra vía, esta es, por ejemplo, claro que sí, lo importante es llegar a ello, ¿no? Muy bien, y el doctor Juan Iván me dice el artículo octavo del título preliminar del código, por ejemplo, es una infracción indirecta, así es, por contravenir a la cuarta disposición, así es, doctor, así es, ¿no? La cuarta disposición te dice eso, nada más, entonces, no es que te afecte, sino que luego hay la jurisprudencia del tribunal, por eso es, indirecto. Muy bien, doctores, muchísimas, muchísimas gracias, doctores, los espero el día lunes con la parte teórica y Anita el día martes con el simulacro en lo penal. Sigamos, doctores, con mucha fuerza, que el objetivo cada día está más cerca. Permiso, gracias Lucho, gracias a todos, permiso.",
+      "origin": "recording",
+      "kind": "explanation",
+      "crosscheck": {
+        "text": true
+      }
+    },
+    "29": {
+      "keySlide": 44,
+      "audioRange": {
+        "start": 8109.6,
+        "end": 8305.1
+      },
+      "transcript": "Doctores, continuamos. Continuamos el día lunes con el tema referente a lo que viene a ser la estructura y contenido de la Constitución. Bien, con la mayoría de los que desean, doctores, muchísimas gracias. Un fortísimo abrazo. Quedo contestando algunas preguntas. Me pregunta la doctora Stephanie una vez democracia indirecta y directa. Así es. La democracia, doctora, es la posibilidad de elegir. Es indirecta cuando elegimos al representante, a gente que haga las cosas por nosotros. Como somos millones, no podemos hacerlas de manera directa, entonces elegimos a nuestro representante. Y en cambio la democracia directa es cuando nosotros decidimos el plebiscito, el referéndum, lo que estamos. No estamos eligiendo a nadie para que tome la decisión, nosotros estamos decidiendo. ¿Bien, doctora? Muy bien, doctor Vedón. Esto es algo que, doctores, todavía algunos profesores de procesal constitucional siguen repitiendo. Dicen amparo subsidiario o amparo residual. No es oh, son dos cosas distintas. El amparo subsidiario es cuando tú no tienes una vía igualmente satisfactoria, por eso lo que te queda es el amparo, el amparo subsidia. Y, en cambio, el amparo residual es el amparo contra resoluciones judiciales. La preparación para la Junta, doctor, salvo que acá el profa no coloca derechos humanos, no coloca procesal constitucional, doctor, coloca simplemente derecho constitucional y ahí dentro hay derechos humanos y procesal constitucional es exactamente lo mismo. Es exactamente la misma preparación, doctor. De acuerdo, es exactamente la misma preparación, bien, así como la venimos desarrollando, aquí había algunas preguntas, en la pregunta, la doctora Miriam me decía la prescripción penal no necesariamente importa que la responsabilidad civil de carga, esta sería otra, muy bien, doctor, muy bien, doctora, no, porque me está hablando de la prescripción en general, claro que sí, ven, yo les hablaba en la clase, doctores, de que ustedes, alguien había podido llegar a la respuesta por otra vía, esta es, por ejemplo, claro que sí, lo importante es llegar a ello, ¿no? Muy bien, y el doctor Juan Iván me dice el artículo octavo del título preliminar del código, por ejemplo, es una infracción indirecta, así es, por contravenir a la cuarta disposición, así es, doctor, así es, ¿no? La cuarta disposición te dice eso, nada más, entonces, no es que te afecte, sino que luego hay la jurisprudencia del tribunal, por eso es, indirecto. Muy bien, doctores, muchísimas, muchísimas gracias, doctores, los espero el día lunes con la parte teórica y Anita el día martes con el simulacro en lo penal. Sigamos, doctores, con mucha fuerza, que el objetivo cada día está más cerca. Permiso, gracias Lucho, gracias a todos, permiso.",
+      "origin": "recording",
+      "kind": "explanation",
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "30": {
+      "keySlide": 44
+    }
+  },
+  "ranking": {
+    "entries": [
+      {
+        "place": 1,
+        "score": 27,
+        "points": null,
+        "name": "Esmeralda Aguirre",
+        "at": 5179.16
+      },
+      {
+        "place": 2,
+        "score": 26,
+        "points": null,
+        "name": "Carey",
+        "at": 5288.14
+      },
+      {
+        "place": 2,
+        "score": 26,
+        "points": null,
+        "name": "Mesa Mendoza",
+        "at": 5288.14
+      },
+      {
+        "place": 2,
+        "score": 26,
+        "points": null,
+        "name": "Carlos Más Abimael Castro",
+        "at": 5288.14
+      },
+      {
+        "place": 2,
+        "score": 26,
+        "points": null,
+        "name": "Walter Santo Gómez",
+        "at": 5288.14
+      }
+    ],
+    "at": 5171.66,
+    "end": 5294.65,
+    "basis": "aciertos",
+    "max": 30,
+    "pointsPerCorrect": null,
+    "origin": "ia"
+  },
+  "duration": 8316.041,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "Segunda revisión: completó 0 claves, 1 textos y 1 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 5 claves, 21 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 23, 27. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1597 tramos con marcas de tiempo. Texto de clase por vincular: 7, 8, 11, 12, 13, 14, 30. Extractos vinculados con la grabación: 22 de 30. Tramos por vincular: 7, 8, 11, 12, 13, 14, 28, 30. Tiempos · lectura 9.658 s, extracción 0.328 s, transcripción 0.052 s, análisis 2.14 s. Tramos de voz · 0 reutilizados de caché, 10 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T10:34:39.988Z",
+    "timings": {
+      "lectura": 9.658,
+      "extraccion": 0.328,
+      "transcripcion": 0.052,
+      "analisis": 2.14,
+      "total": 12.2
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 10,
+      "failed": 0,
+      "windows": 10,
+      "total": 1597,
+      "gaps": 0
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}

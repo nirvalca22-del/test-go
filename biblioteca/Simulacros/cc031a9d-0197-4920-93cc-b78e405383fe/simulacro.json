@@ -1,0 +1,857 @@
+{
+  "id": "cc031a9d-0197-4920-93cc-b78e405383fe",
+  "updated": "2026-12-17T10:35:20.404Z",
+  "created": "2026-12-17T10:35:20.404Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-02-15",
+    "tema": "Derecho Penal"
+  },
+  "exam": {
+    "titulo_simulacro": "13) Simulacro Penal (15-02-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "El 23 de noviembre de 2017, aproximadamente a las 8:00 horas, los amigos Daniel, Jesús y Cristhian (occiso de 17 años), decidieron ir de caza. Para ello, Daniel sacó dos carabinas de su propiedad con municiones, pero antes fueron a buscar a su amigo y procesado Jesús. Así lo hicieron y, cuando volvieron, reposaron en unas bancas del parque). El occiso se ubicó con el imputado en la misma banca, mientras que Jesús en otra. Una de las carabinas la tenía Daniel y la otra, Jesús, quien se puso de pie frente al agraviado —que estaba sentado— disparó la carabina, cuyo proyectil logró impactarle en el ojo izquierdo a aquel, por lo que los demás amigos, al escuchar el estruendo, voltearon a ver y se percataron de que el agraviado estaba ensangrentado y escucharon decir al acusado: “¡Se me disparó, se me disparó!”. Trasladaron de inmediato a la víctima en mototaxi a la posta de salud, donde se determinó que presentaba traumatismo encéfalo craneano grave por proyectil de escopeta y traumatismo en la cara lateral izquierda. Por la gravedad de la herida, dispusieron derivarlo a un Hospital, donde lamentablemente falleció poco después. La causa de su muerte fue determinada como hemorragia intercerebral y traumatismo encéfalo craneano grave por proyectil de arma de fuego. El perito señaló que este tipo de armas no se disparan accidentalmente, pues tiene un sistema de palanca que se abate para cargar. Jesús no era inexperto en el manejo de armas pues había prestado el servicio militar. Estos hechos pueden calificarse como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Lesiones seguidas de muerte."
+          },
+          {
+            "letra": "B",
+            "texto": "Lesiones graves."
+          },
+          {
+            "letra": "C",
+            "texto": "Homicidio culposo."
+          },
+          {
+            "letra": "D",
+            "texto": "Homicidio simple."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 16.22,
+        "audio_fin_segundos": 627.95
+      },
+      {
+        "id": 2,
+        "enunciado": "En el caso anterior, la imputación subjetiva corresponde a:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Dolo directo."
+          },
+          {
+            "letra": "B",
+            "texto": "Dolo eventual."
+          },
+          {
+            "letra": "C",
+            "texto": "Culpa inconsciente."
+          },
+          {
+            "letra": "D",
+            "texto": "Culpa consciente."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 3,
+        "enunciado": "Teniendo en cuenta el caso anterior, señale qué afirmación no es correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "En el dolo eventual, el agente se representa el resultado, es decir, sabe que su acción puede causar daño a un bien jurídico, pero aun así decide actuar en un arrebato imprudente."
+          },
+          {
+            "letra": "B",
+            "texto": "En la culpa consciente, el agente confía plenamente en su capacidad para no producir el resultado, pero aun así este ocurre."
+          },
+          {
+            "letra": "C",
+            "texto": "En el dolo eventual, el matiz radica en la excesiva confianza, mientras que, en la culpa consciente en la imprudencia."
+          },
+          {
+            "letra": "D",
+            "texto": "Para determinar en un caso concreto qué imputación subjetiva se realizará es imperiosa la información que revele el nivel de conocimiento del agente sobre la real consecuencia de sus acciones."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "verdadero el dolo eventual el matiz radica en la excesiva confianza en la culpa consciente en la imprudencia es al revés en el dolo eventual hay un exceso hay una perdón imprudencia y en la culpa consciente hay una excesiva confianza parece que esa es la que no corresponde en un caso concreto que la imputación subjetiva se realizará es imperiosa la información que revele el nivel de conocimiento de la gente sobre la real consecuencia de sus acciones efectivamente al final doctores conforme el normativismo es fundamental saber cuánto conocimiento tiene el sujeto de lo que puede pasar porque justamente la imprudencia se va a ver cuando tiene un alto nivel de conocimiento y aún así actúa sin límites aún así actúa inobservable el cuidado que corresponde bien en ese caso estaríamos justamente porque linda con la imprudencia con un doble eventual y más bien dejaríamos a la culpa consciente las situaciones de representación de la probabilidad pero bajo situaciones de inexperiencia o de negligencia entonces en la 3 la respuesta correcta es la c muy bien nos vamos a otro a otro caso en este otro caso doctores se presenta roberto que dice que está caminando por con su pareja roberto está",
+        "audio_inicio_segundos": 632.71,
+        "audio_fin_segundos": 751.27
+      },
+      {
+        "id": 4,
+        "enunciado": "Roberto se encontraba caminando hacia el paradero con su pareja, fueron interceptados por el agraviado, quien junto con otros dos sujetos pretendieron sustraer sus pertenencias; además, agredieron a su pareja. Dicha agresión se condice con los resultados del Certificado Médico Legal practicado a Andreina, donde se anotó: “Escoriación rojiza lineal de 4 cm en región brazo izquierdo cara anterior tercio proximal de 2 cm en región axilar cara anterior”. Roberto y su pareja no conocían al agraviado ni a los otros sujetos que los interceptaron. Roberto indica que no existía ningún motivo – previo a los hechos – para atacarlos, al ver que su pareja era agredida por uno de ellos. Roberto en defensa de ella lo atacó con un cuchillo de 20 cm, causándole heridas en la región toráxica que ocasionaron su deceso. En este caso se presenta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Miedo insuperable."
+          },
+          {
+            "letra": "B",
+            "texto": "Legítima defensa impropia."
+          },
+          {
+            "letra": "C",
+            "texto": "Legítima defensa propia."
+          },
+          {
+            "letra": "D",
+            "texto": "Estado de necesidad justificante."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "tenido ningún motivo para atacarlos y él, para defender a su pareja que estaba siendo agredida, con un cuchillo, atacó a uno de ellos y le causó la muerte. En este caso se estaría presentando una legítima defensa, pero no de uno, no del mismo, porque él dice yo actúo en defensa de mi pareja. Sería lo que se llama una legítima defensa impropia, cuando uno no se defiende, sino en realidad actúa defendiendo a un tercero. Por lo tanto, en la 4, la respuesta correcta sería la B.",
+        "audio_inicio_segundos": 751.05,
+        "audio_fin_segundos": 1290.48
+      },
+      {
+        "id": 5,
+        "enunciado": "En el caso anterior, se consideró excesiva e irrazonable la defensa ejercida por Roberto, razón por la cual el efecto sería:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Reduce la pena concreta en un tercio."
+          },
+          {
+            "letra": "B",
+            "texto": "Exime de responsabilidad penal."
+          },
+          {
+            "letra": "C",
+            "texto": "Exime de responsabilidad civil y penal."
+          },
+          {
+            "letra": "D",
+            "texto": "Reduce el marco punitivo un tercio por debajo del mínimo y máximo."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1290.1,
+        "audio_fin_segundos": 1348.45
+      },
+      {
+        "id": 6,
+        "enunciado": "Una vez que se encontraron en la plaza, la agraviada y tres amigos, el imputado la invitó a un lugar cerrado. En dicho lugar, encontraron a cuatro personas, quienes se retiraron a los pocos minutos, quedándose a solas con el imputado, quien sacó una botella de pisco y empezaron a tomar. Transcurridas dos horas y después de haber ingerido dos botellas de pisco, licor que sacaban de uno de los bidones que se encontraban en la sala, se encontraron en estado de ebriedad conforme a los exámenes toxicológicos. Cuando la agraviada se quería retirar del lugar, el imputado le apuntó con un cuchillo a la altura del estómago diciéndole que no saliera y que no hiciera bulla, luego la cogió de los cabellos llevándola a jalones hasta el dormitorio que él ocupaba. Una vez en el dormitorio, el imputado la empujó a la cama, le dio de bofetadas y forcejearon ambos, logrando bajarle el pantalón y la trusa, lo que él también hizo con sus prendas de vestir, llegando a tener el acceso carnal por la vía vaginal. Al respecto, la defensa alega que el imputado estaba en estado de ebriedad, invocando este hecho como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Causa de justificación"
+          },
+          {
+            "letra": "B",
+            "texto": "Causa de exculpación."
+          },
+          {
+            "letra": "C",
+            "texto": "Causa de atipicidad."
+          },
+          {
+            "letra": "D",
+            "texto": "Causa de ausencia de acción."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1347.99,
+        "audio_fin_segundos": 2217.13
+      },
+      {
+        "id": 7,
+        "enunciado": "La fiscalía alega que el estado de ebriedad del imputado constituye una circunstancia agravante del tipo penal de violación sexual, al respecto corresponde decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La ingesta de alcohol tiene incidencia en la alteración de la conciencia, debido a que sus efectos se observan en la conducta de la persona que lo consume."
+          },
+          {
+            "letra": "B",
+            "texto": "Para que dicha ingesta constituya una eximente de responsabilidad, el grado de consumo de alcohol debe haber afectado la conciencia de manera suficiente."
+          },
+          {
+            "letra": "C",
+            "texto": "La prueba del grado de afectación de la consciencia por el consumo de alcohol no se establece únicamente con el examen pericial toxicológico; sino, además, con la evaluación de las circunstancias concretas del caso y de las condiciones personales del agente al momento de los hechos, que determine que no comprendía lo sucedido."
+          },
+          {
+            "letra": "D",
+            "texto": "La ingesta funciona como agravante si el sujeto es capaz de identificarse y movilizarse, de reaccionar y coordinar sus movimientos, es decir, tiene un grado cierto de cognición."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2216.43,
+        "audio_fin_segundos": 2557.5
+      },
+      {
+        "id": 8,
+        "enunciado": "En razón del sustento del reproche penal, el delito de violación sexual es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "De dominio."
+          },
+          {
+            "letra": "B",
+            "texto": "De infracción de deber."
+          },
+          {
+            "letra": "C",
+            "texto": "Común."
+          },
+          {
+            "letra": "D",
+            "texto": "Especial."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "infracción del deber son aquellos en donde el reproche reside en el quebramiento de competencias o deberes. Entiéndase infringiendo deberes positivos, es decir, infringiendo normas de mandato, infringiendo normas de mandato. Muy bien, con ello respondemos la pregunta número ocho, doctores. Con ello respondemos la pregunta número ocho y dice, en razón del sustento del reproche, el delito de violación sexual es de dominio. La respuesta correcta es la A. ¿Por qué no común y por qué no especial? Porque lo común y lo especial no tiene que ver con el reproche penal. Tiene que ver con la descripción del tipo. Si el delito es común es porque cualquier persona puede ser sujeto activo según el tipo. Y especial porque según el tipo el sujeto activo tiene que tener alguna calidad o cualidad. Muy bien, entonces en la 8 la respuesta correcta es la A. Nueve doctores. penal especial.",
+        "audio_inicio_segundos": 2556.7,
+        "audio_fin_segundos": 2697.72
+      },
+      {
+        "id": 9,
+        "enunciado": "Después de haber mantenido una relación sentimental desde adolescentes, Irene y Raúl convivieron y tuvieron un hijo. De acuerdo con la versión de sus familiares la relación se fue desgastando razón por la cual decidieron separarse, pero meses después volvieron a salir juntos. Se ha encontrado en las comunicaciones por mensaje de texto y WhatsApp que Raúl insultaba a Irene señalándole que su comportamiento no era el apropiado, pues la seguía y vigilaba, dando a entender que sabía que salía con otras personas. Luego de tener un encuentro en un hotel, Raúl vio en el teléfono de Irene imágenes en las que mantenía relaciones sexuales con otro hombre, razón por la cual le increpó estos hechos y la atacó con un cuchillo que estaba en el bar, causándole la muerte después de haberla apuñalado (presenta 36 heridas penetrantes profundas). Estos hechos deben ser calificados como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Homicidio simple."
+          },
+          {
+            "letra": "B",
+            "texto": "Parricidio."
+          },
+          {
+            "letra": "C",
+            "texto": "Feminicidio."
+          },
+          {
+            "letra": "D",
+            "texto": "Asesinato."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2697.2,
+        "audio_fin_segundos": 3255.17
+      },
+      {
+        "id": 10,
+        "enunciado": "En este caso concurre como una circunstancia específica:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La ferocidad."
+          },
+          {
+            "letra": "B",
+            "texto": "La emoción violenta."
+          },
+          {
+            "letra": "C",
+            "texto": "La crueldad."
+          },
+          {
+            "letra": "D",
+            "texto": "Ninguna situación compatible con el tipo penal."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3254.59,
+        "audio_fin_segundos": 3563.7
+      },
+      {
+        "id": 11,
+        "enunciado": "Dentro de los nuevos elementos que configuran el tipo penal de organización criminal se tiene:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Número mínimo de integrantes."
+          },
+          {
+            "letra": "B",
+            "texto": "Estructura compleja y desarrollada."
+          },
+          {
+            "letra": "C",
+            "texto": "Permanencia."
+          },
+          {
+            "letra": "D",
+            "texto": "Estabilidad."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "correcta es la B. Muy bien, vamos luego más adelante, y tenemos la relación, tiene una relación de subsidiariedad con el tipo de organización criminal. Sí, el tipo de organización criminal tiene una figura subsidiaria que fuera incorporada por el decreto legislativo 1244, que es el artículo 317 B, y que se conoce como banda criminal. Es una figura subsidiaria porque",
+        "audio_inicio_segundos": 3563.12,
+        "audio_fin_segundos": 3729.33
+      },
+      {
+        "id": 12,
+        "enunciado": "Tiene una relación de subsidiaridad con el tipo penal de organización criminal del artículo 317 del CP:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Concurso de dos o más agentes."
+          },
+          {
+            "letra": "B",
+            "texto": "Coautoría."
+          },
+          {
+            "letra": "C",
+            "texto": "Banda criminal."
+          },
+          {
+            "letra": "D",
+            "texto": "Asociación ilícita para delinquir."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3728.72,
+        "audio_fin_segundos": 4081.73
+      },
+      {
+        "id": 13,
+        "enunciado": "César estuvo diez meses desaparecido, sus familiares tuvieron noticia de que había sido detenido por la policía, pero realizadas las indagaciones no se encontró ningún registro sobre ello. Cuando César fue hallado se estableció que estuvo encerrado contra su voluntad por una organización que se dedicaba al tráfico de personas, sin embargo, no fue explotado laboral ni sexualmente. Se logró ubicar el lugar donde fue encerrado y se hallaron fotografías de una persona muy parecida a él. Estos hechos deben calificarse como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Trata."
+          },
+          {
+            "letra": "B",
+            "texto": "Secuestro."
+          },
+          {
+            "letra": "C",
+            "texto": "Desaparición Forzada."
+          },
+          {
+            "letra": "D",
+            "texto": "Coacción."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4081.45,
+        "audio_fin_segundos": 4115.26
+      },
+      {
+        "id": 14,
+        "enunciado": "En el caso anterior, para efectos de la prescripción de la acción penal se realizará el cómputo desde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Se reportó su desaparición."
+          },
+          {
+            "letra": "B",
+            "texto": "Fue privado de la libertad."
+          },
+          {
+            "letra": "C",
+            "texto": "Desde que fue hallado."
+          },
+          {
+            "letra": "D",
+            "texto": "Desde que tomó conocimiento su familia."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4114.76,
+        "audio_fin_segundos": 4294.28
+      },
+      {
+        "id": 15,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La actividad del Ministerio Público, al formalizar la investigación preparatoria o formular un requerimiento acusatorio se encuentra vinculada al principio de interdicción de la arbitrariedad y al debido proceso."
+          },
+          {
+            "letra": "B",
+            "texto": "El Ministerio Público es un órgano autónomo que no tiene facultades coercitivas para restringir o limitar la libertad personal."
+          },
+          {
+            "letra": "C",
+            "texto": "Las actuaciones del Ministerio Público, en principio, son postulatorias, y no decisorias sobre lo que la judicatura resuelva."
+          },
+          {
+            "letra": "D",
+            "texto": "En ningún caso se puede realizar actos de control constitucional sobre las actuaciones de Ministerio Público a través del habeas corpus."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4293.65,
+        "audio_fin_segundos": 4396.26
+      },
+      {
+        "id": 16,
+        "enunciado": "Sobre la pertinencia de actos de investigación es correcto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Implica el cumplimiento de los requisitos y condiciones que establece la ley para su realización."
+          },
+          {
+            "letra": "B",
+            "texto": "Es la relación lógica con los aportes informativos que pueda brindar sobre los hechos y circunstancias relevantes objeto de la investigación."
+          },
+          {
+            "letra": "C",
+            "texto": "Se refiere a la calidad y cantidad de información que se pueda obtener para esclarecer los hechos."
+          },
+          {
+            "letra": "D",
+            "texto": "Los juicios de utilidad, pertinencia y conducencia no se realizan en la investigación preparatoria."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4399.01,
+        "audio_fin_segundos": 4464.74
+      },
+      {
+        "id": 17,
+        "enunciado": "Es importante en la valoración probatoria realizada en casos en los que se imputa el delito de organización criminal. Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La valoración individual y luego conjunta del material probatorio."
+          },
+          {
+            "letra": "B",
+            "texto": "Las inferencias probatorias deben tener en cuenta los elementos de contexto y el modus operandi."
+          },
+          {
+            "letra": "C",
+            "texto": "Se debe sustentar el razonamiento probatorio basado en indicios, teniendo en consideración los criterios de la sana crítica."
+          },
+          {
+            "letra": "D",
+            "texto": "No existen criterios adicionales porque la valoración es homologa a la que se considera en delitos comunes."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4464.61,
+        "audio_fin_segundos": 4664.14
+      },
+      {
+        "id": 18,
+        "enunciado": "Constituye actos de obstaculización de la justicia:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Actos que concretamente frustren la actividad probatoria o dificulten la investigación de la verdad."
+          },
+          {
+            "letra": "B",
+            "texto": "Comunicaciones y artículos periodísticos que informan críticamente sobre las investigaciones realizadas."
+          },
+          {
+            "letra": "C",
+            "texto": "Las acciones de defensa que fuera postuladas por el imputado."
+          },
+          {
+            "letra": "D",
+            "texto": "Las cuestiones de competencia, la formulación de denuncias o la interposición de impugnaciones o formulación de objeciones que serán valoradas judicialmente."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4663.39,
+        "audio_fin_segundos": 4701.61
+      },
+      {
+        "id": 19,
+        "enunciado": "La procuraduría especializada en tráfico de drogas señala que no fue notificada sobre la audiencia de terminación anticipada en un proceso por el delito de microcomercialización. Corresponde señalar lo siguiente:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La ley no dispone que deba citarse a la audiencia de terminación anticipada al actor civil."
+          },
+          {
+            "letra": "B",
+            "texto": "Debió citarse a la audiencia de terminación anticipada a la Procuraduría, pues se debe interpretar, que su presencia, aunque sea facultativa no justifica el que no sea notificada."
+          },
+          {
+            "letra": "C",
+            "texto": "No debió citarse a la audiencia de terminación anticipada a la Procuraduría porque debe interpretarse que la ausencia del actor civil, cuya asistencia es facultativa, justifica la falta de notificación a la precitada audiencia."
+          },
+          {
+            "letra": "D",
+            "texto": "La notificación para la instalación de la audiencia de terminación anticipada no es obligatoria para todas las partes procesales, aun cuando el agraviado se haya constituido en actor civil."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4701.04,
+        "audio_fin_segundos": 5008.04
+      },
+      {
+        "id": 20,
+        "enunciado": "Señale qué afirmación no es correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La disposición de conclusión de investigación preparatoria es un acto declarativo que por sí mismo, afecta o limita el derecho a constituirse en actor civil."
+          },
+          {
+            "letra": "B",
+            "texto": "La eficacia de la disposición de conclusión de investigación preparatoria para restringir el derecho a constituirse en actor civil opera desde que fuera notificada al agraviado."
+          },
+          {
+            "letra": "C",
+            "texto": "Para acreditar la legitimidad de quien se constituye como actor civil basta la acreditación ineludible del parentesco con el occiso y la vocación sucesoria."
+          },
+          {
+            "letra": "D",
+            "texto": "Si superada la etapa intermedia, el juzgamiento y hasta en ejecución de sentencia aparece otra persona con un mejor derecho sucesorio, se podrá pedir la extromisión o la sustitución procesal."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5008.04,
+        "audio_fin_segundos": 5070.66
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "keySlide": 40,
+      "transcript": "En la primera pregunta lo que tenemos es un caso donde dan cuenta que el 23 de noviembre del año 2017, siendo las ocho y media, los amigos Daniel, Jesús y Cristian, que tenía 17 años y que además sería el occiso, decidieron ir de casa. Pero Daniel sacó dos carabinas de su propiedad con municiones, pero antes fue a buscar a su amigo y procesado Jesús. Así lo hicieron y cuando volvieron reposaron en unas bancas del parque. El occiso se ubicó con el imputado en la misma banca, mientras que Jesús en otra. Una de las carabinas la tenía Daniel y la otra Jesús. Quien se puso frente, Jesús se puso frente a la agraviada que estaba sentado y disparó la carabina cuyo proyectil le impactó en el ojo izquierdo aquel, ¿no? Entonces Jesús disparó en la carabina, él estaba sentado frente a Christian y este proyectil le impactó en el ojo a Christian, por lo que los demás amigos al escuchar el estruendo voltearon a ver y se percataron que el agraviado estaba ensangrentado y escucharon decir al acusado, se me disparó, se me disparó. Trasladaron de inmediato a la víctima en un mototaxi en la posta de salud donde se determinó la presencia de un traumatismo encefalocraniano grave por proyectil de escopeta y un traumatismo en la cara lateral izquierda. Por la bravedad de la herida, dispusieron derivarlo al hospital donde lamentablemente falleció poco después. La causa de su muerte fue determinada como hemorragia intercerebral, traumatismo encefalocraniano por proyectil y arma de fuego. El perito señaló que este tipo de armas no se disparan accidentalmente, pues tienen un sistema de palanca que se abate al cargar. Jesús no era inexperto en el manejo de las armas, puesto que había prestado el servicio militar. Califiquemos los hechos. Dice que hay que calificar los hechos. Bueno, en esta calificación es importante ver que tenemos una persona muerta y a partir de eso puede presentarse la siguiente problemática. En pensar que es un homicidio o en pensar que son lesiones seguidas de muerte porque la muerte no ha sido inmediata. Al respecto, la jurisprudencia nacional ha señalado de que no necesariamente en un homicidio la muerte se produce de inmediato. Si bien es cierto, el homicidio es un delito instantáneo en donde la acción se produce y el resultado es inmediato y normalmente en unas lesiones seguidas de muerte entre que se lesiona y se produce la muerte hay un lapso de tiempo la jurisprudencia ha señalado de que no siempre un delito de homicidio es instantáneo lo que es importante es determinar si la causa de la muerte irremediablemente si la causa o la herida, la lesión irremediablemente iba a llevar a la muerte y efectivamente en este caso se puede establecer que tarde o temprano esta persona iba a morir entonces la primera lección digamos la primera regla que habría que sacar es que no siempre un homicidio es instantáneo y que hay casos en los que el homicidio se puede producir después de producir se puede producir después de un tiempo perdón la muerte se puede producir después de un tiempo pero que es una consecuencia inevitable del tipo de lesión sufrida recordemos adicionalmente que el homicidio puede ser doloso culposo pero las lesiones seguidas de muerte es una fórmula preta intencional es decir tiene que haber dolor para lesionar y tiene que haber culpa para la muerte en este caso de lo que se ha leído se tiene que jesús habría disparado el arma pero no voluntariamente no es que quiso matar a su amigo no es que quiso matar a cristian por lo tanto difícilmente o lo quiso lesionar difícilmente podremos encontrar una fórmula de lesión es seguidas de muerte porque él no quiso lesionar y accidentalmente le produjo la muerte las lesiones quedan descartadas aquí quedando digamos el homicidio culposo y el homicidio simple el homicidio simple puede ser a título de un dolor directo o puede ser a título de un dolor eventual que en realidad es digamos la pregunta que nos trae estas estas tres primeras preguntas del simulacro en lo que se refiere doctores al dolor eventual y la culpa consciente se ha ido elaborando en el transcurso del tiempo teorías que busquen explicar la diferencia entre ambas categorías porque justamente entre el dolor eventual y la culpa consciente hay muchos mucha semejanza y semejanza hace posible que pueda haber confusiones entonces vamos a encontrar dentro de las teorías las teorías bolivistas o bolitivas que dicen que para que exista dolo eventual pues es necesario ver que el sujeto se haya de algún modo y aceptado que el resultado se presente en la teoría bolivista veces también se manifiesta a través de la indiferencia que es una especie de equiparación porque si el sujeto acepta pues definitivamente puede llegar a ser indiferente en el sentido de no hacer nada dejar que las cosas pasen tanto la teoría de la del consentimiento que es la aceptación del resultado o de la indiferencia que es como que dejar que pasen las cosas son teorías boletivistas también tenemos teorías cognitivas o teorías de la representación que dicen que para que el dolor eventual se presente el sujeto debe haber sido capaz de representarse un resultado la teoría de la probabilidad de resultado que es una teoría digamos cognoscitivista es una teoría de representación pues en realidad funciona tanto para que la culpa consciente como para el dolor eventual porque lo que tienen de común ambas figuras es que el sujeto puede representarse la posibilidad de un resultado dañoso o sea una culpa consciente o segundo lo eventual el sujeto en un nivel cognitivo puede darse cuenta de lo que va a suceder y de representarse como posible un resultado pues estas teorías han venido a ser superadas por las llamadas teorías normativistas y qué es lo que añade la teoría normativista que de acuerdo a esta teoría el aspecto cognitivo es fundamental si el sujeto sabe y tiene una representación de lo que puede suceder y actúa de modo que no tiene límites actúa de manera que nada puede suceder en el sentido de una digamos una especie de desprecio o poca importancia del daño que puede causar y es muy consciente de esta posibilidad entonces decimos que estamos frente a un dolor eventual en cambio en una culpa consciente desde el normativismo pues es alguien que no va a aceptar nunca esta posibilidad de resultado y no va a aceptar porque objetivamente a través de datos que surjan del caso se puede ver que el sujeto está actuando por una excesiva confianza de que estas cuestiones no se van a dar pues bien esto va a recogerse parte del normativismo en esta sentencia de esta casación de piura de modo que ya estamos básicamente en una posición como que ecléctica no tenemos algunos aportes del de la tesis bolivista cuando habla de aceptación y no aceptación de parte del sujeto para diferenciar el dolo eventual y la culpa consciente estamos también bajo digamos la influencia de algunas categorías propias de la teoría de la representación cuando se dice que en el dolo eventual y en la culpa consciente el sujeto es capaz de representarse la probabilidad de un resultado pero lo que suma la diferencia es que hoy día con el normativismo el dolo eventual prácticamente se identifica con las conductas imprudentes entiéndase pues conductas imprudentes como aquellas conductas donde el sujeto se da cuenta de las cosas pero no actúa sin límites actúa temerariamente actúa sin importarle el daño que vaya a efectuar mientras que la culpa consciente el sujeto no acepta pero fundadamente con datos objetivos se puede establecer que tenía una confianza de que no iba a suceder que había un exceso de confianza en que no iba a suceder pues bien a partir de ello doctores regresamos y ya vimos que podría ser homicidio pero podría ser un homicidio culposo o un homicidio sin que tenemos de datos que nos podrían servir primero que él se sentó frente al graviado no es que estaba lejos del agraviado si no estaba al frente segundo que estando al frente comenzó a manipular su carabina que como dice el perito una carabina doctores no es que pueda escaparse del tiro porque bueno apretaste algo no se tiene que cargar tiene que abatirse la palanca tiene una palanca para poder cargar por lo cual él tendría que haber hecho ese movimiento y adicionalmente pues es alguien que pueda representarse tiene el conocimiento para representarse lo que va a pasar porque tiene experiencia en el uso de las armas es más él dice se me disparó entonces qué es lo que tenemos tenemos elementos que lejos de hablar de un simple descuido que lejos de hablar de una inexperiencia nos permite ver es un comportamiento imprudente que alguien que tiene un arma que tiene experiencia que sabe de lo que se trata sabe de lo que puede causar a pesar de ello actúa sin límite actúa sin pensar con las consecuencias o en las consecuencias que puede generar y entonces sería un homicidio simple bajo una imputación subjetiva de carácter doloso pero de dolo eventual es a lo que se refiere la pregunta número 2 en la pregunta número 1 marcamos homicidio simple en la pregunta número 2 dice desde la imputación subjetiva que correspondería diríamos",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 16.22,
+        "end": 627.95
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "keySlide": 40,
+      "crosscheck": {
+        "key": true
+      }
+    },
+    "3": {
+      "keySlide": 40,
+      "transcript": "un dolor eventual la respuesta correcta es la vez y teniendo en cuenta el caso anterior señalemos cuál la afirmación no es correcta el dolor eventual en el dolor eventual de la gente se representa el resultado es decir sabe que su acción puede causar daño a un bien jurídico pero aún así actúa actúa con un arrebato imprudente eso es verdadero es eso hoy día la definición que se maneja tomando en consideración el normativismo b en la culpa consciente la gente confía plenamente en su capacidad para no producir el resultado pero aún así esto ocurre esa es la definición de culpa consciente actualmente es verdadero el dolo eventual el matiz radica en la excesiva confianza en la culpa consciente en la imprudencia es al revés en el dolo eventual hay un exceso hay una perdón imprudencia y en la culpa consciente hay una excesiva confianza parece que esa es la que no corresponde en un caso concreto que la imputación subjetiva se realizará es imperiosa la información que revele el nivel de conocimiento de la gente sobre la real consecuencia de sus acciones efectivamente al final doctores conforme el normativismo es fundamental saber cuánto conocimiento tiene el sujeto de lo que puede pasar porque justamente la imprudencia se va a ver cuando tiene un alto nivel de conocimiento y aún así actúa sin límites aún así actúa inobservable el cuidado que corresponde bien en ese caso estaríamos justamente porque linda con la imprudencia con un doble eventual y más bien dejaríamos a la culpa consciente las situaciones de representación de la probabilidad pero bajo situaciones de inexperiencia o de negligencia entonces en la 3 la respuesta correcta es la c muy bien nos vamos a otro a otro caso en este",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 632.71,
+        "end": 751.27
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "keySlide": 40,
+      "transcript": "otro caso doctores se presenta roberto que dice que está caminando por con su pareja roberto está caminando con su pareja por por el paradero y son interceptados por el agraviado quien está con otros dos sujetos se es interceptado por un grupo de tres objetos para sustituir sus pertenencias además agredieron a su pareja dicha agresión se condice con los resultados del certificado médico legal de andreína que presenta una escoriación rojiza lineal de 4 centímetros en el brazo izquierdo cara anterior tercio tercio proximal dice de dos centímetros de la región asilar cara anterior roberto y su pareja no conocían al agraviado ni a los otros sujetos roberto indica que no existía ningún motivo previo a los hechos para atacarlos al ver que su pareja era agregue al ver que su pareja era agredida por uno de ellos roberto en defensa de ella lo atacó con un cuchillo de 20 centímetros contando las heridas en la región torácica que ocasionaron su deceso en este caso que se presenta esa es la pregunta número 4 en la pregunta número 5 dice se consideró excesiva e irrazonable dice la defensa de roberto por lo cual cuál sería el efecto pues estas preguntas nos llevan a hablar de una causa de justificación conocida como legítima defensa doctores sabemos que la legítima defensa no solamente tiene reconocimiento en el código penal sino que también tiene un reconocimiento en la constitución dice que toda persona tiene derecho a la defensa y cuando hablamos de legítima defensa en el código penal lo que encontramos es que está dentro de lo que se denominan las causas de justificación la legítima defensa es una causa de justificación ustedes la van a encontrar en el artículo la van a encontrar en el artículo 20 del código penal y como toda causa de justificación que reúna todas las condiciones que sería perfecta las causas de justificación son la legítima defensa el lograr el ejercicio de un derecho o de un deber el consentimiento el estado de necesidad justificante que si reúnen las civil. ¿Por qué las causas de justificación perfectas eximen de responsabilidad penal o civil? Porque eliminan un presupuesto de la responsabilidad penal y civil, que es la llamada antijuridicidad. Pues bien, para que exista legítima defensa tiene que haber un acto ilegítimo que involucra una agresión. Siempre fue así. Una legítima defensa se presentaba ante la agresión actual, legítima, real, proveniente de otro sujeto. Entendida una agresión como un ataque al bien jurídico protegido, con la reforma que se ha dado con la ley 32.026 a la legítima defensa, se ha incluido no solamente que se pueda utilizar cuando hay un acto lesivo, o sea, una agresión actual, ilegítima y real al bien protegido de la persona que se defiende o de un tercero, sino que también puede haber un peligro inminente. Eso es lo que se ha añadido. Y ese peligro inminente puede significar la irrupción o el ingreso en un inmueble o en alguna vivienda. Ahora está expresamente esta condición establecida en la legítima defensa. Pues bien, refiriendo al tema de la agresión que debe ser actual, legítima, real, pues la agresión que sea actual significa que hay una conexión temporal que implique una inmediación temporal entre el hecho y la defensa. No puede defenderse la persona horas o días después. La defensa debe ser inmediata, justamente porque su propósito es repeler de la agresión. Y la defensa además debe ser real, porque si estamos ante una situación imaginaria, ante una situación irreal, pues estaremos ante lo que se llama una legítima defensa putativa, que no tiene efectos para una causa de justificación. Y se ha incluido este peligro inminente que entendemos que también tiene que ser real, que tiene que dar lugar a una situación ilegítima, es decir, que quien genera este peligro no tiene derecho a ello, no está sustentado legalmente. Y esto puede recaer sobre bienes individuales propios, es lo que se llama la legítima defensa propia, o puede uno defender sobre bienes de terceros, a eso se llama legítima defensa impropia. La legítima defensa puede ser perfecta si reúne todos los requisitos que establece la ley y eximirá la responsabilidad penal o civil. Puede ser imperfecta, en cuyo caso estamos ante una situación en donde va a servir sólo como causa de disminución de la punibilidad. Así está previsto como eximente imperfecta en el artículo 21 del Código Penal. Pero también la defensa puede ser propia cuando uno defiende sus propios bienes o defensa impropia cuando defiende a terceros. También puede ser una defensa putativa cuando la situación de lesión o la situación de peligro no ha sido real. Quien se defiende debe tener la necesidad de ejercer la defensa, es decir, no le queda otra alternativa que defenderse y es necesario que se actúe racionalmente en la defensa, es decir, no es que se trate de equivalencia de medios, no es que se tenga el mismo poder, sino se trata de que las circunstancias del caso muestren que la defensa ejercida era razonable, y era razonable porque en realidad respondía a la necesidad y a la proporción o a la proporcionalidad que requería el solamente, digamos, evadir la agresión o repeler la agresión. Sin embargo, con la modificación de la ley 32.100, perdón, se ha incluido la fuerza letal, se ha incluido la posibilidad de que en la defensa se pueda causar la muerte de una persona. No podrá alegar legítima defensa quien haya tenido una razón previa para hacerlo, quien haya, de alguna manera, no podría alegar una legítima defensa, perdón, quien haya provocado la agresión de modo suficiente, de tal manera que esta agresión no sea ilegítima, sino legítima, y como les decía, debe haber una conexión temporal entre la agresión y la defensa. La agresión debe haberse dado y la defensa debe ser inmediata, justamente porque su propósito es repeler la agresión. En realidad, la legítima defensa es una autorización que da la legislación para reaccionar. Es la legítima defensa la que nos permite reaccionar contra un comportamiento que nos está causando un daño o nos está poniendo en un peligro inminente a efectos de repelerlo, a efectos de evitarlo. Si no reúne las condiciones legales, la legítima defensa funciona como una eximente imperfecta, artículo 21 del Código Penal, y permitirá disminuir la pena, que viendo el acuerdo plenario 1-2023, una legítima defensa como una causa de disminución de punibilidad permitirá una reducción de un tercio por debajo del mínimo y un tercio por debajo del máximo. Bien, si es que concurriera esta situación en el caso concreto. Además, se ha establecido de que para evaluar, digamos, que se trate de una situación imperfecta, es que tengamos que observar que le falta alguno de los requisitos que exige la ley. Muy bien, en base a ello, retornamos y la pregunta número 4 dice, Roberto se encontraba caminando hacia el paradero con su pareja, fue interceptado por estos sujetos que agredieron a su pareja, ellos no se conocían, no habían tenido ningún motivo para atacarlos y él, para defender a su pareja que estaba siendo agredida, con un cuchillo, atacó a uno de ellos y le causó la muerte. En este caso se estaría presentando una legítima defensa, pero no de uno, no del mismo, porque él dice yo actúo en defensa de mi pareja. Sería lo que se llama una legítima defensa impropia, cuando uno no se defiende, sino en realidad actúa defendiendo a un tercero. Por lo tanto, en la 4, la respuesta correcta sería la B.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 751.05,
+        "end": 1290.48
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "keySlide": 40,
+      "transcript": "Y la 5, en el caso anterior, se consideró excesiva e irrazonable la defensa ejercida. Bueno, si es excesiva, si fue desproporcionada, que es lo que regularmente pasa en los casos de legítima defensa, normalmente no llegan a ser perfectos porque el agresor actúa excediéndose y más allá de repeler nada más, pues como que actúa con cierto ánimo de venganza. Con lo cual, pues ya no es una legítima defensa. Es una defensa perfecta, se considera como una eximente imperfecta y como tal va a funcionar como una causa de disminución de la punibilidad, permitiendo que el marco punitivo se reduzca un tercio por debajo del mínimo y un tercio por debajo del máximo. Eso, en la pregunta número 5, la respuesta correcta será la D. Muy bien, ahora pasamos a la pregunta 6.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1290.1,
+        "end": 1348.45
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "keySlide": 40,
+      "transcript": "Muy bien, ahora pasamos a la pregunta 6. Encontramos otro caso que nos va a mover a otro ámbito, dice, una vez que se encontraba en la plaza, la agraviada y tres amigos, el imputado la invitó a un lugar cerrado. En dicho lugar, encontraron a cuatro personas, quienes se retiraron a pocos minutos, quedándose a solas, con el imputado, quien sacó una botella de pisco y empezaron a tomar, transcurridas dos horas y después de haber ingerido dos botellas de pisco, licor que sacaba de uno de los vidrones que se encontraban en la sala, se encontraron en estado de ebriedad conforme los exámenes toxicológicos. Cuando la agraviada se quería retirar del lugar, el imputado le apuntó con un cuchillo a la altura del estómago diciéndole que no saliera y que no hiciera bulla. Luego la cogió de los cabellos llevándola a jalones hasta el dormitorio que la ocupaba. Miren que él la apunta con el cuchillo, la coge de los cabellos, y la conduce hasta el dormitorio que él ocupa. Una vez en el dormitorio, el imputado le empujó a la cama, le dio bufetadas, porcejearon, lograron bajarle el pantalón y la truza, lo que él también hizo con sus prendas de vestir, llegando a tener acceso carnal por la vía vaginal. Claramente fue contra la voluntad de esta persona, o al menos no con una voluntad válida. Al respecto, la defensa alega que el imputado estaba en estado de debilidad. Invocando este hecho como, si uno invoca en un caso penal el estado de debilidad como defensa es que quiere considerar que se considere o quiere, perdón, pedir que se considere como una causa que afecte o la persecución en el sentido de eximir por inimputabilidad o la reducción de la pena. Pues bien, eso lo vamos a ver dentro de un momento. Y en la pregunta siguiente dice la Fiscalía alega que este estado de debilidad del imputado constituye una circunstancia agravante del tipo penal de violación sexual. Pues bien, eso que nos lleva a trabajar primero el que este punto del estado de debilidad en la parte general de nuestro código se trabaja como lo que se denomina una causa de esculpación. Las causas de esculpación son aquellas que eliminan la antijuridicidad de un acto. Perdón, las causas de esculpación son aquellas que eliminan la culpabilidad, no he dicho antijuridicidad, no está mal, que eliminan la culpabilidad, esculpan, de ahí el nombre, voy a anotarlo, eliminan la culpabilidad, de manera que la conducta es típica, es antijurídica, pero no llega a ser, no llega a ser culpable, ¿no? En estos casos la figura, la conducta es típica, antijurídica, pero no llega a ser culpable. ¿Qué implica ser culpable? El ser culpable implica tener capacidad de comprensión y discernimiento. No todas las personas tienen capacidad para comprender ciertas conductas o discernirlas porque son menores de edad, porque tienen anomalías psíquicas, porque tienen limitaciones sensoriales. Entonces afecta, cuando hablamos de una causa de exculpación, se puede haber desarrollado un comportamiento típico, antijurídico, pero se ha afectado la culpabilidad porque la persona no es capaz de comprender o no es la capaz de discernir. Pero también la culpabilidad tiene que ver con la capacidad de decidir, con la capacidad de elegir, de tomar decisiones voluntarias sobre determinadas situaciones. Pues bien, hay casos o hay circunstancias que afectan la culpabilidad, son causas de exculpación, porque faltaba capacidad de comprender. Ahí tenemos las causas de inimputabilidad, ahí tenemos el error de previsión y ahí tenemos el error de comprensión culturalmente condicionado. Las causas de inimputabilidad tienen que ver con factores físico-psíquicos o algunos dicen psicofisiológicos, que tienen que ver con las capacidades que la persona tiene, que éstas pueden estar afectadas por una enfermedad mental, por una anomalía psíquica grave. Por ejemplo, existen patologías psiquiátricas, como la esquizofrenia paranoide, que puede dar lugar a que, según su gravedad, la persona no sea llevada por un proceso común, sino por un proceso de seguridad, y le dicten una medida de internamiento, porque la persona sufre esta enfermedad mental o anomalía psíquica, que además es grave, y que tiene que acreditarse con la pericia psiquiátrica correspondiente. También podemos hablar de grave alteración de conciencia. La jurisprudencia, específicamente, tenemos ahí la casación que hemos citado sobre la de Huánuco, esta de Huánuco del año 2019, trata de buscar la diferencia entre alteración de conciencia y alteración de percepción, y nos hace ver que la alteración de conciencia es por factores exógenos, factores exógenos transitorios, como podría ser el consumo de alcohol o drogas. En cambio, las alteraciones de percepción son limitaciones sensoriales e incluso a veces limitaciones intelectuales, dentro de las cuales, por ejemplo, puede ingresar el retardo mental, que puede tener diversos niveles de gradualidad. Entonces, una cosa es la alteración de conciencia, que obedece a factores exógenos como la droga y el alcohol, y que impide por un tiempo a la persona comprender los actos que desarrolla, a lo que viene a ser la alteración de percepción, que son problemas de limitación sensorial, sordomudos, ciegos sordos, o limitación intelectual, personas que tienen retardo, y que tampoco va a ayudar a que puedan comprender la ilicitud o la antijuridicidad de sus comportamientos. El error de previsión que pasa por un desconocimiento o falsa idea o equivocada idea de que algo está permitido o que no está prohibido que si es que se desconoce que está prohibido será un error de previsión directo y si se tiene una equivocada representación de que está permitido será un error de previsión indirecto. Luego, el error de comprensión culturalmente condicionado que tiene que ver con el hecho de que estamos ante una persona que pertenece a una comunidad originaria, indígena, nativa y que tienen pues un derecho consuetudinario, tienen una serie de usos que se han mantenido en el tiempo. Como dice la jurisprudencia, habrá que acreditar con la pericia antropológica que esta comunidad culturalmente diferente existe, que sus prácticas todavía se mantienen, que el sujeto pertenece a la comunidad, y que justamente por tener costumbres distintas y no haber sufrido ningún proceso de aculturación, es decir, de adquirir otra cultura, pues esta persona puede que no entienda de ninguna manera que el comportamiento es ilícito o que es antijurídico. De lo contrario, si es que se aculturó, digamos, pasó por un proceso de conocimiento de otra cultura, contrario, pues difícilmente podrá alegarse como un eximente. En todo caso, el error de prohibición, cuando es vencible, atenúa la pena y cuando es invencible, atenúa la pena. Cuando es vencible, exime y el error de comprensión culturalmente condicionado también, cuando es vencible, atenúa la pena y cuando es invencible, exime la responsabilidad. Es más, la Corte Suprema en el Acuerdo Plenario 1-2023 establece, doctores, que es una causa de disminución de punibilidad, el error de comprensión y el error de prohibición vencibles. Pero la otra cara de la culpabilidad es la capacidad de elegir. Esta capacidad de elegir, que afecta la voluntad, el poder decidir según la comprensión, se puede ver de algún modo limitado por el hecho de la presencia de un miedo insuperable o por la presencia de un estado de necesidad exculpante. Para el miedo insuperable, esta ejecutoria del año 2014 señala que debe existir una situación de temor a una cuestión externa, que esta situación de temor no puede ser una patología, no es una enfermedad o un trastorno, y es algo que cualquier hombre medio podría considerar como que le puede causar miedo, adicionalmente tiene que provocar el comportamiento desarrollado algo igual o mayor que la amenaza, igual o mayor que la amenaza que producía esta situación de miedo o temor. Y el estado de necesidad es culpante que pasa por el hecho de que existe una situación de necesidad, digamos de peligro extremo, donde se está comprometiendo bienes como la vida, la integridad, la libertad, respecto a la vida, integridad y libertad de otra persona. Es decir, se pone en conflicto dos bienes de igual valor, la vida mía o la tuya, o la libertad y la integridad, y entonces uno opta por la conservación, uno opta por salvaguardar el bien que a uno le corresponde, por lo tanto no es reprochable que uno actúe, digamos, bajo esa tendencia natural. Si es que las causas de exculpación se presentan y son perfectas, pues básicamente se exime de responsabilidad, y si no se atenúa, y si, perdón, no se cumplen, se atenúa la pena, siendo una causa de disminución de punibilidad que permite lo mismo que la legítima defensa, una reducción del marco punitivo de un tercio por debajo del mínimo o un tercio por debajo del máximo. Muy bien, a ello se referían las preguntas que vimos. Vamos a regresar a ellas y dice si esta persona que estaban con tres amigos, estaban en la plaza, luego el imputado llegó, le invitó a esta chica a un lugar cerrado, estuvieron tomando licor en el estado, en el examen toxicológico que básicamente sería de dosaje tílico, se encontró que estaba ebrio, ambos y en estas circunstancias cuando ella se quería ir, él la retuvo, evitó que se pueda ir, la cogió de los cabellos, la arrastró al dormitorio, tuvo un acceso carnal por la vía vaginal, la defensa dice alega el estado de ebriedad, el estado de ebriedad inicialmente se puede alegar como una causa de exculpación. Entonces, en la 6 la respuesta correcta es la B. 7. La Fiscalía alega que el estado de ebriedad del imputado constituye una circunstancia agravante del tipo penal de violación sexual. Al respecto, ¿qué corresponde decir? Bueno, que en realidad el estado de ebriedad puede jugar hoy hasta tres papeles, doctores. Uno, que acabamos de señalar, puede ser el estado de ebriedad eximente de responsabilidad porque es una causa de exculpación en la medida que haya provocado una grave alteración de conciencia. Adicionalmente, si no reúne esas condiciones de ser grave, de haber afectado severamente la conciencia, pues será una causa de disminución de punibilidad. Pero en algunos delitos como feminicidio, agresiones, violación sexual, a razón de modificaciones que se dieron, se ha incorporado como circunstancia específica de agravación también el estado de ebriedad. Si alguna persona con 0.5 gramos litro de alcohol en la sangre comete una violación o estando intoxicada, puede funcionar como un eximente, como una causa de exculpación, puede funcionar como un atenuante de la pena, reduciendo el marco punitivo, o puede funcionar como una circunstancia específica de agravación. En relación a si funciona el estado de ebriedad como eximente o causa de disminución de punibilidad, es importante ver el grado de alcoholemia. Y el grado de alcoholemia, doctores, hoy día está, de alguna manera, regulado, se ha considerado como necesario el normativizar el grado de alcoholemia y en esta ley 27763 ustedes podrán encontrar que existe la que se llama la ebriedad subclínica de 0,1 a 0,5 gramos litro que no tiene relevancia penal, luego tenemos la ebriedad hacia secas de 0,5 a 1,5 que es aquella donde hay euforia, hay verborragia que puede de alguna manera darnos signos de que la persona está ebria bueno y así podría ya llegar a servir por ejemplo para conducción en ese estado de ebriedad luego tenemos la ebriedad absoluta de 1.5 a 2.5 que supondría pues que estemos ante una persona que está sumamente excitada, agresiva, ya perdió el control, hay una alteración de percepción en ese caso pero todavía no llega a ser una situación grave y de 2.5 a 3.5 que implica ya una persona que está relajada digamos alterada de alguna manera en cuanto a su desenvolvimiento de 2.5 a 3.5 ya es una situación de alteración de conciencia que puede servir para eximir y si tiene más de 3.5 podríamos estar en un coma etílico donde más bien se daría una situación de estado de inconsciencia no ahí no sería alteración de conciencia sino estado de inconsciencia que básicamente es una causa de ausencia de acción en los casos es una situación de ausencia de acción con lo cual ni siquiera sería posible hablar de la estructura de un delito pues con ello regresamos doctores al caso 7 oa la pregunta 7 y dice la fiscalía alega que el estado de debilidad del imputado",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1347.99,
+        "end": 2217.13
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "keySlide": 40,
+      "transcript": "al caso 7 oa la pregunta 7 y dice la fiscalía alega que el estado de debilidad del imputado constituye una circunstancia agravante del delito de violación sexual al respecto que corresponde decir al respecto de esta situación la ingesta de alcohol tiene incidencia de alteración de conciencia debido a que sus efectos se observan en la conducta de la persona que lo consume esto es verdadero la pregunta es si es que se puede relacionar a la situación agravante o para que dicha ingesta constituye un eximente de responsabilidad el grado de consumo de alcohol debe debe haber afectado la conciencia de manera suficiente también digamos para que funcione como eximente tiene que haber afectado de modo suficiente es correcto pero un momento está hablando como eximente y acá estamos viendo que la pregunta es como circunstancia agravante no guarda relación la prueba del grado de afectación de la conciencia por el consumo de alcohol no se establece únicamente con el examen toxicológico sino además con la evaluación de circunstancias concretas del caso de las condiciones personales al momento de los hechos que determinan que no comprendía lo sucedido sí pues no solamente se evalúa el que esté o no ebrio y la cantidad de gramos litro de alcohol sino las circunstancias del caso como es que se presenta la situación concreta y la ingesta de acción y la ingesta perdón funciona como agravante recién aparece si es que el sujeto es capaz de identificarse movilizarse reaccionar coordinar sus movimientos es decir tener un grado de cognición pues bien esa es digamos la posición que está sentando la jurisprudencia en este tema nunca se había tocado el estado de ebriedad como una circunstancia de agravación se incorpora como ya les dije con las modificaciones que se introducen en feminicidio en agresiones y en violación sexual y es ahí donde surge la pregunta cómo voy a aplicar el estado de ebriedad que en la parte general es un eximente de responsabilidad o puede ser un atenuante de la pena la voy a aplicar como una circunstancia específica de agravación es más si nosotros viéramos el asunto así nada más podríamos caer en el tema de que hay una antinomia que en la parte general se le está dando la naturaleza de eximente y atenuante y en la parte especial se le está dando la naturaleza de agravante específica en esta casación de ica la corte suprema señala que para que sea agravante el sujeto todavía tiene que tener conciencia de lo que está haciendo para que sea agravante el sujeto tiene que actuar pensando comprendiendo lo que está haciendo y más bien cuando aparece como eximente es que ya estamos en una situación grave de alteración de conciencia y como atenuante pues de algún modo estamos en una situación también de ebriedad que ya ha afectado de un modo de un modo relevante sin embargo yo encuentro en este último punto una contradicción con lo que la corte suprema ha señalado me parece que sí es cierto que cuando es muy muy grave no puede funcionar como circunstancia específica de agravación cuando el estado de ebriedad es tan grave que deja a la persona inconsciente o grave alterada o alguna grave alteración pues lógicamente ahí difícilmente vamos a considerarlo como una circunstancia específica porque digamos ya la persona ha perdido el control absoluto no está consciente de lo que hace pero no creo en relación al tema de cuando funciona como causa de disminución de punibilidad y ahí creo que es fundamental que desarrollemos el acto liber in causa es decir que veamos que esta situación de incorporar como agravante tiene que ver con el acto liber in causa que no es otra cosa que el sujeto que se predispone o que se coloca doloso o culposamente en esta situación y creo que esto se puede ver a partir de algunos datos del sujeto en torno a si consume o no consume alcohol si es que lo hacía cotidianamente si es que sabía que el alcohol le provocaba violen comportamientos violentos elementos entonces que permitirán esclarecer si el sujeto doloso culposamente estaba predisponiéndose a esta situación con el consumo de alcohol bueno la corte suprema no ha desarrollado más sobre este punto como que en algún momento dejó entrever que justamente tenía que ver con la predisposición está agravante el ponerse en ese lugar pero luego con esta casación de ica como que se ha ido por otro camino más bien dando a entender que hay una especie de gradualidad y que las situaciones más complejas más graves supone de estado de ebriedad supondrá pues que funcione como eximente como atenuante y que al contrario si el sujeto se se da cuenta si el sujeto actúa si el concepto coordina pues más bien estaríamos ante una circunstancia específica de agravación con ello respondemos la pregunta 7 que es la respuesta correcta sería la ley no que el la ingesta funciona como agravante cuando el sujeto es capaz de identificarse movilizarse reaccionar es decir todavía tiene grado de cognición y con eso de darse cuenta del comportamiento que está entiéndase desarrollando muy bien y luego tenemos",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2216.43,
+        "end": 2557.5
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "keySlide": 40,
+      "transcript": "la pregunta número 8 que nos dice según el sustento del reproche penal en que se sustenta el reproche penal qué clase de delito es la violación sexual pues de acuerdo al reproche penal se clasifican los delitos en delitos de dominio y delitos de infracción de deber los delitos de dominio y infracción de deber entonces responden a una clasificación de los delitos en función del reproche penal porque se culpa porque se reprocha al sujeto cuando ese dominio se reprocha porque el sujeto ha ejecutado el delito ejerciendo un control sobre la acción o sobre la persona que lo cometió y este sujeto que corresponde por un delito de dominio ha infringido un deber negativo de no hacer porque lo que está haciendo está prohibido. Ese es un delito de dominio. Un delito de dominio es un homicidio, un delito de dominio es una violación, un delito de dominio podría ser una conducción en estado de ebriedad, son delitos en donde el sujeto tiene el control o sea de la acción o de otra persona y hace algo que es negativo, que es, infringe un deber negativo, que significa no hacer, no manejar ebrio, no matar, no robar, infringiendo una norma de prohibición. Y en cambio los delitos de infracción del deber son aquellos en donde el reproche reside en el quebramiento de competencias o deberes. Entiéndase infringiendo deberes positivos, es decir, infringiendo normas de mandato, infringiendo normas de mandato. Muy bien, con ello respondemos la pregunta número ocho, doctores. Con ello respondemos la pregunta número ocho y dice, en razón del sustento del reproche, el delito de violación sexual es de dominio. La respuesta correcta es la A. ¿Por qué no común y por qué no especial? Porque lo común y lo especial no tiene que ver con el reproche penal. Tiene que ver con la descripción del tipo. Si el delito es común es porque cualquier persona puede ser sujeto activo según el tipo. Y especial porque según el tipo el sujeto activo tiene que tener alguna calidad o cualidad. Muy bien, entonces en la 8 la respuesta correcta es la A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2556.7,
+        "end": 2697.72
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "keySlide": 40,
+      "transcript": "Nueve doctores. penal especial. Muy bien, tenemos un caso. En este caso dice que después de haber mantenido una relación sentimental desde adolescentes, Irene y Raúl convivieron y tuvieron un hijo. O sea, inicialmente hay que pensar que son una familia y de acuerdo con la versión de sus familiares, la relación se había desgastado. Razón por la cual estaban separados, o sea, eran ex-convivientes. Pero meses después volvieron a salir juntos. Se encontraron en las comunicaciones. Habían comunicaciones por mensaje de texto y WhatsApp que Raúl insultaba a Irene señalándole que su comportamiento no era apropiado pues la seguía y la vigilaba dando a entender que sabía que salía con otras personas, había una vigilancia, un seguimiento. Luego de tener un encuentro en un hotel, Raúl vio el teléfono de Irene, le revisó el teléfono y vio imágenes donde ella mantenía relaciones sexuales con otro hombre. Razón por la cual le increpó estos hechos y la atacó con un cuchillo que estaba en el bar. Ocasionándole la muerte después de haberla apuñalado. En total, Irene recibió 36 heridas penetrantes profundas. ¿Estos hechos cómo deben ser calificados? Bueno, nosotros regresamos a ver el feminicidio, que es una figura autónoma dentro de nuestro Código Penal. Hay el feminicidio doméstico, que se da en el marco de la violencia familiar, cuando la mujer es ejecutada dentro de su hogar. por algún integrante del grupo familiar, y el no doméstico, que es el que se da fuera de los ámbitos familiares, ámbitos de desenvolvimiento o desarrollo de la mujer, sean públicos, privados. Y esta autonomía se da recién cuando se incorporan estas modificaciones en el Código Penal, luego de que el feminicidio estuviera dentro del parricidio, pero justamente se abandonó la del parricidio porque no se trataba de matar a la conviviente o a la cónyuge sabiendo que era pariente, sino se trataba de que tenía un motivo particular para matar, que era por su condición de mujer, por razón de género. La Corte Suprema, en el acuerdo plenario 1-2016, ha señalado que el sujeto activo de un feminicidio solamente puede ser un varón y la víctima solamente puede ser una mujer. Y la conducta central implica matarla, acabar con su vida. Como es un delito de resultado idoloso, admite tentativa. En un delito de feminicidio puede presentarse cualquier forma de autoría, autoría directa, autoría inmediata o autoría, y también cualquier forma de participación. Podrían ser varios sujetos, podría ser un sujeto que ayuda al otro, no hay problema con presentar una coautoría o una complicidad, pero lo que hace la diferencia del feminicidio y de otros delitos son los elementos contextuales. Los elementos contextuales tienen que ver con las circunstancias que rodean o que forman parte del entorno de la víctima, como la violencia familiar, cuando la persona es sujeto de violencia en su hogar, dentro del marco de un marco de relaciones de confianza, de poder, de responsabilidad, y esto tiene características pues de ciclicidad, de progresividad, de verticalidad, luego el acoso, el hecho de que la persona esté siendo asediada, vigilada, hostigada, en el sentido de que haya acercamientos, que la persona se niega a tener, comunicaciones que se niega a tener, contextos de abuso de poder, se tiene relaciones asimétricas, donde uno es autoridad y el otro no, donde uno está por encima del otro, relaciones de confianza, en el sentido de haber generado relaciones en las que se permite, digamos, tener cierta cercanía, cierta intimidad, o cualquier otra posición de autoridad de la gente, ¿no? Un director, un jefe, mientras que la otra persona está empleada o subordinada, y de discriminación que supone el quebrar ciertos estereotipos, que la mujer haya quebrado ciertos estereotipos o roles de género, estereotipos que pasan por preconcepciones culturales que la ubican a la mujer en determinado tipo de tareas, en determinado tipo de puestos, bajo determinado tipo de características. En la tipicidad subjetiva se presenta, y esto también hace la diferencia del feminicidio, el dolo, pero además un elemento subjetivo que ha calificado la Corte Suprema como de tendencia interna trascendente, y es que la gente actúa porque la víctima es mujer, por su condición de mujer, y eso es lo que lo moviliza. Pues bien, en las agravantes del feminicidio vamos a encontrar agravantes en base a la vulnerabilidad, mujeres que son menores de edad, que son adultas mayores, que están en estado de gestación, que están o sufren alguna discapacidad física o mental, lo que se aprovecha la gente. Por la forma en que el delito se comete, tenemos con alevosía o crueldad, aprovechando ventajas, haciendo sufrir a la víctima, con la presencia de niños, niñas o adolescentes, que no necesariamente sean hijos, sometiendo a la violación sexual o actos de mutilación, el hecho de que haya estado la víctima sometida a trata o explotación, que la gente haya estado bajo los efectos del alcohol o las drogas, digamos que ahí es donde se está desarrollando esta teoría de la predisposición y básicamente la Suprema está tendiendo a señalar que los máximos grados de alcoholismo, digamos de que la persona esté gravemente intoxicada, no ingresarían en la casación del equipo, aquí tendría que tener cierto nivel de conciencia, ha hecho mención, por ejemplo, en la casación del equipo de una predisposición, no basta con que se acredite que sea un, digamos, adicto al alcohol o un alcohólico o un adicto a las drogas, tiene que en ese momento estar ebrio o intoxicado en relación al hecho que ha cometido. En cuanto a los medios, el uso de veneno, el uso de explosivos, fuego, pero donde la Corte Suprema ha establecido, y está en el fundamento 77, doctores, del acuerdo plenario 1-2016, la Corte Suprema ha establecido cierto paréntesis, ha sido en las agravantes de ferocidad, placer y lucro, señalando que no todas las agravantes del asesinato se pueden aplicar al feminicidio por la incompatibilidad que existe, dado que la ferocidad, el placer y el lucro son movilizados por otras razones. La ferocidad porque la persona pues tiene una razón insignificante, el placer porque goza con la muerte, el lucro porque va a obtener algún beneficio económico, situaciones que podrían no ser compatibles con la finalidad del feminicidio o el motivo del feminicidio que es matar a una mujer. Y dice que sobre ello en todo caso la fiscalía debiera plantear acusaciones alternativas. Esto está en el fundamento 77 del acuerdo plenario 1-2016. Muy bien, en base a ello nos vamos a el caso, pues estos hechos muestran que Raúl, que es varón, acabó con la vida de Irene, que es mujer, con quien tiene un hijo. Entiéndase una situación yo creo que de abuso de confianza porque si bien es cierto no llega a ser un acoso en todos los términos, lo que se ve es que este señor aprovecha esta situación de que ella deja el teléfono para ver imágenes, de seguirla, incluso hasta podría haber un aspecto de pertenencia que pasaría por un tema ya de poder o de poder de cosificación y estamos lógicamente ante una fórmula de feminicidio no es parricidio porque no es que estén dados los elementos como para no lograr establecer un contexto al contrario hay elementos como para sostener contextos y la condición de mujer sale a la luz por los celos por el control por el hecho de que como que la fiscaliza o la sigue pues básicamente eso hace mostrar el hecho de que está de por medio el tema de género en este caso concreto pues en la 9 la respuesta correcta será la c y en la 10",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2697.2,
+        "end": 3255.17
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "keySlide": 40,
+      "transcript": "caso concreto pues en la 9 la respuesta correcta será la c y en la 10 dice en este caso concurre como circunstancia específica la ferocidad hemos dicho que la ferocidad el placer la codicia el lucro están en digamos en veremos porque pueden entrar en conflicto con la finalidad de acabar con la vida de la mujer por ser tal la emoción violenta no puede ser una emoción violenta porque propiamente lo que se ve es que él ya tenía como que una idea de que había otras personas entonces hay un tema más bien pasional y ustedes saben que el tema pasional es más más duradero perdura tiene más tiempo en cambio el tema emocional es una cuestión repentina algo sorpresivo algo que uno ni siquiera se imaginaba y aquí bueno si ya había antecedentes de que ella podía estar teniendo otra relación crueldad la crueldad no se nota o algunos dirían por las 36 no porque la crueldad significa hacer un hacer sufrir a la persona antes de matarlo en realidad los disparos generan un sufrimiento propio del comportamiento y no se nota que esta persona esté gozando con el sufrimiento o la tortura que está generando. Por lo tanto, ninguna de las situaciones son compatibles con el tipo penal. La respuesta correcta en la 10 es la D. Muy bien, vamos ahora a la 11 y en la 11 encontramos una pregunta relacionada a las modificaciones que se han dado en torno al tipo penal 317 del Código Penal sobre organización criminal. Primero se modificó con la ley 32.108, después se ha modificado con la ley 32.138, que se ha incorporado, se ha incorporado elementos como que la organización esté, tenga una organización, perdón, la organización tenga una organización compleja y estructurada, desarrollada, que tenga capacidad operativa, que los comportamientos estén concertados, y coordinados, que los roles sean correlacionales entre sí. Para la comisión de delitos graves mayor, inicialmente se estableció con una pena mayor de seis años, lo que trajo como consecuencia una serie de reclamos, por lo que la ley 32.138 redujo a cinco años. Y además mencionó expresamente extorsión, secuestro, sicariato, digamos, en la mención taxativa, a fin, dice, a decir antes, con la modificación de la 32.108, a fin de tener directa o indirectamente el control de una cadena de valor, de un mercado, un sector de la economía, y ahora todo eso es eliminado, porque también se entendía que generaba cierta confusión, simplemente para obtener directa o indirectamente un beneficio económico u otro de orden material. Ya esta norma se está aplicando. Tenemos una casación de la Corte Suprema donde justamente hace ver que se requiere ciertos elementos adicionales sobre los cuales la Corte Suprema ya en el año 2019 había referido cuando hizo o dio un acuerdo plenario para diferenciar las bandas criminales de las organizaciones criminales. En realidad, el umbral era el que más preocupaba porque, imagínense, muchos casos no tan graves, que no atentan contra la seguridad pública, las habían incorporado los fiscales dentro de organizaciones criminales, los habían jalado, digamos, y eran con penas muchísimo menores de lo establecido, por lo tanto, con seis años salían muchos casos. Pues, para efectos de salvar, que se les vayan un montón de casos, bueno, pues, han bajado a cinco años. Sin embargo, yo no me preocuparía por eso, me preocuparía en realidad porque logren establecer en organizaciones esta estructura compleja, desarrollada, operativa, con relaciones concertadas, coordinadas, correlacionados los roles unos con otros y los beneficios económicos y de orden material. Porque incluso se han incorporado delitos, por ejemplo, el cohecho que ya dijo la Corte Suprema que no es dable, hay una casación del Cusco donde nos dice el cohecho no puede ingresar en organización criminal porque es un delito muy puntual, es un delito de encuentro funcionarial temporal y justamente, o sea, se agota ahí y justamente las organizaciones criminales tienen planes a futuros, programas criminales permanentes, estables. Entonces, por ahí, doctores, aplicando, digamos, todos estos elementos, de hecho, que hay muchos casos que se tienen que replantear porque no son organización criminal. Pues bien, es en base a ello que está la pregunta número 11.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3254.59,
+        "end": 3563.7
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 40,
+      "transcript": "Pues bien, es en base a ello que está la pregunta número 11. Dice, dentro de los nuevos elementos que configura el tipo penal de organización criminal se tiene el número de integrantes mínimo, no, se ha mantenido tres, eso siempre ha estado, la estructura compleja y desarrollada, eso ahora, porque antes se decía una estructura, pero ahora dice que debe ser compleja, porque hay que distinguir de la banda, que es una estructura mucho más simple, y desarrollada, porque a veces las estructuras que aparecen son los gráficos que hace la policía o la fiscalía, que surgen de su imaginación, Desarrollado quiere decir que es una estructura que se aplique, no que aparezca en un organigrama. Permanece y estabilidad estuvieron siempre. Por lo tanto, en la once, doctores, la respuesta correcta es la B. Muy bien, vamos luego más adelante, y tenemos la relación, tiene una relación de subsidiariedad con el tipo de organización criminal. Sí, el tipo de organización criminal tiene una figura subsidiaria que fuera incorporada por el decreto legislativo 1244, que es el artículo 317 B, y que se conoce como banda criminal. Es una figura subsidiaria porque el mismo artículo lo dice, que si tenemos a dos, dos, ya no dice tres, dos o más personas que constituyeron o integran la banda, que puede ser cualquier persona, y forman esta agrupación que no llega a tener estabilidad, no llega a tener permanencia, no tiene la estructura compleja, normalmente se dedica a actividades de despojo, normalmente tiene el control de una zona muy pequeña, local, digamos, dentro de un ámbito vecinal, distrital, pues al no llegar a tener las características, funciona como la fórmula de reemplazo. Si es que no se llegan a establecer las características de una organización, pues aparece como figura subsidiaria la banda criminal. No es como las organizaciones criminales que son de organización de esquemas perdón o de estructuras complejas con grandes capacidades operativas productivas no no no son de despojo con estructuras muy simples jefe y jefe y seguidores y nada más no y normalmente están destinados a trabajar temas digamos muy simples en un ámbito territorial muy pequeño o menos menos extenso normalmente las organizaciones criminales son nacionales son regionales incluso transnacionales pues bien en la 12 la relación subsidiaria con la organización",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3563.12,
+        "end": 3729.33
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "12": {
+      "keySlide": 40,
+      "transcript": "regionales incluso transnacionales pues bien en la 12 la relación subsidiaria con la organización criminal la tendría la banda criminal muy bien va bajando como en escalerita no la figura subsidiaria de la organización en la banda y la figura subsidiaria a la banda es el concurso de dos o más agentes muy bien ahora pasamos doctores a la otra pregunta en la 12 entonces la ve vamos a recordar un ratito la 11 la ve la 12 la ve muy bien encontramos otro caso qué caso tenemos entonces tenemos el caso de cesa que estuvo diez meses desaparecido su familia y tuvieron noticia de que había sido detenido por la policía pero realizadas las indagaciones no se encontró ningún registro sobre ello o sea parecía que la policía lo habría detenido y desaparecido pero realizaron indagaciones y no había nada al respecto césar fallado y él habría estado encerrado contra su voluntad por una organización que se dedica al tráfico de personas sin embargo no fue explotado ni laboral ni sexualmente se logró ubicar en el lugar donde fue encerrado fotografías de una persona muy parecida a él estos hechos deben calificarse como desde lo primero que puede saltar es pensar que es una desaparición forzada y lo segundo que puede saltar es que sea un secuestro pues estamos ante dos delitos que son diferentes la desaparición forzada es un delito que está en la sistemática de nuestro código penal como un delito contra la humanidad ojo que no es lo mismo contra la humanidad que de lesa humanidad contra la humanidad supone una violación de los derechos humanos pero para que sea lesa humanidad tiene que reunir las características que establece el estatuto de roma de masividad de sistematicidad pero si no serán básicamente es un delito contra la humanidad nada más el secuestro es un delito contra la libertad de tránsito en ese rubro se encuentra ubicado nosotros tenemos un acuerdo plenario el 9-2009 que desarrolla los elementos típicos de la desaparición forzada y nos hace ver que este delito de desaparición forzada para empezar es un delito permanente mientras la persona esté desaparecida mientras no se va no sepamos de cuál ha sido su destino si aparece viva si aparece muerta mientras no sepamos de ella el delito se sigue cometiendo y el secuestro también es un delito permanente mientras la persona permanezca privada de la libertad mientras la persona continúe privada de la libertad el delito se está cometiendo a su vez el delito de desaparición forzada es un delito pluriofensivo afecta la libertad de tránsito afecta el libre desenvolvimiento o desarrollo de la personalidad la tutela efectiva la vida la integridad y ese puesto también es pluriofensivo afecta la libertad de tránsito y eventualmente puede afectar también la vida como también la integridad. El delito de desaparición forzada puede ser cometido por un agente estatal, un funcionario del estado o un particular, pero no cualquier particular, tiene que ser un particular que actúe bajo la aquisencia o si quieren bajo la autorización del estado, mientras que el secuestro puede ser cometido por cualquier persona, es un delito común. La conducta central en la desaparición es que la persona fue privada de su libertad y no se supo más de su destino, se desconoce el destino, de manera que el funcionario, el agente estatal o el particular que actúa bajo aquisencia puede haber privado a la persona de su libertad legal o ilegalmente y después no sabemos nada de esta persona y este sujeto no nos da ninguna información sobre su destino en cambio en el secuestro solamente se trata de privar de la libertad encerrar a la persona en un determinado lugar por diversos móviles políticos religiosos amorosos por diversos modos menos económicos porque si es por dinero no es secuestro es extorsión bajo la fórmula de secuestro extorsivo y la desaparición forzada es un delito imprescriptible a pesar de que el perú ha dado la ley 32.107 por ciento de la cual se ha planteado una demanda de inconstitucionalidad con esta ley 32.107 se pone pues una especie de frontera y se dice que todos los hechos que se cometieron antes de ratificar la convención de imprescriptibilidad de delitos de lesa humanidad en el 2001 todos esos delitos son prescribibles y todos los delitos que se dieron después de la rapidificación de esta convención pues recién serían imprescriptibles la posición que se tiene por la jurisprudencia de la corte interamericana de derechos humanos e incluso la propia corte suprema es que los delitos contra los derechos humanos son imprescriptibles no por esta convención sino por una regla que deriva del derecho internacional público una regla del yus cogens que dice que estos delitos no pueden quedar impunes por ningún motivo por ningún motivo el secuestro si puede prescribir no es un delito que el código admite su prescripción muy bien en base a lo señalado vamos doctores a la pregunta número 13 y básicamente césar lo que se demostró",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 3728.72,
+        "end": 4081.73
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "13": {
+      "keySlide": 40,
+      "transcript": "base a lo señalado vamos doctores a la pregunta número 13 y básicamente césar lo que se demostró al final es que estuvo encerrado en un lugar estuvo encerrado en un determinado lugar no se logra determinar si pidieron dinero no se no está en el dato que lo hayan explotado parece que fue confundido por otra persona y entonces básicamente serán mayores elementos para sostener un secuestro en la 13 la respuesta correcta sería la b 14 en el caso anterior",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4081.45,
+        "end": 4115.26
+      },
+      "crosscheck": {
+        "key": true
+      }
+    },
+    "14": {
+      "keySlide": 40,
+      "transcript": "para efectos de la prescripción de la acción se computa el delito desde que se computa perdón la prescripción de la acción desde qué momento el cómputo se realiza según la naturaleza del delito si el delito es instantáneo desde el momento que se realizó la acción si el delito es permanente desde que cesó la permanencia y en este caso cesó la permanencia cuando fue hallado y entonces correrá la prescripción desde el momento en que esta persona fue hallada muy bien la respuesta correcta en la 14 sería la serie pasamos a derecho procesal pasamos doctores a derecho procesal y en la parte procesal nos preguntan en primer lugar por el ministerio público y los actos de investigación pues bien vamos a ver que el ministerio público doctores es reconocido como un órgano constitucional autónomo al que la constitución le reconoce la titularidad de la acción él es el llamado a perseguir el delito y es reconocido como director de la investigación que de acuerdo a la ley 32 mil 130 que ha modificado el código procesal penal el fiscal tendría la dirección jurídica de la investigación preliminar contando con el apoyo de la policía que con que le correspondería a la policía una dirección operativa de la investigación en esta labor que realiza el ministerio público tiene que observar en todo momento la legalidad debe respetarse los derechos fundamentales de los imputados debe actuar bajo el deber de objetividad eso quiere decir profesionalmente de acuerdo a la ley a la constitución debe observar el debido proceso o el debido procedimiento y proscribir toda forma de arbitrariedad de acuerdo a la corte suprema durante la investigación preparatoria cuando se ofrecen elementos de convicción a la fiscalía le corresponde evaluar la pertinencia utilidad y conducencia de los actos de investigación que no es que se van a hacer todos los actos o se van a rechazar todos los actos sino que el fiscal debe evaluar y debe justificar qué actos hace y qué actos no son y para ello utilizar a los conceptos de pertinencia utilidad y conducencia muy bien sobre estos parámetros de la actuación de ministerio público tenemos sentencias del tribunal constitucional porque si bien el ministerio público no tiene facultades coercitivas no puede detener no puede dar impedimento de salida o sea no tiene facultades de coerción si puede ser sujeto a control constitucional inicialmente por un amparo y eventualmente por el habeas corpus si es que se hubieran vulnerado derechos en relación con la libertad personal pues bien con ello me voy a la pregunta número 15",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4114.76,
+        "end": 4294.28
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "15": {
+      "keySlide": 40,
+      "transcript": "relación con la libertad personal pues bien con ello me voy a la pregunta número 15 que nos dice cuál no corresponde no buscamos la que no corresponde la actividad del ministerio público al formalizar la investigación y formular el requerimiento acusatorio se encuentra vinculada a la interdicción de la arbitrariedad y al debido proceso sí porque el fiscal formalizando la investigación preparatoria o formulando acusación tiene primero que motivar ese tipo de decisiones y con eso se puede proscribir la arbitrariedad y respetar en todo momento garantías del debido proceso con la defensa dar un plazo razonable entonces la verdadera el ministerio público es un órgano autónomo que no tiene facultades coercitivas para restringir o limitar la libertad personal así es lo único que tiene el ministerio público en la conducción compulsiva pero en general no tiene facultades de coerción no limita ni restringe la libertad personal luego las las actuaciones de ministerio público en principio son postulatorias y no decisorias sobre lo que la judicatura resuelva así es el fiscal postula pide requiere pero no decide frente al tribunal porque el tribunal es la que tiene las facultades de resolución y en ningún caso se pueden realizar actos de control constitucional sobre los actuados del ministerio público a través de un habeas corpus si se puede realizar actos de control constitucional sobre los actos de la fiscalía a través de habeas corpus con cuándo se hubieran vulnerado derechos en relación o en conexión con la libertad personal. Entonces, la que no correspondía en la 15 es la D.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4293.65,
+        "end": 4396.26
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 40,
+      "transcript": "16. Sobre la pertinencia de los actos de investigación. ¿La impertinencia de los actos de investigación implica el cumplimiento de los requisitos y condiciones que establece la ley? No, esa será la legalidad, la conducencia en todo caso, pero no la pertinencia. Es la relación lógica entre los aportes informativos que pueden brindarnos sobre los hechos y circunstancias relevantes objeto de la investigación. Efectivamente, la pertinencia es la relación que debe existir entre la información y los hechos que son materia de investigación. ¿Se refiere a la calidad y cantidad de información que puede establecer los hechos? No, la cantidad, calidad de información tiene que ver más con la utilidad o la sobreabundancia. Los juicios de utilidad, pertinencia y conducencia no se realizan en investigación por preparatoria, sí se realizan. El fiscal, para decidir qué actos de investigación se realizan o no, tiene que evaluar la conducencia, utilidad y pertinencia. No es que todos los actos los va a realizar o todos los actos los va a rechazar. No. Entonces, en la 16, la respuesta correcta es la B.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4399.01,
+        "end": 4464.74
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 40,
+      "transcript": "17. ¿Es importante en la valoración probatoria realizada en casos en los que se imputa el delito crimen organizado señalar la que no corresponde? ¿Es importante la valoración de casos de organización criminal valorar individual y conjuntamente? Sí. Se valora primero cada una de las pruebas, se les da un peso probatorio y luego en conjunto. Sí es importante. Las inferencias probatorias deben tener en cuenta los elementos de contexto y de modus operandi. Efectivamente, la Corte Suprema ha señalado que los casos de organización criminal no pueden ser valorados igual que los casos comunes y que justamente dentro de las cosas que se tienen que evaluar para inferir y hacer deducciones probatorias, es el contexto y el modus operandi. La B es correcta. Se debe sustentar el razonamiento probatorio basado en indicios, teniendo en consideración los criterios de la sana crítica, así es, como toda valoración probatoria, se tiene que tomar en cuenta, más allá de si son indicios o no, los criterios de la sana crítica. Y no existe criterios adicionales para la valoración que es homóloga en los casos de los delitos comunes, sí existen criterios y no es homólogo, no es igual. Tiene que tomarse en cuenta el contexto y el modus operandi. Por lo tanto, la respuesta que no correspondía en la 17 era la D. Muy bien, pasamos a la 18. En la 18, doctores, en la 18 vamos a ver justamente la obstrucción o obstaculización de la justicia. Este concepto se maneja para el listado de medidas de coerción personales e incluso reales. Pues esta obstrucción o obstaculización debe significar una situación concreta por la que el imputado quiere ocultar pruebas, en primer lugar. También puede significar la modificación consciente de la destrucción, la supresión de elementos de prueba o la influencia sobre fuentes de pruebas como testigos o peritos. Bueno, todo eso muestra una obstrucción o obstaculización, ¿bien?, pero ¿tienen estos qué elementos llevarnos a un nivel de sospecha suficiente de ese peligro de obstaculización o de obstrucción? Bien, no corresponderá, doctores, considerar obstrucción medios, situaciones donde no descanse la defensa, donde uno ha hecho uso de determinados mecanismos procesales, no se consideran como obstrucción. La obstrucción tiene mucho que ver con la mala fe procesal, y para que se dé, debe estar razonablemente confirmado, tiene que estar sustentado, debe ser la obstaculización grave, de tal modo que haya logrado evitar una medida, debe obedecer una situación de necesidad o subsidiariedad, y la defensa que se ejerza dentro del proceso, la defensa procesal, no puede ser considerada como obstrucción. Muy bien, en base a ello, regresamos a la pregunta 18 y dice, constituye actos de obstaculización,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4464.61,
+        "end": 4664.14
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 40,
+      "transcript": "Muy bien, en base a ello, regresamos a la pregunta 18 y dice, constituye actos de obstaculización, actos que concretamente frustran la actividad probatoria o dificultan la investigación, parece que es la A, comunicaciones o artículos periodísticos que informan críticamente sobre las investigaciones realizadas, no, acciones de defensa, no, cuestiones de competencia, de denuncias, interposición de imputaciones, no, o sea, tienen que ser actos concretos que frustren o que afecten la actividad probatoria o de investigación. Entonces, en la 18 la respuesta correcta es la A. Vamos a la 19.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4663.39,
+        "end": 4701.61
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 40,
+      "transcript": "Y en la 19, como la 20, tiene que ver con dos personajes que aparecen en el proceso penal. Uno es la víctima, que es quien ha sufrido la acción, ha sido víctima de los actos típicos o es el titular del bien protegido, es el sujeto pasivo del delito. La víctima como tal no es parte procesal, algunos dicen que es en todo caso una parte procesal sui generis, porque tiene limitadas facultades de participación. No puede alegar, no puede ofrecer pruebas, no puede intervenir en las preguntas, no puede hacer alegatos finales ni iniciales y no se requiere que se constituya porque está identificada como parte agraviada en el proceso. Puede coadyuvar con el fiscal, el fiscal está en la obligación de escuchar a la víctima. La víctima se le reconoce el derecho de impugnar en la absolución y el sobreseguimiento, ello no por la reparación civil sino por el acceso a una tutela efectiva. tiene facultades de disposición, puede abandonar, puede conciliar, puede transigir y su condición de víctima no se transfiere a terceros. En cambio, el actor civil es la víctima, el afectado o también alguien que hubiera sido perjudicado, que para ser tal, a diferencia de la víctima, se tiene que constituir ante el juez de investigación preparatoria. Bien, es una parte del proceso cuya acción está limitada a una sola pretensión, la pretensión civil. Su pretensión tiene una fuente propia, tiene naturaleza propia, diferente, tiene sus propios presupuestos. Se puede impugnar parte del actor civil todas las decisiones adversas a su pretensión, es decir, la reparación. Tiene facultades para disponer, también puede abandonar, desistirse, conciliar, transigir, condenar. Y si fallece el actor civil, se puede suceder por herederos, vía extremisio, extromisión o vía sucesión procesal. Muy bien, eso en cuanto a las características generales. Y para poder constituirse como actor civil es desde que se formalice investigación preparatoria hasta que se concluye la investigación preparatoria. La Corte Suprema, en esta casación 482-2022-1, ha señalado que será hasta que se emita la disposición de conclusión y ésta sea notificadamente, validamente, notificada perdón, validamente, la parte agraviada. Su Constitución se tiene que presentar por escrito, debe observar ciertos requisitos de forma. Si la parte contraria se opone, se hará una audiencia. Si es que no hay oposición, se va a tener que tramitar por escrito y resolver por escrito. Y debe sustentarse viendo los criterios de imputación civil. Que haya daño, que exista un nexo de causalidad, que exista un factor de atribución, que exista antijuridicidad. Bien, se debe precisar el monto de lo que se pretende, los fundamentos jurídicos y los medios de prueba. El actor civil debe ser notificado a la terminación anticipada, igual del agraviado, pero su presencia, si bien es obligatorio que los notifiquen, al igual que todos los demás sujetos del proceso, pero su participación no es obligatoria, sino es facultativa. En base a ello, doctores, nos vamos a las últimas preguntas. Dice, la Procuraduría, especializada en tráfico de drogas, señala que no fue notificada de la audiencia de terminación anticipada en el proceso seguido por microcomercialización que corresponde señalar que la ley no indica que no deba citarse, que debió citarse a la audiencia de terminación anticipada de la procuraduría, pues se debe interpretar que su presencia, aunque sea facultativa, no justifica que no sea notificada. Efectivamente, debe ser citada, es obligatorio, y en todo caso no quita de que pueda estar dentro de la audiencia, como también no, porque es facultativo, pero su notificación es obligatoria. No debe citarse a la audiencia de terminación anticipada de la procuraduría, puesto que puede interpretarse que la ausencia del actor civil cuya facultativa justifica, o sea, dice todo lo contrario a la anterior, justifica la falta de notificación a la precitada audiencia. La notificación para la instalación de la audiencia de terminación anticipada no es obligatoria para todas las partes procesales, aun cuando el agraviado se haya constituido, pues la notificación a la audiencia de terminación anticipada es obligatoria a todas las partes, incluyendo la parte agraviada, si es que todavía no se constituyó en actor civil. Por lo tanto, en la 19, lo que correspondía señalar era la B. ¿Ven? La B. 20.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4701.04,
+        "end": 5008.04
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 40,
+      "transcript": "Señale que afirmación no es correcta. La disposición de conclusión de investigación preparatoria es un acto declarativo que por sí mismo afecta o limita el derecho a constituirse en actor civil. La respuesta es no. Necesita que el agraviado sea notificado. La eficacia de la disposición de formalización de investigación preparatoria para restringir el derecho a constituirse en actor civil opera desde que fue notificado eso es cierto para acreditar la legitimidad de quien se constituye como actor civil basta la acreditación ineludible del parentesco con el occiso y la vocación sucesoria si no te piden que ofrezcas testamento o declaración judicial de sucesión o notarial no basta que acredites que eres pariente y que tengas vocación sucesoria si superada la etapa intermedia del juzgamiento hasta la ejecución aparece otra persona con un mejor derecho sucesorio tendrá que ingresar doctores, bajo la extromisión o sustitución procesal? Bueno, la que no correspondía era la A.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5008.04,
+        "end": 5070.66
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    }
+  },
+  "ranking": null,
+  "duration": 6467.314688,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "Verificación cruzada: 20 claves, 18 textos y 18 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1278 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 2. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 2. Tiempos · lectura 0.827 s, extracción 0.48 s, transcripción 0.037 s, análisis 0.986 s. Tramos de voz · 0 reutilizados de caché, 8 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T10:35:20.270Z",
+    "timings": {
+      "lectura": 0.827,
+      "extraccion": 0.48,
+      "transcripcion": 0.037,
+      "analisis": 0.986,
+      "total": 2.3
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 8,
+      "failed": 0,
+      "windows": 8,
+      "total": 1278,
+      "gaps": 0
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}

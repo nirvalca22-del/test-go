@@ -121,5 +121,48 @@
     },
     "preguntas": 30,
     "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 10,
+    "nombre": "10) Simulacro Constitucional (01-02-25)",
+    "fecha": "2025-02-01",
+    "origen": "Drive",
+    "simulacro": "ad6cc3c3-84fe-4855-8971-24e84768eebf",
+    "archivos": {
+      "10) SIMULACRO CONSTITUCIONAL (01.02.25).mp4": "10) SIMULACRO CONSTITUCIONAL (01.02.25).mp4",
+      "10) SIMULACRO CONSTITUCIONAL PPT (01.02.25).pdf": "10) SIMULACRO CONSTITUCIONAL PPT (01.02.25).pdf",
+      "10) SIMULACRO CONSTITUCIONAL PREGUNTAS (01.02.25).pdf": "10) SIMULACRO CONSTITUCIONAL PREGUNTAS (01.02.25).pdf"
+    },
+    "preguntas": 30,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 12,
+    "nombre": "12) Simulacro Constitucional (15-02-25)",
+    "fecha": "2025-02-15",
+    "origen": "Drive",
+    "simulacro": "77b58f34-ec48-4002-9cd3-d041f249b6b2",
+    "archivos": {
+      "12) SIMULACRO CONSTITUCIONAL (15.02.25).mp4": "12) SIMULACRO CONSTITUCIONAL (15.02.25).mp4",
+      "12) SIMULACRO CONSTITUCIONAL PPT 1(15.02.25).pdf": "12) SIMULACRO CONSTITUCIONAL PPT 1(15.02.25).pdf",
+      "12) SIMULACRO CONSTITUCIONAL PPT 2 (15.02.25).pdf": "12) SIMULACRO CONSTITUCIONAL PPT 2 (15.02.25).pdf",
+      "12) SIMULACRO CONSTITUCIONAL PREGUNTAS (15.02.25).pdf": "12) SIMULACRO CONSTITUCIONAL PREGUNTAS (15.02.25).pdf"
+    },
+    "preguntas": 30,
+    "calidad": "whisper-large-v3"
+  },
+  {
+    "numero": 13,
+    "nombre": "13) Simulacro Penal (15-02-25)",
+    "fecha": "2025-02-15",
+    "origen": "Drive",
+    "simulacro": "cc031a9d-0197-4920-93cc-b78e405383fe",
+    "archivos": {
+      "13) SIMULACRO PENAL  (15.02.25).mp4": "13) SIMULACRO PENAL  (15.02.25).mp4",
+      "13) SIMULACRO PENAL  PREGUNTAS  (15.02.25).pdf": "13) SIMULACRO PENAL  PREGUNTAS  (15.02.25).pdf",
+      "13) SIMULACRO PENAL PPT (15.02.25).pdf": "13) SIMULACRO PENAL PPT (15.02.25).pdf"
+    },
+    "preguntas": 20,
+    "calidad": "whisper-large-v3"
   }
 ]
