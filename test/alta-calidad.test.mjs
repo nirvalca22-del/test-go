@@ -89,3 +89,31 @@ test('la clave escrita en la diapositiva y el repaso final ganan a una letra sue
   assert.deepEqual(out.conflicts,[]);
   assert.deepEqual(out.key,[8]);
 });
+
+test('el ranking se busca donde se leen los resultados, aunque sea a mitad de clase, y no en «en primer lugar»',async()=>{
+  const {closingWindows,validRanking}=await import('../server/ranking-ia.mjs');
+  const filler=Array.from({length:400},(_,i)=>({start:i*20,end:i*20+19,text:'explicación del caso número '+i}));
+  filler[250]={start:5000,end:5019,text:'en primer lugar, le corresponde al Ministerio Público, en segundo lugar al juez'};
+  filler[150]={start:3000,end:3019,text:'Vamos a ver los resultados. La doctora Melina Miguel tiene 20, el doctor Ronnie Chamorro tiene 19.'};
+  filler[151]={start:3020,end:3039,text:'Ellos ocupan el primer puesto la doctora Melina con 20. El segundo puesto el doctor Ronnie con 19.'};
+  filler[152]={start:3040,end:3059,text:'En tercer puesto tenemos al doctor Alex Mesa y Néstor Zúñiga con 18. Felicitaciones.'};
+  const windows=closingWindows(filler,8000);
+  assert.ok(windows[0][0].start<=3000&&windows[0].at(-1).end>=3059);
+  const rows=windows[0];
+  const answer={puestos:[
+    {puesto:1,nombre:'Melina',nota:20,inicio:3020},
+    {puesto:1,nombre:'Melina Miguel',nota:20,inicio:3000},
+    {puesto:2,nombre:'Ronnie',nota:19,inicio:3020},
+    {puesto:3,nombre:'Alex Mesa y Néstor Zúñiga',nota:18,inicio:3040},
+    {puesto:4,nombre:'tenía',aciertos:17,inicio:3000}]};
+  assert.deepEqual(validRanking(answer,rows,20).map(e=>[e.place,e.name]),
+    [[1,'Melina Miguel'],[2,'Ronnie Chamorro'],[3,'Alex Mesa'],[3,'Néstor Zúñiga']]);
+});
+
+test('se quitan las frases que Whisper inventa en los silencios',async()=>{
+  const {mergeChunks}=await import('../scripts/alta-calidad.mjs');
+  const merged=mergeChunks([{index:0,segments:[{start:0,end:5,text:'Gracias, doctores.'},{start:30,end:40,text:' CC por Antarctica Films Argentina'}],
+    words:[{start:1,end:2,word:'Gracias'},{start:31,end:32,word:'CC'}]}]);
+  assert.deepEqual(merged.segments.map(s=>s.text),['Gracias, doctores.']);
+  assert.equal(merged.words.length,1);
+});

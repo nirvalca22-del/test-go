@@ -233,13 +233,20 @@ export function mergeChunks(parts){
   const sorted=[...parts].sort((a,b)=>a.index-b.index);
   const segments=sorted.flatMap(part=>part.segments).sort((a,b)=>a.start-b.start);
   const words=sorted.flatMap(part=>part.words).sort((a,b)=>a.start-b.start);
-  // Sin segmentos repetidos seguidos (bucles residuales de Whisper).
+  // Sin segmentos repetidos seguidos (bucles residuales de Whisper) ni las frases que Whisper inventa en
+  // los silencios (créditos de subtítulos, «gracias por ver»), con sus palabras.
+  const invented=segments.filter(row=>WHISPER_FILLER.test(row.text.trim()));
   const clean=segments.filter((row,i)=>{
+    if(invented.includes(row)) return false;
     const prev=segments.slice(Math.max(0,i-3),i);
     return !(prev.length===3&&prev.every(p=>p.text.trim().toLowerCase()===row.text.trim().toLowerCase()));
   });
-  return {segments:clean,words};
+  const kept=words.filter(word=>!invented.some(row=>word.start>=row.start-.05&&word.end<=row.end+.05));
+  return {segments:clean,words:kept};
 }
+
+// Frases que Whisper escribe sobre silencio o música; nunca las dice un docente en clase.
+export const WHISPER_FILLER=/^[¡¿]?\s*(?:CC por .*|Subt[íi]tulos? (?:realizados |hechos |creados )?por .*|Subtitulado por .*|.*Amara\.org.*|Gracias por ver(?: el v[íi]deo)?[.!]*|¡?Suscr[íi]bete.*|Gracias por su atenci[óo]n\.? ?Subt.*)$/i;
 
 async function assemble(number){
   const meta=await readJson(join(work,'sim-'+number,'meta.json'),null);
