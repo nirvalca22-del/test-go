@@ -1,0 +1,303 @@
+# Importa los simulacros de la carpeta «VIDEOTECA PARA TEST-GO» con calidad profesional, sin tu PC.
+# Cada simulacro es un número (1, 2, 3…) con su MP4, su PDF de preguntas y, si hay, sus PPT.
+# La clase se transcribe con Whisper large-v3 (el modelo más preciso de Whisper) en tramos de 15 minutos que corren
+# en paralelo, con búsqueda en haz, vocabulario del cuestionario y hora exacta de cada palabra (DTW), para que
+# cada corte de audio empiece y termine en una pausa de la voz. Groq (plan gratis) sugiere claves y lee el ranking.
+# Todo gratis en un repositorio público. Se lanza a mano desde Actions → «Importar en alta calidad».
+name: Importar en alta calidad
+
+on:
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: 'Números de simulacro a procesar (por ejemplo 1 o 1,3-5). Vacío: los que falten.'
+        type: string
+        default: ''
+      reiniciar:
+        description: 'Empezar de cero: retira de la biblioteca los simulacros anteriores'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: importar-alta-calidad
+  cancel-in-progress: false
+
+env:
+  WHISPER_VERSION: v1.9.6
+  WHISPER_CACHE: whisper-v1.9.6-large-v3-portable
+  TESTGO_DRIVE_CARPETA: ${{ vars.TESTGO_DRIVE_CARPETA || 'https://drive.google.com/drive/folders/1ggCVhjfAXqET55W7vUTJA05Hs6WGlhpv' }}
+  PYTHON: python
+  TESTGO_TRABAJO: ${{ github.workspace }}/trabajo
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      sims: ${{ steps.plan.outputs.sims }}
+      hay: ${{ steps.plan.outputs.hay }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /server/
+            /scripts/
+            /package.json
+            /biblioteca/drive-alta-calidad.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q gdown==6.5.2
+      - id: plan
+        env:
+          SOLO: ${{ inputs.solo }}
+          REINICIAR: ${{ inputs.reiniciar }}
+        run: node scripts/alta-calidad.mjs plan
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: trabajo/plan.json
+          retention-days: 7
+
+  whisper:
+    needs: plan
+    if: needs.plan.outputs.hay == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            .whisper-bin
+            .modelos
+          key: ${{ env.WHISPER_CACHE }}
+      - name: Compilar Whisper y descargar large-v3 (solo la primera vez)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 --branch "$WHISPER_VERSION" https://github.com/ggml-org/whisper.cpp /tmp/whisper
+          # Compilado portable (AVX2), porque cada tramo corre en una máquina distinta de GitHub.
+          cmake -S /tmp/whisper -B /tmp/whisper/build -DBUILD_SHARED_LIBS=OFF -DWHISPER_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release \
+            -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON
+          cmake --build /tmp/whisper/build -j --config Release --target whisper-cli
+          mkdir -p .whisper-bin .modelos
+          cp /tmp/whisper/build/bin/whisper-cli .whisper-bin/whisper-cli
+          curl -fsSL --retry 3 -o .modelos/ggml-large-v3.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3.bin \
+            || curl -fsSL --retry 3 -o .modelos/ggml-large-v3.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3.bin
+          ls -l .modelos && sha256sum .modelos/ggml-large-v3.bin
+          test "$(stat -c %s .modelos/ggml-large-v3.bin)" -gt 3000000000
+
+  preparar:
+    needs: plan
+    if: needs.plan.outputs.hay == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        n: ${{ fromJSON(needs.plan.outputs.sims) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /server/
+            /scripts/
+            /package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q gdown==6.5.2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg poppler-utils
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: trabajo
+      - run: node scripts/alta-calidad.mjs preparar ${{ matrix.n }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sim-${{ matrix.n }}
+          path: trabajo/sim-${{ matrix.n }}
+          retention-days: 7
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ matrix.n }}
+          path: trabajo/audio-${{ matrix.n }}
+          retention-days: 7
+          compression-level: 0
+
+  tramos:
+    needs: [plan, preparar]
+    if: ${{ !cancelled() && needs.plan.outputs.hay == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matriz: ${{ steps.tramos.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /server/
+            /scripts/
+            /package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-*
+          path: trabajo
+      - id: tramos
+        run: |
+          # Solo las fichas, no el audio.
+          find trabajo -name audio.flac -delete
+          node scripts/alta-calidad.mjs tramos
+
+  transcribir:
+    needs: [tramos, whisper]
+    if: ${{ !cancelled() && needs.tramos.outputs.matriz != '' && needs.tramos.outputs.matriz != '[]' && needs.whisper.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.tramos.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /server/
+            /scripts/
+            /package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            .whisper-bin
+            .modelos
+          key: ${{ env.WHISPER_CACHE }}
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-${{ matrix.n }}
+          path: trabajo/audio-${{ matrix.n }}
+      - name: Transcribir el tramo ${{ matrix.i }} del simulacro ${{ matrix.n }}
+        env:
+          WHISPER_CLI: ${{ github.workspace }}/.whisper-bin/whisper-cli
+          WHISPER_MODEL: ${{ github.workspace }}/.modelos/ggml-large-v3.bin
+          WHISPER_HILOS: '4'
+        run: node scripts/alta-calidad.mjs transcribir ${{ matrix.n }} ${{ matrix.i }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tx-${{ matrix.n }}-${{ matrix.i }}
+          path: trabajo/tx-${{ matrix.n }}-${{ matrix.i }}.json
+          retention-days: 7
+
+  ensamblar:
+    needs: [plan, transcribir]
+    if: ${{ !cancelled() && needs.plan.outputs.hay == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      # Pocos a la vez para no pasar el límite gratis de Groq (claves y ranking).
+      max-parallel: 2
+      matrix:
+        n: ${{ fromJSON(needs.plan.outputs.sims) }}
+    env:
+      GROQ_ANALYSIS_KEY: ${{ secrets.GROQ_API_KEY }}
+      DATA_DIR: biblioteca
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /server/
+            /scripts/
+            /package.json
+            /biblioteca/drive-alta-calidad.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: trabajo
+      - uses: actions/download-artifact@v4
+        with:
+          name: sim-${{ matrix.n }}
+          path: trabajo/sim-${{ matrix.n }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tx-${{ matrix.n }}-*
+          path: trabajo
+          merge-multiple: true
+      - run: node scripts/alta-calidad.mjs ensamblar ${{ matrix.n }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: salida-${{ matrix.n }}
+          path: trabajo/salida-${{ matrix.n }}
+          retention-days: 7
+          compression-level: 0
+
+  publicar:
+    needs: [plan, ensamblar]
+    if: ${{ !cancelled() && needs.plan.outputs.hay == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATA_DIR: biblioteca
+    steps:
+      # Lo último de main, para no partir de una biblioteca vieja.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: trabajo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: salida-*
+          path: trabajo
+      - run: node scripts/alta-calidad.mjs publicar
+      - name: Guardar en la biblioteca
+        run: |
+          git config user.name "TEST-GO"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A biblioteca
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -q -m "Importación en alta calidad desde Drive"
+          for intento in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

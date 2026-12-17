@@ -1,0 +1,64 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {snapClip,snapClips} from '../server/cortes.mjs';
+import {numberedPackages} from '../server/drive-numerado.mjs';
+
+const w=(start,end,text)=>({start,end,text});
+
+test('el corte empieza en la pausa antes de la primera palabra y termina tras la última, sin pisar la siguiente pregunta',()=>{
+  const words=[w(8,8.4,'cierre'),w(8.4,9,'anterior.'),w(10.2,10.6,'Pregunta'),w(10.6,11,'cinco.'),
+    w(11,30,'explicación'),w(30,30.5,'final.'),w(30.9,31.3,'Pregunta'),w(31.3,31.8,'seis.'),w(31.8,50,'otra')];
+  const [first,second]=snapClips([{start:10.5,end:30.7},{start:31,end:50}],words,60);
+  assert.equal(first.start,9.85);
+  assert.ok(first.end>30.5&&first.end<30.9,'termina en la pausa, antes de «Pregunta seis»: '+first.end);
+  assert.ok(second.start>=first.end);
+});
+
+test('sin tiempos por palabra el corte queda como estaba',()=>{
+  assert.deepEqual(snapClip({start:5,end:20},[]),{start:5,end:20});
+});
+
+test('agrupa los archivos sueltos de Drive por su número, aunque dos simulacros compartan fecha',()=>{
+  const files=[
+    {id:'a',name:'1) RESOLUCIÓN SIMULACRO ESPECIALIDAD PENAL (25-01-25).mp4'},
+    {id:'b',name:'1) RESOLUCIÓN SIMULACRO ESPECIALIDAD PENAL (25-01-25) PREG.pdf'},
+    {id:'c',name:'9) RESOLUCIÓN SIMULACRO TEMAS GENERALES (25-01-25).mp4'},
+    {id:'d',name:'9) RESOLUCIÓN SIMULACRO TEMAS GENERALES (25-01-25) PREG.pdf'},
+    {id:'e',name:'9) RESOLUCIÓN SIMULACRO TEMAS GENERALES (25-01-25) PPT 2.pdf'},
+    {id:'f',name:'9) RESOLUCIÓN SIMULACRO TEMAS GENERALES (25-01-25) PPT 1.pdf'}
+  ];
+  const {packages,incomplete,loose}=numberedPackages(files);
+  assert.deepEqual(packages.map(p=>p.number),[1,9]);
+  assert.equal(packages[1].media.id,'c');
+  assert.equal(packages[1].questionnaire.id,'d');
+  assert.deepEqual(packages[1].presentations.map(p=>p.id),['f','e']);
+  assert.deepEqual([incomplete.length,loose.length],[0,0]);
+});
+
+test('el ranking leído con IA solo acepta nombres que se oyen en el cierre',async()=>{
+  const {rankingWithAI}=await import('../server/ranking-ia.mjs');
+  const transcript=[w(0,600,'clase'),w(3000,3005,'Vamos con el ranking del simulacro.'),
+    w(3005,3010,'En primer lugar la doctora Rosa Quispe con diecisiete aciertos.'),
+    w(3010,3015,'Segundo lugar, Jorge Huamán, dieciséis.'),w(3015,3030,'Gracias a todos.')];
+  const ask=async()=>({puestos:[{puesto:1,nombre:'Rosa Quispe',aciertos:17,nota:null,inicio:3005},
+    {puesto:2,nombre:'Jorge Huamán',aciertos:16,nota:null,inicio:3010},{puesto:3,nombre:'Pedro Inventado',aciertos:15,nota:null,inicio:3012}]});
+  const rank=await rankingWithAI({transcript,words:[],duration:3030,questionCount:20,current:null,ask});
+  assert.deepEqual(rank.entries.map(e=>[e.place,e.name,e.score]),[[1,'Rosa Quispe',17],[2,'Jorge Huamán',16]]);
+  assert.equal(rank.at,3000);
+  assert.equal(rank.end,3015);
+});
+
+test('une los tramos de Whisper, usa la hora DTW de cada palabra y quita bucles de repetición',async()=>{
+  const {wordsWithDtw,mergeChunks,hasLoop,parseNumbers,vocabulary}=await import('../scripts/alta-calidad.mjs');
+  const result={transcription:[{offsets:{from:1000,to:3000},text:' Pregunta uno',tokens:[
+    {text:' Pregunta',offsets:{from:1000,to:1600},t_dtw:120},{text:' uno',offsets:{from:1600,to:3000},t_dtw:190}]}]};
+  const {words}=wordsWithDtw(result);
+  assert.deepEqual(words.map(x=>[x.text,x.start]),[['Pregunta',1.2],['uno',1.9]]);
+  assert.ok(words[0].end<=1.9);
+  const loop=[1,2,3,4].map(i=>({start:i,end:i+1,text:'Gracias.'}));
+  assert.equal(hasLoop(loop),true);
+  const merged=mergeChunks([{index:1,segments:[w(905,910,'b')],words:[]},{index:0,segments:[...loop,w(10,12,'a')],words:[]}]);
+  assert.deepEqual(merged.segments.map(s=>s.text),['Gracias.','Gracias.','Gracias.','a','b']);
+  assert.deepEqual(parseNumbers('1, 3-5'),[1,3,4,5]);
+  assert.match(vocabulary('prescripción prescripción tentativa tentativa','Especialidad Penal'),/Especialidad Penal.*prescripción/);
+});

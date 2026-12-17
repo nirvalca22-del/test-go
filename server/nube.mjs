@@ -78,6 +78,22 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
       if(local) updated++;else added++;
       onChange();
     }
+    // Un simulacro que la nube retiró (por ejemplo, al volver a importar todo en alta calidad) también se retira
+    // de la PC, salvo que alguien lo haya cambiado en la PC desde la última copia.
+    let removed=0;
+    if(ids.length) for(const [id,copy] of Object.entries(state.copies)){
+      if(ids.includes(id)) continue;
+      await repository.exclusive(id,async()=>{
+        const row=await readJson(repository.examFile(id),null);
+        if(row&&!row.deleted&&row.updated===copy.local){
+          await atomicJson(repository.examFile(id),{id,deleted:true,updated:new Date().toISOString()});
+          removed++;
+        }
+      });
+      delete state.copies[id];
+      await atomicJson(stateFile,state);
+    }
+    if(removed) onChange();
     for(const id of pendingAudio){
       const dir=repository.examDir(id),target=join(dir,recordFiles.audio);
       try{
@@ -95,7 +111,7 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
         onChange();
       }catch(error){log('No se pudo traer el audio de '+id+': '+error.message);}
     }
-    return {added,updated,audio};
+    return {added,updated,audio,removed};
   }
   function run(){
     running||=(async()=>{
@@ -103,7 +119,7 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
       try{
         const result=await sync();
         last={state:'idle',...result,error:'',at:new Date().toISOString()};
-        if(result.added||result.updated||result.audio) log('Nube: '+result.added+' simulacros nuevos, '+result.updated+' actualizados, '+result.audio+' audios.');
+        if(result.added||result.updated||result.audio||result.removed) log('Nube: '+result.added+' simulacros nuevos, '+result.updated+' actualizados, '+result.removed+' retirados, '+result.audio+' audios.');
       }catch(error){
         last={...last,state:'idle',error:'Sin conexión con la biblioteca de la nube.',at:new Date().toISOString()};
         log('Nube: '+error.message);

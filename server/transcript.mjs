@@ -80,6 +80,15 @@ export async function transcribeAudio(audio,duration,dir,providers,report,signal
     !provided.some(source=>source.start<=midpoint(row)&&source.end>midpoint(row)))]);
   const stats={provided:provided.length,stored:stored.length,reused:0,fresh:0,failed:0,windows:0};
   if(!audio) return {segments:priority,words:[],gaps:[],stats};
+  // Importación de alta calidad: la clase ya se transcribió por partes en otros equipos (Whisper large-v3)
+  // y aquí solo se juntan esos tramos, con la hora de cada palabra.
+  if(providers.pretranscribed){
+    const heard=merge([...priority,...providers.pretranscribed.segments.filter(row=>!isJunk(row)&&
+      !priority.some(source=>source.start<=midpoint(row)&&source.end>midpoint(row)))]);
+    const words=merge((providers.pretranscribed.words||[]).filter(row=>heard.some(segment=>row.start<segment.end+.3&&row.end>segment.start-.3)));
+    return {segments:heard,words,gaps:gapsIn(heard,0,duration),warning:'',
+      stats:{...stats,windows:providers.pretranscribed.parts||0,fresh:providers.pretranscribed.parts||0}};
+  }
   const missing=gapsIn(priority,0,duration);
   if(!missing.length||onlySaved&&priority.length||!(providers.transcriptionReady??providers.ready)){
     return {segments:priority,words:[],gaps:missing,stats};

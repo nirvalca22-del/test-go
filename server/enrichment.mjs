@@ -4,6 +4,7 @@ import {auditTranscript,explicitAnswer,statedOption,hasSpokenSupport,questionOpe
 import {announcements} from './question-cues.mjs';
 import {alignQuestions,answerStatements,statedKeys} from './alignment.mjs';
 import {JobError} from './schema.mjs';
+import {snapClips} from './cortes.mjs';
 
 const fields={id:{type:'integer'},clave:{type:'string'},sustento:{type:'string'},cita_literal:{type:'string'},
   inicio:{type:['number','null']},fin:{type:['number','null']},diapositiva:{type:['integer','null']}};
@@ -212,9 +213,10 @@ export async function enrichPdf(questions,slides,transcript,duration,providers,s
     if(Object.keys(evidence).length) sources[id]=evidence;
   }
   clips.sort((a,b)=>a.start-b.start);
-  for(const [index,{question,start,end}] of clips.entries()){
-    const next=clips[index+1];
-    const stop=Math.min(end,next?.start??Infinity);
+  const bounded=clips.map((clip,index)=>({...clip,end:Math.min(clip.end,clips[index+1]?.start??Infinity)}));
+  // Con la hora de cada palabra, cada corte empieza en la pausa antes de la primera palabra y termina tras la última.
+  const snapped=words.length?snapClips(bounded,words,duration):bounded;
+  for(const {question,start,end:stop} of snapped){
     if(stop-start<2) continue;
     question.audio_inicio_segundos=start;
     question.audio_fin_segundos=stop;

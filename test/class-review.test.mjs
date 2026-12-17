@@ -83,7 +83,8 @@ test('conserva los recortes de todos los anuncios aunque solo uno tenga tiempo p
     row(6,7,'determina'),row(7,8,'la coautoría.')
   ];
   await enrichPdf(qs,[],transcript,175,{ready:false},undefined,{words});
-  assert.deepEqual(qs.map(q=>q.audio_inicio_segundos),[3.5,30]);
+  // El corte con tiempo por palabra empieza en la pausa justo antes de «Pregunta» (0,35 s de aire).
+  assert.deepEqual(qs.map(q=>q.audio_inicio_segundos),[3.15,30]);
 });
 
 test('lee nombres y notas del cierre cuando la docente dicta puntos sin número de aciertos',()=>{

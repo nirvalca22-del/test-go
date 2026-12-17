@@ -50,3 +50,17 @@ test('sin conexión con la nube no se cae y lo informa', async () => {
   assert.match(cloud.status().error,/Sin conexión/);
   assert.equal(createCloudLibrary({repository:createRepository(root),env:{TESTGO_NUBE:'off'}}).enabled,false);
 });
+
+test('si la nube reemplaza sus simulacros, la PC retira los viejos que nadie cambió en la PC', async () => {
+  const root=await mkdtemp(join(tmpdir(),'nube-'));
+  const repository=createRepository(root);
+  const other='5298de07-9acf-495b-b1cd-e58734e3fa20';
+  let files=cloudFiles();
+  const cloud=createCloudLibrary({repository,env:{TESTGO_NUBE:'https://nube.test'},fetcher:url=>fakeFetch(files)(url)});
+  await cloud.run();
+  files=Object.fromEntries(Object.entries(cloudFiles()).map(([path,body])=>[path.replace(id,other),body.replaceAll(id,other)]));
+  await cloud.run();
+  assert.equal(JSON.parse(await readFile(repository.examFile(id),'utf8')).deleted,true);
+  assert.equal((await repository.record(other)).exam.preguntas.length,1);
+  assert.equal(cloud.status().removed,1);
+});

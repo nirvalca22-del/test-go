@@ -7,6 +7,7 @@ import {enrichPdf,questionBank,rankingFromClosing} from './enrichment.mjs';
 import {findRecap,findRanking} from './recap.mjs';
 import {fromMarkdown,unmarkedSections,transcribeAudio} from './transcript.mjs';
 import {secondReview,suggestKeys} from './second-pass.mjs';
+import {rankingWithAI} from './ranking-ia.mjs';
 
 const windowAt=(rows,start,end)=>rows.filter(row=>row.start<end&&row.end>start);
 const seconds=time=>time.toFixed(2);
@@ -169,7 +170,13 @@ export async function processClass({dir,source,questionnaire,presentation,title,
     if(title) exam.titulo_simulacro=title;
   }
   recap??=findRecap(transcript,questionBank(exam.preguntas).questions);
-  const ranking=rankingFromClosing(transcript,exam.preguntas.length,timeline,recap)||suppliedRanking||rankingFromMarkdown(inputText,exam.preguntas.length);
+  let ranking=rankingFromClosing(transcript,exam.preguntas.length,timeline,recap)||suppliedRanking||rankingFromMarkdown(inputText,exam.preguntas.length);
+  // En la importación de alta calidad, la IA lee el cierre y el ranking solo se reemplaza si trae más puestos comprobados.
+  if(providers.rankingAI&&providers.groqKeys&&transcript.length){
+    report('structure',96,'Leyendo el ranking del cierre de la clase.');
+    ranking=await rankingWithAI({transcript,words:wordTimes,duration:timeline,questionCount:exam.preguntas.length,
+      current:ranking,ask:providers.groqKeys,signal,log:text=>report('structure',96,text)});
+  }
   const notes=[warning,...warnings];
   if(transcript.length) notes.push('Transcripción analizada: '+transcript.length+' tramos con marcas de tiempo.');
   if(suppliedRanking&&!transcript.length) notes.push('Ranking recuperado del Markdown aportado.');
@@ -192,7 +199,7 @@ export async function processClass({dir,source,questionnaire,presentation,title,
   lap('analisis');
   timings.total=Math.round((Date.now()-began)/100)/10;
   const processing={at:new Date().toISOString(),timings,segments:{...speechStats,total:transcript.length,gaps:gaps.length},
-    engine:providers.localAudio?'whisper-local':(providers.transcriptionReady??providers.ready)?'proveedor-remoto':'sin-motor'};
+    engine:providers.engine||(providers.localAudio?'whisper-local':(providers.transcriptionReady??providers.ready)?'proveedor-remoto':'sin-motor')};
   notes.push('Tiempos · lectura '+timings.lectura+' s, extracción '+timings.extraccion+' s, transcripción '+timings.transcripcion+' s, análisis '+timings.analisis+' s.');
   if(speechStats.windows) notes.push('Tramos de voz · '+speechStats.reused+' reutilizados de caché, '+speechStats.fresh+' nuevos, '+speechStats.failed+' fallidos.');
   const levels=exam.preguntas.map(q=>'### Pregunta '+q.id+' · '+(q.respuesta_correcta||'Clave pendiente')+
