@@ -33,6 +33,17 @@ Responde solo JSON: {"puestos":[{"puesto":1,"nombre":"Nombre tal como se oye","a
 - inicio: la marca de tiempo de la línea donde se anuncia ese puesto.
 No inventes nombres ni números. Si no se anuncia ningún ranking, responde {"puestos":[]}.`;
 
+function distance(a,b){
+  const row=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){
+    let prev=row[0];row[0]=i;
+    for(let j=1;j<=b.length;j++){const keep=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=keep;}
+  }
+  return row[b.length];
+}
+const heardAs=(part,words)=>words.has(part)||
+  [...words].some(word=>word.length>=3&&word[0]===part[0]&&distance(part,word)<=Math.max(1,Math.floor(part.length/4)));
+
 export function validRanking(answer,rows,questionCount){
   const heard=fold(rows.map(row=>row.text).join(' '));
   const words=new Set(heard.split(' '));
@@ -42,9 +53,10 @@ export function validRanking(answer,rows,questionCount){
     const place=Number(item?.puesto);
     const name=String(item?.nombre||'').replace(/^\s*(?:el|la)?\s*(?:doctor(?:a)?|dr\.?|dra\.?)\s+/i,'').trim();
     if(!Number.isInteger(place)||place<1||place>20||!/^[\p{L}.'’ -]{3,80}$/u.test(name)) continue;
-    // Cada palabra del nombre (de 3 letras o más) tiene que oírse en el tramo.
+    // Cada palabra del nombre (de 3 letras o más) tiene que oírse en el tramo; se tolera una letra distinta
+    // cada 4 (la IA a veces corrige la ortografía de un apellido poco común).
     const parts=fold(name).split(' ').filter(part=>part.length>=3);
-    if(!parts.length||!parts.every(part=>words.has(part))) continue;
+    if(!parts.length||!parts.every(part=>heardAs(part,words))) continue;
     const score=Number.isInteger(item.aciertos)&&item.aciertos>=0&&item.aciertos<=questionCount?item.aciertos:null;
     const points=Number.isFinite(item.nota)&&item.nota>=0&&item.nota<=100?Number(item.nota):null;
     if(score===null&&points===null) continue;
@@ -52,9 +64,11 @@ export function validRanking(answer,rows,questionCount){
     const row=rows.findLast(r=>Number.isFinite(time)&&r.start<=time+.2&&r.end>time-.2)||
       rows.find(r=>fold(r.text).includes(parts[0]));
     if(!row) continue;
-    if(!byPlace.has(place)) byPlace.set(place,{place,score,points,name,at:Math.max(first,Math.min(last,row.start))});
+    // Empates: dos personas pueden compartir puesto; se distingue por nombre.
+    const id=parts.join(' ');
+    if(!byPlace.has(id)) byPlace.set(id,{place,score,points,name,at:Math.max(first,Math.min(last,row.start))});
   }
-  return [...byPlace.values()].sort((a,b)=>a.place-b.place);
+  return [...byPlace.values()].sort((a,b)=>a.place-b.place||a.at-b.at);
 }
 
 // Inicio y fin del audio del ranking, en las pausas de la voz.
@@ -82,6 +96,8 @@ export async function rankingWithAI({transcript,words,duration,questionCount,cur
     return current;
   }
   const entries=validRanking(answer,rows,questionCount);
+  const offered=Array.isArray(answer?.puestos)?answer.puestos.length:0;
+  if(offered>entries.length) log('Ranking: la IA propuso '+offered+' puesto(s) y se aceptan '+entries.length+' que se oyen en la clase.');
   if(!entries.length) return current;
   if(current?.entries?.length>entries.length) return current;
   const {start,end}=rankingAudio(entries,transcript,words,duration);

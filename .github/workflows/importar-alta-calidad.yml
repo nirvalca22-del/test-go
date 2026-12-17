@@ -17,9 +17,14 @@ on:
         description: 'Empezar de cero: retira de la biblioteca los simulacros anteriores'
         type: boolean
         default: false
+      reusar:
+        description: 'Número de una ejecución anterior para reusar su transcripción (solo rearma claves, cortes y ranking)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: importar-alta-calidad
@@ -71,7 +76,7 @@ jobs:
 
   whisper:
     needs: plan
-    if: needs.plan.outputs.hay == 'true'
+    if: needs.plan.outputs.hay == 'true' && inputs.reusar == ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -99,7 +104,7 @@ jobs:
 
   preparar:
     needs: plan
-    if: needs.plan.outputs.hay == 'true'
+    if: needs.plan.outputs.hay == 'true' && inputs.reusar == ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -145,7 +150,7 @@ jobs:
 
   tramos:
     needs: [plan, preparar]
-    if: ${{ !cancelled() && needs.plan.outputs.hay == 'true' }}
+    if: ${{ !cancelled() && needs.plan.outputs.hay == 'true' && inputs.reusar == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
@@ -260,11 +265,15 @@ jobs:
         with:
           name: sim-${{ matrix.n }}
           path: trabajo/sim-${{ matrix.n }}
+          run-id: ${{ inputs.reusar || github.run_id }}
+          github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
           pattern: tx-${{ matrix.n }}-*
           path: trabajo
           merge-multiple: true
+          run-id: ${{ inputs.reusar || github.run_id }}
+          github-token: ${{ github.token }}
       - run: node scripts/alta-calidad.mjs ensamblar ${{ matrix.n }}
       - uses: actions/upload-artifact@v4
         with:

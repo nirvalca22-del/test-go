@@ -186,15 +186,18 @@ export function crossCheck({questions,sources,transcript,existing=null,recap=nul
     const checks={};
     const key=question.respuesta_correcta||'';
     const votes=[
-      WRITTEN.has(source.keySource)?key:'',
+      WRITTEN.has(source.keySource)||source.keySlide?key:'',
       passage.length?spokenKey(question,passage):'',
       recap?.keys?.get(question.id)?.answer?.toUpperCase()||'',
       // TEST-GO: el agente con confianza alta y cita literal verificada por el servidor cuenta como una fuente.
       source.agent==='alta'&&source.keySource==='explicacion'?key:''
     ].filter(Boolean);
     delete source.conflict;
-    if(key&&votes.some(vote=>vote!==key)) source.conflict={key:[...new Set(votes)]};
-    else if(key&&votes.length>=2) checks.key=true;
+    // Mayoría: si dos fuentes independientes coinciden con la clave y solo una discrepa (por ejemplo, el docente
+    // menciona otra letra al descartarla en una pregunta de «no corresponde»), la clave queda confirmada.
+    const agree=votes.filter(vote=>vote===key).length, dissent=votes.length-agree;
+    if(key&&dissent&&agree<=dissent) source.conflict={key:[...new Set(votes)]};
+    else if(key&&agree>=2) checks.key=true;
     if(source.transcript&&(coverage(question,source.transcript)>=.25||source.agent==='alta')) checks.text=true;
     if(passage.length&&(coverage(question,joined(passage))>=.25||source.agent==='alta')) checks.audio=true;
     if(Object.keys(checks).length) source.crosscheck=checks; else delete source.crosscheck;

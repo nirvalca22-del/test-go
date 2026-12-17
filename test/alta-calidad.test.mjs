@@ -62,3 +62,30 @@ test('une los tramos de Whisper, usa la hora DTW de cada palabra y quita bucles 
   assert.deepEqual(parseNumbers('1, 3-5'),[1,3,4,5]);
   assert.match(vocabulary('prescripción prescripción tentativa tentativa','Especialidad Penal'),/Especialidad Penal.*prescripción/);
 });
+
+test('el ranking acepta empates y apellidos que la IA corrigió en una letra, pero no nombres que no se oyen',async()=>{
+  const {validRanking}=await import('../server/ranking-ia.mjs');
+  const rows=[
+    {start:100,end:110,text:'hay una persona que se ha sacado 20, que es la doctora Jessica Yabunake.'},
+    {start:110,end:118,text:'el segundo puesto está la doctora Esmeralda Aguirre, con 15. En tercer puesto está la'},
+    {start:118,end:125,text:'doctora flor herrera y gina arcana con 14'}];
+  const answer={puestos:[
+    {puesto:1,nombre:'Jessica Yabunaka',nota:20,inicio:100},
+    {puesto:2,nombre:'Esmeralda Aguirre',nota:15,inicio:110},
+    {puesto:3,nombre:'Flor Herrera',nota:14,inicio:118},
+    {puesto:3,nombre:'Gina Arcana',nota:14,inicio:118},
+    {puesto:4,nombre:'Pedro Inventado',nota:13,inicio:120}]};
+  const entries=validRanking(answer,rows,20);
+  assert.deepEqual(entries.map(e=>[e.place,e.name]),[[1,'Jessica Yabunaka'],[2,'Esmeralda Aguirre'],[3,'Flor Herrera'],[3,'Gina Arcana']]);
+});
+
+test('la clave escrita en la diapositiva y el repaso final ganan a una letra suelta dicha al descartar',async()=>{
+  const {crossCheck}=await import('../server/second-pass.mjs');
+  const questions=[{id:8,enunciado:'Establezca qué afirmación no corresponde',respuesta_correcta:'A',
+    alternativas:['A','B','C','D'].map(letra=>({letra,texto:'Afirmación '+letra}))}];
+  const sources={8:{keySlide:49}};
+  const transcript=[{start:0,end:20,text:'Pregunta 8. La D sería incorrecta, la respuesta es la D.'}];
+  const out=crossCheck({questions,sources,transcript,recap:{keys:new Map([[8,{answer:'a'}]])}});
+  assert.deepEqual(out.conflicts,[]);
+  assert.deepEqual(out.key,[8]);
+});
