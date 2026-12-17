@@ -1,6 +1,6 @@
 {
   "id": "8b7ff181-a38b-4d43-8699-64e62faf8813",
-  "updated": "2026-12-17T03:07:17.765Z",
+  "updated": "2026-12-17T03:27:24.700Z",
   "created": "2026-12-17T00:46:36.396Z",
   "group": "diario",
   "meta": {
@@ -1195,19 +1195,19 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Verificación cruzada: 6 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2297 tramos con marcas de tiempo. Texto de clase por vincular: 10. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 10. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 5.047 s, extracción 0.038 s, transcripción 45.475 s, análisis 0.614 s. Tramos de voz · 0 reutilizados de caché, 1 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Verificación cruzada: 6 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2297 tramos con marcas de tiempo. Texto de clase por vincular: 10. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 10. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 4.521 s, extracción 0.037 s, transcripción 4.485 s, análisis 0.451 s. Tramos de voz · 0 reutilizados de caché, 1 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T03:07:17.759Z",
+    "at": "2026-12-17T03:27:24.693Z",
     "timings": {
-      "lectura": 5.047,
-      "extraccion": 0.038,
-      "transcripcion": 45.475,
-      "analisis": 0.614,
-      "total": 51.2
+      "lectura": 4.521,
+      "extraccion": 0.037,
+      "transcripcion": 4.485,
+      "analisis": 0.451,
+      "total": 9.5
     },
     "segments": {
       "provided": 0,
-      "stored": 2274,
+      "stored": 2297,
       "reused": 0,
       "fresh": 1,
       "failed": 0,

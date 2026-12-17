@@ -1,6 +1,6 @@
 {
   "id": "afe94eb4-b4ff-4c5d-9852-b7f0b97f6a82",
-  "updated": "2026-12-17T03:06:26.578Z",
+  "updated": "2026-12-17T03:27:15.193Z",
   "created": "2026-12-16T23:54:44.137Z",
   "group": "diario",
   "meta": {
@@ -645,23 +645,23 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 0 claves, 3 textos y 3 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 5 textos y 5 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 3. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1799 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 2, 6, 8, 10, 12, 13, 14, 15, 16, 18, 19, 20. Texto de clase por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 8 de 20. Tramos por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Tiempos · lectura 0 s, extracción 0.038 s, transcripción 208.108 s, análisis 0.481 s. Tramos de voz · 0 reutilizados de caché, 17 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: completó 0 claves, 3 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 5 textos y 5 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 3. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1799 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 2, 6, 8, 10, 12, 13, 14, 15, 16, 18, 19, 20. Texto de clase por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 8 de 20. Tramos por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. Tiempos · lectura 0 s, extracción 0.036 s, transcripción 0.011 s, análisis 361.944 s.",
   "processing": {
-    "at": "2026-12-17T03:06:26.572Z",
+    "at": "2026-12-17T03:27:15.191Z",
     "timings": {
       "lectura": 0,
-      "extraccion": 0.038,
-      "transcripcion": 208.108,
-      "analisis": 0.481,
-      "total": 208.6
+      "extraccion": 0.036,
+      "transcripcion": 0.011,
+      "analisis": 361.944,
+      "total": 362
     },
     "segments": {
       "provided": 0,
-      "stored": 1702,
+      "stored": 1799,
       "reused": 0,
-      "fresh": 17,
+      "fresh": 0,
       "failed": 0,
-      "windows": 17,
+      "windows": 0,
       "total": 1799,
       "gaps": 0
     },

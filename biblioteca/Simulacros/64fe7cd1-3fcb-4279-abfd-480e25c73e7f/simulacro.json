@@ -1,6 +1,6 @@
 {
   "id": "64fe7cd1-3fcb-4279-abfd-480e25c73e7f",
-  "updated": "2026-12-17T03:01:27.805Z",
+  "updated": "2026-12-17T03:21:05.292Z",
   "created": "2026-12-16T16:48:22.672Z",
   "group": "diario",
   "meta": {
@@ -667,23 +667,23 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 0 claves, 1 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2213 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 3, 6, 7, 8, 9, 10, 12, 14, 18. Texto de clase por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 10 de 20. Tramos por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0 s, extracción 0.035 s, transcripción 21.399 s, análisis 0.563 s. Tramos de voz · 0 reutilizados de caché, 2 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: completó 0 claves, 1 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2213 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 3, 6, 7, 8, 9, 10, 12, 14, 18. Texto de clase por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 10 de 20. Tramos por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0 s, extracción 0.035 s, transcripción 0.016 s, análisis 241.553 s.",
   "processing": {
-    "at": "2026-12-17T03:01:27.802Z",
+    "at": "2026-12-17T03:21:05.290Z",
     "timings": {
       "lectura": 0,
       "extraccion": 0.035,
-      "transcripcion": 21.399,
-      "analisis": 0.563,
-      "total": 22
+      "transcripcion": 0.016,
+      "analisis": 241.553,
+      "total": 241.6
     },
     "segments": {
       "provided": 0,
-      "stored": 2207,
+      "stored": 2213,
       "reused": 0,
-      "fresh": 2,
+      "fresh": 0,
       "failed": 0,
-      "windows": 2,
+      "windows": 0,
       "total": 2213,
       "gaps": 0
     },
