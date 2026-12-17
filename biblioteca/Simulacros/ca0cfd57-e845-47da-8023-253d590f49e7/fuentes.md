@@ -1729,8 +1729,10 @@ Y en la 20, no corresponde. En la 20 nos preguntan por la que no corresponde. ¿
 
 ## Ranking anunciado en la clase
 
+- Puesto 1 · Jessica Yabunake · Nota 20
 - Puesto 2 · Esmeralda Aguirre · Nota 15
 - Puesto 3 · Flor Herrera · Nota 14
+- Puesto 3 · Gina Arcana · Nota 14
 
 ## Diapositiva 1
 

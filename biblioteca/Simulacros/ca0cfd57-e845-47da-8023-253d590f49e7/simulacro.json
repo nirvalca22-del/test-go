@@ -1,7 +1,7 @@
 {
   "id": "ca0cfd57-e845-47da-8023-253d590f49e7",
-  "updated": "2026-12-17T06:06:10.098Z",
-  "created": "2026-12-17T06:06:10.098Z",
+  "updated": "2026-12-17T06:10:24.443Z",
+  "created": "2026-12-17T06:10:24.443Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-01-25",
@@ -543,6 +543,7 @@
         "end": 799.64
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -557,6 +558,7 @@
         "end": 1433.56
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -571,6 +573,7 @@
         "end": 1795.2
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -585,6 +588,7 @@
         "end": 2436.52
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -599,6 +603,7 @@
         "end": 2944.8
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -642,13 +647,8 @@
         "start": 3532.18,
         "end": 4316.81
       },
-      "conflict": {
-        "key": [
-          "D",
-          "A"
-        ]
-      },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -678,6 +678,7 @@
         "end": 4526
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -692,6 +693,7 @@
         "end": 4892.79
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -706,6 +708,7 @@
         "end": 5268.98
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -734,13 +737,8 @@
         "start": 5350.21,
         "end": 5659.28
       },
-      "conflict": {
-        "key": [
-          "C",
-          "B"
-        ]
-      },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -755,6 +753,7 @@
         "end": 5864.24
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -784,6 +783,7 @@
         "end": 6149
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -798,6 +798,7 @@
         "end": 6240.82
       },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -826,13 +827,8 @@
         "start": 6779.14,
         "end": 6854.68
       },
-      "conflict": {
-        "key": [
-          "C",
-          "D"
-        ]
-      },
       "crosscheck": {
+        "key": true,
         "text": true,
         "audio": true
       }
@@ -840,6 +836,13 @@
   },
   "ranking": {
     "entries": [
+      {
+        "place": 1,
+        "score": null,
+        "points": 20,
+        "name": "Jessica Yabunake",
+        "at": 6910.06
+      },
       {
         "place": 2,
         "score": null,
@@ -852,6 +855,13 @@
         "score": null,
         "points": 14,
         "name": "Flor Herrera",
+        "at": 6923.3
+      },
+      {
+        "place": 3,
+        "score": null,
+        "points": 14,
+        "name": "Gina Arcana",
         "at": 6923.3
       }
     ],
@@ -869,15 +879,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 6 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 8, 14, 20. Transcripción analizada: 1575 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.684 s, extracción 0.233 s, transcripción 0.042 s, análisis 1.762 s. Tramos de voz · 0 reutilizados de caché, 10 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 20 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Transcripción analizada: 1575 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.884 s, extracción 0.376 s, transcripción 0.052 s, análisis 1.936 s. Tramos de voz · 0 reutilizados de caché, 10 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T06:06:09.868Z",
+    "at": "2026-12-17T06:10:24.416Z",
     "timings": {
-      "lectura": 0.684,
-      "extraccion": 0.233,
-      "transcripcion": 0.042,
-      "analisis": 1.762,
-      "total": 2.7
+      "lectura": 0.884,
+      "extraccion": 0.376,
+      "transcripcion": 0.052,
+      "analisis": 1.936,
+      "total": 3.2
     },
     "segments": {
       "provided": 0,
