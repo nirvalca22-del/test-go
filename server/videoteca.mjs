@@ -79,7 +79,7 @@ export function createVideoteca({env,drive,root,repository,providers,processVide
     const needs=await requirements();
     if(!needs.drive) throw new JobError('Primero vincula Google Drive con la cuenta del creador (sección Google Drive).',409);
     if(!needs.audio) throw new JobError('Falta el motor de audio (FFmpeg). Instala la versión nueva de TEST-GO.',409);
-    if(!needs.transcription) throw new JobError('Falta la clave de Groq para transcribir las clases. Pégala en «Claves para importar en esta PC».',409);
+    if(!needs.transcription) throw new JobError('Falta la clave de Groq para transcribir las clases. Pégala en «Claves».',409);
     // Pulsar el botón otra vez da otra oportunidad a lo que falló (por ejemplo, una descarga cortada).
     if(!auto){
       const stateFile=join(root,'drive-importacion.json');

@@ -2,6 +2,12 @@
 
 Nace a partir de SIMULA-GO 2.12.0, con todo su código. Las secciones «Novedades» anteriores a 1.0.0 cuentan la historia de SIMULA-GO.
 
+## Novedades de 1.0.3 · Pantalla principal más limpia
+
+- La pantalla principal es el repositorio de simulacros. Importar pasa a una pestaña arriba («Simulacros» · «Importar»).
+- «Importar desde la videoteca de Drive» muestra solo los botones y lo que falte por configurar.
+- Se quitó la tarjeta «Prueba el simulacro» (datos de demostración).
+
 ## Novedades de 1.0.2 · Simulacros de la nube en la PC y claves con Groq
 
 - **La PC trae los simulacros de la nube.** Al abrirse y cada 30 minutos, la app de escritorio copia los simulacros que la

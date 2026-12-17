@@ -85,9 +85,7 @@ function showLogin(message=''){
       </form><p class="notice" role="alert" data-notice hidden></p>
       ${hostPC?enrollSection():''}
     </section>
-    <section class="surface flow"><h2>Tipos de simulacro</h2><ul class="plain-list">${Object.values(categories).map(label=>`<li>${label}</li>`).join('')}</ul></section></div>
-    ${library?'':mockCard()}`;
-  if(!library) $('#mock').onclick=openDemo;
+    <section class="surface flow"><h2>Tipos de simulacro</h2><ul class="plain-list">${Object.values(categories).map(label=>`<li>${label}</li>`).join('')}</ul></section></div>`;
   setupEnroll(app,(login,name)=>{
     $('#login-form').elements.login.value=login;
     $('#login-form').elements.password.focus();
@@ -107,22 +105,14 @@ function showLogin(message=''){
   if(message) notice(message);
 }
 
-function mockCard(){
-  return `<section class="surface mock"><span class="mock-icon">${icon('play',21)}</span><div class="mock-copy"><h2>Prueba el simulacro</h2>
-    <p>Tres preguntas con voz original y un ranking de demostración.</p></div>
-    <button type="button" class="secondary" id="mock">Cargar datos de prueba ${icon('arrow',17)}</button></section>`;
-}
-async function openDemo(){
-  if(!portable){startQuiz(demo,demoAudio,{isDemo:true,ranking:demoRanking});return;}
-  try{
-    const {id}=await request('/api/demo/example',{method:'POST'});
-    await openBank(id);
-  }catch(error){notice(error.message);}
-}
-
+let homeTab='simulacros';
 function showHome(error=''){
   if(!profile){showLogin(error);return;}
   display('home');
+  const showDrive=!portable&&profile.login!=='invitado'||portable&&profile.admin;
+  // La pantalla principal es el repositorio; importar va en su propia pestaña.
+  const importTab=Boolean(profile.admin||showDrive);
+  if(!importTab) homeTab='simulacros';
   app.innerHTML=`<div class="question-top home-heading"><div><p class="muted">${library?'Biblioteca de TEST-GO · tu avance se guarda en este navegador':portable?'Demostración local':escapeText(profile.name)+' · '+escapeText(profile.login)}</p>
     <h1>Repositorio de simulacros</h1>
     ${portable?'':'<p id="live-status" class="live-status muted">Conectando actualizaciones…</p>'}</div>${portable?`<label class="demo-profile">${library?'Perfil':'Perfil de prueba'}
@@ -133,16 +123,22 @@ function showHome(error=''){
       <label>Nueva contraseña<input type="password" name="next" autocomplete="new-password" required minlength="4" maxlength="100"></label>
       <label>Repite la nueva<input type="password" name="again" autocomplete="new-password" required minlength="4" maxlength="100"></label>
       <button type="submit">Guardar contraseña</button><p class="muted" id="password-status" role="status"></p></form>`:''}
+    ${importTab?`<nav class="home-tabs" role="tablist" aria-label="Secciones">
+      <button type="button" role="tab" id="tab-btn-simulacros" data-tab="simulacros" aria-selected="${homeTab==='simulacros'}">${icon('list',17)} Simulacros</button>
+      <button type="button" role="tab" id="tab-btn-importar" data-tab="importar" aria-selected="${homeTab==='importar'}">${icon('upload',17)} Importar</button></nav>`:''}
+    <div id="tab-simulacros" role="tabpanel" ${importTab&&homeTab!=='simulacros'?'hidden':''}>
     <nav class="categories" aria-label="Tipos de simulacro">${Object.entries(categories).map(([key,label])=>
       `<button class="secondary" type="button" data-category="${key}" aria-pressed="${category===key}">${label}</button>`).join('')}</nav>
     ${portable?'':toolsNav(profile)}
     ${portable?'':'<div id="new-banner" class="new-banner" role="status" hidden></div>'}
     ${hostPC?'<details id="phone-link" class="surface phone-link"><summary>Conectar celular</summary><p id="phone-address" class="muted">Buscando la dirección de la PC…</p></details>':''}
-    <p class="notice" role="alert" data-notice hidden></p>
-    <section id="import-progress" class="import-jobs" aria-label="Importaciones en segundo plano" hidden></section>
-    ${profile.admin&&hostPC?videotecaSection():''}
     <div class="catalogue-filters" id="filters"></div>
     <section id="catalogue" class="catalogue" aria-live="polite" aria-label="Simulacros disponibles"></section>
+    </div>
+    <p class="notice" role="alert" data-notice hidden></p>
+    <div id="tab-importar" role="tabpanel" ${importTab&&homeTab==='importar'?'':'hidden'}>
+    <section id="import-progress" class="import-jobs" aria-label="Importaciones en segundo plano" hidden></section>
+    ${profile.admin&&hostPC?videotecaSection():''}
     ${profile.admin?`<div class="workspace workspace-admin">
       <section class="surface import-panel" aria-labelledby="upload-title">
         <h2 id="upload-title">Importar simulacro</h2>
@@ -161,9 +157,14 @@ function showHome(error=''){
         </form><p class="configuration" id="config-copy"></p>
       </section>
       </div>`:''}
-    ${!portable&&profile.login!=='invitado'||portable&&profile.admin?driveSection():''}
-    ${library?'':mockCard()}`;
-  if(!library) $('#mock').onclick=openDemo;
+    ${showDrive?driveSection():''}
+    </div>`;
+  for(const button of app.querySelectorAll('[data-tab]')) button.onclick=()=>{
+    homeTab=button.dataset.tab;
+    for(const tab of app.querySelectorAll('[data-tab]')) tab.setAttribute('aria-selected',String(tab===button));
+    $('#tab-simulacros').hidden=homeTab!=='simulacros';
+    $('#tab-importar').hidden=homeTab!=='importar';
+  };
   if(portable) $('#demo-profile').onchange=async event=>{
     const id=event.currentTarget.value;
     try{
@@ -278,19 +279,16 @@ if(!portable){
 function videotecaSection(){
   return `<section class="surface flow videoteca" id="videoteca-panel" aria-labelledby="videoteca-title">
     <h2 id="videoteca-title">Importar desde la videoteca de Drive</h2>
-    <p class="muted">Lee tu carpeta «VIDEOTECA PARA TEST-GO», ordena los simulacros del más antiguo al más reciente y los importa uno por uno. No baja el ZIP entero: trae de Drive solo el simulacro que toca y lo borra de la PC al terminar. Puedes seguir usando TEST-GO mientras trabaja; si se corta, vuelve a pulsar el botón y sigue donde quedó.</p>
-    <p class="muted small">Versión 1.0.2</p>
     <ul id="videoteca-needs" class="videoteca-needs"></ul>
     <form id="keys-form" class="fields keys-form" hidden>
-      <label>Clave de Groq (obligatoria, para transcribir las clases)<input name="groq" autocomplete="off" spellcheck="false" placeholder="gsk_…"></label>
-      <label>Clave de Anthropic (opcional, mejora el análisis)<input name="anthropic" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
-      <p class="muted">Se guardan solo en esta PC (archivo .env de TEST-GO). La de Groq se crea en console.groq.com → API Keys.</p>
+      <label>Clave de Groq<input name="groq" autocomplete="off" spellcheck="false" placeholder="gsk_…"></label>
+      <label>Clave de Anthropic (opcional)<input name="anthropic" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
       <button type="submit" class="secondary">Guardar claves</button></form>
-    <div class="actions"><button type="button" id="videoteca-start">${icon('upload',17)} Importar desde la videoteca de Drive</button>
+    <div class="actions"><button type="button" id="videoteca-start">${icon('upload',17)} Importar</button>
       <button type="button" class="secondary" id="videoteca-pause" hidden>Pausar</button>
-      <button type="button" class="text-button" id="keys-toggle">Claves para importar en esta PC</button></div>
+      <button type="button" class="text-button" id="keys-toggle">Claves</button></div>
     <p id="videoteca-stage" class="configuration" role="status"></p>
-    <details id="videoteca-details"><summary>Avance detallado</summary><pre id="videoteca-log" class="videoteca-log"></pre></details>
+    <details id="videoteca-details"><summary>Detalle</summary><pre id="videoteca-log" class="videoteca-log"></pre></details>
   </section>`;
 }
 
@@ -325,12 +323,14 @@ function renderVideoteca(state){
   if(!$('#videoteca-panel')) return;
   const needs=state.needs||{};
   const rows=[
-    [needs.drive,needs.drive?'Google Drive vinculado ('+needs.driveEmail+').':'Falta vincular Google Drive con la cuenta del creador (sección Google Drive, más abajo).'],
-    [needs.audio,needs.audio?'Motor de audio listo.':'Falta el motor de audio (FFmpeg): instala la versión nueva de TEST-GO.'],
-    [needs.transcription,needs.transcription?'Transcripción lista (Groq).':'Falta la clave de Groq para transcribir las clases. Pulsa «Claves para importar en esta PC».'],
-    [needs.analysis,needs.analysis?'Análisis con IA listo (Anthropic).':'Sin clave de Anthropic: se importa igual con las preguntas del PDF; la clave es opcional.',true]
+    [needs.drive,'Falta vincular Google Drive (más abajo).'],
+    [needs.audio,'Falta el motor de audio: instala la versión nueva.'],
+    [needs.transcription,'Falta la clave de Groq: pulsa «Claves».']
   ];
-  $('#videoteca-needs').innerHTML=rows.map(([ok,text,optional])=>`<li class="${ok?'ok':optional?'optional':'missing'}">${ok?'✔':optional?'•':'✖'} ${escapeText(text)}</li>`).join('');
+  // Solo se muestra lo que falta; lo que está listo no ocupa espacio.
+  const missing=rows.filter(([ok])=>!ok);
+  $('#videoteca-needs').hidden=!missing.length;
+  $('#videoteca-needs').innerHTML=missing.map(([,text])=>`<li class="missing">✖ ${escapeText(text)}</li>`).join('');
   const ready=needs.drive&&needs.audio&&needs.transcription;
   if(!needs.transcription&&needs.envFile) $('#keys-form').hidden=false;
   $('#keys-toggle').hidden=!needs.envFile;
@@ -338,8 +338,7 @@ function renderVideoteca(state){
   $('#videoteca-pause').hidden=!state.running;
   $('#videoteca-stage').textContent=state.running?(state.stage||'Importando…')+' Ya hay '+state.imported+' simulacro(s) de la videoteca.':
     state.error?'Se detuvo: '+state.error:
-    state.imported?'Simulacros importados desde la videoteca: '+state.imported+'.'+(state.failed?.length?' No se pudieron importar: '+state.failed.map(row=>row.name).join(', ')+'.':''):
-    ready?'Todo listo. Pulsa el botón para empezar.':'Completa lo marcado con ✖ para poder importar.';
+    state.failed?.length?'No se pudieron importar: '+state.failed.map(row=>row.name).join(', ')+'.':'';
   const log=$('#videoteca-log');
   log.textContent=(state.lines||[]).join('\n')||'Aún no hay avance.';
   log.scrollTop=log.scrollHeight;
@@ -1106,7 +1105,7 @@ setupInsights({app,request,icon,escapeText,notice,display,examDate,audioPanel,bi
 {
   app.innerHTML='<p class="muted">Abriendo TEST-GO…</p>';
   request('/api/config').then(data=>{
-    config=data;profile=data.profile;
+    config=data;profile=data.profile;if(data.version&&document.querySelector('#app-version')) document.querySelector('#app-version').textContent='TEST-GO '+data.version;
     const driveMessage=portable?null:new URLSearchParams(location.search).get('drive');
     if(driveMessage) history.replaceState(null,'',location.pathname);
     showHome(driveMessage||'');
