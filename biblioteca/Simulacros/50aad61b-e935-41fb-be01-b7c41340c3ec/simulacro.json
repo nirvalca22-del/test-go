@@ -1,6 +1,6 @@
 {
   "id": "50aad61b-e935-41fb-be01-b7c41340c3ec",
-  "updated": "2026-12-17T04:07:41.254Z",
+  "updated": "2026-12-17T04:35:32.795Z",
   "created": "2026-12-16T18:25:39.656Z",
   "group": "diario",
   "meta": {
@@ -525,8 +525,8 @@
             "texto": "Se realice antes de expedir sentencia."
           }
         ],
-        "respuesta_correcta": "",
-        "explicacion_detallada": "",
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "Según la explicación de la docente, la condición para que el juez plantee la tesis de desvinculación es que se realice antes de expedir sentencia, por lo que la alternativa correcta es la D.",
         "audio_inicio_segundos": 5149,
         "audio_fin_segundos": 5280.08
       }
@@ -830,7 +830,16 @@
       "crosscheck": {
         "text": true,
         "audio": true
-      }
+      },
+      "keySource": "analisis",
+      "aiKey": {
+        "confianza": "alta",
+        "proveedor": "groq",
+        "extracto": true
+      },
+      "estimated": [
+        "key"
+      ]
     }
   },
   "ranking": {
@@ -863,14 +872,14 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Verificación cruzada: 7 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 13, 15. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1576 tramos con marcas de tiempo. Claves por confirmar: 20. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Tiempos · lectura 0.25 s, extracción 0.031 s, transcripción 0.011 s, análisis 59.682 s.",
+  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 20. Verificación cruzada: 7 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 13, 15. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1576 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Tiempos · lectura 0.304 s, extracción 0.029 s, transcripción 0.012 s, análisis 59.668 s.",
   "processing": {
-    "at": "2026-12-17T04:07:41.253Z",
+    "at": "2026-12-17T04:35:32.793Z",
     "timings": {
-      "lectura": 0.25,
-      "extraccion": 0.031,
-      "transcripcion": 0.011,
-      "analisis": 59.682,
+      "lectura": 0.304,
+      "extraccion": 0.029,
+      "transcripcion": 0.012,
+      "analisis": 59.668,
       "total": 60
     },
     "segments": {

@@ -1,6 +1,6 @@
 {
   "id": "8b7ff181-a38b-4d43-8699-64e62faf8813",
-  "updated": "2026-12-17T04:19:52.489Z",
+  "updated": "2026-12-17T04:47:46.037Z",
   "created": "2026-12-17T00:46:36.396Z",
   "group": "diario",
   "meta": {
@@ -1195,15 +1195,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Verificación cruzada: 6 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2297 tramos con marcas de tiempo. Texto de clase por vincular: 10. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 10. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 3.828 s, extracción 0.035 s, transcripción 3.812 s, análisis 0.39 s. Tramos de voz · 0 reutilizados de caché, 1 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: no encontró respaldo suficiente para completar más partes. Verificación cruzada: 6 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2297 tramos con marcas de tiempo. Texto de clase por vincular: 10. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 10. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 4.072 s, extracción 0.032 s, transcripción 5.55 s, análisis 0.474 s. Tramos de voz · 0 reutilizados de caché, 1 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T04:19:52.484Z",
+    "at": "2026-12-17T04:47:46.030Z",
     "timings": {
-      "lectura": 3.828,
-      "extraccion": 0.035,
-      "transcripcion": 3.812,
-      "analisis": 0.39,
-      "total": 8.1
+      "lectura": 4.072,
+      "extraccion": 0.032,
+      "transcripcion": 5.55,
+      "analisis": 0.474,
+      "total": 10.1
     },
     "segments": {
       "provided": 0,

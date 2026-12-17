@@ -1718,7 +1718,7 @@ Texto de la clase
 
 Muy bien, pasamos ahora a la 19 y, doctor, tenemos que se hace una pregunta por parte de la fiscalía. Es un caso de homicidio con defensa propia. Entonces, un sujeto ha ejercido su propia defensa y en esas condiciones acaba con la vida de otro. Y el fiscal le hace la siguiente pregunta. ¿En qué forma y dónde ocurrieron los hechos que dieron lugar a la reacción violenta de tomar el arma y disparar? Esa es la pregunta. Y nos dice, ¿Puede o no puede ser objetada? Y en todo caso, que era el juez. Cuando hablamos de preguntas objetables, estamos ante preguntas subgestivas, son aquellas que tienen incorporada la respuesta. Diga si usted estuvo en el lugar, si o no, es para responder positivo o negativamente. Infartinentes, aquellas que no guardan relación con lo que es objeto de pregunta, o lo que deberá ser objeto de pregunta. Complejas aquellas que tienen más de una pregunta. Repetitivas, cuando ya se preguntó y se está volviendo a preguntar al respecto. Ambiguas, cuando están mal redactadas y resultan dudosas, inentendibles. ¿Qué indignas aquellas que puedan afectar algún derecho, como la intimidad, la dignidad de la persona? Pues bien, en este caso, que tenemos en la pregunta 19, es una pregunta compleja, porque en realidad hay dos preguntas. ¿En qué forma se dieron los hechos y dónde ocurrieron los hechos y todo lo ha juntado? Entonces, es una pregunta compleja. ¿Dónde lo que hará el juez? Es ordenar que se reformule. Es compleja y que se reformule, con lo cual en la 19 la respuesta correcta sería la D. Compleja y que se reformule.
 
-### Pregunta 20 · Clave pendiente
+### Pregunta 20 · D
 
 Texto de la clase
 
