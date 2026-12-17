@@ -6,8 +6,7 @@
 name: Importar desde Drive
 
 on:
-  schedule:
-    - cron: '23 * * * *'
+  # Ya no corre sola cada hora: la importación automática la hace «Importar en alta calidad».
   workflow_dispatch:
     inputs:
       solo_revisar:
