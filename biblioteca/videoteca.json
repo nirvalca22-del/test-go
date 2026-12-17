@@ -49,5 +49,55 @@
       "(04.02.25) Simulacro (Sin marcar).pdf": "4) Resolucion Simulacro Penal (4-2-25) PREG.pdf"
     },
     "preguntas": 20
+  },
+  {
+    "numero": 5,
+    "nombre": "5) Resolucion Simulacro Civil (6-2-25)",
+    "fecha": "2025-02-06",
+    "origen": "OneDrive_1_14-12-2026.zip",
+    "simulacro": "afe94eb4-b4ff-4c5d-9852-b7f0b97f6a82",
+    "archivos": {
+      "(06.02.25) SIMULACRO CIVIL.mp4": "5) Resolucion Simulacro Civil (6-2-25).mp4",
+      "(06.02.25) Simulacro (Sin marcar).pdf": "5) Resolucion Simulacro Civil (6-2-25) PREG.pdf"
+    },
+    "preguntas": 20
+  },
+  {
+    "numero": 6,
+    "nombre": "6) Resolucion Simulacro Temas Generales (8-2-25)",
+    "fecha": "2025-02-08",
+    "origen": "OneDrive_1_14-12-2026.zip",
+    "simulacro": "8b7ff181-a38b-4d43-8699-64e62faf8813",
+    "archivos": {
+      "(08.02.25) Resolución Simulacro Penal y PPenal.pdf": "6) Resolucion Simulacro Temas Generales (8-2-25) PPT.pdf",
+      "(08.02.25) SIMULACRO TEMAS GENERALES.mp4": "6) Resolucion Simulacro Temas Generales (8-2-25).mp4",
+      "(08.02.25) Simulacro (Sin marcar).pdf": "6) Resolucion Simulacro Temas Generales (8-2-25) PREG.pdf"
+    },
+    "preguntas": 30
+  },
+  {
+    "numero": 7,
+    "nombre": "7) Resolucion Simulacro Penal (11-2-25)",
+    "fecha": "2025-02-11",
+    "origen": "OneDrive_1_14-12-2026.zip",
+    "simulacro": "acd9921c-87c0-4949-953f-7a764b7a62c8",
+    "archivos": {
+      "(11.02.25) SIMULACRO PENAL.mp4": "7) Resolucion Simulacro Penal (11-2-25).mp4",
+      "(11.02.25) SIMULACRO PENAL.pdf": "7) Resolucion Simulacro Penal (11-2-25) PPT.pdf",
+      "(11.02.25) Simulacro (Sin marcar).pdf": "7) Resolucion Simulacro Penal (11-2-25) PREG.pdf"
+    },
+    "preguntas": 20
+  },
+  {
+    "numero": 8,
+    "nombre": "8) Resolucion Simulacro Civil (13-2-25)",
+    "fecha": "2025-02-13",
+    "origen": "OneDrive_1_14-12-2026.zip",
+    "simulacro": "f11514c1-bc52-41c0-8ff6-5a5e26ccfcb4",
+    "archivos": {
+      "(13.02.25) Simulacro (Sin marcar).mp4": "8) Resolucion Simulacro Civil (13-2-25).mp4",
+      "(13.02.25) Simulacro (Sin marcar).pdf": "8) Resolucion Simulacro Civil (13-2-25) PREG.pdf"
+    },
+    "preguntas": 20
   }
 ]

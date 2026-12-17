@@ -1,0 +1,623 @@
+{
+  "id": "afe94eb4-b4ff-4c5d-9852-b7f0b97f6a82",
+  "updated": "2026-12-16T23:54:44.137Z",
+  "created": "2026-12-16T23:54:44.137Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-02-06",
+    "tema": "Derecho Civil"
+  },
+  "exam": {
+    "titulo_simulacro": "5) Resolucion Simulacro Civil (6-2-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "Al respecto, según el Código Civil:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El contrato es nulo."
+          },
+          {
+            "letra": "B",
+            "texto": "El contrato es anulable."
+          },
+          {
+            "letra": "C",
+            "texto": "El contrato es ineficaz."
+          },
+          {
+            "letra": "D",
+            "texto": "El contrato es válido."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2063.8,
+        "audio_fin_segundos": 3713.76
+      },
+      {
+        "id": 2,
+        "enunciado": "En relación al caso planteado. Estamos ante la figura de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Contrato celebrado mediante representación."
+          },
+          {
+            "letra": "B",
+            "texto": "Contrato consigo mismo."
+          },
+          {
+            "letra": "C",
+            "texto": "Contrato a favor de terceros."
+          },
+          {
+            "letra": "D",
+            "texto": "Contrato de mandato."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3713.76,
+        "audio_fin_segundos": 3776.84
+      },
+      {
+        "id": 3,
+        "enunciado": "En relación al régimen patrimonial en el matrimonio. Señale la afirmación incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Antes de la celebración del matrimonio, los futuros cónyuges pueden optar libremente por el régimen de sociedad de gananciales o por el de separación de patrimonios."
+          },
+          {
+            "letra": "B",
+            "texto": "Si los futuros cónyuges optan por el régimen de sociedad de gananciales, deben otorgar escritura pública, bajo sanción de nulidad. ESPECIALIDAD CIVIL"
+          },
+          {
+            "letra": "C",
+            "texto": "Lo optado por los futuros cónyuges comenzará a regir al celebrarse el casamiento."
+          },
+          {
+            "letra": "D",
+            "texto": "A falta de escritura pública se presume que los interesados han optado por el régimen de sociedad de gananciales."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3779.24,
+        "audio_fin_segundos": 7268.08
+      },
+      {
+        "id": 4,
+        "enunciado": "En relación a los contratos por adhesión. Señale la afirmación incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Se reduce la capacidad de negociación de una de las partes."
+          },
+          {
+            "letra": "B",
+            "texto": "Se reduce la libertad contractual."
+          },
+          {
+            "letra": "C",
+            "texto": "Las cláusulas son predispuestas unilateralmente."
+          },
+          {
+            "letra": "D",
+            "texto": "Constituyen una excepción en la contratación moderna. CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 5,
+        "enunciado": "En relación al caso planteado. Se trata de un caso de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Responsabilidad civil contractual."
+          },
+          {
+            "letra": "B",
+            "texto": "Responsabilidad civil extracontractual."
+          },
+          {
+            "letra": "C",
+            "texto": "Es irrelevante determinar si es contractual o extracontractual, dado que lo importante reparar el daño."
+          },
+          {
+            "letra": "D",
+            "texto": "No se puede determinar si es un caso de responsabilidad civil contractual o extracontractual."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 6,
+        "enunciado": "En relación al mismo caso. Si consideramos al daño moral como la afectación a los sentimientos de una persona que produce un grado de aflicción. Señale la afirmación correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es patológico."
+          },
+          {
+            "letra": "B",
+            "texto": "No se relaciona con el dolor o sufrimiento de la persona."
+          },
+          {
+            "letra": "C",
+            "texto": "La intensidad y duración dependerá de cada persona."
+          },
+          {
+            "letra": "D",
+            "texto": "No requiere de prueba."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 7268.08,
+        "audio_fin_segundos": 7406.98
+      },
+      {
+        "id": 7,
+        "enunciado": "En relación al mismo caso. Señale la afirmación correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Rosa y Carlos pueden solicitar un monto global por indemnización por daño moral."
+          },
+          {
+            "letra": "B",
+            "texto": "Rosa y Carlos tienen que pedir en la demanda un monto en relación a cada uno por daño moral."
+          },
+          {
+            "letra": "C",
+            "texto": "El monto por indemnización por daño moral no tiene que ser evaluado equitativamente."
+          },
+          {
+            "letra": "D",
+            "texto": "El daño moral es un tipo de daño patrimonial."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 8,
+        "enunciado": "En relación al caso planteado. Señale la afirmación correcta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Como no señalan el régimen patrimonial, los bienes adquiridos en el matrimonio será una copropiedad."
+          },
+          {
+            "letra": "B",
+            "texto": "Como no señalan el régimen patrimonial se entiende que se trata del régimen de separación de bienes."
+          },
+          {
+            "letra": "C",
+            "texto": "Como no señalan el régimen patrimonial se entiende que se trata del régimen de sociedad de gananciales."
+          },
+          {
+            "letra": "D",
+            "texto": "Como no señalan el régimen patrimonial el matrimonio celebrado es nulo porque no cumplieron son señalar un elemento esencial."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 9,
+        "enunciado": "Según el caso anterior, el vehículo adquirido durante el matrimonio:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es un bien social."
+          },
+          {
+            "letra": "B",
+            "texto": "Es un bien propio."
+          },
+          {
+            "letra": "C",
+            "texto": "Es un bien en copropiedad."
+          },
+          {
+            "letra": "D",
+            "texto": "Es un bien común."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 10,
+        "enunciado": "Pedro contrata a Luis para realizar un trabajo en el baño de su casa. Luis para cumplir el contrato celebrado se vale de otra persona quien es Alex. Sin embargo, en la ejecución del contrato existe cierta falta de diligencia por parte de Alex. Ante ello:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Luis y Alex son responsables solidarios."
+          },
+          {
+            "letra": "B",
+            "texto": "Alex es el único responsable porque es quien tiene culpa."
+          },
+          {
+            "letra": "C",
+            "texto": "Pedro puede interponer la demanda contra Luis porque es quien es el responsable civil."
+          },
+          {
+            "letra": "D",
+            "texto": "Pedro debe interponer la demanda contra Alex. CASO: Pedro tiene un patrimonio de 100. Tiene dos hijas Rosa y Sandra. A su vez Sandra tiene tres hijos Carlos, Luis y María. Sandra de manera reiterada ha injuriado a su padre, motivo por el cual Pedro realiza una desheredación respecto a ella. Una vez fallecido Pedro, corresponde determinar los derechos sucesorios."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 11,
+        "enunciado": "En relación al caso:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Rosa tiene derecho de acrecer su parte que le corresponde legalmente."
+          },
+          {
+            "letra": "B",
+            "texto": "Desheredada Sandra también son desheredados los hijos de ella."
+          },
+          {
+            "letra": "C",
+            "texto": "Los hijos de Sandra heredan de manera igual a su tía Rosa."
+          },
+          {
+            "letra": "D",
+            "texto": "Rosa y sus sobrinos son los herederos de Pedro."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 12,
+        "enunciado": "En relación al mismo caso:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Rosa hereda 100."
+          },
+          {
+            "letra": "B",
+            "texto": "Rosa, Carlos, Luis y María heredan 25 cada uno."
+          },
+          {
+            "letra": "C",
+            "texto": "Rosa hereda 50 y Los otros 50 lo heredan los hijos de Sandra."
+          },
+          {
+            "letra": "D",
+            "texto": "Rosa hereda 50 y Sandra y sus hijos heredan los otros 50. CASO: Marco y Paula celebran un contrato de compraventa mediante un documento privado el 15 de enero del año 2025. En el mencionado contrato se estipuló que surtirá efectos a los 6 meses de celebrado. El 15 de marzo de 2025, un par de meses después de celebrado el contrato, Paula decide interponer una demanda de otorgamiento de escritura pública."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 13,
+        "enunciado": "Ante ello:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La demanda es fundada porque solo se pretende otorgar una formalidad a un contrato válidamente celebrado."
+          },
+          {
+            "letra": "B",
+            "texto": "La demanda es infundada porque todavía no se ha cumplido el plazo fijado."
+          },
+          {
+            "letra": "C",
+            "texto": "La demanda es improcedente por manifiesta falta de interés para obrar."
+          },
+          {
+            "letra": "D",
+            "texto": "La demanda es inadmisible por manifiesta falta de legitimidad para obrar."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 14,
+        "enunciado": "En la doctrina civil a la ineficacia estructural también se le conoce como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Ineficacia por causa sobreviniente."
+          },
+          {
+            "letra": "B",
+            "texto": "Ineficacia por causa extrínseca."
+          },
+          {
+            "letra": "C",
+            "texto": "Ineficacia por causa intrínseca."
+          },
+          {
+            "letra": "D",
+            "texto": "Ineficacia en sentido estricto. CASO: Juan y Carlos con fecha 6 de enero del año 2025 celebran un contrato preparatorio de compromiso de contratar por el cual ambos se obligan a celebrar en el plazo de 6 meses el contrato definitivo de compraventa el cual se firmará en la Notaria Peralta. Sin embargo, llegado el momento Juan no acude a la Notaria."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 15,
+        "enunciado": "Ante ello, Carlos puede:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Solicitar que se deje sin efecto el compromiso de contratar."
+          },
+          {
+            "letra": "B",
+            "texto": "No puede interponer nada debido a que se trata de un contrato preparatorio."
+          },
+          {
+            "letra": "C",
+            "texto": "Solo puede exigir el cumplimiento del contrato."
+          },
+          {
+            "letra": "D",
+            "texto": "Solo puede exigir una indemnización por los daños causados."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 16,
+        "enunciado": "En relación al caso estamos ante un caso de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Novación objetiva."
+          },
+          {
+            "letra": "B",
+            "texto": "Novación subjetiva por cambio de acreedor."
+          },
+          {
+            "letra": "C",
+            "texto": "Novación subjetiva por cambio de deudor."
+          },
+          {
+            "letra": "D",
+            "texto": "Novación subjetiva por cambio de deudor y acreedor."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 17,
+        "enunciado": "Ana otorga un poder a Luis, Carlos y Marco. Ana señala en el poder que Luis se encargará de celebrar actos jurídicos que impliquen la transferencia de propiedad a título oneroso (detallando dichos actos); Carlos se encargará de celebrar actos jurídicos que impliquen la constitución de gravámenes (detallando dichos actos) y Marco se encargará de realizar actos jurídicos de carácter gratuito (detallando dichos actos). En tal sentido, cada uno de los representantes están específicamente designados para practicar actos diferentes. A esto se le conoce como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Representación indistinta."
+          },
+          {
+            "letra": "B",
+            "texto": "Representación conjunta."
+          },
+          {
+            "letra": "C",
+            "texto": "Representación sucesiva."
+          },
+          {
+            "letra": "D",
+            "texto": "Representación autónoma."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 18,
+        "enunciado": "Rosa contrae matrimonio con Esteban. En la noche de bodas ella comprobó que su esposo era homosexual, lo que él ocultó durante el noviazgo. ¿Cómo afecta este hecho la vigencia del matrimonio?",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es causal de nulidad absoluta."
+          },
+          {
+            "letra": "B",
+            "texto": "Se mantiene vigente mientras no se declare su anulación."
+          },
+          {
+            "letra": "C",
+            "texto": "No genera ningún efecto patrimonial."
+          },
+          {
+            "letra": "D",
+            "texto": "No genera obligación de indemnizar porque Esteban no tiene la culpa de su homosexualidad."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 19,
+        "enunciado": "En relación al mismo caso anterior. Señale la afirmación que corresponda:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es un caso de anulabilidad de matrimonio."
+          },
+          {
+            "letra": "B",
+            "texto": "Es un caso de divorcio remedio."
+          },
+          {
+            "letra": "C",
+            "texto": "Si se plantea la invalidez del matrimonio no se puede pedir una indemnización."
+          },
+          {
+            "letra": "D",
+            "texto": "Es un caso de nulidad de matrimonio."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      },
+      {
+        "id": 20,
+        "enunciado": "Rosa y Pablo se conocen y llegan a ser enamorados, después de un par de meses deciden contraer matrimonio. Ambos muchachos vienen de familias conservadoras, de aquellas que les dicen a sus hijos que las relaciones sexuales recién se mantienen durante el matrimonio. Así llegado la noche de bodas, Rosa se da cuenta que Pablo no puede realizar la cópula sexual. Al día siguiente deciden ir a consultar a un médico especialista respecto a dicha situación, realizado los exámenes se estableció que Pablo adolece de impotencia absoluta. Ante ello:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Es una causa de nulidad de matrimonio."
+          },
+          {
+            "letra": "B",
+            "texto": "Es una causal de anulabilidad de matrimonio, por lo que la acción le corresponde sólo al cónyuge afectado."
+          },
+          {
+            "letra": "C",
+            "texto": "Es una causal de anulabilidad de matrimonio por lo que tiene un plazo de dos años para interponerse."
+          },
+          {
+            "letra": "D",
+            "texto": "Siendo una causal de anulabilidad de matrimonio, correspondiendo la acción a ambos cónyuges."
+          }
+        ],
+        "respuesta_correcta": "",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": null,
+        "audio_fin_segundos": null
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "transcript": "una inminción por daño moral. El daño moral es el sufrimiento que le han causado a estas personas. Entonces por eso creo en ese sentido, lo veo más por extra contractuar, ¿no? Y creo que es ahí, es el sentido que se tiene quedando en este caso. Bien, por lo tanto ahí hay que tener en cuenta. Por lo tanto hay que ver eso, ¿no? Porque aquí, aquí los, los, los, los Rossi Carlos no están pidiendo, señor, quiero que cumple el contrato de mi padre o quiero que, este, señores, este, las obligaciones pactadas del, que por la empresa a favor de mi papá quiero que se ejecut, quiero que se cumple, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ejecuta, quiero que se ¿En eso está encaminado? La intensidad y duración dependerá de cada persona, por supuesto, cada persona tiene su propio dolor. Por ejemplo, si dos personas piden indemnización por daño moral, ¿usted como juez le daría a los dos igual? ¿Usted como juez analizaría uno y por lo tanto si hay en uno también hay en el otro, o tendría que ser analizado individualmente respecto a cada uno? ¿Eso es lo que hay que ver, analizar respecto a cada uno? Porque puede pasar situaciones como por ejemplo, dos hijos presentan una indemnización por daño moral y ocurre que uno de los hijos, el padre, en vida le pegaba físicamente, lo maltrataba. El otro no, el otro al contrario, siempre cuidaba de. La pregunta es, ¿acaso podría a los dos decir que hay un daño moral en la misma intensidad? ¿En la misma no? Probablemente en uno de ellos habrá en otros niños. No todos los hijos van a sufrir de la misma manera, en caso muerto padre. No digo que pueda no existir también esa posibilidad que todos sufran de la misma intensidad, por supuesto, pero no siempre va a ser así, por lo tanto hay que evaluarlo en función de cada caso, ¿no? No requiera de prueba. No, falso, todo daño tiene que probarse, todo daño se prueba. Es verdad que hay daños cuya prueba es más fácil, los daños patrimoniales es más fácil de probarlos. El daño emergente, lucros exantes, más fácil de probarlos, por supuesto, es más fácil de mostrarlos. Bien, pero el daño moral es más difícil, por supuesto, más difícil, pero no por ser difícil, decimos que no hay que probar, hay que probar, y además hay que tener en consideración que cuando no hay prueba directa, porque normalmente el daño moral no hay prueba directa, ¿cómo demuestra usted el sufrimiento? ¿Cómo demuestra usted el... pero ¿cómo usted, como juez, llega el convencimiento de que esa persona tiene un... emocionalmente fue afectado por esto? ¿Cómo llega esa conclusión? Claro, entonces no hay prueba directa, pero ustedes se acordarán el Código Procesal Civil establece que cuando no hay prueba directa, se utiliza de manera indirecta los sucedanios de los medios probatorios, los indicios, las presunciones. Existe la presunción judicial, que en base a ciertos parámetros, a ciertos factores, a ciertos situaciones que se producen en el caso en concreto, el juez pueda presumir la existencia de un daño moral. Entonces, en ese sentido, no es que no haya prueba, tiene que haber un elemento que credite de alguna manera, que sea adilta o indilta, el juez llega el convencimiento que hay daño moral. Entonces decir que no requiere prueba no es verdad, no es verdad, que sea difícil probar sí, que sea difícil probar sí, que no haya, tal vez, pruebas directas, sí, pero de manera indirecta sí se podría, y les hacemos indicios, las presunciones que son sucedanios de los medios probatorios. Entonces, en ese sentido, cuando dice no requiere prueba, no, falso, todo daño se tiene que probar. Entonces, señale la afirmación correcta. Correcta sería C, la intensidad y durición dependerá de cada persona. Eso es la idea, eso es la del daño moral. Vamos a ver, en relación al mismo caso, en el mismo caso, señale la afirmación correcta. Roce y Carlos pueden solicitar un monto global por indemnización por daño moral, no, monto global no, cada uno su daño moral, cada uno tendrá que establecer el juez analizar respecto a cada uno. Roce y Carlos tienen que pedir en la demanda un monto en relación a cada uno por daño moral, es creo que es lo correcto, en ese sentido, cada uno por daño moral. Yo pregunto un caso, ¿cómo usted analizaría el daño moral si la demanda lo interpone, por ejemplo, muere, muere el papá muere y los hijos, vamos a suponer, Rosa tiene 15 años, es un adolescente, y Carlos tiene 10 años. ¿Cómo haría esto? Los analizaría respecto a cada uno, o establecería montos iguales para los dos, o consideraría que hay daño moral, igual. Bueno, eso, evidentemente, al final, ¿cómo usted puede considerar? Incluso establecer montos iguales para ambos. El análisis tiene que ser individualmente. Ahora, ¿qué pasaría si Rosa tuviera 15 y Carlos tuviera 30? Digamos que tienen 15 años de diferencia. Carlos es de mayor edad y Rosa es menor. Los padres tuvieron los hijos muy alejados. No tuvieron hijos cercanos, sino uno mayor. Por ejemplo, yo tengo 50 y, por ejemplo, en la realidad, yo tengo 50 y mi hermana, la segunda, mi hermana tiene 35, o sea, una 15 años de diferencia. La pregunta es ¿qué? ¿Pidimos daño moral? Entonces, todos los detalles se importan acá. Entonces, monto global, no, por cada uno. El daño moral es personal. No es colectivo. No es colectivo. Daño moral para todos. No, no, no, daño moral respecto a cada uno. El monto por indemnización por daño moral no tiene que ser evaluado equitativamente falsos. Tiene que ser evaluado equitativamente. ¿Qué significa ser evaluado equitativamente? ¿Cómo es difícil poder cuantificarlo? A diferencia de los daños patrimoniales, lucrocesante, daño emergente, donde la cuantificación del daño es más fácil. En el tema del daño moral, ¿cuantificarlo? ¿Cómo cuantificas? Daño moral, 20 mil, 50 mil, 100 mil. Es difícil cuantificar. Entonces, hay que evaluarlo como equitativamente. ¿Qué significa equitativamente? Ver el caso concreto. Establecer justos en función del caso concreto. Hay que evaluar la situación, el contexto. Eso es evaluado equitativamente. Por eso aquí la responsabilidad del juez es importante. La intervención del juez importa su razonamiento, su inteligencia, su capacidad. Todo eso importa para poder analizar y establecer un monto equitativamente. Porque tal vez la parte que pedirá un millón. La pregunta es ¿Le darás el millón? Entonces, eso es lo que uno tiene que evaluar equitativamente. Es más, en el Código Civil hay un artículo 1332. Que dice cuando no se pueda establecer el monto de manera precisa. El juez establecerá el monto prudencialmente de acuerdo a la equidad. ¿Y eso qué significa? Que el juez establecerá el monto de acuerdo al caso concreto, evaluando el caso concreto. Viendo el contexto, viendo la situación y establecerá el monto prudencial basado en ciertos criterios. En ese sentido. El daño moral es un tipo de daño patrimonial. Eso sí, descartadísimo, ¿no? La de si es descartada totalmente, porque el daño moral es un tipo de daño extra patrimonial. Entonces, porque es un daño al sujeto, es el daño subjetivo. Es un daño que tiene que ver con el dolor que le causa a único solo, ¿no? En ese sentido. Muy bien. En ese sentido. Claro, ahora mire. Las pruebas psicológicas, por ejemplo, me dice acá, ¿no? La prueba en que suele aceptarse son informes psicológicos, indican sufrir depresión. Eso es tener un informe de un médico que medicas, que por ejemplo, ¿no? Una persona que sufre normalmente esta triste. No, no hay una tristeza. Incluso hay personas que pueden sufrir de depresión. Y eso, tengo cómo ampararlo o sustentarlo. Por ejemplo, con un médico, un informe en la cual me ha recomendado medicamento para la depresión. En cierta manera, será un elemento a tener en cuenta por el juez para decir, esta persona tiene daño moral y ha causado un problema. Entonces, sí, claro, todos esos elementos sirven. Por supuesto, todas esas pruebas, ¿no? En ese sentido, por ejemplo, un informe psicológico, ¿sí? Sin decir que, por supuesto, no necesita que el informe diga que yo tengo problemas mentales o que tengo problemas que ya trastornos, trastornos, semocionales. Sin que diga eso, simplemente el hecho de habiendo evaluado los hechos le ha generado un problema, ya es un elemento a tener en cuenta para decir que hay un daño moral, ¿no? Entonces, todo eso sirve. todo eso sirve sirve por supuesto, ¿No? Pero ninguno de de manera directa te dice hay daño moral, ¿No? O hay sufrimiento ¿No? Puede ser que el informe me diga otra cosa, pero que el juez analizando todo ello, determine en conjunto que hay daño moral, ¿No? Que hay un sufrimiento, que hay una pena, hay una fricción, entonces, eso es el asunto del daño moral. Entonces, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si, si Bueno, eso no le creo, no le creo para nada. Usted me dice que sufre por la muerte su. Entonces, mire usted, el tema es que. El sufrimiento tiene que ser evaluado en una situación, una situación concreta basada en un caso concreto, un caso real. Y efectivamente no le dieron, no le dieron. No le dieron por daño moral, porque la afirmación basándose en el ser con yugen. Por la sola relación no es suficiente. Aquí lo que se analice es el afectación que te produce ese hecho. Y la afectación. Parece que no están así, no. Hay un cierto grado de sinismo también. Porque uno puede decir yo sufro. Sí, claro, uno puede mentir. Y es lo que se tiene que valorar. O animaría. Contrae en matrimonio. Y no señalan qué régimen patrimonial adoptan. Ya lo dijimos contrae en matrimonio y no señalan qué régimen patrimonial adoptan, qué régimen están adoptando. Y no se puede decir qué régimen de sociedad de ganancias. Suan durante el matrimonio. Adquiere vía a donación un terreno. Ojo. Estando casado. Adquiere vía a donación a título gratuito. Un terreno. Ustedes saben. Que cuando estamos en un régimen de sociedad de ganancias. En ese régimen existen bienes propios. Sociales. En este caso. El terreno que adquiere Juan. Estando casado. Es un bien propio o es un bien social. Según el Código Civil. Sería un bien propio. ¿Por qué? Porque está adquiriendo a título gratuito. Un terreno. Entonces lo que adquieras a título gratuito. Durante la vigencia del matrimonio. Teniendo un régimen de sociedad de gananciales. Constituyendo un bien propio. Hasta ahí bien propio. Tiempo después. Juan decide vender el terreno. Al precio de 50.000 soles. Vende el terreno. 50.000 soles. Y con ese dinero. Adquiere mediante un contrato de compra venta. Un vehículo. O sea, a título oneroso. Un vehículo. Pero acá hay un tema. El fondo. Que se emplea. Es un fondo propio. Porque acuerdese que el terreno es propio. La venta del terreno le dio 50.000 soles. Y con ese dinero no me dice nada más. Yo no puedo. No, no, no. El caso me plantea así. Y yo no puedo entrar en hipótesis en un caso. Ya la idea es eso. Entonces y con ese dinero. Con eso adquiere un. Un contrato de compra venta. Un vehículo. Mediante un contrato oneroso. Claro, el compra venta son negros. Por cierto, tengo que pagar por eso. Entonces. Ese es el caso. La pregunta es el vehículo es un bien. Es un bien social. Si a gente considere que es un bien social. Porque porque el bien social. El bien social. Este, cuando adquiere durante la vigencia del matrimonio. Un bien a título oneroso. Claro, si nosotros nos quedamos solamente con la compra venta. Y que es al ser un apto oneroso. Dentro del matrimonio. En un régimen de sociedad de ganas y ales. Pues voy a decir la conclusión. Cual es que es un bien social? Pues. Pero acá hay un detalle. El detalle es el fondo que empleas. Y el fondo que emplea es el fondo propio. Y el fondo propio es lo que hace ir adquisición de ese vehículo. Por lo tanto el vehículo sigue siendo propio. Sigue siendo propio. En ese sentido. En ese en ese caso. No. La autora Miriam dice. Puedo acreditar que el diner. Como puedo acreditar que el dinero con el que compré el vehículo. Fue con el dinero de la venta del bien propio. No el caso lo dice. Doctor ya está creida. Solo dice no. Ahora si usted me pone en la realidad en un caso real. Doctor ya. Ya eso es otra cosa. Pero en el caso lo dice. Doctor ya o sea yo no puedo entrar. No como que no el caso me dice que con ese dinero adquiere ya está. El caso me está diciendo. en la realidad efectivamente puede haber problemas, no? Entonces, a veces hay la discusión Ahora en la realidad efectivamente puede haber problemas. entre los cónyuges y a veces ¿qué pasa en un caso doctor? le pregunto, le presenté un caso que llegó al tribunal registral. En el tribunal registral, en el tribunal registral se un caso así, parecido, parecido. El vehículo se inscribió a nombre de la sociedad conjugal, de la sociedad conjugal, no? Porque se adquirió a título honeroso durante la vigencia del atributo. El esposo Juan cuestionó la inscripción y dice no, no, no, no, no, pues si acaso el bien es propio, señor, quiero que se inscriba como bien propio, no es un bien social y dice pero pero por por por qué dice usted que de prop, porque los fondos que emplea es un fondos propios, no, acreditan aquí está señor, aquí está el día en que yo adquirí el terreno, aquí está, le presento la donación del terreno, perfecto, aquí está el documento que acreditaba la compraventa del terreno a 50 mil soles por la cual lo vendí, aquí está celebrado y aquí está que me pagaron y el depósito que me hicieron respecto del terreno que está 50 mil soles y obviamente el valor del vehículo está prácticamente al mismo precio, el vehículo no me vale en soles, me cobraron en dólar, pero en soles es sale como 48 mil soles, o sea ni siquiera supera los 50 soles, entonces el registrador dice bueno señor, a ver usted me ha acreditado de una donación, me ha acreditado tal cosa, por lo tanto como no se prueba lo contrario decir que usted haya dispuesto esos 50 mil soles en otro bien, como no se ha acreditado que usted ha dispuesto ese dinero en otro bien, se entiende por una coherencia, razonamiento lógico de que hay un terreno así, que usted lo vendió a 50 mil y que el valor del vehículo es por ese monto, por lo tanto se entiende que el vehículo lo adquirió con el dinero que usted, es más, hay un artículo, aprovechando la pregunta a la doctora Miriam, hay un artículo en familia que dice en el régimen patrimonial las reglas para determinar cuándo es un bien propio social, no, 311, el 311, el número 3, doctora Miriam dice, si vendidos algunos bienes, por ejemplo el terreno, cuyo si o no consta haberse invertido, no, no se invirtió en otra cosa, se compran después, se compra otro bien equivalente al precio, un automóvil que valga por ahí, que valga por ahí, se presume mientras no se pruebe el contrario, que la adquisición posterior es hecha con el producto de la enajenación anterior, entonces incluso hay una norma a favor de cuándo, porque dice no, se presume mientras no se pruebe el contrario, que la adquisición posterior es hecha con el producto de la enajenación anterior, entonces me favorece, los dicho eso, esto es un",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2063.8,
+        "end": 3713.76
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "transcript": "bien propio, entonces en relación al caso planteado señala la distribución correcta, como no señalan el régimen patrimonial, los bienes adquiridos en el patrimonio será una copropiedad, no, no, no, no, si bien no señalan el régimen patrimonial, se entiende que hay régimen de sociedad de gananciales, porque hay que recordar que el régimen de sociedad de gananciales no hay que señalarlo expresamente, se entiende que están adoptando régimen de sociedad de gananciales, bien, y sabemos también que en un régimen de sociedad de gananciales hay bienes propios y bienes sociales, y los bienes propios, no existen copropiedad, no hay copropiedad, no hay 50%, 50% porque si así fuera, mira esta casa, si hubiera copropiedad entre mis cosellos, sería 50% para ella, 50% para ahí, y eso no existe, porque bajo esa lógica yo podía vender mi 50% un tercero, o ir a vender su 50% un tercero, no, no hay, el bien social le pertenece a la sociedad con y hubiera, es un patrimonio autónomo,",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 3713.76,
+        "end": 3776.84
+      }
+    },
+    "3": {
+      "transcript": "de como no señalan el régimen patrimonial, se entiende que se trata de régimen de separación de bienes, no, régimen de separación de bienes tiene que ser expreso, escritura pública, mejor sanción de nulidad, como no señalan el régimen patrimonial se entiende que se trata C, correcto. Como no señala en el régimen patrimonial, el matrimonio celebrado es nulo porque no cumplieron con señalar un elemento esencial. Falso. El matrimonio es completamente válido. ¿Por qué? Porque si no señalo que el régimen se entiende que es un régimen de sociedad de gananciales. Con consecuencia, 8 señala la afirmación correcta C. C. Según el caso anterior, el adquirir o durar el matrimonio es un bien social, es un bien propio, es un bien propio. Es un bien en copropiedad, no. Es un bien común, no. Decir bien común, no. Este es el término que en derecho, en derecho de, en el régimen patrimonial no se habla. O sea, eso se podría hablar en copropiedad, no. El bien con los copropietarios. Ahí se se puede hablar. Pero en el caso de la sociedad de gananciales, por ejemplo, el caso de los bienes sociales, no se puede hablar de bien común, no. Se habla de un bien social. Y por qué le pertenece a la sociedad conjugal formada por marido y mujer. A eso se refiere. Es un bien social. Pero en el caso, el vehículo adquirido durante matrimonio es un bien propio. Es un bien propio. 9 de bebé. Siguiente. Pedro contrata a Luis para realizar un trabajo en el baño de su casa. Luis para cumplir el contrato celebrado, se vale de otra persona, quien es Alex. Sin embargo, en la ejecución del contrato existe cierta falta de diligencia por parte de Alex. Ante ello. Ante ello. No, en ese sentido. Es un caso estangulado en el artículo. A ver, vamos a buscar un artículo de obligaciones. Ahí está. Ya en artículo de obligaciones artículo y mil trecientos. Por aquí van. Mil trecientos. Ya mil trecientos veinticinco. El mil trecientos veinticinco dice. El deudor. El deudor en este caso sería Luis el deudor. El deudor que para ejecutar la obligación para ejecutar la obligación. Se vale de terceros, se vale de terceros. En este caso, el tercero es Alex. El deudor que para ejecutar la obligación se vale de terceros. Responde de los hechos los usos oculposos de estos. Responde de los usos oculposos de eso. Eso significa Luis responde por los hechos de los usos oculposos de Alex. Es un tema de contratos obligaciones. Entonces, lógicamente en este caso, pero dice Luis, indemnízame. No, pero aquí el responsable es no, el contrato es contigo, Luis. Tú eres el que asume la obligación. Tú me tienes que indemnizar a mí. Entonces ya tú puedes repetir contra Alex. Posteriormente exigirle a Alex lo que quieras, pero tú me indemnizas. Es lo que puede pasar. Muy bien. Y la última parte del artículo dice salvo pacto en contrario. Bueno, salvo que el contrato diga algo distinto. Pero acá en el, acá no me ponen algo distinto al que establece, ¿no? No es que me dice, se ha asumirá a los consejos. No, no se ha pactado. Salvo que el contrato diga algo distinto. Pero como no lo dice, entonces aplicando el artículo 1325 decimos lo siguiente. Luis y Alex son responsables solidarios? No, porque aquí la solidaridad vuelvo a repetir y lo dijimos en una sesión anterior. La solidaridad no es lo que se suma, tiene que ser expensa. Por lo tanto, aquí no hay solidaridad. Alex es el único responsable porque es quien tiene culpa. En este caso hay un contrato. En este caso hay un contrato, Pedro contrata a Luis, por lo tinto Luis es el que responde aquí. Pedro puede interponer la demanda contra Luis porque es quien es el responsable civil, correcto. Conforme el trigo de 325 es así, sano pacto en contrario. Pedro debe interponer la demanda contra Alex, no, aquí imperativo debe no. Luis es el responsable, por ende la respuesta en la número 10 es C. C es la respuesta. El autor John me dice, si el vehículo no fuera consecuencia de la venta de un bien de donación sería un bien común. Bueno, si el vehículo por ejemplo lo hubiera comprado con el sueldo, Juan lo hubiera comprado con su sueldo, ahí sí sería un bien social, no es bien común, yo la palabra de bien común no la empleo en familia, yo prefiero decir bien social, bien, bien social. Entonces sí sería un bien social, no, si fuera con otro fondo, pero aquí el fondo fue propio por lo tanto es bien propio. Respecto a la pregunta sobre el bien propio, según el artículo 310, la venta no constituiría un por ende estaríamos ante un bien social, lo cual sería de diferencia. No, no, no, aquí la venta es un acto jurídico, doctora, ya no sé, es un acto jurídico, es un contrato autónomo, no deriva de la donación, la donación es un acto jurídico, se produjo en un primer momento. Luego de la donación hubo una primera venta del terreno por el cual se obtuvo 50 mil soles, y luego de ese contrato hay otra compra, hay otra compraventa sobre el vehículo, son actos autónomos independientes cada uno en su momento, lo que aquí hay que ver es el fondo de donde, de donde nace el fondo para adquirir el vehículo, Entonces cuando habla de fruto, el artículo 310 al que usted hace mención, los frutos está refiriendo a lo que se deriva de un acto jurídico, no. Por ejemplo, ¿qué pasa si ese terreno, siendo propio, es un terreno, me han donado cuando estoy cansado, entonces es un bien propio el terreno, pero ¿qué pasa si ese terreno, este, lo alquilo, no, a otra persona para que haga ciertas actividades temporales, lo alquilo, lo alquilo, y obtenga una renta? Eso sí es un fruto, la renta es un fruto del bien propio, y el fruto del bien propio es un bien social, o sea, el terreno no es social, es propio, pero el fruto es a rentas, lo que como, mil dólares por ejemplo, esos mil dólares es el bien social, eso es bien social, entonces ahí habla de frutos. Bien. Dice, Pedro tiene un patrimonio de cien, tiene dos hijas, Rosa y Sandra, Rosa y Sandra, y a su vez Sandra tiene tres hijos, Carlos, Luis y María, Carlos, Luis y María. Sandra de manera reiterada ha injuriado a su padre, motivo por el cual Pedro realiza una desheredación respecto a ella. Bueno, sí, pues no, el injuriar reiteradamente al padre es causal de desheredación, sí, por lo tanto un padre podría desheredar a su hija por eso, eso, lo deshereda a Sandra, no. Una vez fallecido Pedro, corresponde determinar los derechos sucesorios, los derechos sucesorios, entonces hay que tener en cuenta cómo va a entrar la herencia, partiendo del patrimonio de cien, para tener con fin didáctico cien. Entonces, Esta es una figura cuando una hija es desheredada, como en el caso Sandra. Sandra es excluida de la herencia. Sandra tiene tres hijos, entonces los hijos de Sandra pueden ingresar en el lugar de Sandra. Y los hijos de Sandra pueden decir \"Señor juez\", si es que se judicializa este tema, no, mediante un tema de petición de herencia por ejemplo. Señor juez, nosotros, hijos de Sandra, queremos heredar en la parte que a nuestra madre le hubiera correspondido y es que no hubiera sido desheredada. Por lo tanto, señor, a nosotros nos corresponde la parte que le hubiera correspondido a nuestra Esa es una figura que se llama representación sucesoria. Representación sucesoria. Y en ese caso, representación sucesoria, los hijos, los descendientes, solamente ellos. Porque si Sandra no tuviera hijos y a Sandra los desheredara, la única heredera es Rosa. Rosa se quedará conciente, con todo. Rosa se queda con todo, pero como con que Sandra tiene hijos, Rosa no se va a poder quedar con todo. En la herencia va a ingresar Rosa, por cierto, por ser hija, y va a heredar conjuntamente con sus sobrinos, que son hijos de Sandra. Por lo tanto, eso es representación sucesoria. Y esto es lo que se dice. Rosa tiene derecho de crecer su parte que le corresponde legalmente. No, en este caso no. Porque existe una figura que se llama representación sucesoria y es una figura establecida por ley. Acá no hay que pactar, es la ley la que te dice. Entonces, le guste o no le guste, Rosa tiene que aceptar esa situación. Porque Rosa no puede decir, señor juez, como quiera que mi hermana Sandra fue desheredada. Por lo tanto, mi parte de la herencia crece. Mi parte de la herencia crece. Porque inicialmente, al ser Sandra y yo, hijos, a cada uno le pertenece a 50, pero como Sandra fue desheredada, ese 50 de Sandra incrementa mi parte y por ende, por ende que quiero todo. Ese argumento no va a prosperar. Ese derecho de crecer su parte no prospera. ¿Por qué? Porque Sandra tiene hijos. Vuelvo a repetir, si no tuviera hijos, ahí sí. Y mi parte que inicialmente tenía Rosa, 50, crecer, 100 y Rosa va a heredar todo. Pero como Sandra tiene hijos, Rosa para ella, lamentablemente para ella, no va a heredar todo, va a heredar conjuntamente con sus sobrinos. Entonces, ahí es tema. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. Por eso no es correcto. No heredan igual. ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? ¿Qué? la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la ley de la vinculación con los plazos que uno tiene para interponer que todavía no vence, por ejemplo, en este caso, ¿No? O no haber desarrollado puntos necesarios que tienes que desarrollarlo antes de interponer la demanda y como el caso de la conciliación extrajudicial, que también es un tema de interés para obrido. Recuerda que el Ley de Conciliación Extrajudicial está señalando que en aquellos casos donde es un tema que no acudes a ello e intercones la demanda directamente al juez, será declarada improcedente por manifiesta falta de interés para obrar. No, entonces, no te están diciendo careces de derecho, no te están diciendo que usted no tiene derecho, no, te están diciendo que todavía no puedes interponer la demanda. Todavía no es el momento, no, eso es lo que está diciendo el tema en cuanto a la falta de interés para obrar, ya, porque es un tema de legitimidad, porque queda claro que la parte, la persona que demanda es parte de la relación material, es parte del contrato. Está afirmándose a titular de un derecho, es la afirmación de la titularidad de un derecho, eso, eso está claro, ahí no hay problema, no, ahí no hay problema. >> Bien, vamos a siguiente, le respondo después, respondo después su pregunta. >> Bien. >> En la doctrina civil, la ineficacia estructural también se le conoce como, en la doctrina, acuérdense que hay por un lado la ineficacia estructural, que nosotros en el Perú le llamamos invalidez, y por qué, porque el defecto es en la estructura, el defecto está en la formación del acto jurídico, el defecto está en el origen, que no cumple algún elemento, algún requisito del acto jurídico. Entonces, esa es la ineficacia estructural. Entonces, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, la ineficacia estructural, intrinseca u originaria también no se le da así muy bien siguiente caso haberme dice el enovo si en el contrato de compra venta que la escritura pública se otorgaría luego se realice la asociación del vendedor hasta cuando podría esperarse ya que no se ha fijado plazo solo que se realiza la solo que se realice la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación de la asociación indemnización por daños y perjuicios en esa situación. Las acciones legales se se puede. Entonces, ante ello, Carlos puede. La respuesta es A. La respuesta es A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. A. La respuesta es A. ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el ministro, el de la la la la la la la la la la la la la la la la la la la la la la la la la la la la la preparatorio o solicitar la resolución del contrato o no dejar sin efecto el contrato preparatorio que es propiamente una resolución o exigir el cumplimiento del contrato o una indemnización por daños perjuízo. Entonces digamos que tengo acciones para poder ejercer en ese escenario, si es que eventualmente se presenta un caso así. Bien, por eso es que acá dice solicitar que se deje sin efecto el compromiso si es una posibilidad que tengo. La B dice no puede interponer nada, no eso no es correcto, si podemos interponer algo, se dice solo puede exigir cumplimiento, no puede exigir el cumplimiento, pero solo el cumplimiento eso no, solo puede exigir una indemnización, no puede exigir indemnización pero solo eso no puede hacer solo eso, no, por eso que en ese sentido creo que por el solo la sella de descartadas y la sería la respuesta. Ahora sí vamos a la que faltaba lucha, vamos a la 18. Dice Rosa contrae matrimonio con Esteban en la noche de boya de bodas, ella comprobó que su esposo era homosexual, lo que él ocultó durante el noviazgo. La pregunta es ¿cómo afecta este hecho la viciensa del matrimonio? En principio este es una causal de anulabilidad de matrimonio, no es una causal de anulidad, de anulidad, por lo tanto la ha descartado, es causal de anulidad absoluta que es propiamente la anulidad, no, no es causal, es causal de anulabilidad y acuérdense de anulable, punto anulable, pues dos efectos, un matrimonio anulable produce esto, un matrimonio cuerno unido, y es única manera de eliminar los efectos de ese matrimonio con una sentencia judicial que lo declo ignulo, no hay otra, por eso se mantiene vigente mientras no se decara su anulación correcto, la v es correcto, por eso está como causal de anulabilidad, bien, no genera ningún efecto matrimonio, si genera, porque mientras no se decara su anulación el matrimonio va a generar efectos, los bienes van a ser adquiridos, se aplica el régimen de sociedad de ganancias y produce efectos, el matrimonio anulable es como si no tuviera problemas, es verdad que hay un vicio ahí, es verdad que ahí está como causal de anulabilidad, pero el matrimonio es como si no tuviera ningún problema, entonces la idea es eliminar hasta el bón, con una sentencia, no genera obligación de indemnizar porque Esteban no tiene la culpa de su homosexualidad, no tiene la culpa de su homosexualidad, eso queda claro, pero si tiene culpa en no decirlo, en no decirlo, o sea yo que ahí sí hay responsabilidad en no decirlo, en ocultarlo, o sea no puede culpar que sea homosexual, aquí el problema es que sabía perfectamente esa situación y no lo dijo, entonces ahí puede haber una indemnización por parte de la otra del colleuse, entonces en ese sentido, en eso 18B se mantiene vigente, no sé qué es su anulación, porque esto es una prevista en que artículo, a ver veamos el artículo, específicamente 277, numeral qué, numeral 5, numeral 5 dice de quien lo contrae por error sobre la identidad física del otro contrae, eso no es, por ignorar un defecto sustancial del mismo que alguien su porque se divide en común, se reputan defectos sustanciales, dos puntos, la vida de sonrosa, es la que sexualidad, ahí está, y ahí está el tema, entonces la cuestión está en que el 18B, siguiente el 8, en relación al mismo caso anterior señale la afirmación que corresponda, es un caso de anulabilidad de matrimonio, bueno ya quedó claro que sí lo es, ahí queda claro, entonces ya está, pero descartemos, es un caso de divorcio remedio, no, no, no, esto es un tema de anulabilidad, ya, divorcio remedio en el Perú es el caso de la separación de hecho, la separación de hecho, porque se entiende que en los hechos no la separación de hecho, porque se entiende que en los hechos no hay matrimonio, porque no hacen vida en común, porque la esencia del matrimonio ya se perdió, porque la esencia del matrimonio es vida en común, no, pero vida en común no significa pues físicamente vivir siempre en la misma quisa, no podría hacer vida en común uno es uno en provincia el otro estando acá, tranquilo, pero obviamente el proyecto entendiendo que hay un proyecto familiar, entonces ahí está el divorcio remédio, no es un tema divorcio remédio, si se plantea la invalidez del matrimonio no se puede pedir una indemnización, si se puede pedir una indemnización, si se puede, entonces en ese sentido si se ve afectado el condiúrgeno puede pedir una indemnización si se ve afectado, es un caso de anulidad de matrimonio, no, es un caso de anulabilidad de matrimonio y como vuelvo a repetir un matrimonio anulable va a producir efectos normales como si no tuviera ningún problema hasta que se declare su anulación, no, entonces eso es lo que hay que tener en cuenta. 19 la respuesta está. Rusa y Pablo se conocen y llegan a ser enamorados, después de un par de meses deciden contraer matrimonio, ambos muchachos vienen de familia conservadoras y aquellos que les dicen a sus hijos que las relaciones sexuales recién se mantienen durante el matrimonio, así llegado la noche de bodas. Rusa se da cuenta que Pablo no puede realizar la cúpula sexual, al día siguiente deciden ir a consultar a un médico especialista respecto a dicha situación, realizado los exámenes, se estableció que Pablo adolece de impotencia absoluta, ante ello. Bueno hay que señalar que la impotencia absoluta también está como causal de anulabilidad, por lo tanto el matrimonio es anulable, el matrimonio es produce efectos hasta que se declare judicialmente lo contrario, entonces y eso depende de quién, depende de los propios cónyuges, esto es una acción que le corresponde a cualquiera de ellos. Ahora si ellos quieren vivir así con ese matrimonio, está viendo de esa situación, pueden hacerlo, no hay problema, pero claro, evidentemente la acción está, es una causal de anulidad de matrimonio, no, es de anulabilidad de matrimonio, 277, es una causal de anulabilidad de matrimonio, si, por lo que la acción le corresponde solo al cónyuge afectado, no, a cada acción le corresponde a cualquiera de los dos, bien, ambos cónyuges pueden ejercer, cualquiera de los dos, bien, no solo el afectado, en ese sentido, no, es una causal de anulabilidad de matrimonio por lo que tiene, por lo que tiene un plazo de dos años por interponerse, no, en el caso, la ley, en este caso dice, la acción está expedita mientras subsista la impotencia, mientras subsista, no hay un plazo específico legalmente establecido, mientras subsista la impotencia, la acción está expedita, porque claro, inicialmente pueden buscar un examen, pueden tratar de buscar soluciones de otra manera, bueno, ya es una cuestión, siendo una causal de anulabilidad de matrimonio correspondiendo la acción a ambos cónyuges, bueno, escorre, es una causal de anulabilidad y la acción corresponde a ambos cónyuges, entonces, en ese aspecto, la respuesta sería de dedo, de dedo. La autora Consuelo me dice, en la pregunta cinco, ya, la pregunta cinco se refiere y se acuerdan del",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 3779.24,
+        "end": 7268.08
+      },
+      "conflict": {
+        "key": [
+          "A",
+          "D"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "transcript": "caso de el daño moral, que pide los hijos, que fallece en el trabajo, ya, a ese caso, no, cierto, dice, los hijos de Roberto como herederos pueden iniciar demanda y inerciación, sí, claro, ahí el problema es que daño, cierto, daño emergente, daño de la persona, en el caso el daño moral, por lo tanto, es daño de la prisión, está dentro de lo que es daño de que está dentro de lo que es daño a la persona, daño moral. Actualmente la jurisprudencia y la doctrina está en la tendencia de considerar el el daño moral como un sub tipo de daño a la persona. No porque decir daño a la persona involucra aspectos como daños físicos, somáticos, daño moral, el daño moral es un sub tipo y ahí pidió un daño moral, no específicamente. Si pueden hacer, ahora hay una amiga que se tramite derechos y obligaciones. Bueno, si la demanda fuera en función a decir no que el contrato de mi padre generaba tales derechos y esos derechos que se originan de ese contrato nosotros lo adquirimos por ser herederos, bueno, ahí no lo veo desde un ámbito contractual. Pero en este caso en concreto ellos están planteando daño moral en el sentido de la afectación subjetiva a ellos directamente por derecho propio, no como herederos de ellos sino como por derecho propio, es un daño causado a ellos, es un daño cierto que le causan a ellos al título personal. Entonces ahí no necesita usted invocar el hecho de nosotros siendo herederos de él, no es un daño que nos nos causa a mí en calidad de hijo del fallecido. Por lo tanto lo veo un poco más un ámbito extra contractual no por eso va la idea por ahí va. Bien, entonces voy a repetir las respuestas para finalizar para quedar claro. A ver luchó contigo",
+      "origin": "recording",
+      "kind": "discussion",
+      "audioRange": {
+        "start": 7268.08,
+        "end": 7406.98
+      }
+    },
+    "7": {
+      "pdfNote": "CASO: Juan y María contraen matrimonio y no señalan que régimen patrimonial adoptan. Juan durante el matrimonio adquiere vía donación un terreno. Tiempo después Juan decide vender el terreno al precio de 50 mil soles y con ese dinero adquiere mediante un contrato de compraventa un vehículo, es decir, mediante un contrato oneroso."
+    },
+    "15": {
+      "pdfNote": "CASO: Con fecha 2 de febrero del año 2025 César le prestó 5 mil soles a Claudia, para ser devueltos al 31 de marzo del mismo año. A fines de febrero Claudia le dice a César que tiene que viajar fuera del país y quien va asumir la deuda será Sandra quien es su amiga desde la infancia. Ante ello, César está de acuerdo y le pide que Sandra le señale expresamente que está asumiendo la obligación, por ello firman un documento en la que se señala que Sandra le pagará los 5 mil soles al vencimiento del plazo y que, por ende, Claudia deja de ser deudora en esta relación jurídica obligacional."
+    }
+  },
+  "ranking": null,
+  "duration": 7760.04,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "markdown"
+  ],
+  "note": "El motor local no pudo transcribir este tramo de la grabación. Verificación cruzada: 0 claves, 2 textos y 2 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 3. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1702 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 2, 6, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20. Texto de clase por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 4 de 20. Tramos por vincular: 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Hay 17 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.249 s, extracción 17.15 s, transcripción 2625.842 s, análisis 0.401 s. Tramos de voz · 0 reutilizados de caché, 26 nuevos, 1 fallidos.",
+  "processing": {
+    "at": "2026-12-16T23:54:43.969Z",
+    "timings": {
+      "lectura": 0.249,
+      "extraccion": 17.15,
+      "transcripcion": 2625.842,
+      "analisis": 0.401,
+      "total": 2643.6
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 26,
+      "failed": 1,
+      "windows": 27,
+      "total": 1702,
+      "gaps": 17
+    },
+    "engine": "whisper-local"
+  },
+  "history": []
+}
