@@ -57,7 +57,7 @@ function cuesFrom(chunks,timed){
     }
     if(!spoken||spoken.number<1||spoken.number>250) continue;
     const last=tokens[spoken.last];
-    if(last.start-word.end>2) continue;
+    if(!last||last.start-word.end>2) continue;
     // Avoid a second cue on the number in “pregunta número dos”.
     if(index>0&&output.at(-1)?.last>=index) continue;
     output.push({number:spoken.number,last:spoken.last,start:word.start,end:last.end,
