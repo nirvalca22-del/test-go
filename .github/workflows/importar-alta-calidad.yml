@@ -261,19 +261,31 @@ jobs:
         with:
           name: plan
           path: trabajo
-      - uses: actions/download-artifact@v4
+      - if: ${{ !inputs.reusar }}
+        uses: actions/download-artifact@v4
         with:
           name: sim-${{ matrix.n }}
           path: trabajo/sim-${{ matrix.n }}
-          run-id: ${{ inputs.reusar || github.run_id }}
-          github-token: ${{ github.token }}
-      - uses: actions/download-artifact@v4
+      - if: ${{ !inputs.reusar }}
+        uses: actions/download-artifact@v4
         with:
           pattern: tx-${{ matrix.n }}-*
           path: trabajo
           merge-multiple: true
-          run-id: ${{ inputs.reusar || github.run_id }}
-          github-token: ${{ github.token }}
+      # De otra pasada: download-artifact con run-id solo ve los primeros 100
+      # artefactos, así que se bajan con gh, que recorre todas las páginas.
+      - if: ${{ inputs.reusar }}
+        name: Bajar el simulacro y sus tramos de la pasada ${{ inputs.reusar }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PASADA: ${{ inputs.reusar }}
+          N: ${{ matrix.n }}
+        run: |
+          gh run download "$PASADA" -R "$GITHUB_REPOSITORY" -n "sim-$N" -D "trabajo/sim-$N"
+          gh run download "$PASADA" -R "$GITHUB_REPOSITORY" -p "tx-$N-*" -D trabajo/tx-bajados
+          cp -r trabajo/tx-bajados/*/. trabajo/
+          rm -rf trabajo/tx-bajados
+          ls trabajo
       - run: node scripts/alta-calidad.mjs ensamblar ${{ matrix.n }}
       - uses: actions/upload-artifact@v4
         with:
