@@ -30,6 +30,13 @@ const pause=(ms,signal)=>new Promise((done,fail)=>{
   const timer=setTimeout(done,ms);
   signal?.addEventListener('abort',()=>{clearTimeout(timer);fail(signal.reason);},{once:true});
 });
+// Una clave pegada con un salto de línea, espacios o texto de más rompe la cabecera Authorization:
+// se toma solo la clave (gsk_…) o, si no tiene ese formato, se quitan los caracteres no válidos.
+export function cleanKey(value){
+  const text=String(value||'');
+  const groq=text.match(/gsk_[A-Za-z0-9]+/);
+  return groq?groq[0]:text.replace(/[^\x21-\x7e]/g,'');
+}
 // patience: cuánto se puede esperar en total cuando el proveedor pide calma (límite por minuto u hora del plan gratuito).
 async function send(provider,url,options,signal,fetcher=fetch,patience=0){
   let waited=0;
@@ -117,7 +124,7 @@ export function createProviders(env=process.env,fetcher=fetch){
     form.append('timestamp_granularities[]','segment');
     form.append('timestamp_granularities[]','word');
     const result=groq?await send('Groq','https://api.groq.com/openai/v1/audio/transcriptions',{
-      method:'POST',headers:{Authorization:'Bearer '+env.GROQ_API_KEY},body:form
+      method:'POST',headers:{Authorization:'Bearer '+cleanKey(env.GROQ_API_KEY)},body:form
     },signal,fetcher,patience):await send('OpenAI','https://api.openai.com/v1/audio/transcriptions',{
       method:'POST',headers:{Authorization:'Bearer '+env.OPENAI_API_KEY},body:form
     },signal,fetcher,patience);
@@ -159,7 +166,7 @@ export function createProviders(env=process.env,fetcher=fetch){
   // TEST-GO: Groq gratis solo para sugerir claves, una pregunta por consulta. El plan gratis admite unas
   // 8000 fichas por minuto y 30 consultas por minuto, así que las consultas se espacian; si Groq pide calma,
   // send() espera lo que indique. GROQ_ANALYSIS_KEY (en la nube) o GROQ_API_KEY (en la PC).
-  const groqKey=(env.GROQ_ANALYSIS_KEY||env.GROQ_API_KEY||'').trim();
+  const groqKey=cleanKey(env.GROQ_ANALYSIS_KEY||env.GROQ_API_KEY);
   const groqPace=Math.max(0,Number(env.TESTGO_GROQ_FICHAS_MINUTO)||7000);
   const sent=[];
   async function askGroq(system,user,signal){

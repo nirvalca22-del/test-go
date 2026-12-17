@@ -205,3 +205,12 @@ test('sin Anthropic, Groq sugiere las claves que faltan una por una, con el extr
   assert.equal(sources[1].aiKey.proveedor,'groq');
   assert.equal(questions[2].respuesta_correcta,'');
 });
+
+test('la clave de Groq pegada con saltos de línea o texto de más queda limpia', async()=>{
+  const {cleanKey}=await import('../server/providers.mjs');
+  assert.equal(cleanKey('  gsk_ABC123def\n'),'gsk_ABC123def');
+  assert.equal(cleanKey('GROQ_API_KEY=gsk_ABC123\r\ngsk_ABC123'),'gsk_ABC123');
+  assert.equal(cleanKey('Mi clave: gsk_Xy9 '),'gsk_Xy9');
+  assert.equal(cleanKey('sk-ant \u200babc\n'),'sk-antabc');
+  assert.equal(cleanKey(undefined),'');
+});
