@@ -1,6 +1,13 @@
-# TEST-GO 1.0.2
+# TEST-GO 1.0.4
 
 Nace a partir de SIMULA-GO 2.12.0, con todo su código. Las secciones «Novedades» anteriores a 1.0.0 cuentan la historia de SIMULA-GO.
+
+## Novedades de 1.0.4 · Importación en alta calidad
+
+- Transcripción con Whisper large-v3 (el modelo más preciso), vocabulario tomado de las diapositivas y tiempos por palabra.
+- Cortes de audio de cada pregunta ajustados a las pausas de la voz, sin pisar la siguiente pregunta.
+- Ranking del cierre de la clase leído con IA (Groq gratis), solo con nombres que se oyen en el audio, con su propio corte de audio.
+- La app de PC retira sola los simulacros que se quitaron de la nube.
 
 ## Novedades de 1.0.3 · Pantalla principal más limpia
 

@@ -32,7 +32,7 @@ const assets=new Set(['index.html','style.css','app.js','audio.js','quiz.js','de
 const jobPath=/^\/api\/jobs\/([\da-f-]{36})(?:\/(media|questionnaire|presentation|transcript|start))?$/i;
 const examPath=/^\/api\/exams\/([\da-f-]{36})(?:\/(audio|transcripcion|progreso|reprocesar|extracto|revision)(?:\/(ranking|\d{1,3}))?)?$/i;
 const formats={media:['.mp4','.mp3'],questionnaire:['.pdf'],presentation:['.ppt','.pptx','.pdf'],transcript:['.md']};
-const appVersion='1.0.3';
+const appVersion='1.0.4';
 const dataFolder=fileURLToPath(new URL('../data',import.meta.url));
 
 async function payload(req){
