@@ -1,0 +1,895 @@
+{
+  "id": "ca0cfd57-e845-47da-8023-253d590f49e7",
+  "updated": "2026-12-17T06:06:10.098Z",
+  "created": "2026-12-17T06:06:10.098Z",
+  "group": "diario",
+  "meta": {
+    "fecha": "2025-01-25",
+    "tema": "Derecho Penal"
+  },
+  "exam": {
+    "titulo_simulacro": "1) Simulacro Especialidad Penal (25-01-25)",
+    "preguntas": [
+      {
+        "id": 1,
+        "enunciado": "En el artículo 2 inciso 24 literal “d” de la Constitución se establece: “Nadie será procesado ni condenado por acto u omisión que al tiempo de cometerse no esté previamente calificado en la ley, de manera expresa e inequívoca, como infracción punible; ni sancionado con pena no prevista en la ley.” El texto subrayado expresa sobre el principio de legalidad, la garantía de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Ley escrita."
+          },
+          {
+            "letra": "B",
+            "texto": "Ley estricta."
+          },
+          {
+            "letra": "C",
+            "texto": "Ley previa."
+          },
+          {
+            "letra": "D",
+            "texto": "Ley cierta."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 96.83,
+        "audio_fin_segundos": 799.64
+      },
+      {
+        "id": 2,
+        "enunciado": "Se presentó un caso donde varios comensales presentaban lesiones graves por los daños digestivos que fueron ocasionados al haber ingerido alimentos en mal estado en un famoso restaurante del país, el cocinero a quien le atribuyen responsabilidad indica que no detectó que los ingredientes estaban en esa condición. La defensa de este cocinero señaló que aquel realizaba una actividad de riesgo permitido a fin de impedir la imputación objetiva. Dicho argumento es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Correcto, debido a que cualquier actividad humana es peligrosa y por lo tanto irrelevantes penalmente."
+          },
+          {
+            "letra": "B",
+            "texto": "Incorrecto, puesto que, si bien la cocina es una actividad riesgosa, el peligro que genera siempre será desaprobado."
+          },
+          {
+            "letra": "C",
+            "texto": "Correcto, puesto que la actividad de un restaurante de servir comida es generalmente lícita lo cual conllevaría la impunidad de un cocinero descuidado."
+          },
+          {
+            "letra": "D",
+            "texto": "Incorrecto, puesto que la actividad en general implica riesgos permitidos, dentro de los cuales no se encuentra el utilizar alimentos en mal estado."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 799.03,
+        "audio_fin_segundos": 1433.56
+      },
+      {
+        "id": 3,
+        "enunciado": "Señale qué afirmación NO corresponde teniendo en cuenta las teorías sobre las diferencias entre dolo eventual y culpa consciente:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La teoría de la representación es una teoría volitiva que exige que el sujeto tiene una representación previa del resultado, por la situación típica no constituye el objeto de su voluntad sino de la representación."
+          },
+          {
+            "letra": "B",
+            "texto": "Son las teorías volitivas que sostienen que en el dolo eventual se requiere que el sujeto apruebe interiormente el resultado, es decir, lo acepte."
+          },
+          {
+            "letra": "C",
+            "texto": "La teoría de la indiferencia es una teoría volitiva y se sustenta en las características del sujeto que se muestra pasivo o indolente ante las consecuencias de su conducta."
+          },
+          {
+            "letra": "D",
+            "texto": "La teoría de la posibilidad rechaza el elemento volitivo y considera el centro de la distinción entre el dolo eventual y la imprudencia consciente en el elemento cognitivo."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1433.31,
+        "audio_fin_segundos": 1795.2
+      },
+      {
+        "id": 4,
+        "enunciado": "En la última modificación efectuada por el legislador a la legítima defensa (Ley N° 32026) se habilita a:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Uso de la fuerza letal."
+          },
+          {
+            "letra": "B",
+            "texto": "El uso de cualquier medio apropiado a las circunstancias del caso."
+          },
+          {
+            "letra": "C",
+            "texto": "Se incluye el ejercicio de un deber."
+          },
+          {
+            "letra": "D",
+            "texto": "La protección de cualquier bien jurídico individual."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 1794.8,
+        "audio_fin_segundos": 2436.52
+      },
+      {
+        "id": 5,
+        "enunciado": "Señale qué afirmación es incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La capacidad de culpabilidad es el primer elemento sobre el que descansa el juicio de culpabilidad."
+          },
+          {
+            "letra": "B",
+            "texto": "La capacidad penal conecta con la edad y requiere de un proceso biológico de maduración manifestado por el transcurso de ésta."
+          },
+          {
+            "letra": "C",
+            "texto": "Desde las etapas de la capacidad de culpabilidad, por razón de la edad, se entiende que un joven mayor de dieciocho años y menor de veintiún años tiene una capacidad de comprensión –y, específicamente, de autocontrol, de autocontrolarse– relativamente disminuida."
+          },
+          {
+            "letra": "D",
+            "texto": "El legislador no presume sino determina la capacidad de entender y querer de un mayor de dieciocho años."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2435.84,
+        "audio_fin_segundos": 2944.8
+      },
+      {
+        "id": 6,
+        "enunciado": "A Edilberto y Héctor se les atribuye el que el 21 de abril a las 20 horas cuando Rodrigo se encontraba transitando por una calle de centro poblado lo intervinieron y lo condujeron contra su voluntad al centro de la ronda campesina donde estuvo encerrado durante todo el día, y liberado después que fue obligado a firmar un acta. Se atribuye los delitos de secuestro y coacción, que deben tratarse como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Concurso aparente de leyes."
+          },
+          {
+            "letra": "B",
+            "texto": "Concurso real de delitos."
+          },
+          {
+            "letra": "C",
+            "texto": "Concurso ideal de delitos."
+          },
+          {
+            "letra": "D",
+            "texto": "No existe concurso."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 2944.2,
+        "audio_fin_segundos": 3496.72
+      },
+      {
+        "id": 7,
+        "enunciado": "Los elementos que permiten calificar un delito como lesa humanidad se derivan de:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Convención de Palermo."
+          },
+          {
+            "letra": "B",
+            "texto": "Convención de Viena."
+          },
+          {
+            "letra": "C",
+            "texto": "Convención Americana de Derechos Humanos."
+          },
+          {
+            "letra": "D",
+            "texto": "Estatuto de Roma."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "puesto que no se trataba de una o dos víctimas, sino de una afectación de muchas personas en todo el territorio nacional, pero además provenía la actividad del propio Estado, en donde incluso se había generado un grupo paramilitar como el Grupo Colina. Pues bien, a eso se refiere la pregunta número 7. Los elementos que permiten calificar un delito como lesa humanidad derivan de, la Convención de Palermo no, la Convención de Palermo es sobre criminalidad transnacional, la Convención de Viena no, la de Viena del año 88 es sobre tráfico de estupefacientes, la Convención Americana de Derechos Humanos no tipifica delitos, es el Estatuto de Roma la fuente que permite establecer las características que debe reunir un delito de lesa humanidad. Entonces, en la siete, la respuesta correcta es la de. No vamos a la 8. No vamos a la 8. Dice, establezca qué afirmación no corresponde teniendo en cuenta el Acuerdo Plenario 8-2019. El Acuerdo Plenario 8-2019, que luego va a inspirar una ley que está siendo cuestionada, es básicamente un acuerdo plenario que busca distinguir o que busca diferenciar entre la",
+        "audio_inicio_segundos": 3495.96,
+        "audio_fin_segundos": 3532.89
+      },
+      {
+        "id": 8,
+        "enunciado": "Establezca qué afirmación no corresponde, teniendo en consideración el contenido del A.P. 8-2019:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "La banda criminal no es una estructura criminal, aunque se quiera considerar de menor complejidad que la organización criminal."
+          },
+          {
+            "letra": "B",
+            "texto": "La banda criminal tiene una constitución básica y su modo de accionar delictivo carece de complejidad operativa y funcional."
+          },
+          {
+            "letra": "C",
+            "texto": "La banda criminal está dedicada a delitos comunes de despojo –no es una organización criminal productiva."
+          },
+          {
+            "letra": "D",
+            "texto": "La organización criminal tiene una estructura compleja con un plan criminal de un alcance que puede superar los límites de un territorio estatal."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 3532.18,
+        "audio_fin_segundos": 4316.81
+      },
+      {
+        "id": 9,
+        "enunciado": "Señale qué afirmación es incorrecta:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Ser representante legal de una persona jurídica, en sí mismo y sin ninguna otra consideración, convierte a quien ostenta tal cargo en responsable penal."
+          },
+          {
+            "letra": "B",
+            "texto": "El artículo 27 del CP que regula el “actuar en lugar de otro”, es propio de los delitos especiales, no de un delito común o de un delito de dominio."
+          },
+          {
+            "letra": "C",
+            "texto": "Para la aplicación del artículo 27 del CP la noción de competencia es esencial, siendo el círculo de deberes concretamente asumido por un sujeto el que determina la existencia o no de responsabilidad penal."
+          },
+          {
+            "letra": "D",
+            "texto": "Es posible que al directivo o gerente se le pueda hacer responsable de los delitos de sus subordinados si no los evita pudiendo hacerlo, dado que se halla en posición de garante."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4316.57,
+        "audio_fin_segundos": 4441.42
+      },
+      {
+        "id": 10,
+        "enunciado": "La fiscalía atribuye a Isabel el delito de minería ilegal, puesto que sabiendo que debía contar con una autorización de la entidad competente para dedicarse a la extracción de minerales no metálicos, realizó la mencionada actividad en diversos momentos habiendo afectado la composición natural del lugar, al producir el desvío del cauce del río que utilizó indiscriminadamente para el lavado de piedras, lo que incremento la turbidez del agua y la perdida de oxígeno, lo que provocó daño a la vida que se desarrollaba en dicho ecosistema. Estos hechos se califican como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Contaminación ambiental."
+          },
+          {
+            "letra": "B",
+            "texto": "Minería ilegal."
+          },
+          {
+            "letra": "C",
+            "texto": "Destrucción de formaciones boscosas."
+          },
+          {
+            "letra": "D",
+            "texto": "Destrucción de la fauna y flora."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4442.95,
+        "audio_fin_segundos": 4526
+      },
+      {
+        "id": 11,
+        "enunciado": "Considerando el caso anterior, señale qué enunciado es incorrecto:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El objeto de protección del delito de minería ilegal es precisamente la protección del ambiente equilibrado y adecuado."
+          },
+          {
+            "letra": "B",
+            "texto": "Lo que determina el carácter delictivo de la conducta imputada es la potencialidad de causación o el daño efectivo del acto minero en el ambiente o sus componentes, la calidad o la salud ambientales."
+          },
+          {
+            "letra": "C",
+            "texto": "La realización de un acto minero solo comprende la extracción y la explotación de recurso mineral metálico."
+          },
+          {
+            "letra": "D",
+            "texto": "Se debe considerar que es un tipo penal en blanco, pues para verificar su configuración típica es necesario recurrir a las normas administrativas; y requiere el daño potencial o efectivo al medioambiente."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4526,
+        "audio_fin_segundos": 4892.79
+      },
+      {
+        "id": 12,
+        "enunciado": "No es una condición para la configuración del delito de Peculado propio:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El sujeto activo deber ser un funcionario o servidor público en actividad o en retiro."
+          },
+          {
+            "letra": "B",
+            "texto": "La conducta del agente público importa la apropiación de los bienes públicos que implica que disponga de ellos como si fueran parte de su patrimonio."
+          },
+          {
+            "letra": "C",
+            "texto": "El agente público debe tener la disponibilidad del bien dentro de la órbita funcional o bajo su custodia por percepción, administración o custodia."
+          },
+          {
+            "letra": "D",
+            "texto": "Es uno de infracción de deber (más específicamente, un delito especial de deber). Se construye sobre la base de deberes que se imponen a determinadas personas que, por su vinculación institucional con ciertos bienes jurídicos, tienen una obligación específica de mantener una situación social determinada."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 4892.06,
+        "audio_fin_segundos": 5268.98
+      },
+      {
+        "id": 13,
+        "enunciado": "El imputado como funcionario del Ministerio de Agricultura recibió los viáticos para viajar a la ciudad de Lima donde permaneció varios días; efectuó las gestiones oficiales que afirmó realizaría; y, dio cuenta de gastos que no correspondían a la realidad. Los hechos descritos deben ser calificados como:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Peculado."
+          },
+          {
+            "letra": "B",
+            "texto": "Apropiación Ilícita."
+          },
+          {
+            "letra": "C",
+            "texto": "Falsedad genérica."
+          },
+          {
+            "letra": "D",
+            "texto": "Infracción administrativa."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "y dio cuenta de los gastos que no correspondían a la realidad. O sea, el problema está aquí, que cuando da cuenta de los gastos no corresponden a la verdad, no corresponden a la realidad. Entonces, este hecho de no dar cuenta de los gastos en función a la realidad y haber tergiversado alguna información, sería una falsedad genérica propiamente pero no el delito de peculado tampoco apropiación ilícita ni lista ni una infracción administrativa porque propiamente el cambiar la realidad modificarla al dar cuenta si supondría una falsedad genérica si dijera entregó documentos falsos sería una falsedad documental sea material o ideológica pero que más bien se hace referencia una especie de dar cuenta de declarar que ciertos gastos y que no serían gastos que se hayan dado realmente o que no se ajusten al costo o al monto que debiera haberse considerado. Entonces, en la 13 la respuesta correcta es la C.",
+        "audio_inicio_segundos": 5268.64,
+        "audio_fin_segundos": 5349.22
+      },
+      {
+        "id": 14,
+        "enunciado": "Las restricciones a los derechos fundamentales para la búsqueda de elementos de convicción deben tener como fuente normativa:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Constitución."
+          },
+          {
+            "letra": "B",
+            "texto": "Ley y normas con rango de ley."
+          },
+          {
+            "letra": "C",
+            "texto": "Directivas administrativas."
+          },
+          {
+            "letra": "D",
+            "texto": "Jurisprudencia."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5350.21,
+        "audio_fin_segundos": 5659.28
+      },
+      {
+        "id": 15,
+        "enunciado": "En un caso de desobediencia de medidas de protección, la defensa plantea una cuestión previa indicando que la resolución del Juez de Familia que impone estas medidas no establece ningún apercibimiento de ser denunciado en caso de incumplimiento. Al respecto es correcto decir:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Constituye un requisito de procedibilidad el requerimiento de cumplimiento de las medidas de protección con el apremio correspondiente."
+          },
+          {
+            "letra": "B",
+            "texto": "No puede continuarse con la persecución penal sin que se hayan agotado los recursos extrapenales, de ese modo el Derecho penal es de ultima ratio."
+          },
+          {
+            "letra": "C",
+            "texto": "El apercibimiento es una condición esencial para que proceda la persecución penal en estos delitos."
+          },
+          {
+            "letra": "D",
+            "texto": "El requisito o condición de procedibilidad debe estar positivizado, solo así será exigible su cumplimiento para la instauración del proceso, no puede derivarse por interpretación o deducción."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 5658.68,
+        "audio_fin_segundos": 5864.24
+      },
+      {
+        "id": 16,
+        "enunciado": "Es un medio de defensa dilatorio pues suspende el proceso, cuando es necesario determinar si un hecho es delictivo con lo resuelto en otra vía.",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Cuestión previa."
+          },
+          {
+            "letra": "B",
+            "texto": "Cuestión prejudicial."
+          },
+          {
+            "letra": "C",
+            "texto": "Excepción de naturaleza de juicio."
+          },
+          {
+            "letra": "D",
+            "texto": "Excepción de improcedencia de acción."
+          }
+        ],
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "prejudicial. Por lo tanto, la 16 la respuesta correcta sería la B. Muy bien, ahora nos vamos a la siguiente pregunta, la 17, que hace referencia a las diligencias preliminares donde el imputado reside hacer una confesión pues bien hay que ver que la confesión ha sido modificada por la ley 32 mil 130 y se ha establecido dentro del marco de esta ley algunas condiciones como que la confesión puede darse a nivel policial y si se diera a nivel",
+        "audio_inicio_segundos": 5864.24,
+        "audio_fin_segundos": 6050.54
+      },
+      {
+        "id": 17,
+        "enunciado": "En las diligencias preliminares el imputado decide realizar su confesión, de modo que el efectivo policial recibe un relato libre, detallado y completo sobre lo sucedido. Al respecto, es incorrecto afirmar:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Dependerá de la fiscalía considerar esta declaración como una confesión dada su calidad de director de la investigación preliminar."
+          },
+          {
+            "letra": "B",
+            "texto": "La confesión puede realizarse ante la policía y tendrá validez si estuvo presente el fiscal y la defensa, además de ser registrada en audio y video."
+          },
+          {
+            "letra": "C",
+            "texto": "La policía nacional está autorizada a tomar la declaración y la evaluación del valor de esta confesión dependerá del Juez."
+          },
+          {
+            "letra": "D",
+            "texto": "Las diligencias preliminares con una confesión podrían conducir a un requerimiento de proceso inmediato."
+          }
+        ],
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6049.79,
+        "audio_fin_segundos": 6149
+      },
+      {
+        "id": 18,
+        "enunciado": "NO es una característica del informe policial de acuerdo con las reformas realizadas:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "Contiene los actos de investigación preliminar."
+          },
+          {
+            "letra": "B",
+            "texto": "Contiene la calificación de los hechos y de los grados de responsabilidad."
+          },
+          {
+            "letra": "C",
+            "texto": "Se emiten conclusiones sobre lo investigado."
+          },
+          {
+            "letra": "D",
+            "texto": "Es vinculante para el fiscal."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6148.42,
+        "audio_fin_segundos": 6240.82
+      },
+      {
+        "id": 19,
+        "enunciado": "En la evaluación de la prisión preventiva requerida en un caso de organización criminal, un aspecto relevante para evaluar el peligro de obstrucción a la justicia es:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El número de elementos de convicción que vinculan al sujeto con los hechos."
+          },
+          {
+            "letra": "B",
+            "texto": "La presencia del arraigo familiar, laboral y domiciliario."
+          },
+          {
+            "letra": "C",
+            "texto": "Observar si la organización criminal está vigente u operativa."
+          },
+          {
+            "letra": "D",
+            "texto": "La gravedad de los hechos atribuidos y la importancia de la organización."
+          }
+        ],
+        "respuesta_correcta": "C",
+        "explicacion_detallada": "Entonces, en la 19, la respuesta correcta sería la C. Y en la 20, no corresponde. En la 20 nos preguntan por la que no corresponde. ¿El peligro de obstaculización guarda relación con la buena fe procesal? Sí, porque se supone que la obstaculización significa realizar actos de destrucción, de amenaza, de manipulación, lo que va contra la buena fe.",
+        "audio_inicio_segundos": 6240.21,
+        "audio_fin_segundos": 6779.14
+      },
+      {
+        "id": 20,
+        "enunciado": "Señale qué afirmación no corresponde:",
+        "alternativas": [
+          {
+            "letra": "A",
+            "texto": "El peligro de obstaculización guarda relación con la buena fe procesal."
+          },
+          {
+            "letra": "B",
+            "texto": "Deben excluirse del peligro de obstaculización los actos que corresponden al ejercicio legítimo del derecho de defensa."
+          },
+          {
+            "letra": "C",
+            "texto": "Las cuestiones de competencia, la formulación de denuncias o la interposición de impugnaciones o formulación de objeciones no pueden considerar como actos de obstrucción de la justicia, sin más."
+          },
+          {
+            "letra": "D",
+            "texto": "La posibilidad de obstrucción de la justicia se puede juzgar en abstracto, dada la presencia general de la necesidad de asegurar al imputado al proceso."
+          }
+        ],
+        "respuesta_correcta": "D",
+        "explicacion_detallada": "",
+        "audio_inicio_segundos": 6779.14,
+        "audio_fin_segundos": 6854.68
+      }
+    ]
+  },
+  "sources": {
+    "1": {
+      "keySlide": 49,
+      "transcript": "Doctores, la respuesta que corresponde a la pregunta número uno es la D. Esto es importante porque tiene que ver con el desarrollo del principio de legalidad penal, que justamente tiene una doble naturaleza. El Código Penal es un principio rector del derecho penal, es tal por cuanto orienta toda la normatividad penal en nuestro país y a su vez es un derecho que se reconoce a cualquier persona de ser juzgada y sancionada por conductas que al momento en que se cometan estén descritas previa, inequívoca y de manera cierta en la ley penal. Pues de este principio que tiene el rango constitucional, que reconoce el artículo segundo, inciso veinticuatro, literal D de la Constitución, de la Constitución y que está reconocido también en el artículo primero, perdón, en el artículo segundo del título preliminar del Código Penal, se derivan una serie de exigencias y contenidos, empezando por lo que se llama la garantía de la reserva legal, que solamente se maneja en el derecho penal, en el derecho sancionador y en el derecho presupuestario como también tributario, de que la fuente normativa en el caso del derecho penal, de los delitos y de las penas, es necesariamente la ley, en sentido formal, es decir, aquella norma que emana del Parlamento, y eventualmente, en sentido material, aquellas normas que tienen rango de ley que pueden derivar de otros órganos del Estado. Hablo de decretos legislativos que tienen rango de ley, decretos leyes, dado que puede haber gobiernos de facto, y nosotros asumimos una teoría de la continuidad, mientras no se declare la inconstitucionalidad, pueden seguir aplicándose, dado la necesidad de asegurar la seguridad jurídica y los tratados ratificados por el Perú que tienen un rango de ley salvo de los de derechos humanos que tienen un rango constitucional. Pues bien, de este principio que se deriva esta reserva legal, también se deriva de acuerdo al Tribunal Constitucional los contenidos de ley penal cierta, ley penal estricta, ley penal escrita que vamos a desarrollar a continuación. La ley penal cierta que involucra que los comportamientos, así como las penas, estén definidas en forma inequívoca en la norma penal. La norma penal debe ser una norma cierta en tanto que describe de manera estricta, concreta, los comportamientos que se van a sancionar, pues no debiera permitirse normas generales o vagas. Por un lado, bien, hay que tener mucho cuidado con aquellos tipos penales que son abiertos, en donde la técnica está permitida, a pesar del principio de legalidad, pero que se le impone al juez que quien va a cerrar el tipo penal a eso se llama tipos penales abiertos aquellos que delegan digamos al juzgador el tener que completar el tipo penal pues incluso en esos supuestos que están permitidos se establece que deba interpretarse por parte del juez de manera restrictiva de modo de que no cualquier comportamiento no cualquier medio no cualquier circunstancia sea incluida dentro del tipo penal por otro lado está la rigurosidad en la definición de los comportamientos y las sanciones por la ley penal, de alguna manera cumple una labor reforzadora en la observancia de las normas. Así lo ha establecido la casación 724-2018 Junín, donde justamente se toma esta idea de que cuanto mayor, digamos, certeza tienen las normas, mayor posibilidad hay de cumplirlas por parte de quienes son sus destinatarios y también de la autoridad de poder aplicarlas a los casos concretos. Otra excepción, digamos, a esta ley penal cierta, no solamente tenemos los tipos penales abiertos, que es una técnica admitida, sino las leyes penales en blanco. Y dentro de las leyes en blanco es posible recurrir a normas extra penales para completar los tipos penales y éstas pueden ser infralegales, en cuyo caso estamos ante una ley penal en blanco propia o pueden ser, digamos, del mismo rango de una ley, del mismo rango del Código Penal, en cuyo caso estamos ante una ley en blanco impropia. Los ejemplos en torno a estas excepciones a la ley cierta, que son los tipos penales abiertos, por ejemplo, está la culpa, cuando en los delitos culposos dice aquel que por culpa entendida negligencia, imprudencia, pues en determinado tipo de actividades quien va a ser el llamado a definir qué es culposo, qué es negligente, qué es imprudente, es el propio juez según el caso concreto. A eso se llama técnica de ley penal abierta. En cambio, en la ley penal en blanco tenemos un complemento que viene de una norma extra penal que puede ser un reglamento, por ejemplo eso pasa en la contaminación ambiental, donde el tipo penal de contaminación hace la remisión a normas infralegales, por ejemplo, dice a reglamentos en relación a los límites tolerados en relación a determinado tipo de, digamos, productos, sustancias químicas, que por la necesidad, digamos, de alguna actividad industrial, pesquera, tal vez minera, se tiene que permitir hasta ciertos límites el uso de ciertas sustancias y eso puede estar dentro del marco de una ley pero también puede estar dentro de un marco de un reglamento que termina completando la norma penal entonces ahí se habla de una ley en blanco propia pero por ejemplo en el marco del delito de colusión o en los delitos de defraudación tributaria o defraudación aduanera normalmente nos remite al código tributario nos remiten a la ley de contrataciones del estado que son normas que tienen el mismo rango que el código penal por lo tanto estamos ante leyes penales en blanco impropias y eventualmente también hay que considerar como una excepción el que tengamos por la presencia del tribunal constitucional sentencias normativas llamadas también manipulativas que a veces para darle una digamos conformidad a la ley con la constitución traen como consecuencia que se estipule que se agregue que se reduzca la norma y estas sentencias manipulativas se les reconoce los mismos efectos de una ley tanto así que si tienen contenido penal pueden ser aplicadas de manera retroactiva. Luego tenemos la ley estricta, la ley estricta se refiere a aquella situación en donde la norma penal, la ley estricta es aquella en donde la norma penal está contemplando todo el comportamiento que va a ser regulado o considerado impunible y se entiende que la norma penal es completa por lo tanto aquello que no esté no le interesa al derecho penal eso implica que en el derecho penal no existe laguna no existe vacío por lo tanto no es aplicable la analogía en términos generales si hay algo que no está previsto en la norma penal pues no está dentro del marco penal no debe ser leído como una laguna como un vacío que conlleve a tener una aplicación extensiva por analogía sino al contrario tiene que considerarse que el derecho penal no lo está tomando en cuenta que no es relevante salvo que se trate de normas favorables en cuyo caso si se acepta de modo excepcional la analogía Bonamparte. Adicionalmente también se permite la interpretación analógica cuando nuestro legislador penal coloca dentro del tipo fórmulas que nos permiten recurrir a situaciones semejantes por ejemplo a veces por ejemplo en la figura de terrorismo en su fórmula básica o en la figura de conducción en estado de ebriedad el legislador dice no aquel que maneja un vehículo u otro análogo o cuando hace referencia a actos de terrorismo aquel que a través de explosivos, armamento u otros análogos. Entonces, esas permisiones que dé el legislador que habilitan una interpretación que contemple situaciones semejantes, pues se llama interpretación por analogía, pero son cláusulas que están taxativamente reconocidas en determinados tipos penales. Y el carácter estricto de la ley penal determina que una ley solamente pueda ser derogada por otra y determina también que no sea aplicable a materia penal las interpretaciones extensivas, salvo que sean normas beneficiosas. Cuando hablamos de normas beneficiosas en penal, estamos hablando de normas que reconocen eximentes, de normas que reconocen atenuantes, en donde sí podríamos hablar de una analogía Bonamparten o podríamos hablar de una aplicación extensiva el otro contenido de la ley escrita que involucra que no es fuente del derecho penal los usos la costumbre si bien la costumbre puede tener una aplicación muy excepcional cuando se invoca como un error de comprensión culturalmente condicionado o cuando estamos dentro del marco de un fuero comunal donde las autoridades comunales ejercen justicia aplicando el derecho consuetudinario estrictamente en el derecho penal la costumbre no va a ser fuente esto porque la ley penal tiene que ser escrita y ley previa que involucra las reglas temporales de la aplicación de la ley penal en tanto que la ley que sanciona un comportamiento debe haberse dado antes que los hechos ocurran no podemos aplicar la ley penal retroactivamente la regla es que se aplique la ley vigente al momento en que el delito se cometió esa es la y retroactividad como regla y el artículo 103 de la constitución y también el título preliminar de algún modo y el artículo sexto del código penal reconoce la posibilidad de que pueda aplicarse retroactivamente pero sólo si fuera benigna y ultra activamente sólo si fuera una ley penal temporal. Bien, estos efectos de retroactividad y ultraactividad que están entre los artículos 7 y 8 del código penal no podrían alcanzarle a la doctrina jurisprudencial porque, como ya lo dijo la Corte Suprema, ustedes lo van a poder apreciar en la casación 50-2018 Lima, pues la jurisprudencia no va a tener los mismos efectos de una norma. La jurisprudencia rige desde que se publique en el Diario Incoeruano en adelante, pero no tiene efecto retroactivo ni ultraactivo porque no puede equipararse a la otra fuente del derecho penal que es la norma y que por el principio de legalidad estamos viendo la gran importancia que tiene. Pues bien, cuando uno va, doctores, al artículo segundo, inciso veinticuatro, literal, D, encuentra todos estos contenidos, dice, nadie puede ser procesado ni condenado por un acto que al tiempo de cometerse no esté previamente establecido en la ley. Esto es la garantía de la ley previa. De manera expresa e inequívoca, eso quiere decir que estamos ante una ley cierta, bien, y sancionado con una pena que también esté prevista en la ley, te entiendas que si no está prevista debidamente la sanción no la podríamos aplicar es nul un poena sine leye es nul un crimen sine leye que la primera parte y nul un poena sine leye también la pena tiene que estar previamente establecida por ley y entiéndase que esta ley adicionalmente debe ser estricta y adicionalmente tiene que ser escrita",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 96.83,
+        "end": 799.64
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "2": {
+      "keySlide": 49,
+      "transcript": "conforme establecido el Tribunal Constitucional. Bien, pasamos a la pregunta número 2. Se presentó un caso donde varios comensales presentaban lesiones graves por los daños digestivos que fueron ocasionados al haber ingerido alimentos en mal estado en un famoso restaurante del país. El cocinero a quien le atribuyen la responsabilidad indica que no detectó los ingredientes que estaban en esta condición. La defensa de este cocinero alega que su actividad, que éste realizaba una actividad de riesgo permitido, ¿qué impide la imputación objetiva?, pues en este punto doctores tenemos que observar que dentro del marco de la tipicidad se evalúa los criterios de imputación objetiva, todo tipo penal, si bien no son elementos que son explícitos, se entiende, todo tipo penal tiene como elemento implícito que se den las condiciones de la imputación objetiva en relación a la causalidad, Si hablamos de la imputación de un resultado en relación a la adecuación social, es decir, si la sociedad lo permite o no, y en relación a la esfera de competencias. En esta pregunta nos están refiriendo a un punto que forma parte de la imputación objetiva, que es relacionado con el tema de la adecuación social. Esta teoría de la adecuación social no la toma Roxin, y Jacobs, digamos automáticamente, tiene un desarrollo importante en el Derecho Penal en donde tiene un desarrollo importante en el derecho penal, en donde se va a ir viendo, en el desarrollo del derecho penal, que existen comportamientos que la sociedad en algún momento permite. Esta situación de adecuación social, es decir, de que hay ciertos comportamientos que finalmente se admiten, tiene que ver con la necesidad de que estos comportamientos se den, justamente porque muchos de ellos tienen que ver con el desenvolvimiento social, con las relaciones interpersonales, con el trabajo, con el desarrollo en sí. Es por ello que dentro de la adecuación social, por ejemplo, ingresan comportamientos que pueden ser dañosos, pero que están admitidos que se consideran positivos por la sociedad en tanto algún tipo de digamos de satisfacción algún tipo de necesidad se encuentre en ellos por ejemplo el ejercicio o el deporte o por ejemplo las actividades industriales o por ejemplo todas las actividades de transporte todas ellas están dentro de situaciones que pueden generar daños o riesgos pero que finalmente la sociedad termina aceptando y permitiendo justamente porque responde a algunas necesidades pues dentro del marco de esta teoría de la adecuación social es que surgen dos conceptos que hoy día permiten resolver cuestiones de imputación objetiva que son los riesgos permitidos o tolerados y los riesgos o supuestos de insignificancia o mínima trascendencia penal los riesgos permitidos o tolerados son aquellas situaciones que la sociedad doctores acepta como posibles como permitido como permitidas como toleradas justamente porque se valora su presencia al responder a una necesidad entonces para que se consideren como permitidos o tolerados esto tiene que estar ya previamente considerado o establecido así el que el deporte se considera algo permitido el que el viajar en un medio de transporte como el avión no sea un bus se considere como una actividad permitida es porque así ya está establecido preestablecido normalmente a partir de la experiencia que se tiene y donde se valora positivamente estas actividades, como les digo, porque responden ciertas necesidades, las necesidades de trabajo, las necesidades de salud, las necesidades de desarrollo y en esta evaluación de lo que es permitido o no, ya hay una ponderación, una ponderación de intereses. Pues bien, hay actividades que por sí mismas son riesgosas. Por ejemplo, si nos ponemos a pelear en un box, en un ring de box, no solamente podemos recibir golpes sino que hasta podríamos perder la vida y eso es algo que socialmente se acepta. Si nosotros estamos dentro de una actividad industrial donde emanan ciertas sustancias tóxicas, pues sabemos que esto va a producirse por esa actividad industrial y lo toleramos hasta cierto límite o si estamos dentro de una actividad por ejemplo laboral que puede significar por ejemplo que un contador realice todo el registro y los movimientos económicos de una empresa pues definitivamente podría estar esta empresa desarrollando actividades ilícitas pero la actividad laboral que tiene el contador si bien está sujeto a un cierto riesgo pues es una actividad que está permitida pues hay actividades que son valoradas positivamente porque responden a ciertas necesidades y esas esas actividades a pesar de generar un riesgo la sociedad las permite hasta cierto límite es fundamental en los riesgos permitidos considerar que hay un límite y considerar que, normalmente, cuando se produce alguna situación, corresponde más a un tema de la naturaleza, a una situación de fuerza mayor que a la voluntad, más que a una cuestión de carácter doloso. Es así que algunos señalan que el riesgo permitido está dentro del marco de los casos fortuitos y no existe ni dolo ni culpa en este tipo de situaciones. Claro, no hay una voluntad de dañar. Es una situación implícita la actividad y si se produce es una situación que está más allá del alcance de la voluntad del sujeto que la realiza. Por ejemplo, si estamos dentro de un ring de box y alguien da un golpe, pues básicamente es dentro del marco de la práctica del deporte si le dio un golpe en donde no debía o hizo que esta persona cayera en un lugar donde no debía caer, pues definitivamente más pasa por una situación fortuita que por una situación dolosa o de culpa. Y los supuestos de insignificancia, que en el caso de la adecuación social se dice que hay situaciones tan nimias, tan poco trascendentes, que no justifican la intervención del derecho penal, considerando además que el derecho penal es última ratio, y que se debieran tomar en consideración otros medios otros mecanismos y no particularmente digamos y no particularmente el derecho penal pues a ello se refiere esta situación que alega el abogado el abogado dice que el hecho de que los comensales hayan tenido daños digestivos por haber consumido alimentos de mal estado estaría dentro del marco del riesgo permitido muy bien vamos a ver cuál es la correcta es correcto debido a que cualquier actividad humana es peligrosa y por lo tanto y realmente penalmente primera falacia no toda actividad humana es peligrosa algunas actividades humanas son peligrosas y no todas son irrelevantes penalmente entonces la es verdadera es perdón fans no es correcta la ve este argumento del abogado porque nos están preguntando por el argumento del abogado es incorrecto puesto que si bien la cocina es una actividad riesgosa el peligro que genera siempre será desaprobado La cocina o la actividad de cocinar es una actividad riesgosa como actividad en el sentido de que puede quemarse algo, puede producirse un incendio, etc. Puede cortarse con alguno de los implementos, pues es por sí una actividad peligrosa, pero eso no implica que el riesgo será siempre desaprobado. No, porque como decimos, hasta cierto límite el riesgo va a ser aprobado o permitido. Hay siempre un margen de lo permitido. tolerado y aquello que ya pasa a ser desaprobado. Entonces la B no sería correcta. La C, correcto, puesto que la actividad de un restaurante, servir comida, es generalmente ilícita, lo cual conlleva la impunidad de un cocinero descuidado. No, señores, una cosa es la actividad cocinar, que es riesgosa, y otra cosa es el comportamiento del cocinero. La actividad de cocinar, que puede generar por sí un riesgo natural de quemarse o cortarse, pues dentro de lo natural de esta actividad es algo que podría servir como un riesgo permitido, pero no aquello que está dentro del marco del comportamiento de alguno de los operadores de la cocina que puede actuar negligentemente o que puede actuar dolosamente. Hasta ahí no alcanza el riesgo permitido. Entonces la respuesta no sería la C, porque es incorrecto, nos queda la D. Es incorrecto puesto que la actividad en general implica riesgos dentro de los cuales no se encuentra el utilizar alimentos en mal estado. No está. Por eso les decía, el riesgo permitido siempre tiene límites. En el caso de una actividad como la cocina estará pues que se pueda incendiar, estará que te puedas quemar, que te puedas cortar, pero que le sirvas a los comensales alimentos que no están en buen estado no es propio del riesgo de esta actividad es más es una negligencia del cocinero por lo tanto dicho argumento es posado por la defensa sería incorrecto la respuesta correcta en la 2 sería la de ello tomando en consideración los elementos de la adecuación social en donde encontramos estos dos criterios de exclusión de la imputación objetiva tanto el riesgo permitido como aquellos riesgos insignificantes o irrelevantes penalmente vamos a la pregunta número 3 y",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 799.03,
+        "end": 1433.56
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "3": {
+      "keySlide": 49,
+      "transcript": "riesgos insignificantes o irrelevantes penalmente vamos a la pregunta número 3 y nos preguntan por la que no corresponde y para eso nos dicen las teorías sobre las diferencias entre dolo eventual y culpa consciente pues efectivamente si vamos a la diapositiva que sigue vamos a encontrar que existen teorías sobre el dolo eventual y que han servido para hacer diferencias con la culpa consciente. Tenemos tres tipos de teorías. Las teorías volitivas, las teorías cognitivas y las teorías mixtas o eclécticas. Las teorías volitivas son aquellas que se basan básicamente en la voluntad, en el aspecto interno, en el aspecto psicológico y dentro de las teorías volitivas tenemos la teoría del consentimiento o aprobación, que es una teoría fuerte, en su momento ha tenido bastante apoyo y la teoría de la indiferencia que es una teoría que hoy día tiene mínima mínima consideración ambas son positivas porque tienen que ver con el aspecto interno con la parte subjetiva y en la teoría del consentimiento para que sea un dolo eventual el sujeto asiente consciente que se va a producir el resultado de algún modo aprueba el resultado y esto se diferencia de la culpa consciente porque en una culpa consciente el sujeto no aprueba no asiente el resultado sino confía que nunca va a suceder eso bajo la teoría del consentimiento la teoría de la indiferencia también se llama la teoría del sentimiento dado que la gente lo que muestra es que recibe en torno al tema del resultado las consecuencias recibe digamos las cuestiones como meramente posibles y no muestra ninguna negativa o rechazo si no más bien se muestra indiferente. O sea, en algún modo como que levanta los hombros y le da igual lo que pueda suceder. Esta teoría el día tiene muy poca acogida. Luego tenemos las teorías cognitivas que básicamente parten del aspecto objetivo representativo a nivel del conocimiento que supone dos grados. En realidad las dos teorías que existen en las teorías cognitivas son de dos grados diferentes la teoría de la representación de la posibilidad y la teoría de la representación de la probabilidad y es que entre posibilidad y probabilidad doctores hay un margen de diferencia entre grados no menor grado la posibilidad mayor grado la probabilidad en qué sentido de la posibilidad es el hecho de o se presenta en este caso de esta teoría con el hecho de que la gente se representa lo que puede suceder pero como una simple o mera posibilidad quiere decir que es un pensamiento no tan sólido quiere decir que no es una un cálculo demasiado rígido se le ha pasado por la cabeza que puede pasar bien en cambio la teoría de la probabilidad tiene un grado mayor donde el sujeto se representa como probable y el que se represente como probable quiere decir que tiene elementos como para sostener que va a ser así con lo cual ya no se trata de un mero cálculo de que podría pasar sino a una situación mucho más sólida con fundamento si quieren una situación mucho más seria de representarse lo que va a suceder y las teorías mixtas o eclécticas donde hay una mezcla de todos estos criterios y hay una posición especial de roxin donde dice que el sujeto no desarrolla ninguna acción para evitar el resultado y ese no desarrollar ninguna acción muestra su aceptación y muestra su indiferencia pero además toma en serio la producción del resultado porque de algún modo se desenvuelve y manifiesta en su comportamiento el que el resultado se puede producir dado que le da una alta probabilidad es decir las teorías mixtas o eclépticas son la suma de todos estos aspectos y a ello se refiere la pregunta número tres dice cuáles son señales que afirmación no corresponde teniendo en cuenta las teorías sobre las diferencias entre dolo eventual y culpa consciente la teoría de la representación es una teoría volitiva no doctores la teoría de la representación es una teoría cognitiva ahí estaría aparentemente la que no corresponde. Bien, dice la teoría de la representación es una teoría volitiva que exige que el sujeto tiene una representación previa del resultado por la situación típica no constituye el objeto de su voluntad sino de la representación. La teoría de la representación conforme hemos visto no es una teoría volitiva sino es una teoría cognitiva. Y luego son las teorías volitivas las que sostienen que el dolo eventual se requiere que el sujeto apruebe interiormente, es decir, acepta. Así es, una de las teorías volitivas, la teoría del consentimiento, justamente señala que tiene que haber una aprobación interior. Eso es verdadero. La teoría de la indiferencia es una teoría volitiva y se sustenta en las características del sujeto que se muestra pasivo, indolente ante las consecuencias de la conducta. Así es, la teoría de la indiferencia es una teoría volitiva que muestra pues que el sujeto esté inerte, inactivo, pasivo frente a lo que va a suceder porque es indiferente. Y la teoría de la posibilidad rechaza el elemento volitivo y considera que el centro de distinción entre el doble eventual y la imprudencia consciente es el elemento cognitivo. Sí, tanto la teoría de la probabilidad como la teoría de la posibilidad se basan en este aspecto objetivo de ver si va a pasar o es posible o en qué grado es posible y no se centran en la parte volitiva. Por lo tanto, la que no correspondía en la tres es la A. Muy bien. Pasamos ahora a ver la pregunta número cuatro.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1433.31,
+        "end": 1795.2
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "4": {
+      "keySlide": 49,
+      "transcript": "En la pregunta número cuatro hacen referencia a En la pregunta número 4 hacen referencia a una modificación que se dio el año pasado, la 32026, que es una ley que modifica el artículo 20 del Código Penal, defensa y que ha venido a desdibujar desde mi punto de vista la legítima defensa pues introduce una serie de elementos que confunden la legítima defensa creo yo con otras situaciones que están previstas en el artículo 20. Si nosotros resaltamos esas diferencias que establece o esos cambios que establece esta ley 32.026 vamos a ver algunas situaciones que de hecho son preocupantes. Para empezar, la legítima defensa prevista en el artículo 20 del Código Penal es una causa de justificación. ¿Qué quiere decir que es una causa de justificación? Que es una situación típica que genera algo que está descrito en el tipo penal, por ejemplo, matar a otro o lesionar a otro, pero que no pasa a ser antijurídica porque al estar presente una causa de justificación excluye la antijuridicidad. Al excluir la antijuridicidad, doctores, la defensa, si cumple con todos los requisitos, si es una legítima defensa perfecta, va a funcionar como una eximente de responsabilidad penal, pero también una eximente de responsabilidad civil, porque acuérdense que la responsabilidad penal y la responsabilidad civil comparten como uno de sus presupuestos la antijuridicidad, y si se da una legítima defensa perfecta, esta legítima defensa perfecta excluye el elemento de antijuridicidad, de modo que se convierte en un eximente de responsabilidad penal y de responsabilidad civil. Pero si fuera imperfecta, en el sentido de que alguna de las condiciones que prevé la norma no se cumplen, alguno de los requisitos, por ejemplo la defensa no es razonable, es irrazonable, es desproporcionada, pues funcionará como una causa de disminución de punibilidad, que según el acuerdo plenario 1-2023 permitirá una reducción de un tercio por debajo del mínimo y un tercio por debajo del máximo. Pues bien, eso en función no ya no del artículo 20, sino del artículo 21, que prevé las llamadas eximentes imperfectas, que según el acuerdo plenario 1-2023, son causas de disminución de punibilidad, que permite, está bajo la dosimetría judicial, reducir un tercio por debajo del mínimo y un tercio por debajo del máximo, generando un nuevo marco punitivo. En la reforma se han tocado algunos aspectos que creo que debemos subrayar. ¿Cuáles? Una condición de la legítima defensa de siempre, doctores, ha sido que para que exista legítima defensa tiene que haber un acto lesivo. Es fundamental que para que uno se defienda, uno repela la acción de otra persona, que además se consagra como un derecho fundamental en la Constitución, la otra persona haya desarrollado una acción que pretenda dañar un bien que nos corresponde. Es decir, yo requiero que frente a mí haya un otro, un semejante, que esté ejecutando un acto ilegítimo que pretende dañar un bien que me corresponde. Ese acto es ilegítimo, no tiene justificación, ese acto es real y ese acto debe ser actual. Estos elementos se han incorporado en la forma como está regulada actualmente la legítima defensa, lo cual es positivo, porque para que hay una legítima defensa no puedo yo reaccionar una semana después. La defensa debe ser inminente, debe ser inmediata a lo que sucedió. Es decir, debe ser una reacción para repeler. Por lo tanto, temporalmente debe ser algo actual. Debe ser ilegítima porque lógicamente para que estemos frente a una legítima defensa, quien ejerce la defensa tiene que hacerlo frente a alguien que le está afectando en algún bien jurídico que le corresponde, pero le está afectando sin ninguna justificación, sin ningún motivo que lo permita. Es decir, la persona que está agrediendo no está actuando bajo legítima defensa ni ejerciendo un derecho. Por lo tanto, no hay ningún fundamento para lo que se está haciendo, lo cual también es positivo. Y luego, que sea real. Porque si no es real, estamos ante una situación imaginaria Nosotros creíamos que nos iban a agredir, suponíamos que nos iban a agredir, pues estaríamos ante lo que se llama una legítima defensa putativa. La legítima defensa putativa se presenta cuando estamos frente a una situación que no es real, cuando estamos frente a una situación que es imaginaria. Qué es lo que se ha añadido, además de estas condiciones, se ha añadido o ante un peligro inminente de ingreso o irrupción en un local, en un terreno, en un inmueble. Ahí viene el problema, doctores. La legítima defensa siempre ha sido frente a un acto lesivo, y un acto lesivo supone un daño al bien protegido por parte de otra persona. Si yo hablo de peligro, el peligro solamente involucraría otro tipo de causa de justificación que sería factible, que implicaría un peligro natural o de otra persona a través de lo que se llama el estado de necesidad justificante. En realidad, si alguien ingresa o irrumpe, doctores, en un inmueble, en una casa, en un vehículo, en un negocio, del momento que ingresa ya estamos ante un acto lesivo. No es un peligro, ya es un acto lesivo. Si, doctores, yo estoy en mi casa y no es que tengan que matar o robar, sino que solo por el solo hecho de que alguien ingresa a mi casa sin autorización, ya me dañó el bien protegido que es la inviolabilidad del domicilio. Entonces, el ingreso o irrupción no autorizada, violenta, con amenaza, como fuese, va a ser siempre un acto lesivo. No podemos considerarlo como un peligro, nada más, porque si fuera así, no encajaría dentro de la legítima defensa y debía de estar dentro del estado de necesidad justificante. Pues el legislador, en esta modificación de la Ley 32.026, incluye este aspecto adicional. Creo yo, con el hecho de que, pues, en nuestro país se han hecho frecuentes los ingresos principalmente en casos de usurpación a inmuebles destruyendo violentamente sin autorización y a veces el propietario el poseedor pues actúa para defender pues no podemos partir de esos en esos casos de que estamos ante un peligro del momento que ya ingresaron estamos ante un acto lesivo y los bienes que se protegen siempre han sido bienes individuales no se protegen la legítima defensa bienes digamos colectivos bienes súper individuales el medio ambiente la seguridad pública no solamente bienes de una persona alguien que está identificado un derecho subjetivo que sería la vida la integridad la libertad pero se incluye bienes muebles inmuebles medios de transporte entendidos como propiedad posesión que podría significar un cambio en este tema pero no ingresa tranquilamente dentro del concepto de bienes individuales que pueden ser propios o de terceros porque se reconoce y siempre se ha reconocido en nuestra legislación la legítima defensa propia como la legítima defensa impropia, propia cuando defendemos nuestros bienes e impropia cuando defendemos bienes de terceros. Existe la necesidad de defenderse, eso significa llevarnos a una situación extrema donde no hay otra alternativa que ejercer la defensa para repeler la agresión y en ese ejercicio debe haber razonabilidad y es aquí donde también hay una modificación donde dice que se autoriza en el ejercicio de la defensa el uso de la fuerza incluyendo la fuerza letal. La fuerza letal no es otra cosa que el poder acabar con la vida de la otra persona. Esto tranquilamente debiera quedar en el ámbito privado, perdón, que debiera quedar en el ámbito exclusivo, perdón, no privado, sino exclusivo de las Fuerzas Armadas y la Policía. Los únicos que debieran ser autorizados al uso de la fuerza letal, es decir, de acabar con la vida de otra persona, en el ejercicio de sus deberes, serían las Fuerzas Armadas y Policiales. Sin embargo, gracias a esta modificación, se está incorporando en la legítima defensa que la puede ejercer cualquier persona, con lo cual se estaría habilitando a cualquier ciudadano de creer lo conveniente de matar al sujeto que lo está agrediendo y la falta de provocación suficiente quien alega la legítima defensa no debe haber provocado esta agresión porque si lo hizo ya no sería ilegítima sería legítima y entonces caería una de las condiciones que aparecen expresamente en la ley muy bien en base a ello nos vamos a resolver y en la última modificación efectuada por el legislador a la legítima defensa, se habilita. Se habilita quiere decir se da poder para el uso de la fuerza letal. El uso de cualquier medio apropiado a las circunstancias, eso siempre ha estado. La razonabilidad no pasa por el medio, sino que se usa un medio que sea apropiado según las características del caso, eso siempre se ha considerado. ¿Se incluye el ejercicio de un deber? No, en ninguna parte aparece como muestra de un deber, pero sí amplía la posibilidad del uso de la fuerza letal que por una cuestión de ejercicios de deberes le debiera corresponder a la policía y a las fuerzas armadas pero en este caso lo está abriendo a la posibilidad de que cualquier ciudadano lo pueda hacer y la protección de cualquier bien jurídico individual eso siempre ha sido así entonces la novela la novedad perdón es que habilita al uso de la fuerza letal en la 4 la respuesta correcta vendría a ser la muy bien nos vamos ahora a la pregunta",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 1794.8,
+        "end": 2436.52
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "5": {
+      "keySlide": 49,
+      "transcript": "letal en la 4 la respuesta correcta vendría a ser la muy bien nos vamos ahora a la pregunta 5. En las 5 nos hablan de algo que pide el valotario, que es la capacidad de culpabilidad. Esta capacidad de culpabilidad, dos flores, la he visto desarrollada en algunas casaciones, especialmente por el tema de la responsabilidad restringida y en algunos otros casos por la presentación de anomalías psíquicas o minoría de edad. La capacidad de culpabilidad tiene que ver justamente con la culpabilidad y esto conlleva el observar los siguientes parámetros que cuando uno hace un juicio de culpabilidad juicio de reproche penal que es algo que se hace normalmente cuando se desarrolla la actividad probatoria en juicio recién hacemos este juicio de culpabilidad nosotros lo que buscamos ver si el sujeto puede responder penalmente y el sujeto para responder penalmente debe haber desarrollado un comportamiento ese comportamiento debe ser típico ese el comportamiento debe ser antijurídico para poder llegar a hacer el juicio de si es culpable o no es culpable, si debe o no recibir el reproche penal y en este juicio de culpabilidad nos centramos en la persona, ya no nos centramos en su comportamiento en función al tipo penal, sino nos centramos en las características de la persona, principalmente en dos aspectos que tienen que ver con la capacidad de culpabilidad, el aspecto intelectual y el aspecto un sujeto será intelectualmente capaz de ser culpable o será volitivamente capaz de ser culpable intelectualmente si tenía capacidad de comprender el carácter legal y social de su acción. Es decir, este señor tiene capacidad para entender, comprender en el sentido de darse cuenta y ser consciente de que la conducta que va a desarrollar está permitida o no está permitida por la norma vigente en el ámbito en el que se desenvuelve. Pues bien, esta capacidad intelectual podría ir divorciada o podría, digamos, no considerarse si es que, por ejemplo, tenemos a alguien con síndrome de Down, que aún cuando tenga una edad cronológica no tenga la capacidad intelectual, o si es que tenemos una persona que tiene una anomalía psíquica grave que le impide una cabal comprensión o incluso un menor de edad. Y el aspecto volitivo que tiene que ver con la capacidad de autodeterminarse, es decir, en base a la comprensión que el sujeto tenga capacidad de tomar decisiones, de poder elegir entre el bien y el mal, pues esa capacidad, a pesar de que la persona puede entender bien las cosas, esa capacidad de decidir puede verse afectada, por ejemplo, si es que estamos ante una situación de miedo insuperable, donde la persona, a pesar de su comprensión, no puede actuar de otro modo, el miedo que le provoca lo que está sucediendo o el hecho de que la persona sea capaz de entender la ilicitud de su acto pero está bajo un estado de necesidad exculpante donde lógicamente por preservar su vida o preservar su libertad sacrifica la vida o la libertad de otra persona. La capacidad de culpabilidad tanto este aspecto intelectual como el aspecto volitivo se va a evaluar en la determinación de la pena concreta si es que no llegan a ser elementos perfectos qué quiere decir si la persona no tiene ninguna capacidad de comprender por qué es menor de edad porque tiene una anomalía psíquica se le excluye la culpabilidad y queda libre pero si el sujeto tiene una capacidad de culpabilidad limitada o relativa por ejemplo está entre los 18 o 21 años responsabilidad restringida o está bajo una anomalía que no es grave, entonces, funcionará como una causa de disminución de la pena bien, pero no es debajo de la pena concreta, de acuerdo al Acuerdo Plenario 1-20-23, las causas de exculpación imperfectas que están en el artículo 20, remitiéndonos al artículo 21, y algunas que están en otros artículos como el 22 o el 15, podrán permitir una reducción de un tercio por tercio por debajo del mínimo y del máximo. debajo de la pena. Bien, entonces la responsabilidad restringida tiene que ver con esta capacidad de culpabilidad. ¿Por qué ha ingresado con mucha fuerza este tema de la capacidad de culpabilidad? Por las restricciones que en su momento coloca el legislador penal en el artículo 22 del Código Penal para señalar que las personas entre 18 a 21 años no se le pueda reducir la pena, no se le pueda disminuir la pena si es que cometieron determinados delitos. Entonces, la Corte Suprema dice, y lo ha dicho ya en varias casaciones e incluso en un acuerdo plenario del año 2016, dice, un momento, pero la responsabilidad restringida tiene que ver con la capacidad de culpabilidad, que claro, si es una persona entre 18 a 21 años, si bien tiene capacidad de culpabilidad, ésta puede ser de algún modo afectada, restringida por su inmadurez, por su inmadurez psicológica, biológica, lo que debe tomarse en cuenta para disminuir la pena. Y esto determina que la Corte Suprema diga, pero estas restricciones que se imponen al artículo 22 no tienen nada que ver con la capacidad de culpabilidad sino más bien con la gravedad de los delitos. Por tanto están generando un trato diferente con una justificación que no es objetiva y entonces es discriminatoria y ejerce control difuso sobre las restricciones de este artículo 22 y hoy día se puede aplicar la responsabilidad restringida como una causa de disminución de la punibilidad en cualquier delito justamente por la inaplicación de estas restricciones previstas en el artículo En base a ello nos vamos a ver qué afirmación es incorrecta. la capacidad de culpabilidad es el primer elemento sobre el que descansa la culpabilidad. Así es, para poder hacer un juicio de culpabilidad lo primero que tengo que ver es si el sujeto tiene capacidad para ser culpable. Eso es verdadero. La capacidad penal conecta con la edad, eso es cierto, y requiere de un proceso biológico de maduración manifestado por el transcurso de ésta. Así es, cuanto más edad, más capacidad penal o más capacidad de culpabilidad. Eso es verdadero y tiene que ver con la maduración. Desde las etapas, desde las etapas de la capacidad de culpabilidad por razón de la edad, se entiende que un joven mayor de 18 y menor de 21 tiene capacidad de comprensión y específicamente autocontrol o de autocontrolarse relativamente disminuida. Así es, los menores de 18, los, perdón, las personas de 18 a 21 años tienen capacidad de culpabilidad pero está disminuida. De ahí que funcione como una causa de disminución de la punibilidad. La C es verdadera. El legislador no presume sino que determina la capacidad de entender y querer de un mayor de 18 años. Al contrario, doctores, en materia penal la capacidad de culpabilidad a partir de los 18 años se sustenta en una presunción jure de jure del legislador que dice bueno yo no puedo demostrar que una persona con mayoría con mayoría de 18 años que tiene más de 18 años es capaz de ser culpable no lo puedo demostrar con certeza pero sí puedo presumir que así es porque por el desarrollo de la de las personas por el desarrollo social se tiene un margen etario en donde se puede considerar que ya la persona ha logrado su madurez o está en camino de lograr una mayor madurez y entonces como no hay prueba contundente de ello, el legislador lo asume como una presunción. Es una de las pocas, por no decir la única, presunción jure de jure que hay en nuestro Código Penal, que es que todo mayor de 18 años se presume capaz de responder penalmente. Por lo tanto, la D sería la incorrecta. En la cinco, la D sería la respuesta incorrecta. Muy bien, vámonos ahora a la pregunta número seis.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2435.84,
+        "end": 2944.8
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "6": {
+      "keySlide": 49,
+      "transcript": "En la pregunta número seis nos habla de Hidilberto y Héctor. A Hidilberto y Héctor se les atribuye que el 21 de abril a las 20 horas, cuando Rodrigo se encontraba transitando por una calle del centro poblado, lo intervinieron, Rodrigo se encontraba transitando, es intervenido por estas dos personas, que lo conducen, contra su voluntad, al centro de la Ronda Campesina, donde estuvo encerrado todo el día y después fue liberado obligándolo a firmar un acta. Se atribuye los delitos de secuestro y coacción. Bueno, pues los delitos de secuestro y coacción son delitos que están relacionados, dado de que el delito de secuestro, dentro de su descripción típica, señala el que obliga o el que coacta o induce y entonces el coactar es parte de la descripción típica del secuestro y la coacción que es justamente obligar a alguien a hacer algo que no quiere, que sería pues el hecho de conducirlo a otro lugar y hacerlo firmar un acta. Esta relación entre el secuestro y la coacción básicamente se debiera tratar como el secuestro y la coacción implicarían básicamente un concurso aparente de leyes penales. Bien, un concurso aparente de leyes penales, pero lo explicamos. ¿Cuándo estamos ante un concurso aparente de leyes penales? Cuando un hecho esté incluido en varios tipos penales. Este hecho de obligar a alguien a hacer algo está dentro de la coacción como la fórmula principal y está dentro del robo, perdón, del secuestro como un medio comisivo. Uno puede obligar a alguien y este puede ser el medio para lograr, por ejemplo, privarla de la libertad. Entonces vemos que cuando hay un concurso aparente se trata de un hecho que está incluido en varios tipos penales. Este concurso o esta presencia de varios tipos penales es aparente porque finalmente deberá quedarse una de estas figuras. En realidad la doctrina que estudia los concursos ha llegado a la conclusión que cuando estamos ante un concurso aparente estamos ante una forma de antinomia, puesto que tenemos un mismo objeto, que es el hecho, que está regulado en distintos tipos, con consecuencias distintas. Pues bien, ¿cómo resolvemos este problema? Este problema lo resolvemos a través de ciertos principios que nos otorga el derecho penal y que permitirían resolver. podemos aplicar el principio de especialidad. ¿Cuándo aplicamos el principio de especialidad? Cuando entre un tipo y el otro existe una relación género-especie. Bueno, es matar a otra pero, el tipo penal de homicidio, pero si se trata de un recién nacido, es un infanticidio, la relación entre el homicidio y el infanticidio es que uno es el género y el otro es la especie, prevalece la especie sobre el género, a eso se llama principio de especialidad. Principio de absorción o de consumción, qué pasa porque un tipo penal sea más abarcativo, sea más gravoso que el otro, pues el secuestro es un tipo penal mucho más complejo que la coacción, el secuestro secuestro es un tipo penal más gravoso que se sirve de la coacción como medio. En este caso tendríamos que aplicar en el concurso aparente entre secuestro y coacción el principio de absorción o consumción que permite que un tipo penal absorba a otro. El principio de subsidiariedad que implica que entre un tipo penal y otro exista una relación de tipo principal y tipo residual o tipo subsidiario, entendido el tipo principal como un tipo grave, un tipo complejo, pero que de no darse en ese nivel de complejidad tiene detrás de él un tipo penal mucho más sencillo, menos exigente, que es el tipo subsidiario. El principio de subsidiariedad indica que si el tipo principal se dio y el subsidiario también, pues el tipo principal absorbe. Ahí aplicamos la absorción. Pero al revés, si es que el tipo principal no se logra configurar por lo menos debiera darse el tipo subsidiario bueno no se logra configurar la falsedad documental pero si se ha logrado configurar el tipo de falsedad genérica esa es la fórmula subsidiaria subsidiaria o no se ha logrado establecer la violación sexual pero si el tocamiento indebido esa es la fórmula subsidiaria y el principio de favorabilidad que se presenta que cuando no es posible excluir un tipo general por uno específico, porque ambos son generales ambos son específicos, no puedo absorber porque un tipo penal es igualmente importante que el otro, o no hay esta relación de principal subsidiario, pues tendremos que terminar aplicando la favorabilidad, es decir, aquella figura que sea más beneficiosa para el imputado. A eso se refería a la pregunta anterior al preguntarnos por la relación entre el secuestro y la coacción y efectivamente cuando nosotros vemos el secuestro en su fórmula prevista en el artículo 152 del Código Penal pues vemos que dentro de su descripción está la posibilidad de obligar o constreñir a la persona lo que definitivamente constituiría una coacción que es absorbida por la fórmula principal entonces se trata de un concurso aparente de leyes que se resuelve con el principio de absorción o el principio de consunción. En las seis entonces la respuesta correcta es la A. Muy bien, terminamos con Derecho Penal General, ahora nos vamos a Derecho Penal Especial. Vamos a ver algunas preguntas del Derecho Penal Especial y nos dice ¿qué elementos permiten calificar un delito como lesa humanidad? Pues los elementos que permiten calificar un delito como lesa humanidad no están en nuestro Código Penal. Nuestro Código Penal no tiene en la parte general ninguna referencia a criterios o características que debiera presentar los delitos de lesa humanidad. No hay. Y si vamos al delito, al capítulo de delitos contra la humanidad, difiere el nombre, no se hace referencia a delitos de lesa humanidad, sino delitos contra la humanidad, y es que lo que tenemos en nuestro código en realidad lo que son es o son delitos contra los delitos derechos humanos, pero que no llegan a tener la categoría de lesa humanidad. Y es que nuestro Código Penal no regula en ninguna parte las características o elementos que debe tener un delito para ser catalogado como lesa humanidad. La fuente de estos aspectos esenciales que determinan el carácter de lesa humanidad se encuentra en los tratados internacionales, particularmente regulado, porque además es el sujeto, en el Estatuto de Roma. El Estatuto de Roma que el Perú ratificó en el año 2001 es el instrumento que tipifica los llamados crímenes de guerra y los delitos de lesa humanidad y cuando hace referencia a una serie de delitos de lesa humanidad que son homicidios, lesiones, mutilaciones, esterilizaciones forzadas, secuestro, desaparecidos, tortura, bueno básicamente todos ellos adquieren el carácter de los delitos de Si es que responden a tres características fundamentales. Que sea un ataque a la población civil, en el sentido que quien comete este tipo de actos son autoridades, agentes estatales, respecto a los ciudadanos o civiles, que muestren los comportamientos de desprecio a la humanidad, son actos pues execrables, de violaciones, de ejecuciones, de desaparecidos, de tortura, pero lo más importante, que esto se dé en el contexto generalizado de la humanidad. En un contexto generalizado y sistemático. ¿Qué quiere decir generalizado? Que pues esta afectación sea masiva, que no solamente algunas personas hayan salido perjudicadas de modo aislado, sino que sea una práctica que afecte a muchas personas y además sistemático en tanto que responda a una planificación o a una estrategia que normal y regularmente proviene del propio Estado. Poco recordar cuando se discutía si los actos que se habían desarrollado en la década de los 90 eran actos de lesa humanidad, pues de algún modo sí, puesto que no se trataba de una o dos víctimas, sino de una afectación de muchas personas en todo el territorio nacional, pero además provenía la actividad del propio Estado, en donde incluso se había generado un grupo paramilitar como el Grupo Colina. Pues bien, a eso se refiere la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 2944.2,
+        "end": 3496.72
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "7": {
+      "keySlide": 49,
+      "transcript": "pregunta número 7. Los elementos que permiten calificar un delito como lesa humanidad derivan de, la Convención de Palermo no, la Convención de Palermo es sobre criminalidad transnacional, la Convención de Viena no, la de Viena del año 88 es sobre tráfico de estupefacientes, la Convención Americana de Derechos Humanos no tipifica delitos, es el Estatuto de Roma la fuente que permite establecer las características que debe reunir un delito de lesa humanidad. Entonces, en la siete, la respuesta correcta es la de. No vamos a la 8.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3495.96,
+        "end": 3532.89
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "8": {
+      "keySlide": 49,
+      "transcript": "No vamos a la 8. No vamos a la 8. Dice, establezca qué afirmación no corresponde teniendo en cuenta el Acuerdo Plenario 8-2019. El Acuerdo Plenario 8-2019, que luego va a inspirar una ley que está siendo cuestionada, es básicamente un acuerdo plenario que busca distinguir o que busca diferenciar entre la figura de organización criminal, artículo 317 del Código Penal, y la figura de la banda criminal, artículo 317 del Código Penal. El acuerdo plenario se establece a efectos de que pueda, digamos, diferenciarse ambas figuras adicionalmente de la codelincuencia, adicionalmente de la codelincuencia y evitar, digamos, que se confundan las fórmulas de concurso de varios sujetos con la organización criminal y con la banda criminal. Pues bien, en base a este acuerdo plenario, establecemos el siguiente cuadro. La organización criminal está en el artículo 317 y su configuración inicialmente fue desarrollada por la Ley 30.077, la ley que creó la especialidad de crimen organizado en nuestro país y que recogió desde la Convención de Palermo las condiciones de que existiera una relativa organización organización que hubiera permanencia y además estabilidad. Condiciones que actualmente la nueva norma que modificó el artículo 317 también reconoce. Sin embargo, él dice que debe ser una organización compleja, señala adicionalmente que debe tener un aparato operativo, que adicionalmente tiene que haber una correlación entre los roles de quienes participan de la organización, una coordinación, y hay elementos que hacen pues que esto que es, digamos, un pequeño aporte de la norma, a la norma penal de la convención, en este caso de Palermo, haya ido mejorando en el tiempo y hoy día se tengan que exigir mayores condiciones, cuestión que dicen algunos que favorece la impunidad, pero que desde el punto de vista de la legalidad penal está muy bien, puesto que hemos visto hace un momento la garantía de la ley penal cierta y exige, pues la ley penal cierta, que los comportamientos estén bien. Pues la banda criminal también es una estructura criminal, pero tiene menos complejidad que una organización. Mientras que la organización tiene una capacidad operativa, tiene complejidad organizacional, tendrá diversos estamentos, diversos roles, a su vez tiene un alcance mayor, tiene un financiamiento, la banda criminal tiene un proyecto criminal menos trascendente, normalmente desde el punto de vista de la organización. delitos contra el patrimonio, especialmente de despojo, ¿no? Hurtos, robos, por ahí estafas y punto. La organización criminal, además, tiene un proyecto criminal que requiere una continuidad operativa. El proyecto criminal, pues, va a requerir que se mantenga un comportamiento en el tiempo, mientras que la banda criminal adquiere, digamos, este comportamiento de modo rutinario, de sustraer ciertos accesorios de los vehículos, de tal vez estafar a través de las redes sociales, Pero, finalmente, uno es mucho más complejo y hay un proyecto criminal más grande respecto del otro. Por otro lado, las organizaciones criminales pueden ir más allá de un determinado territorio, pueden controlar determinado mercado, determinado territorio, pero además pueden ser transnacionales. Lo que se busca es tener un mercado ilegal, ¿no?, donde haya ciertas ganancias, cierto provecho económico. Mientras que la banda criminal tiene un alcance y número reducido. Normalmente es en el ámbito local, dos o tres personas, mientras que es un mercado también al que alcanza muy, muy pequeño. Las organizaciones criminales diversifican sus actividades, en algunos casos se especializan, mientras que en el caso de las bandas criminales no logran reunir todos los elementos de la organización, no necesariamente hay una diversificación, más bien hay una especialización, y esto hace que al no reunir los elementos de la organización, la organización se convierta en la fórmula principal y la banda criminal en la fórmula subsidiaria o residual. Muy bien, en base a lo señalado contestamos cuál no corresponde. Dice establezca la afirmación que no corresponde teniendo en cuenta este acuerdo plenario. La banda criminal no es una estructura criminal aunque aunque se quiera considerar de menor complejidad que la organización. Aparentemente está el incorrecta porque la banda criminal si es una estructura criminal lo que pasa que es una estructura criminal más sencilla más coyuntural más digamos de corto plazo pero finalmente es una estructura criminal entonces parece que la A no corresponde pero por si acaso leemos la B leemos la B y Luis Calderón me acaba de mandar doctores sus resultados dentro de un momento los vamos a ver para ver cómo les ha ido en este simulacro bueno la banda criminal tiene una constitución básica normalmente jefe y subordinados su modo de accionar carece de complejidad operativa y funcional si es muy pequeño muy muy digamos empírico sin mayores complejidades eso es verdadero la banda criminal está dedicada a delitos comunes de despojo no es como una organización criminal que es más productiva lógicamente la banda se dedica a robos huertos estafas mientras que las organizaciones se dedican pues al tráfico al sicariato al tráfico a la trata de personas al tráfico de migrantes ahora la organización criminal tiene una estructura compleja con un plan criminal de un alcance que puede superar los límites del territorio estatal justamente la convención de palermo que es la que desarrolla la criminalidad organizada dice que es transnacional puesto que es desde el nuevo milenio que se da esta esta convención se advierte de la posibilidad de que estas empresas de crimen vayan mucho más allá del territorio nacional por eso se habla de una criminalidad transnacional tal es así que en estas últimas semanas cuando se ha modificado el delito de extorsión se ha incluido como agravante en el último párrafo de la extorsión el que se cometa los actos de extorsión con en forma de los préstamos extorsivos o el gota a gota y tiene como agravante el hecho de que se utilice o, perdón, tenga un alcance transnacional, ¿no? Haya participación de diversos elementos de otros estados o que alcance a otros territorios. Pues bien, la incorrecta o la que no corresponde en la 8 vendría a ser la A, ¿bien? Ahora nos vamos a la 9. Señale, dice que afirmación es incorrecta. En la 9 nos hacen referencia a las personas jurídicas. En ese sentido, hay que ver que cuando hablamos de las personas jurídicas existen dos posibilidades. ¿Cuáles son estas posibilidades? La responsabilidad del representante de la persona jurídica, que el representante responda a artículo 24 del Código Penal, que acoge lo que se llama la teoría del actuar en lugar de otro. Y dos, que la persona jurídica sea incluida en el proceso penal para recibir consecuencias penales porque su actividad misma ha favorecido, ha facilitado, ha ocultado actividades criminales. Entonces, eso está de acuerdo al artículo 105 del Código Penal y la Ley de Responsabilidad Administrativa de Personas Jurídicas. Pues bien, estas son las dos posibilidades que tenemos en el régimen jurídico vigente para trabajar con el tema de personas jurídicas que están relacionadas a algún delito. Cuando decimos que las personas jurídicas deben responder penalmente, hay una problemática que se plantea a partir de los tratados internacionales. Lo decía Palermo, pero también lo ratifica la Convención de Naciones Unidas contra la Corrupción, conocida como Convención de Mérida. Pues en Mérida, en el artículo 26, se dice que los Estados parte, que el Estado peruano es Estado parte de la Convención de Mérida, dice que los Estados parte adoptarán las medidas en consonancia con sus principios jurídicos a fin de establecer la responsabilidad de personas jurídicas que, de alguna manera, participen en delitos que están tipificados en la Convención de Mérida, que básicamente sería el cohecho transnacional, activo, pasivo, y bueno, lavado de activos y esto va a ir engrosándose con otros delitos, sumando lo que dice la Convención de Palermo que tiene una fórmula semejante. Pues bien, dice que se establecerá en consonancia con los principios jurídicos, pues en sujeción a los principios de cada estado parte, la responsabilidad de las personas jurídicas podrá ser penal, civil o administrativa. Dicha responsabilidad existirá sin perjuicio de la responsabilidad penal que incumbe a las personas naturales que hayan cometido el delito. En esta norma del artículo 26 de la Convención de Mérida, que se repite en la Convención de Palermo, tiene que ver con las personas jurídicas que son usadas para facilitar, para promover o para hacer medio o ocultar actividades criminales. Esto quiere decir que están no en la primera situación del artículo 24, sino dentro de lo que sería el artículo 105 del Código Penal cuando una persona jurídica es usada para favorecer ocultar actividades ilícitas. A eso se referiría la Convención de Mérida y también la Convención de Palermo y dice que hay que ir acorde con los principios jurídicos y el principio jurídico que tenemos en nuestro sistema sobre las personas jurídicas es que ellas no potes delinquieren, es decir, que las personas jurídicas no tienen capacidad para delinquir. En virtud de ello no puede haber responsabilidad penal de la persona jurídica puede haber responsabilidad civil y puede haber responsabilidad administrativa es de ahí que se explica que la ley 30 mil 424 que fuera modificada por el decreto legislativo 1352 se llama ley de responsabilidad administrativa de personas jurídicas refiriendo a que aquellas personas jurídicas que han tenido relación o vinculación con actos criminales Siendo medios, siendo, ocultando, siendo quienes favorecen o facilitan estas actividades. Pues bien, en esa línea, el artículo 27 del Código Penal prevé la responsabilidad del representante de la persona jurídica que actúa a nombre de la persona jurídica, por eso se habla de la teoría del actuar en lugar de otro, es una teoría alemana donde se establece una equivalencia entre una persona natural y una persona jurídica y se dice quien genera el delito es quien toma la decisión criminal pues la decisión criminal en una persona jurídica la va a asumir o la tiene su representante en relación a conductas donde el obligado, quien debía cumplir con cierto deber, era la persona jurídica. Declarar sus tributos, declarar las importaciones y no cumple esta persona jurídica con esos deberes. Pues esta actividad de no cumplir con declarar o con ocultar información recae en la persona jurídica pero no en su representante y a pesar de eso el representante deberá responder penalmente. Bien, a eso se llama teoría del actuar en lugar de otro y corresponde a estas actividades que son propias de la persona jurídica, pero que finalmente se van a tener que trasladar al representante, como son, por ejemplo, la contaminación ambiental, si es que se infringió algún deber, por ejemplo, de acabar con los pasivos ambientales o de defraudación tributaria, si es que la empresa no pagó sus tributos utilizando documentación fraudulenta O, de repente, un delito de contrabando, si es que esta empresa pasó mercadería que importaba de manera clandestina, sin el control aduanero, pues básicamente son actividades propias de la persona jurídica que se configuran en delito y donde, a pesar de que el representante no tiene el deber, sino la persona jurídica, el representante, por esta teoría, termina respondiendo personalmente. Pues bien, a eso se refiere la pregunta número 9.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 3532.18,
+        "end": 4316.81
+      },
+      "conflict": {
+        "key": [
+          "D",
+          "A"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "9": {
+      "keySlide": 49,
+      "transcript": "Pues bien, a eso se refiere la pregunta número 9. Dice cuál es incorrecta. Ser representante legal de una persona jurídica en sí mismo y sin ninguna otra consideración convierte a quien ostenta tal cargo como responsable penal. No, doctores, está proscrita en la responsabilidad objetiva. Acuérdense del título preliminar de nuestro Código Penal. Dice claramente que no se permite la responsabilidad objetiva, que pasa simplemente por castigar por los resultados o castigar porque simplemente se tiene cierta condición. Para que se pueda castigar a alguien tiene que estar dentro del marco de una conducta dolosa, culposa. Adicionalmente, cuando hablamos de un representante, hay que ver que esté dentro del marco de sus competencias. Por lo tanto, la A es aparentemente la incorrecta. Pero vamos a la B. El artículo del Código Penal regula el actuar en lugar de otro que es propio de delitos especiales. Efectivamente, son delitos donde se infringen deberes, no de delitos comunes, ni de o de dominio. Eso es verdadero. Para la aplicación del artículo 27 del Código Penal, la noción de competencia es esencial, siendo el círculo de deberes concretamente asumido por el sujeto el que determina o no la existencia de la responsabilidad, pues hay que ver si el representante tenía ciertos deberes y obligaciones y era competente para determinados controles para efectos de poder sumarle la responsabilidad. responsabilidad. Y es posible que el directivo o gerente se le pueda hacer responsable de los delitos de sus subordinados, sí, si es que no evitó pudiendo hacerlo, si es que tenía la posición de garante. Efectivamente, a veces el directivo o el gerente tiene un deber de supervisión, tiene un deber de control y no evita que sus subordinados o supervisados ejecuten los comportamientos, pues le va a ser atribuible por omisión impropia, dado que va a tener en base a sus competencias la posición de garante. Por lo tanto en la 9 la incorrecta sería la A. Muy bien.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4316.57,
+        "end": 4441.42
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "10": {
+      "keySlide": 49,
+      "transcript": "Vamos a la 10. En la 10 dice la Fiscalía atribuye a Isabel, la Fiscalía atribuye a Isabel el delito de minería ilegal. El delito de minería ilegal se encuentra dentro de los delitos ambientales. En los delitos ambientales tenemos los delitos de contaminación, tenemos los delitos contra los recursos naturales, fauna, flora y tenemos aquellos recursos, aquellos delitos administrativos que tienen que ver con no tener autorizaciones, con hacer cambios de uso de tierras y cuestiones que denotan la infracción de normas administrativas, pero no van más allá en resultados, por ejemplo, dañosos al ambiente o resultados que afecten los recursos naturales. Dice que la Fiscalía atribuye a Isabel el delito de minería ilegal, que está dentro del marco de los delitos de contaminación, puesto que, sabiendo que debía contar con una autorización de la entidad competente para dedicarse a la extracción de minerales no dedicarse a la extracción de minerales no metálicos, realizó la mencionada actividad en diversos momentos, habiendo afectado la composición natural del lugar, produjo el desvío del cauce del río, bien, como indiscriminadamente lavan las piedras, incrementó la turbidez del agua y la pérdida de oxígeno, lo que provocó el daño a la vida de ese ecosistema.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4442.95,
+        "end": 4526
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "11": {
+      "keySlide": 49,
+      "transcript": "Muy bien, entonces, dice, considerando el caso anterior, señale que enunciado es incorrecto, la 6, la 11 está relacionada con el caso y la 10 también que nos dice, estos hechos se califican como, bueno, le dice el fiscal atribuido, minería ilegal. Pero habría que ver si eso no es minería ilegal. Hay que tener mucho cuidado contaminación, no entra destrucción de flora y fauna o formación de forcosas, porque estamos dentro del marco de una actividad de extracción no autorizada, ya de por sí ahí es informal, y cuando causa el daño al ambiente, pues lógicamente estamos ante la minería ilegal. Para lo cual vamos a el cuadro donde nos dice que justamente este comportamiento no estaba descrito en el tipo penal. Esto se da con la caída en su momento de la bolsa de valores, cae el dólar, y la moneda de cambio, digamos, o el instrumento de cambio importante es el oro, y sube el valor del oro, hoy día también en estos tiempos está en subida el valor del oro, y con ello, pues, el hambre de buscar el oro, y nuestro país tiene en diversos lugares, pues, vetas de oro, lo que determina desde el año 2010, que es que se acrecenta este fenómeno, pues, la presencia de una actividad minera, sin condiciones legales, pero que a su vez está causando enormes daños al medioambiente, razón por la cual se dan una serie de normas dentro de las que se incorpora la minería ilegal. Ha subido modificaciones en el tiempo, es más, ha habido mano blanda, mano dura, nuevamente mano blanda en el tema de la minería ilegal, que involucra a cualquier persona. Y si se trata de una empresa, y el representante, bajo la teoría de la actualidad, lugar de otro. Quien es afectado es en la sociedad, en tanto que se afecta el ambiente. Hay un interés difuso, en realidad es el bien de todos, de uno y de todos, el medio ambiente sano y equilibrado y básicamente la conducta que castiga es comisiva, en tanto que el acto minero comprende diversas actividades, explotar, explorar, extraer, transportar y el objeto del delito son minerales metálicos como no metálicos. Bien, sin contar con la autorización, no hay, digamos, de parte de la administración una autorización que permita que esta actividad se desarrolle bajo ciertas condiciones. La persona está fuera del proceso de formalización porque hay una normativa que permite voluntariamente a las personas someterse a la formalización y todo esto tiene que ser complementado por normativa que no es penal, sino minera, lo que permite sostener que la minería ilegal En este tipo penal es una norma en blanco propia porque nos remite a normas, digamos, básicamente reglamentarias, sub, infra, perdón, infralegales, pero tiene que haber causado un daño o peligro potencial. Es ahí donde centra su atención la Corte Suprema y dice que eso hace la diferencia entre la minería irregular o minería informal con la minería ilegal, puesto que la minería informal simplemente lo que se va a encontrar es una falta de autoridad. autorización, falta de los requisitos, que finalmente se puede formalizar y se acabó el problema. En cambio, en la minería ilegal o hay un daño o hay un peligro potencial de causar daño al ambiente. Se castiga tanto la modalidad dolosa como también la modalidad culposa, prevé ambas modalidades, y se castigan actos preparatorios a la minería como el financiamiento, como el obstaculizar las actividades de control y fiscalización de las actividades mineras, el tráfico de insumos o maquinaria, todo ello para fines de minería ilegal. Pues en base a lo señalado se logra ratificar que estaríamos sí ante un caso de minería ilegal, a pesar de que estamos hablando de minerales no metálicos. Y luego dice la ONCE, en el caso anterior señale que enunciado es incorrecto. Y vemos, dice, el objeto de protección del delito de minería ilegal es precisamente el objeto de protección es precisamente la protección del medio ambiente equilibrado y adecuado, sí, básicamente lo que se protege es el medio ambiente equilibrado y adecuado. Lo que determina el carácter delictivo de la conducta imputada es la potencialidad de causar, de causación o el daño efectivo del acto minero en el ambiente de sus componentes o la calidad o salud ambiental, sí, finalmente en este delito lo que importa es que realmente haya un daño o haya un potencial daño que se pueda causar al medio ambiente. La realización de un acto minero sólo comprende la extracción y la explotación del recurso minero o metálico, bueno, la realización del acto minero no sólo comprende la extracción y la explotación, también comprende la exploración, también comprende el transporte, entonces no está todo, parece que la C es la incorrecta. Y las D dice se debe considerar que es un tipo penal en blanco, sí, porque hay que recurrir a normas extrapenales que nos permitan ver las autorizaciones, el tipo de minerales, bien, pues para verificar su configuración requiere normas administrativas y requiere además el daño potencial o efectivo al medio ambiente. Así es, entonces la incorrecta vendría a ser la C.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4526,
+        "end": 4892.79
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "12": {
+      "keySlide": 49,
+      "transcript": "Muy bien, nos vamos ahora a la pregunta 12. Entramos al delito de peculado propio. Bien, el delito de peculado propio es un delito contra la administración pública es un delito que tiene ciertas características peculiares que se desarrollaron en su momento en un acuerdo plenario 4-2005 pero que hasta la actualidad se mantiene que es lo que tenemos en el delito de peculado primero que es un delito pluriofensivo dice el acuerdo plenario que afecta no solamente el correcto desempeño funcional sino el patrimonio del estado el sujeto activo del peculado tiene que ser un funcionario servidor vinculado funcionalmente es decir aquel que esté a cargo de los caudales o efectos que tenga la recepción o haya tenido la recepción la custodia la administración de los caudales y efectos por el marco de sus competencias el objeto del delito son caudales o efectos del estado entiéndase caudales como dinero bienes muebles, inmuebles y efectos, entiéndase como títulos de valor, bonos, acciones, cheques. La conducta típica se centra en que el sujeto se apropie, actúe como dueño, disponga del bien o use, es decir, lo disfrute, lo utilice. Entiéndase que debe actuarse con dolo y el sujeto quiere obtener un provecho para sí o actúa con un provecho para sí o para un tercero en este comportamiento. Pues bien, a ello nos vamos en la pregunta número 12. No es, dice, no es, nos preguntan por lo que no es una condición para la configuración del tipo de peculado. ¿El sujeto activo debe ser un funcionario o servidor en actividad o en retiro? Bueno, señores, aquí podría haber un problema porque para efectos de que podamos atribuir una responsabilidad, el funcionario tiene que estar cumpliendo su labor. Si bien es cierto, podría ser un retirado que vuelve a trabajar, pero no es alguien que esté en retiro, o sea que no esté en actividad, necesariamente es alguien que debe estar cumpliendo sus funciones. La conducta del agente público importa la apropiación de los bienes públicos, que implica que disponga de ellos como si fuera parte de su patrimonio. Sí, la modalidad en la apropiación hace que el agente actúe como dueño y disponga de los bienes, eso es verdadero. El agente público debe tener la disponibilidad del bien dentro de la órbita funcional o bajo su custodia, por percepción, administración o custodia. Efectivamente la C es lo que llamamos el vínculo funcional, de que la gente tenga una competencia para administrar, para percibir, para custodiar y tenga el bien en su poder, aunque no físicamente está bajo su control. Eso es verdadero. Es uno de infracción de deber, si es un delito donde el funcionario quiebra sus deberes, se construye sobre la base de deberes que se imponen a determinadas personas por su vinculación a ciertos bienes jurídicos y tiene una obligación específica de mantener una situación social determinada, así es, tiene la obligación de custodia, de cuidado de estos bienes que derivan de un marco normativo que corresponde a su ROF, a su MOF, a su carta funcional, entonces no es en la 12 la A, bien, no es condición para el peculado. Luego tenemos en la 13 otra fórmula de supuestamente peculado, pero que, de algún modo, la Corte Suprema descartó en el Acuerdo Plenario 7-2019, refiriéndose a los viáticos. Sobre los viáticos se ha dado la discusión sobre si es peculado o no. Pues, después del Acuerdo Plenario 7-2019, la Corte Suprema ha dicho, bueno, sí, sería peculado si es que esta persona, descaradamente, se apropia de los viáticos, no hace la gestión para la cual le dieron los viáticos, Pero esto ha entrado un poco en el contradictorio con este acuerdo plenario, porque este acuerdo dice no puede ser peculado porque el viático no es propiamente un caudal público en estricto, porque este caudal está destinado a cubrir necesidades personales de alimentos, vivienda, en el tiempo que esta persona cumple su gestión y es en realidad una asignación. No es propiamente, dice la Suprema en este Acuerdo Plenario, un caudal o efecto, sino una asignación que le hace la Administración al trabajador porque va a tener que realizar una gestión. Y, de acuerdo a las normas, básicamente presupuestales, debe el funcionario servidor rendir cuenta, cuando termina la comisión, debe rendir cuenta de los gastos del viático. ¿Qué pasa si se cumplió o no con la comisión? si es que no cumplió con la comisión, si es que no cumplió con la comisión y el dinero no lo devolvió, podríamos hablar de un peculado, dice la Corte Suprema, ya en casaciones posteriores, pero aquí nos dicen no, si es que no cumplió con la gestión, se le va a sancionar administrativamente, si se cumplió y no rindió cuentas, también administrativamente, en el marco disciplinario, pero si no cumplió, no devolvió, hizo afirmaciones sobre el gasto, sobre el cumplimiento. Podríamos estar ante una falsedad o presentó documentación falsa, falsedad. Entonces, lejos de especulado podría ser una falsedad documental o una falsedad genérica, pero el especulado quedaría excluido cuando se trata de viáticos en este acuerdo plenario porque no le da estrictamente la naturaleza de caudal, sino de asignaciones para las gestiones que realiza el funcionario servidor. Sin embargo, debo de advertir que en esta línea ha habido casaciones posteriores en las que se ha dicho de que si es que no cumplió y se apropió no dio cuenta, pues en esa situación sí estaríamos ante una fórmula de peculado. Vemos el caso, es el número 13, y dice el imputado, como funcionario del Ministerio de Agricultura,",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 4892.06,
+        "end": 5268.98
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "13": {
+      "keySlide": 49,
+      "transcript": "es el número 13, y dice el imputado, como funcionario del Ministerio de Agricultura, recibió viáticos para viajar a la ciudad de Lima, donde permaneció varios días. Bien, efectuó las gestiones oficiales, realizó las gestiones oficiales, que afirmó que realizaría y dio cuenta de los gastos que no correspondían a la realidad. O sea, el problema está aquí, que cuando da cuenta de los gastos no corresponden a la verdad, no corresponden a la realidad. Entonces, este hecho de no dar cuenta de los gastos en función a la realidad y haber tergiversado alguna información, sería una falsedad genérica propiamente pero no el delito de peculado tampoco apropiación ilícita ni lista ni una infracción administrativa porque propiamente el cambiar la realidad modificarla al dar cuenta si supondría una falsedad genérica si dijera entregó documentos falsos sería una falsedad documental sea material o ideológica pero que más bien se hace referencia una especie de dar cuenta de declarar que ciertos gastos y que no serían gastos que se hayan dado realmente o que no se ajusten al costo o al monto que debiera haberse considerado. Entonces, en la 13 la respuesta correcta es la C.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5268.64,
+        "end": 5349.22
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "14": {
+      "keySlide": 49,
+      "transcript": "Vamos a la pregunta 14. Entramos a Derecho Procesal. Las restricciones a los derechos fundamentales para la búsqueda de elementos de convicción deben contenerse en la siguiente fuente normativa pues el derecho procesal también se rige por un principio de reserva legal justamente como en materia procesal penal mucho de los de las medidas o las acciones que se toman pueden significar la restricción de derechos como la prisión preventiva el impedimento de salida pues de acuerdo al mandato constitucional los derechos fundamentales solamente se pueden restringir por ley y como hoy día se asume un sentido formal y material de la ley puede ser la ley ordinaria la que emana del congreso como la ley por como la ley, por ejemplo, 32.130, que ha modificado las facultades del Ministerio Público y de la Policía para dirigir las investigaciones preliminares, es una ley, pero también podría ser una norma en sentido material, un decreto legislativo, como es el nuevo Código Procesal Penal, que es un decreto legislativo o incluso decretos, leyes o tratados internacionales. Pues bien, esas serían las fuentes normativas del derecho procesal penal que no difieren de las del derecho penal y tampoco de la ejecución penal, considerando justamente que estamos frente a situaciones donde hay restricción de derechos y lo ideal es que estén dentro del marco de la ley las restricciones, aunque ustedes verán que en el derecho de ejecución penal cambia por un ámbito por un reglamento, se agrega el reglamento, y es que por el principio de tipicidad o taxatividad, las infracciones dentro del ámbito penitenciario tendrán que estar debidamente descritas en el reglamento con sus correspondientes sanciones. Se utiliza un reglamento porque no es un ámbito general, no es para todo el país, sino es un ámbito institucional, por eso el reglamento pasa a ser la norma idónea, que sería, digamos, la excepción a la regla. Pues en vaya ello, en base a ello regresamos y decimos las restricciones a los derechos fundamentales para la búsqueda de elementos de convicción debe tener como fuente normativa la ley y normas con rango de ley, porque así lo diseñará la Constitución, además porque la ley es la norma que garantiza la generalidad, la publicidad y la intervención del legislador, que en este caso es el Congreso, Esa es la explicación de facultades cuando emite, por ejemplo, decretos legislativos. Entonces, en la pregunta anterior 14, la respuesta correcta era la B. Vamos a la siguiente. En un caso de desobediencia de medidas de protección, la defensa plantea una cuestión previa indicando que la resolución del juez de familia que impone esta medida no establece ningún apercibimiento de ser denunciado por incumplimiento. Correcto decir. Bueno, estamos ante una cuestión previa y vemos que los medios de defensa en materia penal son cuestiones previas y cuestiones prejudiciales, además de las excepciones. Pues la cuestión previa se presenta cuando falta un requisito de procedibilidad, que es un requisito que está previsto, debe estar legalmente previsto para algunos delitos, para evitar que se persigan comportamientos que podrían estar en otros ámbitos, de repente civil, laboral, administrativo y que para trascender y ser un tema penal debe cumplir con cierta condición o cierto requisito, pero que como les indico solamente opera para algunos delitos. Pues la cuestión previa supone que si no se encuentra este requisito de procedibilidad y ya se formalizó investigación preparatoria o ya estamos en etapa intermedia, se pueda plantear este medio de defensa en cualquiera de las dos. Si es que el fiscal lo detectó a nivel preliminar, el fiscal debiera haber suspendido provisionalmente la investigación hasta que se cumpla el requisito. Si es que no se cumplió y ya estamos en el proceso y se plantea la cuestión previa y si ésta se declara fundada, al no existir el requisito de procedibilidad pues se anula todo lo actuado como si nunca se hubiera presentado la denuncia, es decir, con la posibilidad de que se pueda volver a presentar cumpliendo el requisito que falta. Se diferencia de la cuestión prejudicial porque la cuestión prejudicial supone La presencia de un asunto no penal, un asunto administrativo, laboral, civil, del que depende para ver si existe delito o no. Se puede plantear sólo en investigación preparatoria si se declara fundada esta cuestión prejudicial suspende hasta que se resuelva lo penal o lo extra penal, perdón, y como se suspende hasta que se resuelva, también es una causa de suspensión de la prescripción de la acción. Mientras no se resuelva, no corre la prescripción lo que puede suponer un año, dos o varios años. Pues bien, en base a ello respondemos la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5350.21,
+        "end": 5659.28
+      },
+      "conflict": {
+        "key": [
+          "C",
+          "B"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "15": {
+      "keySlide": 49,
+      "transcript": "pregunta 15 que nos dice que en caso de donde se sostiene que hay una desobediencia a la medida de protección, la defensa plantea una cuestión preivindicando de que la resolución del juez de familia impone las medidas pero no ha hecho apercibimientos, por lo tanto, pues no correspondería estar en este proceso por desobediencia de medida de protección. Al respecto, es correcto decir que constituye un requisito de procedibilidad el cumplimiento el requerimiento de cumplimiento de la medida de protección con el apremio correspondiente no establece la ley ustedes busquen la ley de violencia la 30.364 tampoco el código penal ni el código procesal que haya que dar este apremio para denunciar por desobediencia a la medida de protección no es falso no puede continuarse con la persecución penal sin que se haya agotado los recursos extrapenales de ese modo el derecho penal es la última parte es el última ratio bueno pues efectivamente no se puede continuar con la persecución mientras no se terminen estos asuntos extrapenales bien efectivamente parece que esa es la correcta o nos están preguntando no por la incorrecta sino por la correcta y dice el aparecimiento es una condición esencial para que proceda la persecución a estos delitos. No, no está en la ley, no lo exige de ninguna manera la norma y el requisito o condición de procedibilidad debe estar positivizado, sólo así será exigible su cumplimiento para la instauración del proceso y no puede derivarse por interpretación o deducción. Así es, la Corte Suprema se ha pronunciado diciendo que los requisitos de procedibilidad tienen que estar en la ley y no pueden imponerse por mera deducción o mera interpretación. Por lo tanto, la correcta es no puede continuarse con la persecución sin que se hayan agotado los recursos extrapenales. De ese modo, el derecho penal es su última ratio. Acá hay una duda, doctores. ¿Por qué? Porque parece correcta... Uy, voy a borrar. A ver si puedo borrar esto. Sí, parece correcta esta Bueno, pareciera correcta la B, pero, doctores, no es propiamente correcta por lo siguiente, porque entiéndase que, dicen, no puede continuarse con la persecución penal sin que se haya agotado los recursos extrapenales. Ojo, no estamos hablando de la cuestión previa como un recurso extrapenal. Esta no sería la correcta. Ahí la marqué indebidamente. La correcta sería es que el requisito condición de procedibilidad debe ser positivizado y solamente será exigible si su cumplimiento, será exigible, perdón, su cumplimiento para la instauración del proceso, sólo así será exigible su cumplimiento para la instauración del proceso y no puede derivarse por interpretación o deducción. No es la B porque no es una cuestión previa, un recurso extra penal es equivocada la respuesta correcta en la 15 sería la de muy bien pasamos a la siguiente diapositiva",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5658.68,
+        "end": 5864.24
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "16": {
+      "keySlide": 49,
+      "transcript": "y dice que es un medio de defensa dilatorio es decir no anula no sobresee sino suspende dice suspende el proceso cuando es necesario determinar si un hecho es delictivo con lo resuelto en otra vía. Bueno, si yo necesito algo que está resolviéndose por resolver en otra vía para determinar si es delito o no, corresponde la definición a la cuestión prejudicial. Por lo tanto, la 16 la respuesta correcta sería la B. Muy bien, ahora nos vamos a la siguiente pregunta, la 17, que hace referencia a las diligencias preliminares donde el imputado reside hacer una confesión pues bien hay que ver que la confesión ha sido modificada por la ley 32 mil 130 y se ha establecido dentro del marco de esta ley algunas condiciones como que la confesión puede darse a nivel policial y si se diera a nivel policial tiene que estar el fiscal tiene que ser el abogado y tiene que ser registrado en un medio técnico audiovisual Pues bien, adicionalmente, la confesión puede darse durante cualquier etapa del proceso, en cualquier etapa de la investigación, incluso preliminar, de acuerdo a esta ley, bien, y en cualquier momento del proceso también. No está subordinado ni supeditado a que el Ministerio Público lo deba reconocer expresamente. La Corte Suprema ha dicho que quien valora si hay confesión o no válida es el juez y, porque es más, el juez el que va a considerar que se tome cuenta para la carga aprobatoria, satisfecha por parte del Ministerio Público y la convicción o certeza judicial, pero tiene que ser una declaración espontánea, libre, detallada, circunstanciada. Entiéndase que no depende del fiscal calificar si corresponde o no, únicamente que el juez va a tener que verificar que se den las condiciones que establece la ley, previstas en el artículo 160 que ha sido modificado, que pasa por la presencia del abogado, del fiscal, que sea libre, que sea espontánea, sin ningún mecanismo de coacción y que deba ser corroborada, no lo confesado debe ser corroborado, pues no libera de prueba el hecho de que exista una confesión. Además, esta persona debe declarar con espontaneidad, además ratificarse en lo que hubiera expresado previamente y no debe interpretarse la confesión la confesión debe ser de tal manera expresa e indubitable que se valore como se ha dicho sin interpretaciones o deducciones que no tiene por qué realizar ni el juez ni el fiscal sino tal como se señalaron al momento de dar la declaración me parece importante esta casación porque complementa lo que dice la norma y tiene una visión actual de lo que vendría a ser la confesión sincera. Nos vamos entonces a la",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 5864.24,
+        "end": 6050.54
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "17": {
+      "keySlide": 49,
+      "transcript": "pregunta 17 y dice en las diligencias preliminares el imputado decide realizar su confesión de modo que el efectivo policial que recibe el relato libre detallado y completo de lo sucedido de modo que el efectivo policial recibe el relato libre detallado completo de lo sucedido es incorrecto. Dependerá de la Fiscalía considerar esta declaración como una confesión, dada su calidad de director de investigación. Hemos visto que quien debe darle valor de confesión o no es el juez, no el fiscal. La confesión puede realizarse entre la policía y tendrá validez si estuvo presente el fiscal y la defensa, además de ser registrada en audio-video. Eso se ha incorporado ahora con esta Ley 32.130. Es verdadero. La policía está autorizada a tomar la declaración y la evaluación del valor de esta confesión dependerá del juez, eso es verdadero. Las diligencias preliminares con una confesión podrían conducir a un requerimiento de procedimiento inmediato, sí, no solamente es procedimiento inmediato por confesión, por, perdón, flagrancia, también es por confesión, cuando ésta es simple y pura, sin alegar causas de justificación o exculpación, y también cuando estamos frente a una evidencia probatoria lograda en diligencias preliminares. Por lo tanto, la A sería la incorrecta. No depende de la Fiscalía si se va a considerar o no la confesión sincera. Esta es una evaluación que realiza el juez cuando justamente valore todo el acervo probatorio y tendrá que cumplir con todas las condiciones de validez que exige la norma. Entonces, en la 17, la A era la respuesta a marcar.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6049.79,
+        "end": 6149
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "18": {
+      "keySlide": 49,
+      "transcript": "18. No es una característica del informe policial. Recordamos que el informe policial también ha sido modificado en cuanto a su contenido por esta Ley 32.130. Sabemos que ese es el resultado de las diligencias preliminares, ahora llamadas investigación que están conducidas jurídicamente por el Ministerio Público y estratégicamente operativamente por la Policía, a nivel operativo, perdón, por la Policía, dentro del plazo que el fiscal señale. Para eso se ha señalado o establecido una directiva de parte de la Fiscalía de la Nación a efectos de que la policía pueda tener un plazo para realizar estas investigaciones bajo responsabilidad funcional. Y este informe policial no tiene carácter vinculante para el fiscal, pero sí contiene calificación del delito y el grado de responsabilidad, además de contener conclusiones. Cuestión que se había dejado de lado con el nuevo Código Procesal Penal, pero que se ha vuelto a incluir con esta modificación de la Ley 32.130. Pues bien, regresamos, y no es característica del informe policial, que contiene actos de investigación preliminar, eso es verdadero. Que contiene la calificación de los hechos y los grados de responsabilidad, también es verdadero. Que se emiten conclusiones sobre lo investigado, es verdadero. Es vinculante para el fiscal, no es vinculante para el fiscal. La D sería la que no es característica en la 18.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6148.42,
+        "end": 6240.82
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    },
+    "19": {
+      "keySlide": 49,
+      "transcript": "diecinueve en la evaluación de la prisión preventiva sabemos que la prisión preventiva es una medida coercitiva de carácter personal es la más gravosa puesto que afecta la libertad de tránsito y se da bajo ciertos presupuestos materiales que son concurrentes la prognosis de pena superior de cinco años por la modificatoria del decreto legislativo 1585 el hecho de que exista una un fumus delicti comissi, una sospecha grave o una sospecha fuerte de que el sujeto está vinculado con los hechos y la presencia de debidamente sustentada de un peligro de fuga o un peligro de obstrucción. Pues bien, para efectos de que pueda dictarse una prisión preventiva se han desarrollado estándares que ha generado la Corte Suprema en el Acuerdo Plenario 1-2019 desarrollando este tema y dentro de ellos está que para poder atribuir una prisión preventiva los cargos tienen que ser concretos y bien definidos. La imputación no puede ser vaga para pedir una prisión preventiva. Esto lo ha señalado la Corte Suprema en esta casación 724-2015 Piura y lo ha ratificado en el Acuerdo Plenario 1-2019 señalando que justamente la imputación tiene que ver con el poder determinar si es una sospecha grave o reveladora o suficiente la que se requiere o la que se tiene para pedir la prisión preventiva. A su vez, en la sentencia plenaria 1-2017 sobre lavado de activos, en el acuerdo plenario 1-2019, y se ha seguido en esa línea, se requiere para poder dar una prisión preventiva una sospecha grave, obviamente, es decir, un nivel de conocimiento o un umbral sobre el tema aprobatorio que esté por encima de lo que se requiere para acusar y debajo de lo que se requiere para sentenciar, de modo tal que las prisiones preventivas no se estén dando a diestra y siniestra, sino que se dicen de modo excepcional justamente cuando se tiene un nivel de sospecha muy cercano a la certeza de la culpabilidad. La prognosis de la pena era superior de cuatro años se modificó a cinco años por el decreto legislativo 1585 en diciembre del año 2023 y para esa prognosis de pena hoy día tenemos que tener en cuenta la dosimetría judicial que establece el acuerdo plenario 1 dio en 2023 pues si por ejemplo hay un tema de tentativa podríamos reducir la mitad por debajo del mínimo y por debajo del máximo con un nuevo marco punitivo y un sistema de tercios de escala o el sistema escalonado podría que la pena no llegue a ser superior de cinco años además concurre el peligro de fuga que tiene que ver con el arraigo social y personal del sujeto en tanto tenga arraigo familiar arraigo domiciliario arraigo laboral esté vinculado el sujeto con los hechos bien y de este modo la posibilidad de fuga disminuya tiene que verse factores además como el comportamiento del sujeto en la investigación la gravedad de los hechos atribuidos y en el peligro de obstrucción tienen que verse con con comportamientos concretos en con cierta justificación suficiente que permitan ver si se ha manipulado o se ha tratado de obstruir digamos las investigaciones a través de la destrucción de evidencias la manipulación de evidencias identificando las fuentes de prueba que han sido destruidas manipuladas entiéndase también el que pueda existir una organización criminal pero la corte suprema se ha pronunciado en el sentido de que si es que hablamos de un peligro de fuga de obstrucción por la presencia de una organización criminal esta tendría que estar todavía activa tendría que estar todavía vigente pues bien el peligro de fuga y el peligro de obstrucción son dos presupuestos que deben analizarse y plantearse con fundamentos independientes no se mezclan el peligro de fuga tiene que ver con la posibilidad de que la persona rehúya y esto tiene que ver específicamente con los arraigos y sobre el arraigo domiciliario la corte suprema se ha pronunciado diciendo que el que la persona tenga varios domicilios no es suficiente para decir que carece de arraigo puesto que si éstos están plenamente identificados y se puede ubicar donde está la persona pues no tendría por qué haber ningún problema con el arraigo domiciliario en cuanto a la integración una organización criminal será peligro de fuga o será peligro de obstrucción siempre que la organización esté vigente si es que está desarticulada o ha desaparecido no tendrá ningún sentido utilizar ese argumento. Además que la obstrucción de la justicia debe significar un comportamiento consciente, doloso, de destruir, de modificar, de suprimir pruebas y no el ejercicio legítimo del derecho de defensa puede tomarse como obstrucción a la justicia. El nivel de sospecha para poder considerar un peligro de fuga o peligro de obstrucción tiene que ser a un nivel de sospecha suficiente. Bien, también en ese ámbito de estos presupuestos tienen que reunirse elementos como para sostener de modo suficiente que hay un peligro de fuga o hay un peligro de obstrucción. Y tenemos que hoy día es posible cesar la prisión preventiva, entiéndase que ya se dictó esta y es ante la variabilidad y alteridad de la situación jurídica del procesado, puede cambiar las condiciones que determinaron su prisión y cambiar por una comparecencia, sea simple o con restricciones, para lo cual habrá que tener en consideración no solamente el tiempo transcurrido, las características del imputado, el estado del proceso, sino que existan nuevos elementos que determinen que no se dan los presupuestos de la prisión o que no subsisten estos presupuestos para mantener la medida de prisión. El juez, después Cesar la prisión puede dictar otras medidas para garantizar que el sujeto esté en el proceso, bien, y no corresponde tener que evaluar los presupuestos con los que se dio. Esta evaluación tiene que ser actual al momento de periodo de la cesación porque si es que lo que examinamos es lo de antes, no corresponde una cesación, sino más bien un recurso de apelación. Pues, lo que ha hecho la modificatoria establecida con el decreto legislativo 1585 es establecer que el auto que se pronuncia por la cesación implica una apelación, si es que se apela, sin efecto suspensivo, es decir, no impide que la persona sea escarcelada. Distinta a la revisión de oficio, que están ahora compartiendo la misma normativa, que va a ser una medida judicial obligatoria, de acuerdo al decreto legislativo 1585, que cada seis meses se tiene que dar la revisión de oficio para lo cual debe citarse una audiencia virtual e inaplazable dentro de los tres días que venció el plazo de esos seis meses revisar si se mantienen los presupuestos materiales o existen nuevos elementos que desvirtúan estos presupuestos tiene que realizarse la audiencia con el fiscal y con la defensa o notificación del imputado el hecho de que se dé y se apele por parte del ministerio público impide que se escarcele Impide que se escarcele. Entonces, tenemos esas posibilidades hoy, la cesación de prisión preventiva y la revisión de oficio para efectos de la libertad de la persona. Vemos las preguntas, doctores. Y en la 19 dice, en la evaluación de la prisión preventiva, requerir en un caso de organización criminal, un aspecto relevante es evaluar el peligro de obstrucción a la justicia. Esta obstrucción a la justicia en un caso de organización criminal debe tomar en cuenta el número de elementos de convicción que vinculan al sujeto con los hechos. Para la obstrucción, el número de elementos de convicción no, los elementos de convicción que vinculan es para la sospecha grave, obviamente, pero no para la obstrucción de la justicia. El arraigo familiar, laboral, domiciliario no, ese es para el peligro de fuga. Observar si la organización está vigente o operativa o no. Claro que sí. Para la obstrucción. D, si es que se trata de una organización criminal, si es que está operativo o no, justamente por las posibilidades que tiene de apoyar esta organización, conductas referidas a manipular, destruir o amedrentar a las fuentes de prueba. La gravedad de los hechos tiene que ver con la prognosis de pena, ¿no? Entonces, en la 19, la respuesta correcta sería la C.",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6240.21,
+        "end": 6779.14
+      },
+      "crosscheck": {
+        "key": true,
+        "text": true,
+        "audio": true
+      }
+    },
+    "20": {
+      "keySlide": 49,
+      "transcript": "Y en la 20, no corresponde. En la 20 nos preguntan por la que no corresponde. ¿El peligro de obstaculización guarda relación con la buena fe procesal? Sí, porque se supone que la obstaculización significa realizar actos de destrucción, de amenaza, de manipulación, lo que va contra la buena fe. Está actuando indebidamente el procesado. Efectivamente, la A es verdadera. ¿Debe excluirse del peligro de obstaculización los actos legítimos de defensa? Sí, los actos de defensa no pueden ser considerados como obstrucción a la justicia. La B entonces es verdadera. Las cuestiones de competencia, la formulación de denuncia, la interposición de impugnaciones, la formulación de objeciones no pueden considerarse como actos de obstrucción, no, son prácticamente actos de defensa, sin más. Y la posibilidad de obstrucción de la justicia se puede juzgar en abstracto, dada la presencia general de la necesidad de asegurar al imputado el proceso, no. Tanto el peligro de fuga como el peligro de obstrucción tiene que evaluarse según las características del caso y teniendo en cuenta las que corresponden al comportamiento del sujeto, a si está vinculado o no una organización, si la organización está activa o no, de modo que el análisis siempre va a ser en concreto, por lo",
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 6779.14,
+        "end": 6854.68
+      },
+      "conflict": {
+        "key": [
+          "C",
+          "D"
+        ]
+      },
+      "crosscheck": {
+        "text": true,
+        "audio": true
+      }
+    }
+  },
+  "ranking": {
+    "entries": [
+      {
+        "place": 2,
+        "score": null,
+        "points": 15,
+        "name": "Esmeralda Aguirre",
+        "at": 6918.1
+      },
+      {
+        "place": 3,
+        "score": null,
+        "points": 14,
+        "name": "Flor Herrera",
+        "at": 6923.3
+      }
+    ],
+    "at": 6893.49,
+    "end": 6937.89,
+    "basis": "nota",
+    "max": 20,
+    "pointsPerCorrect": null,
+    "origin": "ia"
+  },
+  "duration": 8118.39275,
+  "assets": [
+    "audio",
+    "questionnaire",
+    "pdfSlides",
+    "markdown"
+  ],
+  "note": "Verificación cruzada: 6 claves, 20 textos y 20 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 8, 14, 20. Transcripción analizada: 1575 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 20 de 20. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.684 s, extracción 0.233 s, transcripción 0.042 s, análisis 1.762 s. Tramos de voz · 0 reutilizados de caché, 10 nuevos, 0 fallidos.",
+  "processing": {
+    "at": "2026-12-17T06:06:09.868Z",
+    "timings": {
+      "lectura": 0.684,
+      "extraccion": 0.233,
+      "transcripcion": 0.042,
+      "analisis": 1.762,
+      "total": 2.7
+    },
+    "segments": {
+      "provided": 0,
+      "stored": 0,
+      "reused": 0,
+      "fresh": 10,
+      "failed": 0,
+      "windows": 10,
+      "total": 1575,
+      "gaps": 1
+    },
+    "engine": "whisper-large-v3"
+  },
+  "history": []
+}
