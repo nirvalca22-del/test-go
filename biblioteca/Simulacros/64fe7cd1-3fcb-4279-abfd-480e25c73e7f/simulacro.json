@@ -1,6 +1,6 @@
 {
   "id": "64fe7cd1-3fcb-4279-abfd-480e25c73e7f",
-  "updated": "2026-12-17T03:40:13.972Z",
+  "updated": "2026-12-17T04:06:41.269Z",
   "created": "2026-12-16T16:48:22.672Z",
   "group": "diario",
   "meta": {
@@ -667,15 +667,15 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 0 claves, 1 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2213 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 3, 6, 7, 8, 9, 10, 12, 14, 18. Texto de clase por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 10 de 20. Tramos por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0 s, extracción 0.038 s, transcripción 0.018 s, análisis 481.686 s.",
+  "note": "Segunda revisión: completó 0 claves, 1 textos y 0 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 2213 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Claves por confirmar: 3, 6, 7, 8, 9, 10, 12, 14, 18. Texto de clase por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Extractos vinculados con la grabación: 10 de 20. Tramos por vincular: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Tiempos · lectura 0 s, extracción 0.03 s, transcripción 0.014 s, análisis 483.49 s.",
   "processing": {
-    "at": "2026-12-17T03:40:13.969Z",
+    "at": "2026-12-17T04:06:41.267Z",
     "timings": {
       "lectura": 0,
-      "extraccion": 0.038,
-      "transcripcion": 0.018,
-      "analisis": 481.686,
-      "total": 481.7
+      "extraccion": 0.03,
+      "transcripcion": 0.014,
+      "analisis": 483.49,
+      "total": 483.5
     },
     "segments": {
       "provided": 0,
