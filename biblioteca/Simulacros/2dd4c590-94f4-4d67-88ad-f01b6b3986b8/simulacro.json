@@ -1,7 +1,7 @@
 {
   "id": "2dd4c590-94f4-4d67-88ad-f01b6b3986b8",
-  "updated": "2026-12-17T11:03:35.602Z",
-  "created": "2026-12-17T11:03:35.602Z",
+  "updated": "2026-12-18T00:18:32.163Z",
+  "created": "2026-12-18T00:18:32.163Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-08",
@@ -1281,15 +1281,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 15 claves, 29 textos y 29 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 8, 9, 14. Transcripción analizada: 1909 tramos con marcas de tiempo. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 30 de 30. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 4.441 s, extracción 0.132 s, transcripción 0.031 s, análisis 1.857 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 15 claves, 29 textos y 29 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 8, 9, 14. Transcripción analizada: 1909 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase vinculado en todas las preguntas. Extractos vinculados con la grabación: 30 de 30. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 6.146 s, extracción 0.54 s, transcripción 0.051 s, análisis 1732.4 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T11:03:35.386Z",
+    "at": "2026-12-18T00:18:31.903Z",
     "timings": {
-      "lectura": 4.441,
-      "extraccion": 0.132,
-      "transcripcion": 0.031,
-      "analisis": 1.857,
-      "total": 6.5
+      "lectura": 6.146,
+      "extraccion": 0.54,
+      "transcripcion": 0.051,
+      "analisis": 1732.4,
+      "total": 1739.1
     },
     "segments": {
       "provided": 0,

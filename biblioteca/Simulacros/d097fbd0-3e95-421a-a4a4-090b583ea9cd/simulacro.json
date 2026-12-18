@@ -1,7 +1,7 @@
 {
   "id": "d097fbd0-3e95-421a-a4a4-090b583ea9cd",
-  "updated": "2026-12-17T10:45:00.737Z",
-  "created": "2026-12-17T10:45:00.737Z",
+  "updated": "2026-12-17T21:27:55.181Z",
+  "created": "2026-12-17T21:27:55.181Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-11",
@@ -828,56 +828,56 @@
     "entries": [
       {
         "place": 1,
-        "score": 16,
+        "score": null,
         "points": 16,
         "name": "Ness",
         "at": 6339.07
       },
       {
         "place": 2,
-        "score": 15,
+        "score": null,
         "points": 15,
         "name": "Alex Mesa",
         "at": 6343.12
       },
       {
         "place": 2,
-        "score": 15,
+        "score": null,
         "points": 15,
         "name": "Néstor Zúñiga",
         "at": 6343.12
       },
       {
         "place": 3,
-        "score": 14,
+        "score": null,
         "points": 14,
         "name": "Andrea Cornelio",
         "at": 6353.5
       },
       {
         "place": 3,
-        "score": 14,
+        "score": null,
         "points": 14,
         "name": "Blanca Rodríguez",
         "at": 6353.5
       },
       {
         "place": 3,
-        "score": 14,
+        "score": null,
         "points": 14,
         "name": "Esmeralda Aguirre",
         "at": 6353.5
       },
       {
         "place": 3,
-        "score": 14,
+        "score": null,
         "points": 14,
         "name": "Flor Guerrero",
         "at": 6353.5
       },
       {
         "place": 3,
-        "score": 14,
+        "score": null,
         "points": 14,
         "name": "Walbert Santos",
         "at": 6353.5
@@ -885,9 +885,9 @@
     ],
     "at": 6338.13,
     "end": 6371.09,
-    "basis": "aciertos",
+    "basis": "nota",
     "max": 20,
-    "pointsPerCorrect": 1,
+    "pointsPerCorrect": null,
     "origin": "ia"
   },
   "duration": 7982.834688,
@@ -897,15 +897,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 19 claves, 19 textos y 19 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1698 tramos con marcas de tiempo. Texto de clase por vincular: 13. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 13. Tiempos · lectura 0.931 s, extracción 0.315 s, transcripción 0.049 s, análisis 2.372 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 19 claves, 19 textos y 19 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1698 tramos con marcas de tiempo. Texto de clase por vincular: 13. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 13. Tiempos · lectura 0.644 s, extracción 0.353 s, transcripción 0.032 s, análisis 61.547 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T10:45:00.712Z",
+    "at": "2026-12-17T21:27:55.145Z",
     "timings": {
-      "lectura": 0.931,
-      "extraccion": 0.315,
-      "transcripcion": 0.049,
-      "analisis": 2.372,
-      "total": 3.7
+      "lectura": 0.644,
+      "extraccion": 0.353,
+      "transcripcion": 0.032,
+      "analisis": 61.547,
+      "total": 62.6
     },
     "segments": {
       "provided": 0,

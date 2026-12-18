@@ -1,7 +1,7 @@
 {
   "id": "cc031a9d-0197-4920-93cc-b78e405383fe",
-  "updated": "2026-12-17T11:04:11.809Z",
-  "created": "2026-12-17T11:04:11.809Z",
+  "updated": "2026-12-18T01:46:31.244Z",
+  "created": "2026-12-18T01:46:31.244Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-15",
@@ -827,42 +827,42 @@
     "entries": [
       {
         "place": 1,
-        "score": 18,
+        "score": null,
         "points": 18,
         "name": "John Hualpa",
         "at": 5126.98
       },
       {
         "place": 1,
-        "score": 18,
+        "score": null,
         "points": 18,
         "name": "Rocío Estación",
-        "at": 5132.66
+        "at": 5139.18
       },
       {
         "place": 2,
-        "score": 17,
+        "score": null,
         "points": 17,
         "name": "Noemí",
         "at": 5143.58
       },
       {
         "place": 2,
-        "score": 17,
+        "score": null,
         "points": 17,
         "name": "Tania",
         "at": 5143.58
       },
       {
         "place": 3,
-        "score": 16,
+        "score": null,
         "points": 16,
         "name": "Diana Chokse",
         "at": 5147.94
       },
       {
         "place": 3,
-        "score": 16,
+        "score": null,
         "points": 16,
         "name": "Maribel Huiza",
         "at": 5147.94
@@ -870,9 +870,9 @@
     ],
     "at": 5126.63,
     "end": 5157.17,
-    "basis": "aciertos",
+    "basis": "nota",
     "max": 20,
-    "pointsPerCorrect": 1,
+    "pointsPerCorrect": null,
     "origin": "ia"
   },
   "duration": 6467.314688,
@@ -882,15 +882,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 20 claves, 18 textos y 18 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1278 tramos con marcas de tiempo. Texto de clase por vincular: 2. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 2. Tiempos · lectura 0.857 s, extracción 0.319 s, transcripción 0.035 s, análisis 1.841 s. Tramos de voz · 0 reutilizados de caché, 8 nuevos, 0 fallidos.",
+  "note": "Verificación cruzada: 20 claves, 18 textos y 18 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1278 tramos con marcas de tiempo. Texto de clase por vincular: 2. Extractos vinculados con la grabación: 19 de 20. Tramos por vincular: 2. Tiempos · lectura 0.569 s, extracción 0.04 s, transcripción 0.022 s, análisis 2594.893 s. Tramos de voz · 0 reutilizados de caché, 8 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T11:04:11.784Z",
+    "at": "2026-12-18T01:46:31.053Z",
     "timings": {
-      "lectura": 0.857,
-      "extraccion": 0.319,
-      "transcripcion": 0.035,
-      "analisis": 1.841,
-      "total": 3.1
+      "lectura": 0.569,
+      "extraccion": 0.04,
+      "transcripcion": 0.022,
+      "analisis": 2594.893,
+      "total": 2595.5
     },
     "segments": {
       "provided": 0,

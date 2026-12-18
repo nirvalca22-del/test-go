@@ -1843,14 +1843,14 @@ corresponde en la 20, es procedente interponer una tutela de derechos por falta 
 
 ## Ranking anunciado en la clase
 
-- Puesto 1 · Ness · 16 aciertos · Nota 16
-- Puesto 2 · Alex Mesa · 15 aciertos · Nota 15
-- Puesto 2 · Néstor Zúñiga · 15 aciertos · Nota 15
-- Puesto 3 · Andrea Cornelio · 14 aciertos · Nota 14
-- Puesto 3 · Blanca Rodríguez · 14 aciertos · Nota 14
-- Puesto 3 · Esmeralda Aguirre · 14 aciertos · Nota 14
-- Puesto 3 · Flor Guerrero · 14 aciertos · Nota 14
-- Puesto 3 · Walbert Santos · 14 aciertos · Nota 14
+- Puesto 1 · Ness · Nota 16
+- Puesto 2 · Alex Mesa · Nota 15
+- Puesto 2 · Néstor Zúñiga · Nota 15
+- Puesto 3 · Andrea Cornelio · Nota 14
+- Puesto 3 · Blanca Rodríguez · Nota 14
+- Puesto 3 · Esmeralda Aguirre · Nota 14
+- Puesto 3 · Flor Guerrero · Nota 14
+- Puesto 3 · Walbert Santos · Nota 14
 
 ## Diapositiva 1
 

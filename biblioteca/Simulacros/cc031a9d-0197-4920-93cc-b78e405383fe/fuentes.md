@@ -1424,12 +1424,12 @@ Señale que afirmación no es correcta. La disposición de conclusión de invest
 
 ## Ranking anunciado en la clase
 
-- Puesto 1 · John Hualpa · 18 aciertos · Nota 18
-- Puesto 1 · Rocío Estación · 18 aciertos · Nota 18
-- Puesto 2 · Noemí · 17 aciertos · Nota 17
-- Puesto 2 · Tania · 17 aciertos · Nota 17
-- Puesto 3 · Diana Chokse · 16 aciertos · Nota 16
-- Puesto 3 · Maribel Huiza · 16 aciertos · Nota 16
+- Puesto 1 · John Hualpa · Nota 18
+- Puesto 1 · Rocío Estación · Nota 18
+- Puesto 2 · Noemí · Nota 17
+- Puesto 2 · Tania · Nota 17
+- Puesto 3 · Diana Chokse · Nota 16
+- Puesto 3 · Maribel Huiza · Nota 16
 
 ## Diapositiva 1
 

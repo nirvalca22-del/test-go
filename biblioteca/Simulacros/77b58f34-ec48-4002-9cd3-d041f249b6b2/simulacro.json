@@ -1,7 +1,7 @@
 {
   "id": "77b58f34-ec48-4002-9cd3-d041f249b6b2",
-  "updated": "2026-12-17T11:04:46.223Z",
-  "created": "2026-12-17T11:04:46.223Z",
+  "updated": "2026-12-18T01:02:45.720Z",
+  "created": "2026-12-18T01:02:45.720Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-15",
@@ -553,7 +553,7 @@
         ],
         "respuesta_correcta": "C",
         "explicacion_detallada": "",
-        "audio_inicio_segundos": 8560.84,
+        "audio_inicio_segundos": 8561.4,
         "audio_fin_segundos": 8580.9
       },
       {
@@ -606,7 +606,7 @@
         "respuesta_correcta": "D",
         "explicacion_detallada": "La respuesta, doctores, es la letra D, la respuesta es la letra D, porque el Poder Constituyente es el que elabora la Constitución. Cuenta número 24, aquí doctores, miren, ¿dónde está? Está en medio, está en medio, señores, entonces todo lo demás es, es distractor, toda la primera parte desde Franco Moduño me señala del proceso de inconstitucionalidad, correcto, pero me dice que la inconstitucionalidad, si tú expulsas a la norma del ordenamiento jurídico, puede ser peor, por eso dice, ¿no?",
         "audio_inicio_segundos": 8625.98,
-        "audio_fin_segundos": 8776.07
+        "audio_fin_segundos": 8716.2
       },
       {
         "id": 24,
@@ -631,8 +631,8 @@
         ],
         "respuesta_correcta": "A",
         "explicacion_detallada": "el precedente y el precedente nada tiene que ver acá. Es el horror vacui, el horror al vacío que hablamos antes, doctores. Hay un miedo a que quede un vacío en la normatividad, por eso se establece. La pregunta número 24 entonces, doctores, la letra A. Pregunta número 25. ¿Quién no está legitimado",
-        "audio_inicio_segundos": 8775.33,
-        "audio_fin_segundos": 8799.3
+        "audio_inicio_segundos": 8716.2,
+        "audio_fin_segundos": 8798.9
       },
       {
         "id": 25,
@@ -1082,9 +1082,13 @@
       "origin": "recording",
       "kind": "explanation",
       "audioRange": {
-        "start": 8560.84,
+        "start": 8561.4,
         "end": 8580.9
-      }
+      },
+      "estimated": [
+        "audio",
+        "text"
+      ]
     },
     "22": {
       "keySlide": 38,
@@ -1102,12 +1106,12 @@
     },
     "23": {
       "keySlide": 38,
-      "transcript": "Entonces, doctores, dice, es el proceso paradigma entre los procesos de control de constitucionalidad. Es el proceso paradigma entre los procesos de control de constitucionalidad. ¿Correcto? ¿Cuál es el proceso paradigma, doctores? ¿El proceso de amparo? No, es el proceso de inconstitucionalidad. En tanto constituye la canalización de la fórmula de heterocomposición, más completa y eficaz para anular la normativa, claro, porque estamos hablando de siete magistrados elegidos por diversas fuerzas políticas del Congreso. Entonces, acá arriba va el proceso de inconstitucionalidad. Ahora, doctores, ¿qué me interesa? ¿Qué es poder constituido o poder constituyente? Sigo leyendo. Es decir, la normativa incursa en infracción constitucional. Sea esta infracción de forma, a fondo, directa, indirecta, parcial o total, cualquier tipo de inconstitucionalidad y, en consecuencia, incompatible con la Constitución. Es un proceso de aseguramiento de la privacía de la Constitución en cuanto norma suprema y expresión de la voluntad del Poder Constituyente. La respuesta, doctores, es la letra D, la respuesta es la letra D, porque el Poder Constituyente es el que elabora la Constitución. Cuenta número 24, aquí doctores, miren, ¿dónde está? Está en medio, está en medio, señores, entonces todo lo demás es, es distractor, toda la primera parte desde Franco Moduño me señala del proceso de inconstitucionalidad, correcto, pero me dice que la inconstitucionalidad, si tú expulsas a la norma del ordenamiento jurídico, puede ser peor, por eso dice, ¿no? Eliminar las leyes inconstitucionales del ordenamiento, en la cuarta línea, pero sin producir situaciones de mayor inconstitucionalidad, porque si la situación es mayor, entonces, señores, tienen que establecer otro tipo de sentencias, interpretativas, manipulativas, aditivas. ¿Esto para qué? ¿Por qué cosa? ¿Qué se produce? El precedente, no. El overruling, no. El obiter dicta, no. La B, la C y la D tienen que ver con el precedente y el precedente nada tiene que ver acá. Es el horror vacui, el horror al vacío que hablamos antes, doctores. Hay un miedo a que quede un vacío en la normatividad, por eso se establece.",
+      "transcript": "¿Qué es lo que acaba a completar mejor? Entonces, doctores, dice, es el proceso paradigma entre los procesos de control de constitucionalidad. Es el proceso paradigma entre los procesos de control de constitucionalidad. ¿Correcto? ¿Cuál es el proceso paradigma, doctores? ¿El proceso de amparo? No, es el proceso de inconstitucionalidad. En tanto constituye la canalización de la fórmula de heterocomposición, más completa y eficaz para anular la normativa, claro, porque estamos hablando de siete magistrados elegidos por diversas fuerzas políticas del Congreso. Entonces, acá arriba va el proceso de inconstitucionalidad. Ahora, doctores, ¿qué me interesa? ¿Qué es poder constituido o poder constituyente? Sigo leyendo. Es decir, la normativa incursa en infracción constitucional. Sea esta infracción de forma, a fondo, directa, indirecta, parcial o total, cualquier tipo de inconstitucionalidad y, en consecuencia, incompatible con la Constitución. Es un proceso de aseguramiento de la privacía de la Constitución en cuanto norma suprema y expresión de la voluntad del Poder Constituyente. La respuesta, doctores, es la letra D, la respuesta es la letra D, porque el Poder Constituyente es el que elabora la Constitución.",
       "origin": "recording",
       "kind": "explanation",
       "audioRange": {
         "start": 8625.98,
-        "end": 8776.07
+        "end": 8716.2
       },
       "crosscheck": {
         "key": true,
@@ -1117,15 +1121,17 @@
     },
     "24": {
       "keySlide": 38,
-      "transcript": "el precedente y el precedente nada tiene que ver acá. Es el horror vacui, el horror al vacío que hablamos antes, doctores. Hay un miedo a que quede un vacío en la normatividad, por eso se establece. La pregunta número 24 entonces, doctores, la letra A. Pregunta número 25. ¿Quién no está",
+      "transcript": "Cuenta número 24, aquí doctores, miren, ¿dónde está? Está en medio, está en medio, señores, entonces todo lo demás es, es distractor, toda la primera parte desde Franco Moduño me señala del proceso de inconstitucionalidad, correcto, pero me dice que la inconstitucionalidad, si tú expulsas a la norma del ordenamiento jurídico, puede ser peor, por eso dice, ¿no? Eliminar las leyes inconstitucionales del ordenamiento, en la cuarta línea, pero sin producir situaciones de mayor inconstitucionalidad, porque si la situación es mayor, entonces, señores, tienen que establecer otro tipo de sentencias, interpretativas, manipulativas, aditivas. ¿Esto para qué? ¿Por qué cosa? ¿Qué se produce? El precedente, no. El overruling, no. El obiter dicta, no. La B, la C y la D tienen que ver con el precedente y el precedente nada tiene que ver acá. Es el horror vacui, el horror al vacío que hablamos antes, doctores. Hay un miedo a que quede un vacío en la normatividad, por eso se establece. La pregunta número 24 entonces, doctores, la letra A. Pregunta número 25. ¿Quién no está",
       "origin": "recording",
       "kind": "explanation",
       "audioRange": {
-        "start": 8775.33,
-        "end": 8799.3
+        "start": 8716.2,
+        "end": 8798.9
       },
       "crosscheck": {
-        "key": true
+        "key": true,
+        "text": true,
+        "audio": true
       }
     },
     "25": {
@@ -1226,15 +1232,15 @@
         "place": 2,
         "score": 27,
         "points": null,
-        "name": "Carmen Alfaro Dávanos",
-        "at": 8870
+        "name": "Carmen Alfaro",
+        "at": 8879.22
       },
       {
         "place": 2,
         "score": 27,
         "points": null,
         "name": "June Mesa Mendoza",
-        "at": 8870
+        "at": 8879.22
       },
       {
         "place": 3,
@@ -1342,15 +1348,15 @@
     "pdfSlides",
     "markdown"
   ],
-  "note": "Verificación cruzada: 7 claves, 26 textos y 26 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 4, 17. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1959 tramos con marcas de tiempo. Texto de clase por vincular: 18. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 18. Tiempos · lectura 11.651 s, extracción 0.428 s, transcripción 0.036 s, análisis 2.161 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: completó 0 claves, 2 textos y 2 audios (marcados como estimados; confírmalos en Revisar evidencia). Verificación cruzada: 7 claves, 27 textos y 27 audios confirmados con dos fuentes independientes. Claves en conflicto entre fuentes (revísalas): 4, 17. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1959 tramos con marcas de tiempo. Texto de clase por vincular: 18. Extractos vinculados con la grabación: 29 de 30. Tramos por vincular: 18. Tiempos · lectura 11.863 s, extracción 0.396 s, transcripción 0.031 s, análisis 2596.656 s. Tramos de voz · 0 reutilizados de caché, 11 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T11:04:46.175Z",
+    "at": "2026-12-18T01:02:45.436Z",
     "timings": {
-      "lectura": 11.651,
-      "extraccion": 0.428,
-      "transcripcion": 0.036,
-      "analisis": 2.161,
-      "total": 14.3
+      "lectura": 11.863,
+      "extraccion": 0.396,
+      "transcripcion": 0.031,
+      "analisis": 2596.656,
+      "total": 2608.9
     },
     "segments": {
       "provided": 0,
