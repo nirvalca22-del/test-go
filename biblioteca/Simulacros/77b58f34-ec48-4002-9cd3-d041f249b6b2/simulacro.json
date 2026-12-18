@@ -424,7 +424,7 @@
         "respuesta_correcta": "D",
         "explicacion_detallada": "",
         "audio_inicio_segundos": 7892.48,
-        "audio_fin_segundos": 8226.01
+        "audio_fin_segundos": 7941.44
       },
       {
         "id": 17,
@@ -449,8 +449,8 @@
         ],
         "respuesta_correcta": "D",
         "explicacion_detallada": "",
-        "audio_inicio_segundos": 8226.01,
-        "audio_fin_segundos": 8279.16
+        "audio_inicio_segundos": 7941.44,
+        "audio_fin_segundos": 8228.5
       },
       {
         "id": 18,
@@ -475,8 +475,8 @@
         ],
         "respuesta_correcta": "C",
         "explicacion_detallada": "",
-        "audio_inicio_segundos": null,
-        "audio_fin_segundos": null
+        "audio_inicio_segundos": 8228.5,
+        "audio_fin_segundos": 8276.86
       },
       {
         "id": 19,
@@ -1016,37 +1016,47 @@
     },
     "16": {
       "keySlide": 38,
-      "transcript": "16. Sancionatoria, resarcitoria, declarativa, restitutoria. Vamos a ver qué es. Este tribunal tiene establecido en su jurisprudencia que el amparo, listo doctores, ya me centré, que busca el amparo, reponer las cosas al estado anterior, no busca sancionar, no busca resarcir porque no es una indemnización, no es que declare, no, no, reponda las cosas, es restitutoria, restitutoria. La 16, doctores, la letra D, reponer las cosas al estado anterior, te despidieron de manera arbitraria. ¿Por qué? Porque eras venezolano. Te despidieron, ¿por qué? Porque estabas en estado de gravedad. Te despidieron, ¿por qué? Por tu orientación sexual. Restitutoria, que te devuelvan al trabajo. Seguimos, doctores. Otra vez, la pregunta número 17. Acá, señores, ¿qué me dicen? Miren, qué importante, perdón, doctores, perdón, perdón, perdón, perdón. A ver, a ver. Dejé de compartir, ¿verdad? A ver, doctores, déjenme ver acá un ratito. Me dejé de compartir. Aquí está. ¿Están bien, doctores? ¿Lo ven? ¿Sí? ¿O he dejado de compartir? A ver, ¿alguien ahí que se pronuncie Lucho? Sí, se ve. Listo, muchas gracias, gracias, gracias. Sí, ya está. Yo, doctor, ya está. Aquí está. Yo que lo redondo. Aquí está. Doctor, así es que. Ahí está. A ver, doctores, aquí hay que ser inteligente, doctores. Aquí hay que ser muy inteligente. Cuando vemos una pregunta larga, hay que actuar con mucha, con mucha inteligencia. Doctores, aquí, lo que está por llenar está acá, adelante. Entonces, si yo puedo, doctores, cuanto antes advierto. No es necesario que yo lleve todo, ¿no? Porque acá está. A ver, me dice. Es un régimen procesal de naturaleza atípica. Proceso de lesividad no hay. Chao, letra. Proceso de amparo contra resoluciones judiciales, sí. Control constitucional, uy. Si es difuso, no es un proceso. Si es concentrado, es un proceso. Vamos a ver. Proceso de amparo contra amparo. Es un régimen procesal de naturaleza atípica o excepcional, cuya procedencia se encuentra sujeta a determinados supuestos o criterios. Tiene que ser o la D o la E. Pues, el amparo contra resoluciones judiciales, que es el género, o es el amparo contra amparo que es la especie. Pero así tengo que ir funcionando, doctor. Así tengo que ir funcionando. ¿Qué hacen doctores otros? Comienzan a leer, y cuando terminan, comienzan a ver las alternativas, y luego vuelven a leer. No pues, doctores, ¿qué diferencia hay ahí? ¿Dónde está ahí la táctica, doctor? ¿Para qué se prepara? Si se juntan los amigos, tiran la pelota, tú que juegas atrás, tú eres zurdo, tú, yo soy malo, vete al árbol. No, doctores, eso es informal, no es prepararse. Prepararse es esto. no es prepararse. Prepararse es esto. Ahora, de acuerdo, es excepcional, claro que es excepcional, doctor. El amparo contra la resolución de judiciales es extraordinario. Y el amparo contra amparo es extraordinarísimo. Vamos a ver, dice. De acuerdo con estos últimos, sólo procede cuando la vulneración constitucional resulte evidente o manifiesta. Digo, amparo contra las resoluciones judiciales, hijo, pero un ratito. El amparo contra amparo es un tipo de resolución judicial. No puedes mandarte a la letra B. Segamos. Su habilitación sólo opera por una sola y única oportunidad. Siempre que la parte resulta pertinente tanto contra resoluciones judiciales desestimatorias como contra el estimatón. Su habilitación se condiciona a la vulneración de uno o más derechos constitucionales. Independientemente de la naturaleza de los mismos procede en defensa de la doctrina jurisprudencial vincula, aquí está, aquí está. Cuando dice procede en defensa de la doctrina jurisprudencial tiene que ser con otro amparo. Es decir, en el primer amparo no han tomado en cuenta, no han tomado en cuenta, doctores, en el primer amparo la doctrina. Por lo tanto, por lo tanto, doctores, por lo tanto, la respuesta es la letra D. Amparo contra amparo. Esos son los requisitos del amparo contra amparo. ¿Ya? Ahí, entonces, miren, doctores, qué importante es este desarrollo. Y miren acá, Guido, ¿dónde lo confirmo? En la última. No procede en contra de decisiones emanadas del Tribunal Constitucional. Claro, el Tribunal Constitucional no emite resoluciones judiciales. El Tribunal Constitucional emite resoluciones constitucionales. Amparo contra amparo no procede. La respuesta, doctores, es la letra D.",
+      "transcript": "tiene establecido en su jurisprudencia que el amparo, listo doctores, ya me centré, que busca el amparo, reponer las cosas al estado anterior, no busca sancionar, no busca resarcir porque no es una indemnización, no es que declare, no, no, reponda las cosas, es restitutoria, restitutoria. La 16, doctores, la letra D, reponer las cosas al estado anterior, te despidieron de manera arbitraria. ¿Por qué? Porque eras venezolano. Te despidieron, ¿por qué? Porque estabas en estado de gravedad. Te despidieron, ¿por qué? Por tu orientación sexual. Restitutoria,",
       "origin": "recording",
       "kind": "explanation",
       "audioRange": {
         "start": 7892.48,
-        "end": 8226.01
+        "end": 7941.44
       },
       "crosscheck": {
         "key": true,
         "text": true,
         "audio": true
-      }
+      },
+      "estimated": []
     },
     "17": {
       "keySlide": 38,
-      "transcript": "Diecisiete es la letra D. Dieciocho, ya acá, doctores, esto ya lo hemos visto. Aquí, doctores, se deben pasear, ¿correcto? Entonces, doctores, vamos a ver acá cuál quieren que esté, cualquiera que esté, ¿no? La letra, a ver, ¿cuál, cuál, cuál, cuál, doctores, aquí? ¿Cuál ahí? Podemos llegar por cualquiera de las vías, podemos llegar ahí. No, por cualquiera de las vías. Por ejemplo, el amparo excepcional. ¿Cuál es el amparo excepcional? El amparo excepcional procede durante el estado de emergencia, porque son regímenes de excepción, 3 con D. Si yo estoy seguro, doctores, que eso es 3 con D, listo, la respuesta es la letra C. ¿Pueden comprobar? ¿Pueden ver lo demás? No hay ningún problema. ¡Seramos, doctores!",
+      "transcript": "que te devuelvan al trabajo. Seguimos, doctores. Otra vez, la pregunta número 17. Acá, señores, ¿qué me dicen? Miren, qué importante, perdón, doctores, perdón, perdón, perdón, perdón. A ver, a ver. Dejé de compartir, ¿verdad? A ver, doctores, déjenme ver acá un ratito. Me dejé de compartir. Aquí está. ¿Están bien, doctores? ¿Lo ven? ¿Sí? ¿O he dejado de compartir? A ver, ¿alguien ahí que se pronuncie Lucho? Sí, se ve. Listo, muchas gracias, gracias, gracias. Sí, ya está. Yo, doctor, ya está. Aquí está. Yo que lo redondo. Aquí está. Doctor, así es que. Ahí está. A ver, doctores, aquí hay que ser inteligente, doctores. Aquí hay que ser muy inteligente. Cuando vemos una pregunta larga, hay que actuar con mucha, con mucha inteligencia. Doctores, aquí, lo que está por llenar está acá, adelante. Entonces, si yo puedo, doctores, cuanto antes advierto. No es necesario que yo lleve todo, ¿no? Porque acá está. A ver, me dice. Es un régimen procesal de naturaleza atípica. Proceso de lesividad no hay. Chao, letra. Proceso de amparo contra resoluciones judiciales, sí. Control constitucional, uy. Si es difuso, no es un proceso. Si es concentrado, es un proceso. Vamos a ver. Proceso de amparo contra amparo. Es un régimen procesal de naturaleza atípica o excepcional, cuya procedencia se encuentra sujeta a determinados supuestos o criterios. Tiene que ser o la D o la E. Pues, el amparo contra resoluciones judiciales, que es el género, o es el amparo contra amparo que es la especie. Pero así tengo que ir funcionando, doctor. Así tengo que ir funcionando. ¿Qué hacen doctores otros? Comienzan a leer, y cuando terminan, comienzan a ver las alternativas, y luego vuelven a leer. No pues, doctores, ¿qué diferencia hay ahí? ¿Dónde está ahí la táctica, doctor? ¿Para qué se prepara? Si se juntan los amigos, tiran la pelota, tú que juegas atrás, tú eres zurdo, tú, yo soy malo, vete al árbol. No, doctores, eso es informal, no es prepararse. Prepararse es esto. no es prepararse. Prepararse es esto. Ahora, de acuerdo, es excepcional, claro que es excepcional, doctor. El amparo contra la resolución de judiciales es extraordinario. Y el amparo contra amparo es extraordinarísimo. Vamos a ver, dice. De acuerdo con estos últimos, sólo procede cuando la vulneración constitucional resulte evidente o manifiesta. Digo, amparo contra las resoluciones judiciales, hijo, pero un ratito. El amparo contra amparo es un tipo de resolución judicial. No puedes mandarte a la letra B. Segamos. Su habilitación sólo opera por una sola y única oportunidad. Siempre que la parte resulta pertinente tanto contra resoluciones judiciales desestimatorias como contra el estimatón. Su habilitación se condiciona a la vulneración de uno o más derechos constitucionales. Independientemente de la naturaleza de los mismos procede en defensa de la doctrina jurisprudencial vincula, aquí está, aquí está. Cuando dice procede en defensa de la doctrina jurisprudencial tiene que ser con otro amparo. Es decir, en el primer amparo no han tomado en cuenta, no han tomado en cuenta, doctores, en el primer amparo la doctrina. Por lo tanto, por lo tanto, doctores, por lo tanto, la respuesta es la letra D. Amparo contra amparo. Esos son los requisitos del amparo contra amparo. ¿Ya? Ahí, entonces, miren, doctores, qué importante es este desarrollo. Y miren acá, Guido, ¿dónde lo confirmo? En la última. No procede en contra de decisiones emanadas del Tribunal Constitucional. Claro, el Tribunal Constitucional no emite resoluciones judiciales. El Tribunal Constitucional emite resoluciones constitucionales. Amparo contra amparo no procede. La respuesta, doctores, es la letra D. Diecisiete es la letra D.",
       "origin": "recording",
-      "kind": "discussion",
+      "kind": "explanation",
       "audioRange": {
-        "start": 8226.01,
-        "end": 8279.16
+        "start": 7941.44,
+        "end": 8228.5
       },
       "conflict": {
         "key": [
           "D",
           "C"
         ]
-      }
+      },
+      "estimated": []
     },
     "18": {
-      "keySlide": 38
+      "keySlide": 38,
+      "origin": "recording",
+      "kind": "explanation",
+      "audioRange": {
+        "start": 8228.5,
+        "end": 8276.86
+      },
+      "transcript": "Dieciocho, ya acá, doctores, esto ya lo hemos visto. Aquí, doctores, se deben pasear, ¿correcto? Entonces, doctores, vamos a ver acá cuál quieren que esté, cualquiera que esté, ¿no? La letra, a ver, ¿cuál, cuál, cuál, cuál, doctores, aquí? ¿Cuál ahí? Podemos llegar por cualquiera de las vías, podemos llegar ahí. No, por cualquiera de las vías. Por ejemplo, el amparo excepcional. ¿Cuál es el amparo excepcional? El amparo excepcional procede durante el estado de emergencia, porque son regímenes de excepción, 3 con D. Si yo estoy seguro, doctores, que eso es 3 con D, listo, la respuesta es la letra C. ¿Pueden comprobar? ¿Pueden ver lo demás? No hay ningún problema.",
+      "estimated": []
     },
     "19": {
       "keySlide": 38,
