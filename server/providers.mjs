@@ -56,8 +56,14 @@ async function send(provider,url,options,signal,fetcher=fetch,patience=0){
       try{return await response.json();}
       catch{throw new JobError(provider+' devolvió una respuesta ilegible.',502);}
     }
-    await response.body?.cancel().catch(()=>{});
+    const body=response.status===429?await response.text().catch(()=>''):(await response.body?.cancel().catch(()=>{}),'');
     if(response.status===401||response.status===403) throw new JobError('El servidor de '+provider+' rechazó la credencial configurada.',502);
+    // Cupo diario agotado (Groq gratis: «tokens per day» o «requests per day»): esperar no sirve hasta el día siguiente.
+    if(response.status===429&&/per day|\(TPD\)|\(RPD\)/i.test(body)){
+      const daily=new JobError(provider+' agotó el cupo diario gratuito de este modelo.',503);
+      daily.daily=true;
+      throw daily;
+    }
     if(response.status===429){
       const after=Number(response.headers.get('retry-after'));
       const wait=Math.max(1000,Math.min(20*60000,Number.isFinite(after)&&after>0?after*1000:60000));
@@ -169,7 +175,21 @@ export function createProviders(env=process.env,fetcher=fetch){
   const groqKey=cleanKey(env.GROQ_ANALYSIS_KEY||env.GROQ_API_KEY);
   const groqPace=Math.max(0,Number(env.TESTGO_GROQ_FICHAS_MINUTO)||7000);
   const sent=[];
+  // Cada modelo gratuito de Groq tiene su propio cupo diario: si el principal lo agota, se sigue con el siguiente.
+  const groqModels=[...new Set([env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',
+    ...String(env.GROQ_ANALYSIS_FALLBACKS??'llama-3.3-70b-versatile,openai/gpt-oss-20b').split(',').map(model=>model.trim()).filter(Boolean)])];
+  let groqModel=0;
   async function askGroq(system,user,signal){
+    for(;;){
+      try{return await askGroqModel(groqModels[groqModel],system,user,signal);}
+      catch(error){
+        if(!error.daily||groqModel>=groqModels.length-1) throw error;
+        groqModel++;
+        console.log('  Groq: el modelo '+groqModels[groqModel-1]+' agotó su cupo diario; se sigue con '+groqModels[groqModel]+'.');
+      }
+    }
+  }
+  async function askGroqModel(model,system,user,signal){
     const estimate=Math.ceil((system.length+user.length)/3.2)+3000;
     for(;;){
       const now=Date.now();
@@ -181,8 +201,8 @@ export function createProviders(env=process.env,fetcher=fetch){
     sent.push({at:Date.now(),tokens:estimate});
     const result=await send('Groq','https://api.groq.com/openai/v1/chat/completions',{
       method:'POST',headers:{Authorization:'Bearer '+groqKey,'Content-Type':'application/json'},
-      body:JSON.stringify({model:env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',max_completion_tokens:4000,
-        reasoning_effort:env.GROQ_ANALYSIS_EFFORT||'low',temperature:0.2,response_format:{type:'json_object'},
+      body:JSON.stringify({model,max_completion_tokens:4000,
+        ...(/gpt-oss|qwen/.test(model)?{reasoning_effort:env.GROQ_ANALYSIS_EFFORT||'low'}:{}),temperature:0.2,response_format:{type:'json_object'},
         messages:[{role:'system',content:system},{role:'user',content:user}]})
     },signal,fetcher,patience);
     const choice=result.choices?.[0],content=choice?.finish_reason==='stop'?choice.message?.content:null;

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {snapClip,snapClips} from '../server/cortes.mjs';
 import {numberedPackages} from '../server/drive-numerado.mjs';
+import {createProviders} from '../server/providers.mjs';
 
 const w=(start,end,text)=>({start,end,text});
 
@@ -161,4 +162,22 @@ test('si la pregunta anterior se tragó la explicación, la IA busca dentro de e
   assert.equal(questions[0].audio_fin_segundos,100);
   assert.equal(sources[1].transcript,'La prescripción adquisitiva de dominio exige posesión continua.');
   assert.match(sources[2].transcript,/cesión de posición/);
+});
+
+test('si Groq agota el cupo diario de un modelo, sigue con el siguiente modelo gratuito sin esperar', async()=>{
+  const models=[];
+  const fetcher=async(url,options)=>{
+    const body=JSON.parse(options.body);models.push(body);
+    if(body.model==='openai/gpt-oss-120b') return new Response(JSON.stringify({error:{message:'Rate limit reached for model `openai/gpt-oss-120b` on tokens per day (TPD): Limit 200000, Used 199000'}}),{status:429,headers:{'retry-after':'900'}});
+    return new Response(JSON.stringify({choices:[{finish_reason:'stop',message:{content:'{"ok":true}'}}]}),{status:200});
+  };
+  const providers=createProviders({GROQ_API_KEY:'gsk_prueba',TESTGO_GROQ_FICHAS_MINUTO:'1000000'},fetcher);
+  const started=Date.now();
+  assert.deepEqual(await providers.groqKeys('s','u'),{ok:true});
+  assert.ok(Date.now()-started<9000); // solo la pausa normal de 7 s entre consultas, no la espera del cupo
+  assert.deepEqual(models.map(m=>m.model),['openai/gpt-oss-120b','llama-3.3-70b-versatile']);
+  assert.equal('reasoning_effort' in models[1],false);
+  // Las consultas siguientes van directo al modelo de reserva.
+  assert.deepEqual(await providers.groqKeys('s','u'),{ok:true});
+  assert.equal(models.at(-1).model,'llama-3.3-70b-versatile');
 });
