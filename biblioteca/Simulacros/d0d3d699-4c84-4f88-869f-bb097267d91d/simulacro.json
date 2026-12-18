@@ -829,15 +829,7 @@
         "start": 5148.35,
         "end": 5284.38
       },
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "conflict": {
         "key": [
           "B",
