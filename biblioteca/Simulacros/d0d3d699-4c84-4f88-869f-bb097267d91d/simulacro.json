@@ -855,35 +855,35 @@
       {
         "place": 1,
         "score": 20,
-        "points": null,
+        "points": 20,
         "name": "Melina Miguel",
         "at": 3750.22
       },
       {
         "place": 2,
         "score": 19,
-        "points": null,
+        "points": 19,
         "name": "Ronnie Chamorro",
         "at": 3756.42
       },
       {
         "place": 3,
         "score": 18,
-        "points": null,
+        "points": 18,
         "name": "Flor",
         "at": 3760.68
       },
       {
         "place": 3,
         "score": 18,
-        "points": null,
+        "points": 18,
         "name": "Gina Arcana",
         "at": 3764.34
       },
       {
         "place": 4,
         "score": 17,
-        "points": null,
+        "points": 17,
         "name": "Flor Guerrero",
         "at": 3779.52
       }
@@ -892,7 +892,7 @@
     "end": 3784.14,
     "basis": "aciertos",
     "max": 20,
-    "pointsPerCorrect": null,
+    "pointsPerCorrect": 1,
     "origin": "ia"
   },
   "duration": 7400.756813,

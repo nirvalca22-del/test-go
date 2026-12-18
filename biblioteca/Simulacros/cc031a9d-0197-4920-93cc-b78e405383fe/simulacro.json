@@ -827,42 +827,42 @@
     "entries": [
       {
         "place": 1,
-        "score": null,
+        "score": 18,
         "points": 18,
         "name": "John Hualpa",
         "at": 5126.98
       },
       {
         "place": 1,
-        "score": null,
+        "score": 18,
         "points": 18,
         "name": "Rocío Estación",
-        "at": 5139.18
+        "at": 5132.66
       },
       {
         "place": 2,
-        "score": null,
+        "score": 17,
         "points": 17,
         "name": "Noemí",
         "at": 5143.58
       },
       {
         "place": 2,
-        "score": null,
+        "score": 17,
         "points": 17,
         "name": "Tania",
         "at": 5143.58
       },
       {
         "place": 3,
-        "score": null,
+        "score": 16,
         "points": 16,
         "name": "Diana Chokse",
         "at": 5147.94
       },
       {
         "place": 3,
-        "score": null,
+        "score": 16,
         "points": 16,
         "name": "Maribel Huiza",
         "at": 5147.94
@@ -870,9 +870,9 @@
     ],
     "at": 5126.63,
     "end": 5157.17,
-    "basis": "nota",
+    "basis": "aciertos",
     "max": 20,
-    "pointsPerCorrect": null,
+    "pointsPerCorrect": 1,
     "origin": "ia"
   },
   "duration": 6467.314688,
