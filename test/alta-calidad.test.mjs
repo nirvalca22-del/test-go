@@ -175,9 +175,32 @@ test('si Groq agota el cupo diario de un modelo, sigue con el siguiente modelo g
   const started=Date.now();
   assert.deepEqual(await providers.groqKeys('s','u'),{ok:true});
   assert.ok(Date.now()-started<9000); // solo la pausa normal de 7 s entre consultas, no la espera del cupo
-  assert.deepEqual(models.map(m=>m.model),['openai/gpt-oss-120b','llama-3.3-70b-versatile']);
-  assert.equal('reasoning_effort' in models[1],false);
+  assert.deepEqual(models.map(m=>m.model),['openai/gpt-oss-120b','openai/gpt-oss-20b']);
+  assert.equal(models[1].reasoning_effort,'low');
   // Las consultas siguientes van directo al modelo de reserva.
   assert.deepEqual(await providers.groqKeys('s','u'),{ok:true});
-  assert.equal(models.at(-1).model,'llama-3.3-70b-versatile');
+  assert.equal(models.at(-1).model,'openai/gpt-oss-20b');
+});
+
+test('un modelo de reserva que Groq rechaza se salta y se usa el siguiente', async()=>{
+  const models=[];
+  const fetcher=async(url,options)=>{
+    const body=JSON.parse(options.body);models.push(body);
+    if(body.model==='openai/gpt-oss-120b') return new Response(JSON.stringify({error:{message:'Rate limit reached on requests per day (RPD)'}}),{status:429});
+    if(body.model==='openai/gpt-oss-20b') return new Response(JSON.stringify({error:{message:'The model has been decommissioned'}}),{status:400});
+    return new Response(JSON.stringify({choices:[{finish_reason:'stop',message:{content:'{"ok":2}'}}]}),{status:200});
+  };
+  const providers=createProviders({GROQ_API_KEY:'gsk_prueba',TESTGO_GROQ_FICHAS_MINUTO:'1000000'},fetcher);
+  assert.deepEqual(await providers.groqKeys('s','u'),{ok:2});
+  assert.deepEqual(models.map(m=>m.model),['openai/gpt-oss-120b','openai/gpt-oss-20b','qwen/qwen3.8-27b']);
+  assert.equal(models[2].reasoning_format,'hidden');
+  assert.equal('reasoning_effort' in models[2],false);
+});
+
+test('la publicación no reemplaza un simulacro por otro con menos claves o cortes', async()=>{
+  const {quality}=await import('../scripts/alta-calidad.mjs');
+  const sim=(keys,cuts)=>({exam:{preguntas:[1,2,3].map(id=>({id,respuesta_correcta:id<=keys?'A':null}))},
+    sources:Object.fromEntries([1,2,3].map(id=>[id,id<=cuts?{audioRange:{start:0,end:40}}:{}]))});
+  assert.deepEqual(quality(sim(3,2)),{keys:3,cuts:2});
+  assert.deepEqual(quality(null),{keys:0,cuts:0});
 });

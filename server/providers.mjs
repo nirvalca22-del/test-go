@@ -56,7 +56,7 @@ async function send(provider,url,options,signal,fetcher=fetch,patience=0){
       try{return await response.json();}
       catch{throw new JobError(provider+' devolvió una respuesta ilegible.',502);}
     }
-    const body=response.status===429?await response.text().catch(()=>''):(await response.body?.cancel().catch(()=>{}),'');
+    const body=await response.text().catch(()=>'');
     if(response.status===401||response.status===403) throw new JobError('El servidor de '+provider+' rechazó la credencial configurada.',502);
     // Cupo diario agotado (Groq gratis: «tokens per day» o «requests per day»): esperar no sirve hasta el día siguiente.
     if(response.status===429&&/per day|\(TPD\)|\(RPD\)/i.test(body)){
@@ -71,7 +71,12 @@ async function send(provider,url,options,signal,fetcher=fetch,patience=0){
       throw new JobError(provider+' alcanzó su límite de uso o de facturación. Intenta más tarde.',503);
     }
     if(response.status>=500&&attempt===0) continue;
-    throw new JobError(provider+' no pudo procesar la solicitud. Comprueba la disponibilidad del modelo configurado.',502);
+    const failure=new JobError(provider+' no pudo procesar la solicitud. Comprueba la disponibilidad del modelo configurado.',502);
+    failure.status=response.status;
+    // Detalle para los registros: el motivo que da el proveedor (sin la clave).
+    let reason='';try{reason=JSON.parse(body)?.error?.message||'';}catch{}
+    failure.detail=String(reason||body).replace(/(gsk_|sk-)[A-Za-z0-9_-]+/g,'[clave]').slice(0,300);
+    throw failure;
   }
 }
 
@@ -177,15 +182,20 @@ export function createProviders(env=process.env,fetcher=fetch){
   const sent=[];
   // Cada modelo gratuito de Groq tiene su propio cupo diario: si el principal lo agota, se sigue con el siguiente.
   const groqModels=[...new Set([env.GROQ_ANALYSIS_MODEL||'openai/gpt-oss-120b',
-    ...String(env.GROQ_ANALYSIS_FALLBACKS??'llama-3.3-70b-versatile,openai/gpt-oss-20b').split(',').map(model=>model.trim()).filter(Boolean)])];
+    ...String(env.GROQ_ANALYSIS_FALLBACKS??'openai/gpt-oss-20b,qwen/qwen3.8-27b').split(',').map(model=>model.trim()).filter(Boolean)])];
   let groqModel=0;
   async function askGroq(system,user,signal){
     for(;;){
       try{return await askGroqModel(groqModels[groqModel],system,user,signal);}
       catch(error){
-        if(!error.daily||groqModel>=groqModels.length-1) throw error;
+        // Cupo diario agotado, o un modelo de reserva que Groq ya no ofrece o rechaza: se pasa al siguiente.
+        const unusable=error.daily||[400,404,413].includes(error.status)&&(groqModel>0||/model/i.test(error.detail||''));
+        if(!unusable||groqModel>=groqModels.length-1){
+          if(error.detail) console.log('  Groq ('+groqModels[groqModel]+'): '+error.detail);
+          throw error;
+        }
         groqModel++;
-        console.log('  Groq: el modelo '+groqModels[groqModel-1]+' agotó su cupo diario; se sigue con '+groqModels[groqModel]+'.');
+        console.log('  Groq: el modelo '+groqModels[groqModel-1]+(error.daily?' agotó su cupo diario':' no está disponible ('+(error.detail||error.status)+')')+'; se sigue con '+groqModels[groqModel]+'.');
       }
     }
   }
@@ -202,7 +212,7 @@ export function createProviders(env=process.env,fetcher=fetch){
     const result=await send('Groq','https://api.groq.com/openai/v1/chat/completions',{
       method:'POST',headers:{Authorization:'Bearer '+groqKey,'Content-Type':'application/json'},
       body:JSON.stringify({model,max_completion_tokens:4000,
-        ...(/gpt-oss|qwen/.test(model)?{reasoning_effort:env.GROQ_ANALYSIS_EFFORT||'low'}:{}),temperature:0.2,response_format:{type:'json_object'},
+        ...(/gpt-oss/.test(model)?{reasoning_effort:env.GROQ_ANALYSIS_EFFORT||'low'}:/qwen/.test(model)?{reasoning_format:'hidden'}:{}),temperature:0.2,response_format:{type:'json_object'},
         messages:[{role:'system',content:system},{role:'user',content:user}]})
     },signal,fetcher,patience);
     const choice=result.choices?.[0],content=choice?.finish_reason==='stop'?choice.message?.content:null;

@@ -294,6 +294,13 @@ async function assemble(number){
   await summary(['- ✅ '+line]);
 }
 
+// Claves y cortes de audio de un simulacro, para no publicar una pasada peor que la ya publicada.
+export function quality(simulacro){
+  const preguntas=simulacro?.exam?.preguntas||[];
+  return {keys:preguntas.filter(q=>q.respuesta_correcta).length,
+    cuts:preguntas.filter(q=>simulacro.sources?.[q.id]?.audioRange).length};
+}
+
 async function publish(){
   const plan=await readJson(join(work,'plan.json'),{simulacros:[]});
   const state=await readJson(join(library,STATE),{hechos:{},fallas:{}});
@@ -321,6 +328,14 @@ async function publish(){
     const old=state.hechos[pack.number]?.simulacro;
     // Si esta pasada no logró leer el ranking (p. ej. Groq gratis agotó su cupo) se conserva el ya publicado.
     const before=await readJson(join(library,'Simulacros',old||done.entry.simulacro,'simulacro.json'),null);
+    // Nunca reemplazar un simulacro publicado por uno con menos claves o menos cortes de audio.
+    const after=await readJson(join(out,'Simulacros',done.entry.simulacro,'simulacro.json'),null);
+    const was=quality(before),now=quality(after);
+    if(before&&after&&(now.keys<was.keys||now.cuts<was.cuts)){
+      delete state.fallas[pack.number];
+      lines.push('- ⏸️ '+pack.title+': la nueva pasada salió con menos claves ('+now.keys+' de '+was.keys+') o cortes ('+now.cuts+' de '+was.cuts+'); se conserva el publicado.');
+      continue;
+    }
     if(old&&old!==done.entry.simulacro) await rm(join(library,'Simulacros',old),{recursive:true,force:true});
     await rm(join(library,'Simulacros',done.entry.simulacro),{recursive:true,force:true});
     await mkdir(join(library,'Simulacros'),{recursive:true});
@@ -328,7 +343,7 @@ async function publish(){
     if(before?.ranking?.entries?.length){
       const file=join(library,'Simulacros',done.entry.simulacro,'simulacro.json');
       const fresh=await readJson(file,null);
-      if(fresh&&!fresh.ranking?.entries?.length){
+      if(fresh&&(fresh.ranking?.entries?.length||0)<before.ranking.entries.length){
         fresh.ranking=before.ranking;
         await atomicJson(file,fresh);
         log(pack.title+': se conserva el ranking ya publicado ('+before.ranking.entries.length+' puestos).');
