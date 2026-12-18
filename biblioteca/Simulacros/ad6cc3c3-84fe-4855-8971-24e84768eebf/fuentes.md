@@ -1781,3 +1781,732 @@ Texto de la clase
 Texto de la clase
 
 Si es contra resoluciones judiciales, 30. Si es contra leyes imputadas. Si es imprescriptible. No hay 90 días. 90 días es el plazo de prescripción para presentar tu demanda en el contencioso administrativo. Otra vez tres alternativas. Ahora sí, conociendo esto, doctores, conociendo esto, ya puedo, doctores, ir acá. Marianela Mamani Maita interpuso demanda de amparo contra la Corte Superior de Justicia de Lambayeque por la vulneración del derecho a la tutela procesal efectiva al debido proceso, aprobar y a la motivación, solicitando la nulidad de la resolución 5. Otra vez, distractores, ¿qué más te da el número de la resolución? Por lo tanto, es amparo contra resoluciones judiciales. Y la 29 me preguntaba qué tipo de amparo es, amparo residual. Y la 30 me preguntaba aquí, qué plazo, 30 días. Entonces, doctores, ese es el negocio, en que, doctores, contestemos en el menor tiempo posible. Las que no puedas contestar de inmediato, déjalas, márcalas. Un circulito, las que han marcado todo, ya está seguro, ha revisado. Las que estás en duda, la A o la C. La A o la C. Un triángulo. Las que no saben nada, las que estás perdido, un cuadrado. A esa vuelves al final, y ahí comienzas. Aquí, doctores, ¿qué más da? Imagínate que sean los últimos tres minutos para dar el examen, y termina con el caso. Si tú comenzabas leyendo el caso, señores, no respondes ninguna. Pero, como has comenzado por las preguntas, rápidamente has distinguido que es un amparo contra... Ya contestaste la 29 de la 30, listo, se recoge en el examen. Contestaste dos de tres. ¿Cómo no va a ser negocio? Ahora tienes un tiempito más. Ya saben, doctor, amparo contra resolución del judicial. Si me piden en la 28, improcedente, fundada, infundada, tengo que irme a los argumentos. ¿De quién? del demandante. Entonces me dice, señaló que la segunda instancia se limitó a reproducir lo señalado en la sentencia de primera instancia para desestimar su pretensión de pago de la contraprestación por los servicios a favor de la consultora Santa Rosa de Lima, omitiendo valorar los medios probatorios que ofreció en la demanda y el recurso de apelación. Este es el caso que se ha dado, doctor. He cambiado los datos, claro está. Se ha dado, doctor, y con el caso del amparo de Ollantumala. Igual que resolvió el juez, rechazo adivinado. Igual la sala, idéntico, copy page. Y además, doctor, asimismo, a efecto de no valorar los medios probatorios ofreciéndose en el recurso de apelación. O sea, la segunda instancia no lo valoró. Estableció que no es posible el ofrecimiento de medios probatorios en los procesos sumarísimos, conforme al artículo 559, inciso 3 del Código Procesal Civil. Ofreció medios y no se enteró de algo, doctores. No se enteró que había una ley, el juzgado, la ley 30.293, que sí permite, modifica el Código Procesal Civil y en algunos casos sí permite la presentación de medios probatorios y que entre de vigencia los 30 días. ¿Cómo puede ser, doctores, que no se enteren de los cambios? ¿Cómo puede ser, doctores, que resuelvan sin tener un ordenamiento jurídico actualizado? Por tanto, se aplicó una norma que no se encontraba vigente. Es una desgracia esto, señores. Es real. Cambio de datos, señor. Por eso el nombre, por eso. Cambio de datos. A ver, ¿qué dice el procurador público del Poder Judicial? Pobre, ¿no? A veces tiene que defender lo indefendible, ¿no? Contestó la demanda solicitando que sea declarado. Esto hace mucho, por Dios, doctor. Por Dios. Improcedente o infundada. A ver, doctores. Yo estoy postulando, en algún momento se me pasó por la cabeza, a la Escuela de Oficiales de la Fuerza Aérea. O me declaran, doctores, inapto o desaprobado. Pero no puede ser inapto o desaprobado. ¿Inapto por qué? Inapto porque tengo un tabique desviado y una fosa nasal completamente cancelada. Y yo necesito un trabajo pulmonar completo. O porque soy corto de vista. O porque tengo un problema congénito en la columna. O porque mido 1,70 y se necesita 1,75. Eso es inapto. O sea, ni siquiera entro a concursar. Y otra cosa es que me desaprueben. Conteste Cultura General todo, pero no pasé la prueba de natación. Justamente no puedo mantenerme mucho tiempo bajo el agua por el problema que tengo en las fosas nasales. Entonces eso es desaprobado. Pero es uno u otro. Si soy inapto por la talla, no puedo pedir que me declaren desaprobada. No. Que pido que sea improcedente o infundada. Por amor a Dios, señores. Por amor a Dios. Y es gente que cobra puntual, señores, y que cobra bonificación. Pero es una... ¿Cómo vas a pedir tú? ¿Se declara improcedente o infundada? Nada. Si estás convencido que es improcedente, justifica por qué no. No, improcedente. Y si por allí no declara el improcedente, declara infundada. Piénsese esa, doctores. Del Estado, del Poder Judicial. Señores, por cuanto las resoluciones judiciales cuestionadas se encuentran debidamente motivadas y fueron emitidas dentro de los parámetros legales, ¿y dónde está la demostración? Lo dicen nada más. Así mismo que la demandante pretende el reexamen de las decisiones en el extremo que desestimó la demanda al no encontrarse de acuerdo con el criterio jurisdiccional. No, no, no. La contestación de la demanda es responder uno a uno lo que dice el otro. El otro está diciendo que hiciste un copy-paste y que no valoraste su prueba. Además busca desnaturalizar. Este es el gran tema, señor. Este es el gran problema que tenemos, doctores, a nivel que se van en otras cosas. Finalmente, que el objetivo real de la demandante es hacer valer un nuevo medio probatorio de manera extemporánea, lo cual es contrario al artículo 374. Sí, pero ha habido una modificación que sí te permite. ¿De acuerdo? Por lo tanto, doctores, aquí la respuesta es fundárala. Y, doctores, no se olvide, no es que, doctores, le da la razón y resuelve, no. Simplemente el proceso se retrotrae para que vuelvan. Eso es lo importante. No es que un habeas corpus, doctores, diga que es inocente. El habeas corpus dice que en tu proceso penal se ¿De acuerdo? No es que un amparo, no. Señores, ahí está. Y luego tenemos aquí las respuestas de las 30 preguntas. Doctores, continuamos. Continuamos el día lunes con el tema referente a lo que viene a ser la estructura y contenido de la Constitución. Bien, con la mayoría de los que desean, doctores, muchísimas gracias. Un fortísimo abrazo. Quedo contestando algunas preguntas. Me pregunta la doctora Stephanie una vez democracia indirecta y directa. Así es. La democracia, doctora, es la posibilidad de elegir. Es indirecta cuando elegimos al representante, a gente que haga las cosas por nosotros. Como somos millones, no podemos hacerlas de manera directa, entonces elegimos a nuestro representante. Y en cambio la democracia directa es cuando nosotros decidimos el plebiscito, el referéndum, lo que estamos. No estamos eligiendo a nadie para que tome la decisión, nosotros estamos decidiendo. ¿Bien, doctora? Muy bien, doctor Vedón. Esto es algo que, doctores, todavía algunos profesores de procesal constitucional siguen repitiendo. Dicen amparo subsidiario o amparo residual. No es oh, son dos cosas distintas. El amparo subsidiario es cuando tú no tienes una vía igualmente satisfactoria, por eso lo que te queda es el amparo, el amparo subsidia. Y, en cambio, el amparo residual es el amparo contra resoluciones judiciales. La preparación para la Junta, doctor, salvo que acá el profa no coloca derechos humanos, no coloca procesal constitucional, doctor, coloca simplemente derecho constitucional y ahí dentro hay derechos humanos y procesal constitucional es exactamente lo mismo. Es exactamente la misma preparación, doctor. De acuerdo, es exactamente la misma preparación, bien, así como la venimos desarrollando, aquí había algunas preguntas, en la pregunta, la doctora Miriam me decía la prescripción penal no necesariamente importa que la responsabilidad civil de carga, esta sería otra, muy bien, doctor, muy bien, doctora, no, porque me está hablando de la prescripción en general, claro que sí, ven, yo les hablaba en la clase, doctores, de que ustedes, alguien había podido llegar a la respuesta por otra vía, esta es, por ejemplo, claro que sí, lo importante es llegar a ello, ¿no? Muy bien, y el doctor Juan Iván me dice el artículo octavo del título preliminar del código, por ejemplo, es una infracción indirecta, así es, por contravenir a la cuarta disposición, así es, doctor, así es, ¿no? La cuarta disposición te dice eso, nada más, entonces, no es que te afecte, sino que luego hay la jurisprudencia del tribunal, por eso es, indirecto. Muy bien, doctores, muchísimas, muchísimas gracias, doctores, los espero el día lunes con la parte teórica y Anita el día martes con el simulacro en lo penal. Sigamos, doctores, con mucha fuerza, que el objetivo cada día está más cerca. Permiso, gracias Lucho, gracias a todos, permiso.
+
+## Ranking anunciado en la clase
+
+- Puesto 1 · Esmeralda Aguirre · 27 aciertos
+- Puesto 2 · Carey · 26 aciertos
+- Puesto 2 · Mesa Mendoza · 26 aciertos
+- Puesto 2 · Walter Santo Gómez · 26 aciertos
+
+## Diapositiva 1
+
+                          Sábado 1/2/25
+Simulacro Temas Generales
+                      DERECHO
+     CONSTITUCIONAL
+        Docente: Guido Aguila Grados
+                           www.egacal.edu.pe
+
+## Diapositiva 2
+
+www.egacal.edu.pe
+         1. Señale la afirmación incorrecta:
+                  a) La prescripción es una causa de extinción de la responsabilidad penal fundada en la acción
+                            del tiempo sobre los acontecimientos humanos o la renuncia del Estado al ius punendi,
+                            debido a que el tiempo transcurrido borra los efectos de la infracción, existiendo apenas
+                            memoria social de ésta. Es decir, mediante la prescripción se limita la potestad punitiva del
+                            Estado, dado que se extingue la posibilidad de investigar un hecho criminal y, con él, la
+                            responsabilidad del supuesto autor o autores del delito investigado.
+                  b) La prescripción, desde un punto de vista general, es la institución jurídica mediante la cual,
+                            por el transcurso del tiempo, la persona adquiere derechos o se libera de obligaciones. Y,
+                            desde la óptica penal, es una causa de extinción de la responsabilidad criminal fundada en
+                            la acción del tiempo sobre los acontecimientos humanos o la renuncia del Estado al ius
+                            punendi, debido a que el tiempo transcurrido borra los efectos de la infracción, existiendo
+                            apenas memoria social de la misma.
+                  c) De acuerdo con lo establecido en la ley penal procesal, la prescripción es un medio para
+                            librarse de las consecuencias penales y civiles de una infracción o una condena penales por
+                            efecto del tiempo y en las condiciones exigidas por la ley.
+                  d) El Tribunal distingue entre prescripción de la persecución penal, referida a la prohibición de
+                            iniciar o continuar con la tramitación de un proceso penal, y la prescripción de ejecución
+                            penal, que excluye la ejecución de una sanción penal si ha transcurrido un plazo
+                            determinado. Asimismo, realiza diversas precisiones sobre los plazos de prescripción.
+
+## Diapositiva 3
+
+www.egacal.edu.pe
+                                                              METODOLOGÍA:
+                                                                        Me piden la incorrecta
+                                                                        Es Derecho Constitucional Penal:
+                                                                        Equilibrio entre fin estatal &
+                                                                        Derechos Fundamentales
+                                                                        Prescripción: límite en el tiempo al
+                                                                        poder punitivo
+
+## Diapositiva 4
+
+www.egacal.edu.pe
+         2. El presupuesto para la aplicación del principio de
+                  proporcionalidad será siempre:
+                  a) La necesidad de establecer los límites internos de un derecho.
+                  b) La presencia de dos principios constitucionales en conflicto y
+                            una decisión que afecta alguno de los dos principios o bienes
+                            constitucionales.
+                  c) La aplicación de medidas estatales.
+                  d) Más de una es correcta.
+
+## Diapositiva 5
+
+                                                                        www.egacal.edu.pe
+PRINCIPIO DE PROPORCIONALIDAD
+                                                              “Mientras mayor es el sacrificio de un derecho
+                                                              fundamental o valor constitucional, más satisfacción
+                                                              debe lograse respecto del otro en comparación”.
+                                                             ▪ Bienes Jurídicos constitucionalmente relevantes
+                                                             ▪ Conflicto entre Derechos Fundamentales
+                                                             ▪ Reducción de la discrecionalidad
+                                                             Presupuestos:
+
+## Diapositiva 6
+
+www.egacal.edu.pe
+         3. Sobre el test de proporcionalidad, relacione correctamente:
+                  I. Subprincipio de idoneidad o de adecuación.
+                  II. Subprincipio de necesidad.
+                  III. Subprincipio de proporcionalidad estricto sensu.
+                  A. Toda injerencia en los derechos fundamentales debe ser apta o capaz para fomentar un objetivo
+                            constitucionalmente legítimo. En otros términos, este subprincipio supone la legitimidad constitucional
+                            del objetivo y, la suficiencia de la medida utilizada.
+                  B. Para que una injerencia en los derechos fundamentales sea necesaria, no debe existir ningún otro
+                            medio alternativo que revista, por lo menos, la misma aptitud para alcanzar el objetivo propuesto y que
+                            sea más benigno con el derecho afectado. Se trata de una comparación de la medida adoptada con los
+                            medios alternativos disponibles, y en la cual se analiza, por un lado, la idoneidad equivalente o mayor
+                            del medio alternativo; y, por otro, su menor grado de intervención en el derecho fundamental.
+                  C. Para que una injerencia en los derechos fundamentales sea legítima, el grado de realización del
+                            objetivo de intervención debe ser por lo menos equivalente o proporcional al grado de afectación del
+                            derecho fundamental. Se trata, por tanto, de la comparación de dos intensidades o grados: la
+                            realización del fin de la me-dida examinada y la afectación del derecho fundamental.
+                  a) IA – IIC – IIIB.
+                  b) IB – IIA – IIIC.
+                  c) IC – IIB – IIIA.
+                  d) IA – IIB – IIIC.
+
+## Diapositiva 7
+
+www.egacal.edu.pe
+         4. Señale la figura que no está regulada en el orden constitucional
+                  peruano:
+                  a) La inconstitucionalidad por omisión.
+                  b) La revocatoria y remoción de autoridades.
+                  c) Las funciones del vicepresidente de la República.
+                  d) Más de una no está regulada en el ordenamiento constitucional.
+
+## Diapositiva 8
+
+www.egacal.edu.pe
+         5. El canon interpretativo que le permite al Tribunal Constitucional realizar,
+                  legítimamente, el control constitucional de las resoluciones judiciales
+                  ordinarias está compuesto por:
+                  I. Examen de suficiencia.
+                  II. Examen de coherencia.
+                  III. Examen de razonabilidad.
+                  a) I y II.
+                  b) II y III.
+                  c) I y III.
+                  d) Todas.
+
+## Diapositiva 9
+
+                                                                        www.egacal.edu.pe
+REVISIÓN CONSTITUCIONAL DE RESOLUCIONES
+                                                                     JUDICIALES
+                                                                   ▪ Actos de autoridad en ejercicio
+                                                                   ▪ Protección de todos los Derechos Fundamentales
+                                                                   Perú: Tesis amplia de la protección de Derechos
+                                                                   Fundamentales
+                                                                   ▪ Procesos constitucionales residuales
+                                                                   ▪ Han derrotado
+                                                                        o Cosa Juzgada
+                                                                        o Naturaleza urgente del Amparo
+                                                                   ▪ Excepcionalísima
+                                                                   Amparo y Habeas Corpus contra Resoluciones Judiciales
+
+## Diapositiva 10
+
+www.egacal.edu.pe
+         6. El Tribunal Constitucional ha explicado que las restricciones implícitas, a
+                  diferencia de las explícitas, resultan mucho más complejas en cuanto a su
+                  delimitación, aunque no, por ello, inexistentes o carentes de base
+                  constitucional. Se trata de vincular el derecho reconocido (en este caso la
+                  libertad de tránsito) con otros derechos o bienes constitucionalmente
+                  relevantes, a fin de poder determinar, dentro de una técnica de ………. cuál
+                  de todos ellos es el que, en los supuestos de preservación de la seguridad
+                  ciudadana, en los cuales se admite que, bajo determinados parámetros de
+                  razonabilidad y proporcionalidad, es posible limitar de desplazamiento.
+                  (Exp. 03482-2005-PHC/TC)
+                  a) libre determinación.
+                  b) ius movendi et ambulandi.
+                  c) razonamiento jurídico.
+                  d) ponderación.
+
+## Diapositiva 11
+
+www.egacal.edu.pe
+         7. El ………. ha sido incorporado en el artículo 2.17º de la Carta Fundamental,
+                  que reconoce los derechos de participación “en forma individual o
+                  asociada, en la vida política, económica, social y cultural de la Nación”.
+                  Dicho artículo prescribe también que “los ciudadanos tienen, conforme a
+                  ley, los derechos de elección, de remoción o revocación de autoridades,
+                  de iniciativa legislativa y de referéndum”. Asimismo, el artículo 31º de la
+                  Constitución Política de 1993 dispone que “los ciudadanos tienen derecho
+                  a participar en los asuntos públicos mediante referéndum; iniciativa
+                  legislativa; remoción o revocación de autoridades y demanda de rendición
+                  de cuentas”. (Exp. 00001-2022-PI/TC)
+                  a) Reforma constitucional.
+                  b) Plebiscito.
+                  c) Mutación constitucional.
+                  d) Referéndum.
+
+## Diapositiva 12
+
+                                                                        www.egacal.edu.pe
+MODIFICACIONES CONSTITUCIONALES
+                                                Enmienda
+                                                    Modificación del
+                                                               texto:
+                                                            limitada
+                                                          Congreso
+                                                           Regulada
+                                                                        Reforma
+                                                                        Modificación del
+                                                                        texto:
+                                                                        ilimitada
+                                                                        Congreso
+                                                                        Regulada
+                                                                        Mutación
+                                                                        Texto intacto.
+                                                                        Modificación en
+                                                                        la interpretación
+                                                                        Tribunal
+                                                                        Constitucional
+
+## Diapositiva 13
+
+www.egacal.edu.pe
+
+## Diapositiva 14
+
+www.egacal.edu.pe
+                                 MECANISMOS DE DEMOCRACIA
+                                                                        Indirecta
+                                                                        Indirecta
+                                                                        simple
+                                                                        Indirecta
+                                                                        derivada
+                                                                        Directa
+                                                                        Plebiscito
+                                                                        Referéndum
+                                                                        Remoción
+                                                                        Revocación
+
+## Diapositiva 15
+
+www.egacal.edu.pe
+         8. Señale el conjunto de derechos fundamentales que aparecen
+                  expresamente en el artículo 2º de la Constitución Política:
+                  a) A la no incriminación, a la salud, a la pensión y al trabajo.
+                  b) A la educación, acceso a la función pública, protección al
+                            consumidor y juez imparcial.
+                  c) A la tutela jurisdiccional, al debido proceso, al acceso a la justica
+                            ya los recursos impugnatorios.
+                  d) Ninguna corresponde al artículo 2º.
+
+## Diapositiva 16
+
+www.egacal.edu.pe
+         9. El Tribunal Constitucional reconoce tres tipos de derechos
+                  fundamentales desde el punto de vista de su existencia como
+                  tales:
+                  a) Explícitos, implícitos y nuevos.
+                  b) Políticos, sociales y culturales.
+                  c) Humanos, fundamentales y constitucionales.
+                  d) Primera, segunda, tercera y cuarta generación.
+
+## Diapositiva 17
+
+www.egacal.edu.pe
+         10. Sobre los derechos de configuración legal, qué criterio NO corresponde:
+                  a) Los derechos fundamentales cuya configuración requiera de la asistencia
+                            de la ley no carecen de un contenido per se inmediatamente exigible a los
+                            poderes públicos.
+                  b) En tales supuestos, la ley se convierte en un requisito sine qua non para la
+                            culminación de la delimitación concreta del contenido directamente
+                            atribuible al derecho fundamental.
+                  c) Estos derechos fundamentales tienen un carácter jurídico abierto, ello
+                            significa que se trata de derechos ‘en blanco’, expuestos a la discrecional
+                            regulación del legislador.
+                  d) Por medio el principio de ‘libre configuración de la ley por el legislador’, por
+                            el cual es llamado a definir la política social del Estado social y democrático
+                            de derecho.
+
+## Diapositiva 18
+
+                                                                        www.egacal.edu.pe
+METODOLOGÍA
+             Derecho Constitucional
+             Parcela del Derecho Constitucional: Derechos Fundamentales
+             ▪ Explícitos
+             ▪ Implícitos
+             ▪ Nuevos
+             Tipología predominante:
+             ▪ Esencial: no disponible por el legislador
+             ▪ No esencial: disponible por el legislador
+             ▪ Adicional: disponible por el administrador
+             Contenido de los Derechos Fundamentales:
+
+## Diapositiva 19
+
+www.egacal.edu.pe
+         11. Señale qué afirmación no corresponde:
+                  a) El derecho al debido proceso también se titulariza en el seno de un
+                            procedimiento disciplinario realizado ante una persona jurídica de derecho
+                            privado.
+                  b) El derecho fundamental al debido proceso es un derecho que ha de ser
+                            observado en todo tipo de procesos y procedimientos, cualquiera que fuese su
+                            naturaleza.
+                  c) Las asociaciones no están dispensadas de observar el estricto respeto del
+                            derecho fundamental al debido proceso, sea en sus manifestaciones de
+                            derecho de defensa, doble instancia, motivación resolutoria u otro atributo
+                            fundamental, debiéndolo incorporar a la naturaleza especial del proceso
+                            particular que establezcan; a efectos de garantizar un adecuado ejercicio de la
+                            facultad sancionadora que poseen.
+                  d) El Tribunal Constitucional ha señalado que el derecho al debido proceso es un
+                            derecho cuyas potestades sólo se titularizan en el seno de un proceso judicial, y
+                            no se extienden, en general, a cualquier órgano del Estado que ejerza
+                            funciones de carácter materialmente jurisdiccional.
+
+## Diapositiva 20
+
+                                                                        www.egacal.edu.pe
+METODOLOGÍA
+                         Tema: Debido Proceso
+                         ▪ En rigor: jurisdiccional
+                         ▪ Efecto irradiación:
+                             o Administrativo
+                             o Parlamentario (Derechos Fundamentales)
+                             o Corporativo particular
+                         Manifestaciones del Debido Proceso:
+
+## Diapositiva 21
+
+www.egacal.edu.pe
+         12. (…) comporta la obligación positiva y negativa del Estado de
+                  otorgar en la mayor medida posible –esto es dentro de las
+                  posibilidades jurídicas y fácticas– las condiciones mínimas para
+                  el goce de los derechos sociales en general y del derecho a la
+                  pensión en particular (Exp. 10087-2005-PA/TC)
+                  a) Derechos fundamentales.
+                  b) Derechos autoaplicativos.
+                  c) Derechos progresivos.
+                  d) Derechos legales.
+
+## Diapositiva 22
+
+www.egacal.edu.pe
+         13. (…) es una garantía del justiciable frente a la arbitrariedad judicial
+                  y garantiza que las resoluciones judiciales no se encuentren
+                  justificadas en el mero capricho de los magistrados, sino en
+                  datos objetivos que proporciona el ordenamiento jurídico o los
+                  que se deriven del caso. (Exp. 03943-2006-PA/TC)
+                  a) Derecho a la motivación.
+                  b) Congruencia procesal
+                  c) Derecho a la tutela procesal efectiva.
+                  d) Doble instancia.
+
+## Diapositiva 23
+
+www.egacal.edu.pe
+         14. (…), supone la capacidad de toda persona para autodeterminarse
+                  de acuerdo con sus convicciones y creencias en el plano de la fe
+                  religiosa, así como para la práctica de la religión en todas sus
+                  manifestaciones, individuales o colectivas, tanto públicas como
+                  privadas, con libertad para su enseñanza, culto, observancia y
+                  cambio de religión (cfr. Declaración Universal de Derechos
+                  Humanos, artículo 18º).
+                  a) Libertad de creencia.
+                  b) Libertad religiosa.
+                  c) Libertas de conciencia.
+                  d) Libertad de expresión.
+
+## Diapositiva 24
+
+www.egacal.edu.pe
+         15. (…), el secreto bancario forma parte del contenido
+                  constitucionalmente protegido del ………., y su titular es siempre el
+                  individuo o la persona jurídica de derecho privado que realiza tales
+                  operaciones bancarias o financieras. En la medida en que tales
+                  operaciones bancarias y financieras forman parte de la vida privada,
+                  su conocimiento y acceso sólo pueden levantarse “a pedido del juez,
+                  del Fiscal de la Nación o de una Comisión Investigadora del Congreso
+                  con arreglo a ley y siempre que se refiera al caso investigado”. (Exp.
+                  01219-2003-HD/TC)
+                  a) derecho de acceso a la información pública.
+                  b) derecho a la vida privada.
+                  c) derecho a la tranquilidad.
+                  d) derecho a la intimidad.
+
+## Diapositiva 25
+
+www.egacal.edu.pe
+         16. Al lado de la dimensión colectiva, el ………. tiene una dimensión
+                  individual, cuyos titulares son las víctimas, sus familias y sus
+                  allegados. El conocimiento de las circunstancias en que se
+                  cometieron las violaciones de los derechos humanos y, en caso de
+                  fallecimiento o desaparición, del destino que corrió la víctima por su
+                  propia naturaleza, es de carácter imprescriptible. Las personas,
+                  directa o indirectamente afectadas por un crimen de esa magnitud,
+                  tienen derecho a saber siempre, aunque haya transcurrido mucho
+                  tiempo desde la fecha en la cual se cometió el ilícito, quién fue su
+                  autor, en qué fecha y lugar se perpetró, cómo se produjo, por qué se
+                  le ejecutó, dónde se hallan sus restos, entre otras cosas. (…).
+                  a) derecho a la verdad.
+                  b) derecho de información.
+                  c) derecho de petición.
+                  d) derecho a la paz.
+
+## Diapositiva 26
+
+www.egacal.edu.pe
+         17. El ………. es uno de aquellos derechos que forma parte del
+                  contenido de otro. En concreto, del derecho a la libertad de
+                  trabajo, reconocido en el artículo 2°, inciso 15, de la Constitución.
+                  Como tal, garantiza que una persona pueda ejercer libremente la
+                  profesión para la cual se ha formado, como un medio de
+                  realización personal.
+                  a) derecho a la libertad de empresa.
+                  b) derecho al libre ejercicio de la profesión.
+                  c) derecho al trabajo.
+                  d) derecho a la igualdad de oportunidades.
+
+## Diapositiva 27
+
+www.egacal.edu.pe
+         18. En función a la interpretación oficial del Comité de Derechos
+                  Económicos, Sociales y Culturales de la ONU, y con base en una
+                  interpretación desde la Constitución peruana, este Tribunal
+                  Constitucional entiende que el ………. es una posición jurídica de
+                  derecho subjetivo que faculta a su titular a obtener una prestación
+                  positiva por parte del Estado, a fin de que este le provea o le haga
+                  accesibles los medios suficientes y adecuados que satisfagan sus
+                  requerimientos alimenticios de manera sostenible, cuando su titular
+                  se encuentre en una situación de vulnerabilidad que le impida
+                  satisfacerlos por sí mismo. (…).
+                  a) derecho a la alimentación.
+                  b) derechos a la salud.
+                  c) derecho al agua potable.
+                  d) derecho a la vida.
+
+## Diapositiva 28
+
+www.egacal.edu.pe
+         19. (…), éste involucra uno de los requisitos indispensables del
+                  principio del debido proceso y la tutela jurisdiccional efectiva, en
+                  tanto garantiza una limpia y equitativa contienda procesal a que
+                  tienen derecho los justiciables y constituye también un deber de
+                  los jueces velar por el cumplimiento de tales garantías, es por ello
+                  que ante las situaciones en las que se cuestione la imparcialidad
+                  de los magistrados existen las instituciones de la inhibición y la
+                  recusación (…).
+                  a) Ne bis in ídem.
+                  b) derecho a la igualdad procesal.
+                  c) derecho a ser juzgado por un juez imparcial.
+                  d) derecho a la inmediación.
+
+## Diapositiva 29
+
+www.egacal.edu.pe
+         20. (…), cabe recordar que el ………. es protegido a través del proceso de
+                  habeas corpus por disposición del artículo 33º, inciso 1 del Nuevo
+                  Código Procesal Constitucional. Este derecho protege la incolumidad
+                  personal, es decir, la inviolabilidad de la persona humana, ya sea su
+                  faceta moral, psíquica o física. En este último caso, garantiza la
+                  inviolabilidad de la persona contra toda clase de intervención en el
+                  cuerpo de un ser humano que carezca del consentimiento de su
+                  titular. El Estado debe garantizar ello. (Exp. 01936-2017-PHC/TC)
+                  a) derecho a no ser objeto de ejecución extrajudicial.
+                  b) derecho a no ser sometido a tortura.
+                  c) derecho a la integridad personal.
+                  d) derecho a la libertad personal.
+
+## Diapositiva 30
+
+www.egacal.edu.pe
+         21. (…) el objeto del amparo contra resoluciones judiciales firmes es
+                  la defensa frente al «manifiesto agravio a la ………., que
+                  comprende el acceso a la justicia, la ejecución de las
+                  resoluciones y el debido proceso», (…).
+                  a) debido proceso.
+                  b) tutela procesal efectiva.
+                  c) tutela jurisdiccional efectiva.
+                  d) administración de justicia.
+
+## Diapositiva 31
+
+                                                                        www.egacal.edu.pe
+AMPARO CONTRA RESOLUCIONES
+                                           JUDICIALES
+                                                    Artículo 9° del Código procesal Constitucional
+                                                    Procedencia del Amparo contra Resoluciones
+                                                    Judiciales
+                                                    ▪ Acceso a la justicia
+                                                    ▪ Ejecución de resoluciones judiciales
+                                                    Tutela Jurisdiccional efectiva (TJE):
+
+## Diapositiva 32
+
+                                                                        www.egacal.edu.pe
+▪ Juez natural
+▪ Defensa (Igualdad de armas, excepciones,
+     defensas previas)
+▪ Plazo razonable
+▪ Prueba
+▪ Motivación de resoluciones
+▪ Pluralidad de instancias
+▪ Medida cautelar
+▪ Cosa juzgada
+Debido Proceso (DP):
+Tutela Procesal efectiva: TJE + DP
+
+## Diapositiva 33
+
+www.egacal.edu.pe
+         22. Cuando el Tribunal Constitucional se pronuncia en un proceso de
+                  control abstracto, confirmando la constitucionalidad de una ley:
+                  a) Los Jueces están impedidos de aplicar dicha ley.
+                  b) Los Jueces no pueden ejercer el control difuso con relación a
+                            dicha ley.
+                  c) Los Jueces pueden ejercer el control difuso, pero en todos los
+                            casos deben consultarlo a la Corte Suprema.
+                  d) Los Jueces del Poder Judicial antes de ejercer el control difuso
+                            consultan al propio Tribunal Constitucional.
+
+## Diapositiva 34
+
+www.egacal.edu.pe
+         23. (…), actualmente la declaratoria de inconstitucionalidad no se
+                  restringe únicamente a los preceptos derivados de la misma
+                  norma cuestionada, que haya sido materia del contradictorio,
+                  sino que se extiende a aquellas otras normas que se encuentren
+                  ligadas por conexión o consecuencia, evidentemente, aun cuando
+                  no hayan sido materia del petitorio. (Exp. 00012-2005-PI/TC)
+                  a) Infracción por el fondo.
+                  b) Infracción indirecta.
+                  c) Infracción directa.
+                  d) Infracción por conexión.
+
+## Diapositiva 35
+
+www.egacal.edu.pe
+         24. (…), la potestad de los Tribunales o Cortes Constitucionales de diferir
+                  los efectos de sus sentencias de acuerdo a la naturaleza de los casos
+                  que son sometidos a su conocimiento, constituye en la actualidad un
+                  elemento de vital importancia en el Estado Constitucional, pues se
+                  difiere con el objeto de evitar los efectos destructivos que podría
+                  generar la eficacia inmediata de una sentencia que declara la
+                  inconstitucionalidad de una ley, tendiéndose a aplazar o suspender
+                  los efectos de esta. (Exp. 00005-2007-PI/TC)
+                  a) Erga omnes.
+                  b) Distinguishing.
+                  c) Overruling.
+                  d) Vacatio sententiae.
+
+## Diapositiva 36
+
+www.egacal.edu.pe
+         25. Mediante el ………., la Constitución Política del Estado ha confiado al Tribunal
+                  Constitucional el control de constitucionalidad de las leyes y las normas con
+                  rango de ley. En él, quien cuenta con legitimación para interponer la demanda,
+                  prima facie, no persigue la tutela de intereses subjetivos, sino “la defensa de la
+                  Constitución” como norma jurídica suprema. No obstante, aun cuando se trata
+                  de un proceso fundamentalmente objetivo, es decir, un proceso en el que se
+                  realiza un juicio de compatibilidad abstracta entre 2 fuentes de distinta jerarquía
+                  (“Por un lado, la Constitución, que actúa como parámetro (...); y, por otro, la ley
+                  o las normas con rango de ley, que constituyen las fuentes sometidas a ese
+                  control”), (…). (Exp. 00020-2005-PI/TC y Exp. 00021-2005-PI/TC)
+                  a) proceso de acción popular.
+                  b) proceso de amparo.
+                  c) proceso de cumplimiento.
+                  d) proceso de inconstitucionalidad.
+
+## Diapositiva 37
+
+www.egacal.edu.pe
+         26. A estas vías también se les llama DIVERGENTES O CONCURENTES. Se
+                  entiende por vías paralelas a todo proceso legal u ordinario distinto al proceso
+                  constitucional de amparo, mediante el cual se puede obtener la protección del
+                  derecho constitucional amenazado o vulnerado. Ahora el inciso 2 del artículo 7º
+                  del Nuevo Código Procesal Constitucional le menciona con una nueva
+                  nomenclatura: ……….
+                  Es vía PARALELA al amparo todo remedio idóneo que tiene el agraviado para
+                  sostener su pretensión jurídica ante la autoridad competente. Las existencias
+                  de estas vías paralelas o concurrentes, como pueden ser los procesos
+                  judiciales ordinarios o especiales, cierran la posibilidad al amparo, puesto que
+                  si la ley ha establecido procedimientos hábiles no se puede remplazar a
+                  cualquiera de ellos mediante la elección de la acción de amparo.
+                  a) Vía Previa.
+                  b) Vía Administrativa.
+                  c) Vía Igualmente Satisfactoria.
+                  d) Proceso Contencioso Administrativo.
+
+## Diapositiva 38
+
+www.egacal.edu.pe
+         27. (…) se fundamenta en la necesidad de brindar a la Administración
+                  la posibilidad de revisar sus propios actos, a efectos de
+                  posibilitar que el administrado, antes de acudir la sede
+                  jurisdiccional, pueda en esa vía solucionar, de ser el caso, la
+                  lesión de sus derechos e intereses legítimos. (Exp. 02833-2006-
+                  PA/TC)
+                  a) Agotamiento de la vía previa.
+                  b) Recurrir a la vía igualmente satisfactoria.
+                  c) Plazo de prescripción.
+                  d) Órgano competente.
+
+## Diapositiva 39
+
+www.egacal.edu.pe
+                    • Marianella Mamani Mayta interpuso demanda de Amparo contra la Corte Superior
+                       de Justicia de Lambayeque por la vulneración del Derecho a la Tutela Procesal
+                       Efectiva, al Debido Proceso, a Probar y a la Motivación, solicitando la nulidad de la
+                       Resolución 5, del 18 de agosto de 2022, emitida por el Juzgado de Paz Letrado
+                       Civil de Chiclayo que declaró fundada en parte la demanda y la Resolución 9, del
+                       29 de octubre de 2023, emitida por el Sétimo Juzgado Civil de Chiclayo de la
+                       Corte Superior de Justicia de Lambayeque, que confirmó la sentencia apelada,
+                       sentencias recaídas en el Proceso de Obligación de Dar Suma de Dinero.
+                    • Señaló que la segunda instancia se limitó a reproducir lo señalado en la sentencia
+                       de primera instancia para desestimar su pretensión de pago de la
+                       contraprestación por los servicios que prestó a favor de la empresa Consultora y
+                       Constructora SRL, omitiendo valorar los medios probatorios que ofreció en la
+                       demanda y en el Recurso de Apelación.
+                    • Asimismo, a efecto de no valorar los medios probatorios ofrecidos en el Recurso
+                       de Apelación la sentencia de segunda instancia (Resolución 9) estableció que no
+                       es posible el ofrecimiento de medios probatorios en los procesos sumarísimos,
+                       conforme al artículo 559°, inciso 3, del Código Procesal Civil.
+                    CASO
+
+## Diapositiva 40
+
+www.egacal.edu.pe
+         ▪ Sin embargo, a la fecha de emisión de la Resolución 9 el artículo 559° del Código Procesal Civil
+               había sido modificado por el artículo 2° de la Ley 30293, que entró en vigor a los treinta días hábiles
+               después de su publicación.
+         ▪ Por tanto, se aplicó una norma que no se encontraba vigente al momento de la emisión de la
+               Resolución 9, no existiendo norma que prohíba el ofrecimiento de medios probatorios en el Recurso
+               de Apelación.
+         ▪ El Procurador Público del Poder Judicial contestó la demanda solicitando que sea declarada
+               improcedente o infundada, por cuanto, las resoluciones judiciales cuestionadas se encuentran
+               debidamente motivada y fueron emitidas dentro de los parámetros legales correspondientes y en el
+               marco de un proceso regular.
+         ▪ Asimismo, que la demandante pretende el reexamen de las decisiones cuestionadas, en el extremo
+               que desestimó la demanda, al no encontrarse de acuerdo con el criterio jurisdiccional de los jueces
+               emplazados.
+         ▪ Además, se busca desnaturalizar el objeto de las acciones de garantía, convirtiendo el Proceso de
+               Amparo como una suprainstancia jurisdiccional que revise las resoluciones judiciales cuestionadas,
+               lo cual excede las competencias de la justicia constitucional
+         ▪ Finalmente, que el objetivo real de la demandante es hacer valer un nuevo medio probatorio de
+               manera extemporánea, lo cual es contrario al artículo 374° del Código Procesal Civil.
+
+## Diapositiva 41
+
+www.egacal.edu.pe
+         28. Usted es juez constitucional, ¿Cómo resolvería el caso
+                  presentado?
+                  a) Rechazo liminar de la demanda
+                  b) Improcedente
+                  c) Fundada
+                  d) Infundada
+
+## Diapositiva 42
+
+www.egacal.edu.pe
+         29. ¿Ante qué tipo de Amparo estamos?
+                  a) Amparo subsidiario
+                  b) Amparo residual
+                  c) Amparo Político
+                  d) Amparo contra leyes
+
+## Diapositiva 43
+
+www.egacal.edu.pe
+         30. ¿Cuánto es el plazo de prescripción que ha tenido el demandado
+                  para presentar la demanda?
+                  a) 60 días
+                  b) 30 días
+                  c) 90 días
+                  d) Es imprescriptible
+
+## Diapositiva 44
+
+                                                                 CLAVES
+1 - c 6 - d 11 - d 16 - a 21 - b 26 - c
+2 - b 7 - d 12 - c 17 - b 22 - b 27 - a
+3 - d 8 - d 13 - a 18 - a 23 - d 28 - c
+4 - d 9 - a 14 - b 19 - c 24 - d 29 - b
+5 - d 10 - c 15 - d 20 - c 25 - d 30 - b
+                                     Respuestas
+
+## Diapositiva 45
+
+| bh ¿Sabes cómo
+
+PREPARARTE
+para el EXAMEN?
+
+En vivo Q) Zoom
+Preparación
+Intensiva
+Examen
+
+KAN GRAN
+PROFA 29" JI ACT "UALIZACIÓN
+(Teoría y Simalacros) JURÍDICA
+
+7. E.
+Para el Examen del 9/3/25 8. Concursos Públicos a
+
+U INICIO
+
+z03 2 MESES
+
+7 FEBRERO 2025
+
+Y INICIO
+
+203 2“=ses
+
+1 FEBRERO 2025 —
+
+Fin: 28 de marzo - —
+
+l e
+
+A VIERNES
+FEBRERO AL MARZO 2025
+
+¡Obtén todas las herramientas
+para dar un examen exitoso!
+de.
+
+/a
+
+N
+
+www.egacal.edu.pe
+
+www.egacal.edu.pe
+
+## Diapositiva 46
+
+                                                Encuentra más en nuestros canales en YouTube
+¡Así enseñamos en
+             Egacal !
+                                                                        Derecho Penal, Procesal
+                                                                        Penal y Ejecución Penal
+                                                                        Derecho Constitucional, Derecho
+                                                                        Procesal Constitucional, Derechos
+                                                                        Humanos, Argumentación Jurídica
+                                                                        3000
+                                                                        y activa la campanita
+  PRUEBA-T: Preguntas de Examen /
+ Clases Magistrales / Versus Jurídico /
+            Derecho Administrativo

@@ -2143,3 +2143,1007 @@ Veintinueve, doctores, veintinueve, los tribunales constitucionales son los prim
 Texto de la clase
 
 Treinta y última, doctores, para pasar a la pregunta. Doctores, esto lo hemos visto en nuestro flashback, en nuestro PowerPoint, de las partes de una sentencia inconstitucional. Me dice aquí que se ofrece reflexiones, acotaciones, apostillas jurídicas, marginales, aleatorias, que no son imprescindibles, pero que son importantes por razones pedagógicas orientativas. Doctores, en la razón subsidiaria o accidental u obiter dicta. Doctores, la respuesta, la letra C. Ahí tienen, doctores, las 30 respuestas y recordarles, doctores, que hoy, hoy, doctores, hasta hoy pueden matricularse al simulacro, doctores, presencial. El lunes lo abrimos a todos y luego el virtual, doctores, se matriculan en cualquier momento. No se apuren, si no hay este tema de economía, no se apuren. Lo pueden hacer hasta la misma víspera. Lo que sí, doctores, el presencial es que hay apenas 30 vacantes. Ya menos, creo que quedan 10, una cosa así. Pero, doctores, ya le dirá. Y acá, el domingo 2 de marzo, sí, doctores, desde las 9 de la mañana, 30 preguntas para que las puedan resolver. Bien, doctores, comenzamos entonces a responder algunas interrogantes. La razón declarativa, doctor Flores, ya lo hemos dicho. Lo hemos dicho, sin embargo, doctor, ya que lo pregunta, le repito, en el PowerPoint, establecimos cada una de las razones. Si usted accede a la grabación, va a saber que dijimos que la razón declarativa es declarativa o axiológica, donde el tribunal justifica por qué una sentencia que comienza inter partes va a tener un alcance erga omnes, donde el tribunal nos señala el porqué de la relevancia de esa sentencia. ¿De acuerdo? Bien. La respuesta de la 26, por favor. Doctor, acá justo está, ¿no? La respuesta de la 26, la letra B. La letra B. El recurso de apelación por salto, sí, doctor Estefany, como no, el recurso de apelación por salto será solamente en el ámbito de la ejecución de la sentencia. Solamente, es decir, ya el Tribunal Constitucional o la Sala Constitucional ha dado la sentencia. Pero al ejecutar, la ejecución es defectuosa o parcial o errónea, entonces el tribunal advirtió que cuando se emplea la apelación, la apelación a veces queda en la Sala hasta tres años. En la Sala Constitucional. Imagínense, es Sala Constitucional y tres años para una apelación de una ejecución. Entonces hay un tribunal que dice, no apeles a la Sala, sáltate al Tribunal Constitucional. Apelación por salto, ¿de acuerdo? Y es solamente, solamente vale. Doctora, no podría repetir las respuestas, aquí las tiene. Es, doctora, por el tiempo, porque a las dos de la tarde tienen otra, otra sesión. Ahí está, doctora. Ahí ustedes tienen las treinta respuestas para poder colaborar. Ya, mil perdones, doctora, no he sabido manejar, digamos, mis tiempos, ¿no? Vamos a ver acá, doctora, a ver, más preguntas. A ver, doctora, por acá. Doctora Milagro, sí, ya está contestada. La doctora Consuelo. Pero también las sentencias, también eso amplía muy bien, doctora Consuelo, eso es. Si bien es cierto, los jueces ordinarios solamente deben resolver con el texto expreso de la ley, los acuerdos plenarios, los precedentes judiciales son para tomar en cuenta. Claro que sí, amplían, porque son interpretaciones del supremo intérprete de la ley. En este caso, la Corte Suprema del Poder Judicial. La pregunta es si dicho concepto guarda correspondencia con los principios. No me quedó claro su exclusión como respuesta. A ver, tenemos que regresar a la pregunta número seis. Cinco y acá la pregunta número seis. Ah, no, doctor. Aquí dijimos que podía ser claro, pero este es el texto expreso de la sentencia del Tribunal Constitucional. Esto que está acá, doctora, el párrafo de las seis, es un fundamento jurídico de la sentencia del Tribunal Constitucional. O sea, el Tribunal la ha calificado como complementaria. Podía ser favorable, claro que sí. Podía ser extensiva, claro que sí. Pero el Tribunal la ha calificado como complementaria. Ya, doctora, para que quede claro eso. Por eso es que no es que las excluya, sino que el Tribunal ha tenido que señalar eso. Bien, luego me pregunta el doctor por la pregunta número once, a ver. Por eso, doctores, los que no tienen pregunta, muchísimas gracias, un almuerzo, doctores, y vuelvan, vuelvan para el tema. A ver acá, instituciones que se aplica el código por el nuevo código. Doctor, o sea, el nuevo código procesal constitucional lo único que regula es el recurso apelación por saldo. Todos los demás no están. Todas las demás, doctor, figuras, son figuras creadas por la jurisprudencia del Tribunal Constitucional, ¿ya? Muchas gracias. ¿Qué más tenemos? Doctor Guir, la pregunta 23 no se refiere a la creación de la Constitución sin infracción a la norma legal. Vámonos hasta la 23, entonces. Vámonos hasta la pregunta 23. Bien, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, me dice, no se refiere a la creación de la Constitución, no, sí, doctor, perdone que lo contradiga, dice, es un proceso de aseguramiento de la primacía, de la primacía, en cuanto norma suprema y expresión de la Constitución. La Constitución tiene la voluntad normativa del poder constituyente, usted me dice una infracción, una norma legal, no, doctor, ¿dónde? Acá no me dice, infracción a la norma legal es la primera parte, eso es proceso de inconstitucionalidad, pero luego es la expresión del poder constituyente, porque es el poder constituyente que crea la Constitución, es aseguramiento de la primacía de la Constitución. A ver, doctores, ¿qué más? Y creo que ya no hay, creo que ya no hay más, creo que ya no hay más, ¿no? Listo, doctores, me parece que están, me parece que están todos, seguimos por la tarde, así es. Doctores, muchísimas gracias, una extraordinaria labor, dos de la tarde en punto, doctores, comenzamos con el siguiente simulacro. Eso va a asegurar una cosa, doctores, que cuando llegue el día del examen, señores, ustedes que están acostumbrados a dar cuatro horas, cinco horas de examen, no se va a notar el cansancio. Bien, doctores, muchísimas gracias. Con nosotros, doctores, nos vemos el próximo sábado. Permiso. Muchísimas gracias. Gracias, Lucho.
+
+## Ranking anunciado en la clase
+
+- Puesto 1 · Juan Iván · 29 aciertos · Nota 17.4
+- Puesto 2 · Carmen Alfaro Dávanos · 27 aciertos
+- Puesto 2 · June Mesa Mendoza · 27 aciertos
+- Puesto 3 · Andrea Cornelio Montero · 26 aciertos
+- Puesto 3 · Esmeralda Aguirre · 26 aciertos
+- Puesto 3 · Barrantes · 26 aciertos
+- Puesto 3 · Milagro Chonta · 26 aciertos
+- Puesto 3 · Miriam Camayo · 26 aciertos
+- Puesto 3 · Hermes Toledo · 26 aciertos
+- Puesto 3 · Mari A. · 26 aciertos
+- Puesto 3 · Mirta Cruz · 26 aciertos
+- Puesto 3 · Stalin Molotov · 26 aciertos
+- Puesto 3 · Abimael Guzmán Reynoso · 26 aciertos
+- Puesto 3 · Ingrid Mendoza · 26 aciertos
+- Puesto 3 · Melisa Roca · 26 aciertos
+- Puesto 3 · Zahira Suárez · 26 aciertos
+
+## Diapositiva 1
+
+                       Sábado 15/2/25
+                           SIMULACRO
+DERECHO CONSTITUCIONAL
+                         & PROCESAL
+                 CONSTITUCIONAL
+                       Guido Aguila Grados
+                               www.egacal.edu.pe
+
+## Diapositiva 2
+
+www.egacal.edu.pe
+       1. (…), a diferencia de los jueces ordinarios, quienes en la mayoría de
+                los casos mantienen una vinculación rígida con la ley, el deber de
+                suplir los actos defectuosos es exigible ineludiblemente en el caso
+                del juez constitucional, debido al deber especial de protección de
+                los derechos fundamentales que informa los procesos
+                constitucionales.
+                a) Dirección judicial.
+                b) Impulso de oficio.
+                c) Suplencia de la queja deficiente.
+                d) Iura novit curiae.
+
+## Diapositiva 3
+
+www.egacal.edu.pe
+       2. (…) el ………. en los procesos constitucionales, (…), impone a los
+                juzgadores la obligación de interpretar los requisitos y
+                presupuestos procesales en el sentido más favorable a la plena
+                efectividad derecho a obtener una resolución válida sobre el fondo,
+                ello considerando que la finalidad esencial de los procesos
+                constitucionales es garantizar la primacía de la Constitución y la
+                vigencia efectiva de los derechos constitucionales.
+                 a) principio de antiformalismo.
+                 b) principio de celeridad procesal.
+                 c) principio de igualdad procesal.
+                 d) principio de imparcialidad.
+
+## Diapositiva 4
+
+www.egacal.edu.pe
+       3. El Tribunal Constitucional ha señalado que el principio de
+                congruencia recursal forma parte del contenido
+                constitucionalmente protegido del ………. y que garantiza que el
+                juzgador resuelva cada caso concreto sin omitir, alterar o exceder
+                las pretensiones formuladas por las partes (…).
+                a) derecho de defensa
+                b) derecho a la pluralidad de instancias.
+                c) derecho a la tutela jurisdiccional efectiva.
+                d) derecho a la motivación de las decisiones judiciales.
+
+## Diapositiva 5
+
+www.egacal.edu.pe
+                                        PRINCIPIO DE CONGRUENCIA
+                                                                        General
+                                                                        Pretensión
+                                                                        ▪ Fundamentos de Hecho
+                                                                        ▪ Fundamento de Derecho
+                                                                        ▪ Petitorio
+                                                                        Sentencia
+                                                                        ▪ Expositiva
+                                                                        ▪ Considerativa
+                                                                        ▪ Decisión
+                                                                        Específico
+                                                                        Contradicción
+                                                                        ▪ Defensa fondo
+                                                                        ▪ Defensa forma
+                                                                        Recursal
+                                                                        ▪ Tantum etitum, tantum
+                                                                        devolutum
+                                                                        ▪ Prohibición de la reformatio
+                                                                        in pejus
+
+## Diapositiva 6
+
+www.egacal.edu.pe
+       4. Relacione correctamente:
+                 I. Se haya agotado la vía previa, con las excepciones que señala la ley, y que el
+                          ejercicio de la acción no haya prescrito.
+                 II. El único requisito previo a la interposición de la demanda lo constituye el
+                          requerimiento mediante documento de fecha cierta y la negativa por parte del
+                          emplazado a entregar la información solicitada.
+                 III. Cuando el funcionario o autoridad es renuente a dar cumplimiento a una norma
+                          legal o ejecutar un acto administrativo firme.
+                 IV. Se vulnera o amenaza la libertad individual o los derechos constitucionales
+                          conexos a ella.
+                 A. Proceso de Habeas Corpus.
+                 B. Proceso de Cumplimiento.
+                 C. Proceso de Amparo.
+                 D. Proceso de Habeas Data.
+                 a) IA – IIB – IIIC – IVD.
+                 b) IC – IIB – IIIC – IVA.
+                 c) ID – IIC – IIIB – IVA.
+                 d) IC – IID – IIIB – IVA.
+
+## Diapositiva 7
+
+www.egacal.edu.pe
+                              EL PROCESO DE HABEAS CORPUS
+                                                                        Acción Popular Imprescriptible
+                                                                        Informal
+                                                                        Inexistencia de
+                                                                        medidas
+                                                                        cautelares
+                                                                        Libertad Individual
+                                                                        y derechos
+                                                                        conexos
+                                                                        Es el proceso
+                                                                        más sumarísimo
+                                                                        del país
+
+## Diapositiva 8
+
+www.egacal.edu.pe
+       5. Relacione correctamente:
+                 I. Proceso de Habeas Corpus.
+                 II. Proceso de Cumplimiento.
+                 III. Proceso de Amparo.
+                 IV. Proceso de Habeas Data.
+                 A. Derecho a no ser privado del documento nacional de identidad.
+                 B. Derecho de defender la eficacia de las normas legales y actos
+                          administrativos.
+                 C. Derecho al agua potable.
+                 D. Derecho a la autodeterminación informativa.
+                 a) IA – IIC – IIIB – IVD.
+                 b) IB – IIA – IIID – IVC.
+                 c) ID – IIC – IIIB – IVA.
+                 d) IA – IIB – IIIC – IVD.
+
+## Diapositiva 9
+
+www.egacal.edu.pe
+                                               EL PROCESO DE AMPARO
+                                                               Ordinario
+                                                                Alternativo
+                                                               Subsidiario
+                                                                        Especial
+                                                                        JNE
+                                                                        JNJ
+                                                                        Excepcional
+                                                                        Estados de
+                                                                        Excepción
+                                                                        Extraordinario
+                                                                        Resoluciones
+                                                                        Judiciales
+
+## Diapositiva 10
+
+www.egacal.edu.pe
+       6. Cabe manifestar que el caso del cumplimiento sobreviniente de la
+                firmeza de las resoluciones impugnadas no constituye una
+                excepción a la regla de firmeza, sino una interpretación ………. a
+                dicha regla en aplicación de los principios pro actione y pro
+                homine, pues no cabe duda que la intervención de la jurisdicción
+                constitucional en la revisión de resoluciones judiciales es de
+                carácter subsidiaria y que solo se activa si existe una resolución
+                judicial firme.
+                 a) favorable.
+                 b) extensiva.
+                 c) restringida.
+                 d) complementaria.
+
+## Diapositiva 11
+
+www.egacal.edu.pe
+                                          REVISIÓN CONSTITUCIONAL
+                                                                        Tutela de Derechos contra Resoluciones Judiciales
+                                                                        Plazo de Prescripción reducido
+                                                                        Inexistencia de medidas cautelares
+                                                                        • Material
+                                                                        • Procesal
+                                                                        Vulneración manifiesta de un Derecho Fundamental
+                                                                        (concepción amplia)
+                                                                        • Intensidad
+                                                                        • Congruencia
+                                                                        • Razonabilidad
+                                                                        Test de Procedencia
+                                                                        • Originaria
+                                                                        • Sobrevenida
+                                                                        Sentencia firme
+
+## Diapositiva 12
+
+www.egacal.edu.pe
+     7. En el estado actual de desarrollo del Derecho procesal constitucional, los procesos
+               constitucionales persiguen no sólo la tutela subjetiva de los derechos fundamentales de las
+               personas, sino también la comprenden la tutela objetiva de la Constitución. Pues la protección
+               de los derechos fundamentales no sólo es de interés para el titular de ese derecho, sino también
+               para el propio Estado y para la colectividad en general, pues su transgresión supone una
+               afectación también al propio ordenamiento constitucional. Por ello, bien puede decirse que,
+               detrás de la constitucionalización de procesos como el de habeas corpus, amparo, habeas data
+               y de cumplimiento, nuestra Constitución ha reconocido la íntima correspondencia entre la doble
+               naturaleza (subjetiva-objetiva) de los derechos fundamentales y la doble naturaleza (subjetiva-
+               objetiva) de los procesos constitucionales. Siendo que las dos vocaciones del proceso
+               constitucional son interdependientes y se hacen necesarias todas las veces en que la tutela
+               primaria de uno de los dos intereses (subjetivo y objetivo) comporte la violación del otro.
+               El título para el párrafo precedente es:
+               a) El Derecho procesal constitucional de hoy.
+               b) Naturaleza y fines de los procesos constitucionales.
+               c) Neoconstitucionalismo.
+               d) La protección de los derechos fundamentales.
+
+## Diapositiva 13
+
+www.egacal.edu.pe
+       8. Señale la diferencia entre los procesos constitucionales y el resto
+                de los procesos en el ordenamiento nacional
+                   a) Por el alcance de los precedentes.
+                   b) Por el rol que desempeña el Juez.
+                   c) Por la cosa juzgada
+                   d) Todas son diferencias.
+
+## Diapositiva 14
+
+www.egacal.edu.pe
+       9. El proceso constitucional se caracteriza por carecer de etapa
+                ………. en la cual se puedan actuar las diversas pruebas adjuntadas
+                por las partes, (…). Esto, a su vez, implica una responsabilidad
+                implícita que entraña la carga de probar a las partes que acuden a la
+                vía constitucional de adjuntar medios probatorios idóneos que sean
+                suficientes para crear en el juzgador un criterio respecto del
+                derecho alegado.
+                 a) postulatoria.
+                 b) probatoria.
+                 c) decisoria.
+                 d) impugnatoria.
+
+## Diapositiva 15
+
+www.egacal.edu.pe
+       10. Señala la verdad (V) o falsedad (F) de las siguientes afirmaciones:
+                 I. El Nuevo Código Procesal Constitucional regula la tipología de
+                          Amparo ordinario y extraordinario.
+                 II. El Tribunal Constitucional además de ejercer el control concentrado,
+                          también ejercita el control difuso.
+                 III. Toda demanda de Amparo contra normas legales que sea declarada
+                          fundada, implica un control de constitucionalidad difuso.
+                 IV. El principio de autonomía procesal del Tribunal Constitucional está
+                          regulado expresamente en el Título Preliminar del Nuevo Código
+                          Procesal Constitucional.
+                 a) VVVV.
+                 b) VVFF.
+                 c) FFFF.
+                 d) FVVF.
+
+## Diapositiva 16
+
+www.egacal.edu.pe
+                        PRINCIPIO DE AUTONOMÍA PROCESAL
+                                                          Ampliativa
+                                                                Precedente
+                                                             Constitucional
+                                                                   Amparo
+                                                                Subsidiario
+                                                                        Creativa
+                                                                        Conversión
+                                                                        Procesal
+                                                                        Recurso de
+                                                                        Apelación por
+                                                                        salto
+                                                                        Correctiva
+                                                                        Amparo
+                                                                        contra Amparo
+
+## Diapositiva 17
+
+www.egacal.edu.pe
+       11. Instituciones que se aplica en el proceso constitucional peruano
+                que está regulado por el Nuevo Código Procesal Constitucional:
+                 a) Conversión de procesos constitucionales.
+                 b) Recurso de apelación por salto.
+                 c) Estado de cosas inconstitucional.
+                 d) Firmeza sobrevenida.
+
+## Diapositiva 18
+
+www.egacal.edu.pe
+       12. El ………. precisamente se diferencia del habeas corpus clásico o principal en que
+                este último tiene lugar en todos aquellos supuestos de detención arbitraria donde
+                exista ausencia o insuficiencia del presupuesto material habilitante (mandato
+                judicial motivado o flagrancia delictiva), mientras que aquel tiene lugar en todos
+                aquellos casos en que habiendo tenido inicialmente el fundamento habilitante, es
+                seguida de una mora judicial o administrativa que de manera injustificada
+                mantiene privada de la libertad a una persona. Así este tipo de habeas corpus
+                procede, entre otros, en los siguientes supuestos: Por vulneración del derecho a
+                ser puesto a disposición del juez competente dentro del plazo estrictamente
+                necesario o dentro del plazo establecido por la Constitución o la ley; Por
+                afectación del derecho al plazo razonable de la detención judicial preventiva, Por
+                vulneración del derecho a la libertad personal del condenado que ha cumplido la
+                pena.
+                 a) habeas corpus traslativo.
+                 b) habeas corpus instructivo.
+                 c) habeas corpus conexo.
+                 d) habeas corpus innovativo.
+
+## Diapositiva 19
+
+www.egacal.edu.pe
+       13. (...), estamos ante lo que doctrinariamente se ha definido como ……….,
+                en el cual, el juez constitucional “a partir de sus indagaciones sobre el
+                paradero del detenido-desaparecido, busca identificar a los
+                responsables de la violación constitucional, para su posterior proceso y
+                sanción penal en la vía ordinaria, en base al artículo 11° de la Ley
+                23506” [Landa Arroyo, César. Teoría del Derecho Procesal
+                Constitucional, p. 117]. Esa deberá ser la labor que realice el juez del
+                habeas corpus al llevar a cabo la investigación sumaria que dispone la
+                Ley Nº 23506, cuando se trate de un caso de desaparición forzada.
+                a) habeas corpus instructivo.
+                b) habeas corpus conexo.
+                c) habeas corpus innovativo.
+                d) habeas corpus reparador.
+
+## Diapositiva 20
+
+www.egacal.edu.pe
+   14. Relacione correctamente:
+             I. Una concepción amplia del proceso de Hábeas Corpus admite que el juez constitucional se pronuncie sobre
+                      una eventual vulneración del derecho fundamental al debido proceso para lo cual es necesario que exista
+                      relación entre este derecho y el derecho a la libertad personal, criterio que debe ser aplicado conforme el
+                      artículo II del Título Preliminar del Código Procesal Constitucional (…).
+             II. Este habeas corpus procede ante actos u omisiones que importen violación o amenaza, en principio del
+                      derecho a la vida, a la salud, a la integridad y, de manera muy significativa, del derecho al trato digno y a no
+                      ser objeto de penas o tratos inhumanos o degradantes (…).
+             III. Este habeas corpus procede cuando, pese a haber cesado la amenaza o la violación de la libertad personal,
+                      se solicita la intervención jurisdiccional con el objeto de que tales situaciones no se repitan en el futuro, en
+                      el particular caso del accionante (…).
+             IV. Este habeas corpus se utiliza para denunciar mora en el proceso judicial u otras graves violaciones al
+                      debido proceso o a la tutela judicial efectiva; es decir, cuando se mantenga indebidamente la privación de la
+                      libertad de una persona o se demore la determinación jurisdiccional que resuelva la situación personal de
+                      un detenido (…).
+             A. Habeas Corpus correctivo.
+             B. Habeas Corpus traslativo.
+             C. Habeas Corpus innovativo.
+             D. Habeas Corpus conexo.
+             a) ID – IIA – IIIC – IVB.
+             b) IA – IID – IIIC – IVB.
+             c) ID – IIA – IIIB – IVC.
+             d) IA – IIB – IIIC – IVD.
+
+## Diapositiva 21
+
+www.egacal.edu.pe
+       15. Los deudos de Ernesto Chirinos Barrera interponen demanda de Habeas
+                Corpus contra el Hospital Casimiro Ulloa ya que los funcionarios se
+                niegan a entregar el cadáver al existir una deuda administrativa. El
+                Tribunal Constitucional determinó la conversión del proceso de Habeas
+                Corpus en proceso de Amparo al advertir que lo que estaba vulnerando
+                era el derecho a la libertad religiosa. Más tarde en la sentencia 05761-
+                2009-PHC/TC este órgano de control de la constitucionalidad estableció
+                los criterios a tener en cuenta para la conversión constitucional.
+                 Señale la afirmación falsa:
+                 a) La conversión es obligatoria para los jueces de primera instancia.
+                 b) Se debe observar que el plazo de prescripción no haya vencido.
+                 c) No se podrá variar el petitorio.
+                 d) Debe existir un riesgo de irreparabilidad del derecho.
+
+## Diapositiva 22
+
+www.egacal.edu.pe
+       16. (…) este Tribunal tiene establecido en su jurisprudencia que el
+                amparo sólo tiene por finalidad restablecer el ejercicio de un
+                derecho constitucional, esto es, tiene una finalidad eminentemente
+                ……….. Lo que significa que, si se tiene la calidad ele titular del
+                derecho constitucional. el amparo tendrá como propósito
+                básicamente analizar si el acto reclamado es o no lesivo de aquel
+                atributo subjetivo reconocido por la Carta Magna.
+                 a) sancionatoria.
+                 b) resarcitoria.
+                 c) declarativa.
+                 d) restitutoria.
+
+## Diapositiva 23
+
+www.egacal.edu.pe
+       17. (…), el ………. (…) es un régimen procesal de naturaleza atípica o excepcional cuya
+                procedencia se encuentra sujeta a determinados supuestos o criterios. De acuerdo con
+                estos últimos a) Solo procede cuando la vulneración constitucional resulte evidente o
+                manifiesta. (…); b) Su habilitación sólo opera por una sola y única oportunidad,
+                siempre que las partes procesales del primer y segundo amparo sean las mismas; c)
+                Resulta pertinente tanto contra resoluciones judiciales desestimatorias como contra
+                las estimatorias, (…); d) Su habilitación se condiciona a la vulneración de uno o más
+                derechos constitucionales, independientemente de la naturaleza de los mismos; e)
+                Procede en defensa de la doctrina jurisprudencial vinculante establecida por el
+                Tribunal Constitucional; f) Se habilita en defensa de los terceros que no han
+                participado en el proceso constitucional cuestionado cuyos derechos han sido
+                vulnerados, (…); g) Resulta pertinente como mecanismo de defensa de los
+                precedentes vinculantes establecidos por el Tribunal Constitucional (…); h) No
+                procede en contra de las decisiones emanadas del Tribunal Constitucional; (…).
+                 a) proceso de lesividad.
+                 b) proceso de amparo contra resolución judicial.
+                 c) control constitucional.
+                 d) proceso de amparo contra amparo.
+
+## Diapositiva 24
+
+www.egacal.edu.pe
+       18. Relaciones correctamente:
+                 I. Amparo subsidiario.
+                 II. Amparo residual.
+                 III. Amparo excepcional.
+                 IV. Amparo Especial
+                 A. Procede contra resoluciones judiciales.
+                 B. Procede en casos expresamente prohibidos por la Constitución.
+                 C. Procede en el caso de no existir una vía igualmente satisfactoria.
+                 D. Procede durante el Estado de Emergencia.
+                 a) IA – IIB – IIIC – IVD.
+                 b) IA – IIC – IIIB – IVD.
+                 c) IC – IIA – IIID – IVB.
+                 d) IC – IIA – IIIB – IVD.
+
+## Diapositiva 25
+
+www.egacal.edu.pe
+       19. El Amparo contra resolución judicial no se circunscribe a un concepto formal
+                y reducido, por el contrario, amplia su tutela para verificar el proceso en su
+                conjunto, y es que en un Estado Constitucional de Derecho –que se
+                preconiza como el primer defensor de los derechos fundamentales-, no
+                puede admitirse la impunidad de las actuaciones jurisdiccionales contrarias
+                a éstas garantías mínimas, idea que se refuerza con la doctrina consolidada
+                de que no existe campo exento de control constitucional, en tanto que los
+                derechos fundamentales irradian su manto valorativo y ordenador sobre
+                toda actuación estatal y particular. A estos hechos se les denomina:
+                a) Canon interpretativo.
+                b) Examen de suficiencia.
+                c) Agravio manifiesto.
+                d) Efectos horizontal y vertical de los derechos fundamentales.
+
+## Diapositiva 26
+
+www.egacal.edu.pe
+       20. Una ………. se expide cada vez que no existe, en relación a una
+                materia determinada, una norma específica que la discipline
+                (omisión), en cuyo caso el Juez Constitucional debe hallar una
+                norma que colme la “laguna técnica”, no en base a una libre
+                creación jurisprudencia!, sino tomando como marco de referencia el
+                sector del ordenamiento jurídico al cual pertenece la materia en
+                cuestión.
+                a) sentencia reductora.
+                b) sentencia aditiva.
+                c) sentencia exhortativa.
+                d) sentencia sustitutiva.
+
+## Diapositiva 27
+
+www.egacal.edu.pe
+          SENTENCIAS NORMATIVAS O MANIPULATIVAS
+                                                                        Proceso de Inconstitucionalidad
+                                                                        ▪ Horror vacui
+                                                                        ▪ Previsión de consecuencias
+                                                                        Principios
+                                                                        ▪ Aditivas
+                                                                        ▪ Reductoras
+                                                                        ▪ Sustitutivas
+                                                                        Tipología:
+
+## Diapositiva 28
+
+www.egacal.edu.pe
+       21. El ………. o, más propiamente denominado Proceso Directo de
+                Control Concentrado de la Constitucionalidad, es el proceso
+                paradigma entre los procesos de control de la constitucionalidad en
+                tanto constituye la canalización de la fórmula de heterocomposición
+                más completa y eficaz para anular la normativa infraconstitucional
+                afectada de alguna causal de inconstitucionalidad. (…).
+                a) Proceso Competencial.
+                b) Proceso de Amparo.
+                c) Proceso Inconstitucionalidad.
+                d) Proceso de Acción Popular.
+
+## Diapositiva 29
+
+www.egacal.edu.pe
+       22. (…), la ………. se genera cuando el legislador omite cumplir con lo
+                que se encuentra constitucionalmente ordenado.
+                a) inconstitucionalidad.
+                b) infracción constitucional.
+                c) inconstitucionalidad por omisión.
+                d) responsabilidad penal.
+
+## Diapositiva 30
+
+www.egacal.edu.pe
+       23. El ………. (…), es el proceso paradigma entre los procesos de control de la
+                constitucionalidad en tanto constituye la canalización de la fórmula de
+                heterocomposición más completa y eficaz para anular la normativa
+                infraconstitucional afectada de alguna causal de inconstitucionalidad. Es
+                decir, la normativa incursa en infracción constitucional. Sea esta infracción
+                de forma, de fondo, directa, indirecta, parcial o total, y, en consecuencia,
+                incompatible con la Constitución. Es un proceso de aseguramiento de la
+                primacía de la Constitución, en cuanto norma suprema y expresión de la
+                voluntad normativa del ………..
+                a) Proceso de Amparo – Poder Constituyente.
+                b) Proceso Inconstitucionalidad – Poder Constituido.
+                c) Proceso de Acción Popular – Poder Constituyente.
+                d) Proceso Inconstitucionalidad – Poder Constituyente.
+
+## Diapositiva 31
+
+www.egacal.edu.pe
+       24. (…), Franco Modugno ha sostenido que circunscribir los efectos «naturales» de
+                los pronunciamientos de inconstitucionalidad por parte del Tribunal
+                Constitucional constituye una necesidad que deriva de su rol institucional:
+                “eliminar las leyes inconstitucionales del ordenamiento, pero sin producir
+                situaciones de mayor inconstitucionalidad, sin que los resultados de su juicio
+                sean todavía más perjudiciales para el ordenamiento. Toda la historia de las
+                sentencias interpretativas, desestimatorias y estimatorias, de las manipulativas,
+                aditivas o sustitutivas, está allí para demostrarlo. El ………., el temor a la laguna, a
+                menudo es justificado por la advertencia que el posterius puede resultar más
+                inconstitucional que el prius. El temor a la laguna acude, por tanto, a valores
+                constitucionales imprescindibles. No obstante, sin querer renunciar, por otra
+                parte, a la declaración de inconstitucionalidad, un remedio a veces eficaz, en
+                determinadas circunstancias, puede ser aquel de la limitación de sus efectos
+                temporales”.
+                a) horror vacui.
+                b) Precedente Constitucional.
+                c) overruling.
+                d) obiter dicta.
+
+## Diapositiva 32
+
+www.egacal.edu.pe
+       25. No está legitimado para presentar una demanda de
+                inconstitucionalidad de una norma:
+                a) El Fiscal de la Nación.
+                b) Presidente del Poder Judicial.
+                c) El Alcalde distrital.
+                d) El Presidente de la República.
+
+## Diapositiva 33
+
+www.egacal.edu.pe
+       26. Señale qué afirmación es incorrecta:
+                a) El Tribunal Constitucional admite la posibilidad de revisar la constitucionalidad
+                          de normas derogadas, toda vez que la derogación termina con la vigencia de
+                          la norma, pero no logra eliminarla del ordenamiento jurídico, afectando su
+                          efectividad futura, más no su existencia.
+                b) El Tribunal Constitucional no admite la posibilidad de revisar la
+                          constitucionalidad de normas derogadas, toda vez que la derogación logra
+                          eliminarla del ordenamiento jurídico, afectando su efectividad futura.
+                c) Procede la demanda de inconstitucionalidad contra una norma derogada
+                          cuando la norma continúa desplegando sus efectos.
+                d) Procede la demanda de inconstitucionalidad contra una norma derogada
+                          cuando, a pesar de no continuar surtiendo efectos, la sentencia de
+                          inconstitucionalidad puede alcanzar a los efectos que la norma cumplió en el
+                          pasado, si hubiese versado sobre materia penal o tributaria.
+
+## Diapositiva 34
+
+www.egacal.edu.pe
+       27. (…) atendiendo a la naturaleza del proceso constitucional de ……….,
+                en el que se cuestiona en abstracto la constitucionalidad de una
+                norma infralegal que atenta contra preceptos constitucionales o
+                legales, no procede extender la aplicación de este proceso
+                constitucional a controversias como la referida en el proceso
+                subyacente, en la que se pretende ejercer un control concreto de
+                constitucionalidad del texto contenido en un decreto supremo.
+                a) inconstitucionalidad.
+                b) contencioso administrativo.
+                c) acción popular.
+                d) amparo.
+
+## Diapositiva 35
+
+www.egacal.edu.pe
+       28. (…). No sólo basta que una norma de rango legal o un acto
+                administrativo sea aprobado cumpliendo los requisitos de forma y
+                fondo que le impone la Constitución, las normas del bloque de
+                constitucionalidad o la ley, según sea el caso, y que tengan
+                vigencia; es indispensable, también, que aquellas sean eficaces.
+                Por tanto, el proceso de cumplimiento tiene como finalidad proteger
+                el derecho constitucional ………. (…).
+                a) de legalidad.
+                b) al debido proceso.
+                c) de defender la eficacia de las normas legales y actos
+                          administrativos.
+                d) de defensa de intereses difusos
+
+## Diapositiva 36
+
+www.egacal.edu.pe
+       29. (…), los Tribunales Constitucionales son los primeros en ser llamados a
+                dictar ………., dentro de sus competencias constitucionalmente
+                previstas. Como suele suceder, el ejercicio de competencias puede
+                llevar a un activismo judicial que roce o algunas veces transgreda la
+                autonomía de otros órganos constitucionales, poniendo en
+                cuestionamiento la legitimidad del Tribunal Constitucional. Sin embargo,
+                lo que hace a un litigio o caso estructural, es precisamente que los
+                jueces constitucionales puedan tutelar derechos fundamentales,
+                algunas veces, más allá de las pretensiones de las partes. En efecto, una
+                violación sistemática requiere una respuesta de las mismas o mayores
+                dimensiones.
+                a) estado de cosas inconstitucionales.
+                b) Sentencias de mérito.
+                c) precedentes constitucionales.
+                d) sentencias estructurales.
+
+## Diapositiva 37
+
+www.egacal.edu.pe
+       30. La ………. es aquella parte de la sentencia que ofrece reflexiones,
+                acotaciones o apostillas jurídicas marginales o aleatorias que, no
+                siendo imprescindibles para fundamentar la decisión adoptada por
+                el Tribunal Constitucional, se justifican por razones pedagógicas u
+                orientativas, según sea el caso en donde se formulan.
+                a) razón declarativa-teológica.
+                b) razón suficiente (ratio decidendi).
+                c) razón subsidiaria o accidental (obiter dicta).
+                d) invocación preceptiva.
+
+## Diapositiva 38
+
+                                                                 CLAVES
+1 - c 6 - d 11 - b 16 - d 21 - c 26 - b
+2 - a 7 - b 12 - a 17 - d 22 - c 27 - c
+3 - d 8 - d 13 - a 18 - c 23 - d 28 - c
+4 - d 9 - b 14 - a 19 - d 24 - a 29 - d
+5 - d 10 - d 15 - a 20 - b 25 - c 30 - c
+                                     Respuestas
+
+## Diapositiva 39
+
+| gacal MY) Egacal
+Ú Escuela de Derecho l Escuela de Derecho
+
+PRESIMULACRO A NAL
+EXAMEN PROFA 29*
+
+8 Concursos Públicos
+Para el Examen del 9/3/25
+
+[me Domingo 02
+en vivo de marzo 2025
+Zoom
+
+Para el Examen del 9/3/25
+
+08... 00 m.a
+
+5 MARZO *:00P.m.
+
+9:00 a. m. a 1:00 p. m.
+
+Docentes: Ana Calderón Sumarriva
+Guido Aguila Grados
+
+EA Inversión:
+
+s/ 120
+
+¡GRATIS!
+
+- haota el 14/2/25.
+A Inversión: S/ 70 == N
+
+AGENTE INTERBANK: Código de Servicio: 0511201 | BCP Cta. Cte. soles N” 193-2589531-0-57
+www.egacal.edu.pe 8 977851074 | 075058880 | 975058868
+
+AGENTE INTERBANK: Código de Servicio: 0511201 | BCP Cta. Cte. soles N” 193-2569581-0-57
+www.egacal.edu.pe 8 977851074 | 975058880 | 975058868
+
+## Diapositiva 40
+
+                                                Encuentra más en nuestros canales en YouTube
+¡Así enseñamos en
+             Egacal !
+                                                                        Derecho Penal, Procesal
+                                                                        Penal y Ejecución Penal
+                                                                        Derecho Constitucional, Derecho
+                                                                        Procesal Constitucional, Derechos
+                                                                        Humanos, Argumentación Jurídica
+                                                                        3000
+                                                                        y activa la campanita
+  PRUEBA-T: Preguntas de Examen /
+ Clases Magistrales / Versus Jurídico /
+            Derecho Administrativo
+
+## Diapositiva 41
+
+                     Sábado 15/2/25
+                        FLASHBACK
+            LOS PROCESOS
+  CONSTITUCIONALES:
+su naturaleza particular
+                 Guido Aguila Grados
+                         www.egacal.edu.pe
+
+## Diapositiva 42
+
+www.egacal.edu.pe
+            ¿POR QUÉ LOS PROCESOS CONSTITUCIONALES
+                         TIENEN UNA NATURALEZA PARTICULAR?
+                     • Tránsito de una Constitución Política a una
+                           Constitución Jurídica. (TC)
+                     • Tránsito de un Legislador Omnipotente a un
+                           Legislador Controlado (antes, durante y después)
+                           (TC)
+                     • Tránsito del reconocimiento y protección de los
+                           Derechos Fundamentales a la Eficacia de los
+                           Derechos Fundamentales. (TC)
+                     Por el fenómeno de “La Constitucionalización del
+                     Derecho”
+
+## Diapositiva 43
+
+www.egacal.edu.pe
+                                     CAUSA Y RAZÓN DE SER DEL PROCESO
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Buscan proteger
+                                                                        derechos
+                                                                        fundamentales o
+                                                                        valores
+                                                                        constitucionales
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Protegen bienes
+                                                                        jurídicos
+                                                                        (patrimonio,
+                                                                        salud, vida,
+                                                                        trabajo) que son
+                                                                        derechos legales
+                      1.
+
+## Diapositiva 44
+
+www.egacal.edu.pe
+                                         NATURALEZA DE LA TUTELA
+                                           JURISDICCIONAL EFECTIVA
+                            LOS PROCESOS
+                     CONSTITUCIONALES
+                                 Pertenecen a la
+                                 tutela urgente:
+                                  inexistencia de
+                             audiencias y plazos
+                            cortísimos en el caso
+                                     de derechos
+                                  fundamentales.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Pertenecen a la
+                                                                        tutela ordinaria:
+                                                                        existencia de
+                                                                        audiencias y plazos
+                                                                        amplios.
+                        2.
+
+## Diapositiva 45
+
+www.egacal.edu.pe
+                     NORMATIVIDAD APLICABLE AL CASO CONCRETO
+                         LOS PROCESOS CONSTITUCIONALES
+                      Aplican el “Bloque de Constitucionalidad”
+                        y el “Bloque de Convencionalidad” y el
+                                     “Crossconstitucionalismo”
+                                                                        LOS PROCESOS ORDINARIOS
+                                                                        Aplican la norma legal pertinente al
+                                                                        caso concreto.
+       3.
+
+## Diapositiva 46
+
+www.egacal.edu.pe
+                                                   MÉTODOS DE INTERPRETACIÓN
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Obedecen a los principios de
+                                                                        interpretación constitucional:
+                                                                        • Generales: Razonabilidad,
+                                                                        Proporcionalidad y Pro Homine
+                                                                        • Específicos: Unidad de la
+                                                                        Constitución, Concordancia
+                                                                        práctica, Corrección funcional,
+                                                                        Función integradora, Fuerza
+                                                                        normativa
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Utilizan métodos
+                                                                        ordinarios de
+                                                                        interpretación como el
+                                                                        Sistemático, Histórico,
+                                                                        Sociológico, Teleológica,
+                                                                        entre otros.
+                                4.
+
+## Diapositiva 47
+
+www.egacal.edu.pe
+                                                                  MEDIDAS CAUTELARES
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Por ser de tutela
+                                                                        urgente son
+                                                                        improcedentes las
+                                                                        medidas cautelares.
+                                                                        Y cuando proceden,
+                                                                        son casos
+                                                                        excepcionales.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Determinan la
+                                                                        procedencia de las
+                                                                        medidas cautelares
+                                                                        cumpliendo los
+                                                                        requisitos de ley.
+                                                  5.
+
+## Diapositiva 48
+
+www.egacal.edu.pe
+                                 ESTRUCTURA DE LA SENTENCIA
+                                                                        a)Razón declarativa o axiológica
+                                                                        b)Razón suficiente o ratio decidendi o holding
+                                                                        c)Razón accidental o subsidiaria u obiter dicta.
+                                                                        d)Razón preceptiva o normológica
+                                                                        e)Fallo o Decisum
+                                                                        LOS PROCESOS CONSTITUCIONALES
+                                                                        pueden generar alcance erga omnes por lo que sus
+                                                                        sentencias deben tener la siguiente estructura:
+                 6.
+
+## Diapositiva 49
+
+www.egacal.edu.pe
+                                                                        a) Parte expositiva
+                                                                        b) Parte considerativa
+                                                                        c) Parte resolutiva.
+                                                                        LOS PROCESOS ORDINARIOS al
+                                                                        tener un alcance inter partes generan
+                                                                        sentencias con la siguiente
+                                                                        estructura:
+
+## Diapositiva 50
+
+www.egacal.edu.pe
+                                                      ALCANCES DE LA SENTENCIA
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Personal:
+                                                                        inter partes y erga
+                                                                        omnes absoluto.
+                                                                        Temporal:
+                                                                        irretroactivo,
+                                                                        retroactivo, diferido.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Personal:
+                                                                        inter partes y erga
+                                                                        omnes relativo
+                                                                        (excepcionalmente) .
+                                                                        Temporal:
+                                                                        irretroactivo.
+                                      7.
+
+## Diapositiva 51
+
+www.egacal.edu.pe
+                                                                        COSA JUZGADA
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Generan la cosa
+                                                                        juzgada
+                                                                        constitucional,
+                                                                        esto es,
+                                                                        irrevisables en
+                                                                        sede nacional.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Generan la cosa juzgada judicial,
+                                                                        esto es, susceptible de ser revisada:
+                                                                        Mecanismos procesales
+                                                                        a) Revisión (Penal)
+                                                                        b) Nulidad de Cosa Juzgada Fraudulenta
+                                                                        (No Penal)
+                                                                        Procesos constitucionales
+                                                                        a) Habeas Corpus residual
+                                                                        b) Amparo residual
+                                                                  8.
+
+## Diapositiva 52
+
+www.egacal.edu.pe
+                                                                        PRECEDENTE
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        a) Generan precedentes de
+                                                                        carácter erga omnes
+                                                                        absoluto.
+                                                                        b) Un precedente
+                                                                        constitucional puede ser
+                                                                        derogado por otro
+                                                                        precedente constitucional,
+                                                                        ley o reforma
+                                                                        constitucional.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        a) Generan precedentes
+                                                                        judiciales de carácter erga
+                                                                        omnes relativo.
+                                                                        b) Un precedente judicial
+                                                                        puede ser derogado otro
+                                                                        precedente judicial, por un
+                                                                        precedente constitucional
+                                                                        o por ley.
+                                                                  9.
+
+## Diapositiva 53
+
+www.egacal.edu.pe
+                                                                      AUTONOMÍA PROCESAL
+                                                                        LOS PROCESOS
+                                                                        CONSTITUCIONALES
+                                                                        Permiten al Juez
+                                                                        Constitucional recurrir al
+                                                                        principio de autonomía
+                                                                        procesal para una mejor
+                                                                        protección de derechos
+                                                                        fundamentales, más allá
+                                                                        de lo señalado en la
+                                                                        norma procesal.
+                                                                        LOS PROCESOS
+                                                                        ORDINARIOS
+                                                                        Exigen que el juez
+                                                                        resuelva según el texto
+                                                                        expreso de la ley.
+                                               10.
+
+## Diapositiva 54
+
+| gacal MY) Egacal
+Ú Escuela de Derecho l Escuela de Derecho
+
+PRESIMULACRO A NAL
+EXAMEN PROFA 29*
+
+8 Concursos Públicos
+Para el Examen del 9/3/25
+
+[me Domingo 02
+en vivo de marzo 2025
+Zoom
+
+Para el Examen del 9/3/25
+
+08... 00 m.a
+
+5 MARZO *:00P.m.
+
+9:00 a. m. a 1:00 p. m.
+
+Docentes: Ana Calderón Sumarriva
+Guido Aguila Grados
+
+EA Inversión:
+
+s/ 120
+
+¡GRATIS!
+
+- haota el 14/2/25.
+A Inversión: S/ 70 == N
+
+AGENTE INTERBANK: Código de Servicio: 0511201 | BCP Cta. Cte. soles N” 193-2589531-0-57
+www.egacal.edu.pe 8 977851074 | 075058880 | 975058868
+
+AGENTE INTERBANK: Código de Servicio: 0511201 | BCP Cta. Cte. soles N” 193-2569581-0-57
+www.egacal.edu.pe 8 977851074 | 975058880 | 975058868
+
+## Diapositiva 55
+
+                                                Encuentra más en nuestros canales en YouTube
+¡Así enseñamos en
+             Egacal !
+                                                                        Derecho Penal, Procesal
+                                                                        Penal y Ejecución Penal
+                                                                        Derecho Constitucional, Derecho
+                                                                        Procesal Constitucional, Derechos
+                                                                        Humanos, Argumentación Jurídica
+                                                                        3000
+                                                                        y activa la campanita
+  PRUEBA-T: Preguntas de Examen /
+ Clases Magistrales / Versus Jurídico /
+            Derecho Administrativo

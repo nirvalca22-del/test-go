@@ -1694,11 +1694,11 @@ bien 20 es una condición para considerar cuando el juez plantea la tesis de des
 
 ## Ranking anunciado en la clase
 
-- Puesto 1 · Melina Miguel · 20 aciertos
-- Puesto 2 · Ronnie Chamorro · 19 aciertos
-- Puesto 3 · Flor · 18 aciertos
-- Puesto 3 · Gina Arcana · 18 aciertos
-- Puesto 4 · Flor Guerrero · 17 aciertos
+- Puesto 1 · Melina Miguel · 20 aciertos · Nota 20
+- Puesto 2 · Ronnie Chamorro · 19 aciertos · Nota 19
+- Puesto 3 · Flor · 18 aciertos · Nota 18
+- Puesto 3 · Gina Arcana · 18 aciertos · Nota 18
+- Puesto 4 · Flor Guerrero · 17 aciertos · Nota 17
 
 ## Diapositiva 1
 

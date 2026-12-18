@@ -2340,3 +2340,690 @@ Veintinueve, veintinueve, ajá, complementariedad, vamos a ver, analogía, subsi
 Texto de la clase
 
 Terminamos, doctores, pregunta número 30, para ya irnos al sábado, doctor, al fin de semana, retomar para el día lunes. Señalar qué afirmación no es correcta. Uy, aquí sí tengo, doctores, que ir uno por uno. La de suetudo. Esto sí fue nuevo para mí, doctores. Yo siempre hablaba él de suetudo. Hasta que la inteligencia artificial me lo corrigió, verifiqué y sí, doctores. Es como es la brochure. No, no, no, no es el brochure, no, no, es la brochure. ¿Es la de su etudo o es uso de una ley determinada? Ah, no, esta es la falsa. Esta es la falsa. No, señor. Esta es la falsa. Bien, pero, doctores, a veces, hasta en ciertos ámbitos, estos no lo saben. ¿Presentas tu escrito? Oigan, señores, miren, mi defendido, como una persona aforada, ha sido un alto funcionario. Por lo tanto, su caso lo ve la Fiscalía Suprema y lo ve la Corte Suprema. Si esta norma ha sido así, por lo tanto, debieran ser fiscales supremos titulares y jueces supremos titulares quienes lo ven. Y te contesta, sí, justamente teníamos una directiva de esa manera del año 2012, pero por el paso del tiempo y su desuso ha quedado derogada. Por amor a Dios, doctores, por amor a Dios. No, la desuetud o el desuso de la norma no implica su derogación. La derogación puede ser tácita, pero no por el desuso, porque hay otra norma que la contradice. Bien doctores, y luego van a encontrar ustedes acá las respuestas Bien doctores, y acá van a encontrar el recuerdo de los canales No se olviden, hoy día ha salido en el canal de GACAL Cómo se cuenta el plazo de prescripción administrativo Esto que la anterior junta no sabía Ya había prescrito y seguía investigando jueces y fiscales Y también doctores, el flash jurídico Que seguramente es un tema de especialidad de Anita Lo van a poder hablar el día lunes que tiene la clase Anita, que viene a hacer este tema de los beneficios penitenciarios. Ha salido en tribuna constitucional como flash jurídico. Vamos con las últimas preguntas, doctores. ¿En qué caso se aplica la vacacia o sentencia? Doctor Estefani, cuando el Tribunal Constitucional considera que la declaración de inconstitucionalidad de esa sentencia va a causar una inseguridad jurídica. Ese hueco, ese vacío es peligroso. Queda criterio del tribunal, doctor. Sí, doctor Iván, cómo no. Un abrazo, un abrazo hasta el norte, doctor. Sí, es una bendición tener estos doctores los sábados. Bien. Y por acá, me parece por acá, no sea que me olvide de alguien. También hay dos preguntas por este lado. La doctora Esmeralda. Muy bien. Doctora, norma con rango de ley es porque en el segundo nivel, la segunda categoría, como dice el tribunal, ahí aparece. Entonces basta que aparezca allí, pero doctora, otra cosa es fuerza de ley. Correcto, la fuerza de ley es que alcance doctora a todo el país y a todos los ciudadanos, como una ley orgánica, como una ley ordinaria, como un decreto de urgencia. En cambio, la ordenanza municipal o la ordenanza regional tienen categoría de ley, rango de ley, pero no tienen fuerzas. ¿De acuerdo, doctora? Bien, y por último, diferencia entre ley escrita, ahí está, doctora, que está ya, existe la ley, y ley estricta, es decir, doctora, que sea una ley que tenga que interpretarse siempre de manera restrictiva, que son las líneas, doctora, que, por ejemplo, restringen derechos fundamentales. Ahí tiene que aplicarse la ley de una manera estricta. Por eso, doctora, hay alguna cosa que no conocen algunos operadores de justicia. Que, doctora, hay un derecho fundamental a la pluralidad de instancias. Y si la norma procesal no regula la operación, se tiene que interpretar que sí se puede operar. Lamentablemente, doctora, algunos operadores de justicia con alto rango, con aranjo colorido en su cinta, dicen no, es improcedente porque no aparece en el código. No, la restricción de derechos es una ley estricta. ¿De acuerdo? Bien, doctores, muchísimas gracias por haber participado, por como dice el doctor Iván, por este sábado académico, intelectual, a todo dar. Vamos por buen camino, doctores, seguimos con fuerza para nuestros objetivos profesionales. Muchísimas gracias a nombre de las 20 personas que hacen acá, doctores, un bendecido fin de semana para todos. Gracias Lucho por el apoyo. Permiso.
+
+## Ranking anunciado en la clase
+
+- Puesto 1 · Elena · 28 aciertos · Nota 18.76
+- Puesto 2 · Miriam Camayo · 27 aciertos · Nota 18.09
+- Puesto 3 · Gaspar Reymundo · 26 aciertos · Nota 17.42
+- Puesto 3 · Alfaro Ávanoz · 26 aciertos · Nota 17.42
+- Puesto 3 · Arcana Guerra · 26 aciertos · Nota 17.42
+- Puesto 3 · Magrante Becerra · 26 aciertos · Nota 17.42
+- Puesto 3 · Santos Gomero · 26 aciertos · Nota 17.42
+
+## Diapositiva 1
+
+                       Sesión 3 • 25/1/25
+  Simulacro Temas Generales
+             ARGUMENTACIÓN Y
+RAZONAMIENTO JURÍDICOS
+                (Preguntas 11 a 30)
+          Docente: Guido Aguila Grados
+                             www.egacal.edu.pe
+
+## Diapositiva 2
+
+www.egacal.edu.pe
+         11. Los elementos que constituyen la ………. son: a) Elemento
+                  material: Hace referencia a la práctica reiterada y constante, es
+                  decir, alude a la duración y reiteración de conductas en el tiempo
+                  (consuetudo inveterate). b) Elemento espiritual: Hace referencia a
+                  la existencia de una conciencia social acerca de la obligatoriedad
+                  de una práctica reiterada y constante; es decir, alude a la
+                  convicción generalizada respecto de la exigibilidad jurídica de
+                  dicha conducta (opinio iuris necesitatis).
+                  a) jurisprudencia.
+                  b) doctrina.
+                  c) costumbre.
+                  d) principios generales del Derecho.
+
+## Diapositiva 3
+
+-
+IP) Egacal
+Escuela de Derecho
+
+www.egacal.edu.pe
+
+## Diapositiva 4
+
+www.egacal.edu.pe
+         12. Lo que pretende sostenerse cuando se afirma que un tratado internacional sobre
+                  derechos humanos ostenta rango constitucional, es que una vez que forma parte del
+                  Derecho nacional (artículo 55º de la Constitución), y asumida su plena
+                  constitucionalidad, por voluntad del propio Poder Constituyente, manifestada en la
+                  Cuarta Disposición Final de la Constitución, existe la obligación de interpretar los
+                  derechos y las libertades reconocidos en la Norma Fundamental, de conformidad
+                  con el contenido de tales tratados. La Constitución, así interpretada, será el
+                  parámetro último de constitucionalidad de la ley, más no el tratado mismo.
+                  A este respecto, conviene recordar lo sostenido por este Tribunal en el sentido de
+                  que el establecimiento de la pirámide jurídica nacional se sujeta a dos criterios
+                  rectores: ………. Las primeras “aluden a un conjunto de normas de contenido y valor
+                  semejante o análogo” y los segundos “exponen una jerarquía existente entre las
+                  normas pertenecientes a una misma categoría”. En la primera categoría de nuestro
+                  sistema jurídico se encuentran “las normas constitucionales y las normas con rango
+                  constitucional”, distribuidas en grados, siendo la Constitución la norma de primer
+                  grado, las leyes de reforma constitucional las normas de segundo grado, y los
+                  tratados internacionales sobre derechos humanos, las normas de tercer grado.
+                  a) las disposiciones y normas.
+                  b) las normas con rango de ley y las normas con fuerza de ley.
+                  c) las categorías y los grados.
+                  d) los grados y las categorías.
+
+## Diapositiva 5
+
+                                                                        www.egacal.edu.pe
+                                            ▪ Constitución Política
+                                            ▪ Tratados de DDHH
+                                            ▪ Ley de Reforma Constitucional
+              Constitución
+                    Leyes
+                  Decretos
+Resoluciones Administrativas
+ Normas de Interés particular
+                                                                ▪ Ley de Reforma
+                                                                     Constitucional
+                                                                ▪ Ley Orgánica
+                                                                ▪ Ley Ordinaria
+                                                                ▪ Resolución Legislativa
+                                                                        ▪ Decreto Legislativo
+                                                                        ▪ Decreto de Urgencia
+                                                                        ▪ Decreto Ley
+                                                                        ▪ Ordenanza Regional
+                                                                        ▪ Ordenanza Municipal
+
+## Diapositiva 6
+
+www.egacal.edu.pe
+         13. Son normas que ordenan que algo sea realizado en la mayor
+                  medida posible, de acuerdo con las posibilidades fácticas y
+                  jurídicas. Se caracterizan porque pueden ser cumplidos en
+                  diferentes grados y porque la medida de cumplimiento ordenada
+                  depende no solo de las posibilidades fácticas, sino también de
+                  las posibilidades jurídicas.
+                  a) Las reglas.
+                  b) Los precedentes.
+                  c) Los principios.
+                  d) Las leyes.
+
+## Diapositiva 7
+
+                                                                        www.egacal.edu.pe
+Ronald Dworkin
+              ▪ Normas Regla
+                 • Definidas
+                 • Supuesto de hecho /
+                    consecuencia jurídica
+                 • Subsunción
+              ▪ Normas Principio
+                 • Indefinidas
+                 • Mandatos de optimización
+                 • Ponderación
+                                                                        Robert Alexy
+                                                                        ▪ Ponderación
+                                                                        • Idoneidad
+                                                                        • Necesidad
+                                                                        • Proporcionalidad
+
+## Diapositiva 8
+
+www.egacal.edu.pe
+           14. No es una característica de todo ordenamiento jurídico:
+                    a) Unidad.
+                    b) Plenitud.
+                    c) Coherencia.
+                    d) Ponderación.
+
+## Diapositiva 9
+
+                                                                        www.egacal.edu.pe
+                                        ORDENAMIENTO JURÍDICO
+    Unidad
+Jurisprudencia
+ en el Derecho
+  Internacional
+        de los
+     Derechos
+     Humanos
+                                              Plenitud
+                                          Lagunas
+                                          ▪ Legales
+                                          ▪ Constitucionales
+                                          Vacíos
+                                          ▪ Legales
+                                          ▪ Constitucionales
+                                                                        Coherencia
+                                                                        Antinomias
+                                                                        ▪ Jerarquía /
+                                                                        especialidad /
+                                                                        temporalidad
+                                                                        ▪ Competencia
+                                                                        Validez
+                                                                        Invalidez de
+                                                                        forma
+                                                                        Invalidez de
+                                                                        forma
+                                                                        Vigencia
+                                                                        Derogación
+                                                                        Abrogación
+                                                                        Modificación
+                                                                        Sustitución
+                                                                        Consuetudo
+                                                                        Desuetudo
+
+## Diapositiva 10
+
+www.egacal.edu.pe
+         15. Según Ricardo Guastini, existen siete condiciones para poder
+                  sostener que un ordenamiento jurídico está ……….: 1)
+                  Constitución rígida, 2) Garantía jurisdiccional de la Constitución,
+                  3) Fuerza vinculante de la Constitución, 4) Sobreinterpretación del
+                  texto constitucional, 5) Aplicación directa de las normas
+                  constitucionales, 6) La interpretación conforme (constitucional)
+                  de las leyes y 7) Influencia de la Constitución sobre las relaciones
+                  políticas.
+                  a) democrático.
+                  b) constitucionalizado.
+                  c) un Estado democrático de Derecho.
+                  d) validez.
+
+## Diapositiva 11
+
+www.egacal.edu.pe
+         16. Efecto expansivo de las normas constitucionales, cuyo contenido
+                  material o axiológico se irradia con fuerza normativa, por todo el
+                  sistema jurídico. (Luis Barroso, Brasil). La frase define:
+                  a) La constitucionalización del Derecho.
+                  b) La constitucionalización de la política.
+                  c) El Estado social y democrático de Derecho.
+                  d) La jerarquía normativa.
+
+## Diapositiva 12
+
+www.egacal.edu.pe
+         17. La Constitución es considerada fuente suprema, puesto que:
+                  a) Crea los órganos de producción normativa.
+                  b) Otorga competencias materiales.
+                  c) Determina los procedimientos para la elaboración normativa.
+                  d) Más de una corresponde.
+
+## Diapositiva 13
+
+www.egacal.edu.pe
+         18. Los Decretos Leyes vigentes deben ser considerados:
+                  a) Normas inválidas por su origen inconstitucional.
+                  b) Válidos mientras no exista una declaración de
+                            inconstitucionalidad.
+                  c) Normas carentes de efectos, puesto que tienen un origen espurio.
+                  d) Normas vigentes y válidas siempre y cuando hayan sido
+                            revisadas.
+
+## Diapositiva 14
+
+                                                                        www.egacal.edu.pe
+                                                               DECRETOS LEYES
+Origen espurio (Gobierno de facto)
+Nomenclatura: concentración del poder
+▪ Derogación
+▪ Evaluación
+▪ Continuidad
+Teorías de su validez
+▪ De forma: tácita
+▪ De fondo: decisión del TC
+Inconstitucionalidad
+
+## Diapositiva 15
+
+www.egacal.edu.pe
+       19. Marque la respuesta correcta después de establecer las relaciones lógicas entre los
+                 enunciados.
+                I. El derecho positivo es el reflejo de la evolución del pueblo. La validez del ordenamiento
+                          corresponde al ordenamiento mismo.
+                II. No es necesario que los pueblos desarrollen el Derecho como una ciencia jurídica, pues
+                          basta entender el comportamiento social del pueblo para encontrar las soluciones a sus
+                          problemas, las cuales deben responder a las necesidades reales del pueblo.
+                III. Es una especie del género ley. Se trata de una ordenación de la razón encaminada al
+                          bien común hecha por el que tiene a su cargo el cuidado de la comunidad y
+                          suficientemente promulgada.
+                IV. No existe más derecho que aquel producido por el legislador. Este derecho está reunido
+                          y sistematizado en un ordenamiento, vigente y variable en cada sociedad.
+                A. Realismo clásico iusnaturalista.
+                B. Teoría Sociológica del Derecho.
+                C. Positivismo jurídico.
+                D. Teoría del Derecho Histórico.
+                a) IC – IID – IIIB – IVA.
+                b) IB – IIC – IIIA – IVD.
+                c) ID – IIB – IIIA – IVC.
+                d) IC – IIA – IIID – IVB.
+
+## Diapositiva 16
+
+www.egacal.edu.pe
+         20. Según HART la “textura abierta del derecho” descansa en:
+                  a) En las rutinas jurídicas propias del ejercicio profesionalizado de
+                            jueces y magistrados.
+                  b) En la complejidad del tráfico moderno.
+                  c) En la necesidad de dotar de autoridad a los jueces.
+                  d) En la existencia de una zona de penumbra en las normas
+                            jurídicas.
+
+## Diapositiva 17
+
+-
+fi) E
+Escuela de Derecho
+
+www.egacal.edu.pe
+
+## Diapositiva 18
+
+www.egacal.edu.pe
+         21. (…) se consideran normas ………. aquellas cuya aplicabilidad,
+                  una vez que han entrado en vigor, resulta inmediata e
+                  incondicionada; es decir, tienen eficacia inmediata ya que no se
+                  encuentran sujetas a la realización de actos posteriores de
+                  aplicación o a una eventual reglamentación legislativa, sino que
+                  la adquieren al mismo momento de entrar en vigor.
+                  a) autoaplicativas.
+                  b) heteroaplicativas.
+                  c) diferidas.
+                  d) progresivas.
+
+## Diapositiva 19
+
+www.egacal.edu.pe
+         22. (…), el ………. está compuesto por una diversidad de disposiciones o normas
+                  producidas por diversas fuentes, muchas de las cuales pueden llegar a
+                  contraponerse afectando la coherencia del ordenamiento. Por ello existen en todo
+                  ordenamiento principios o criterios para subsanar estos conflictos. Desde el punto
+                  de vista del momento en que se realiza la coherencia, se distingue: (a) criterios que
+                  realizan la coherencia en el momento de producción del Derecho. Y entre ellos, 1°
+                  los que conciernen directamente a la validez de los actos normativos y sólo
+                  indirectamente a la de las disposiciones o normas producidas por ellos (es el caso
+                  del criterio de competencia). 2° los que están directamente relacionados con la
+                  validez de las normas y disposiciones jurídicas (es el caso del criterio de jerarquía).
+                  (b) criterios que realizan la coherencia en el momento de aplicación del Derecho.
+                  Son aquellos que versan directamente sobre las relaciones entre los distintos tipos
+                  de normas válidas y que, por tanto, operan sólo en el momento de aplicación del
+                  Derecho, especialmente en la aplicación judicial (es el supuesto de los criterios de
+                  especialidad, cronológico y de prevalencia).
+                  a) ordenamiento jurídico.
+                  b) control constitucional.
+                  c) Poder Constituyente.
+                  d) sistema constitucional.
+
+## Diapositiva 20
+
+www.egacal.edu.pe
+         23. La Constitución, en efecto, no es solo “una” norma, sino, en realidad,
+                  un “ordenamiento”, que está integrado por el Preámbulo, sus
+                  disposiciones con numeración romana y arábica, así como por la
+                  Declaración sobre la Antártida que ella contiene. Toda ella comprende
+                  e integra el documento escrito denominado “Constitución Política de
+                  la República del Perú” y, desde luego, toda ella posee fuerza
+                  normativa, aunque el grado de aplicabilidad de cada uno de sus
+                  dispositivos difiera según el modo cómo estén estructurados.
+                  A partir de esta afirmación podemos colegir:
+                  a) Las disposiciones finales y transitorias son normas jurídicas.
+                  b) El preámbulo no tiene contenido jurídico.
+                  c) Las normas preconstitucionales no tienen validez
+                  d) Las inconstitucionalidades por omisión están reguladas en el texto
+                            constitucional
+
+## Diapositiva 21
+
+                                                                        www.egacal.edu.pe
+                                   Constitución Política-Jurídica
+Preámbulo
+▪ Derechos fundamentales
+▪ Garantías Constitucionales
+Parte Dogmática
+▪ Organización y Estructura del Estado
+▪ División y reparto del poder
+Parte Orgánica
+Disposiciones finales y transitorias
+
+## Diapositiva 22
+
+www.egacal.edu.pe
+           24. La cesación de vigencia de una norma en el ordenamiento
+                    jurídico puede deberse a la derogación o a su declaración de
+                    ………. .
+                    a) ilegalidad.
+                    b) nulidad
+                    c) inaplicación
+                    d) inconstitucionalidad.
+
+## Diapositiva 23
+
+www.egacal.edu.pe
+           25. (…) cuando el objeto regulado por la ley vieja es incompatible
+                    con el regulado por la ley nueva, o cuando la materia de aquella
+                    es regulada íntegramente por la ley nueva; (…)
+                    a) Vacío legal.
+                    b) Desuetudo.
+                    c) Derogación expresa.
+                    d) Derogación tácita.
+
+## Diapositiva 24
+
+www.egacal.edu.pe
+         26. La ………. constituye un estado temporal de suspensión de los
+                  efectos de la norma, es decir. de los efectos prohibitivos,
+                  permisivos u ordenantes de una acción u omisión, hasta en tanto
+                  acontezca una condición temporal -la expiración de un plazo- o
+                  material - la verificación de un suceso-. (…).
+                  a) inconstitucionalidad.
+                  b) vacatio legis.
+                  c) ultraactividad.
+                  d) vacatio sententiae.
+
+## Diapositiva 25
+
+www.egacal.edu.pe
+         27. (…) la ………. es una categoría del Derecho sustancialmente distinta a
+                  la inconstitucionalidad. Mientras que la primera no necesariamente
+                  elimina los efectos (capacidad reguladora) de la ley derogada (así, por
+                  ejemplo, los casos de leyes que, a pesar de encontrarse derogadas,
+                  surten efectos ultractivos), la declaración de inconstitucionalidad
+                  “aniquila” todo efecto que la norma pueda cumplir; incluso los que
+                  pueda haber cumplido en el pasado, en caso de que haya versado
+                  sobre materia penal o tributaria (artículo 83° del Código Procesal
+                  Constitucional).
+                  a) vigencia.
+                  b) inaplicación.
+                  c) derogación.
+                  d) ilegalidad.
+
+## Diapositiva 26
+
+www.egacal.edu.pe
+         28. El principio de legalidad en materia sancionadora impide que se
+                  pueda atribuir la comisión de una falta si ésta no está
+                  previamente determinada en la ley, y también prohíbe que se
+                  pueda aplicar una sanción si ésta no está determinada por la ley.
+                  Como lo ha expresado este Tribunal (Cfr. Expediente N° 010-2002-
+                  AI/TC), este principio impone tres exigencias: la existencia de una
+                  ley (……….), que la ley sea anterior al hecho sancionado (……….),
+                  y que la ley describa un supuesto de hecho estrictamente
+                  determinado (……….).
+                  a) lex certa – lex praevia – lex scripta.
+                  b) lex scripta – lex certa – lex praevia.
+                  c) lex scripta – lex praevia – lex certa.
+                  d) lex certa – lex scripta – lex praevia.
+
+## Diapositiva 27
+
+www.egacal.edu.pe
+         29. (…). Es necesario recordar que la Constitución en su artículo 139º
+                  inciso 9) establece el principio de inaplicabilidad por ………. de
+                  las normas que restrinjan derechos fundamentales (…), lo que
+                  implica que no se pueden extender las restricciones de derechos
+                  fundamentales desde aquellos supuestos regulados en la ley a
+                  aquellos supuestos no regulados en ella.
+                  a) complementariedad.
+                  b) analogía.
+                  c) subsidiaridad.
+                  d) incompatibilidad.
+
+## Diapositiva 28
+
+www.egacal.edu.pe
+         30. Señale qué afirmación no es correcta:
+                  a) La desuetudo (o desuso) de una ley determina su derogación.
+                  b) La ley sólo se deroga por otra ley. También queda sin efecto por
+                            sentencia que declara su inconstitucionalidad.
+                  c) No es posible la derogación de una ley, por la existencia de
+                            prácticas o costumbres contra legem.
+                  d) La exclusión de la desuetudo como criterio para determinar la
+                            vigencia o derogación de las leyes subyace la afirmación de un
+                            principio ínsito al Estado Constitucional de Derecho: el principio de
+                            seguridad jurídica.
+
+## Diapositiva 29
+
+                                                            CLAVES
+11 - c 16 - a 21 - a 26 - b
+12 - c 17 - d 22 - a 27 - c
+13 - c 18 - b 23 - a 28 - c
+14 - d 19 - c 24 - d 29 - b
+15 - b 20 - d 25 - d 30 - a
+                               Respuestas
+
+## Diapositiva 30
+
+                                                Encuentra más en nuestros canales en YouTube
+¡Así enseñamos en
+             Egacal !
+                                                                        Derecho Penal, Procesal
+                                                                        Penal y Ejecución Penal
+                                                                        Derecho Constitucional, Derecho
+                                                                        Procesal Constitucional, Derechos
+                                                                        Humanos, Argumentación Jurídica
+                                                                        3000
+                                                                        y activa la campanita
+  PRUEBA-T: Preguntas de Examen /
+ Clases Magistrales / Versus Jurídico /
+            Derecho Administrativo
+
+## Diapositiva 31
+
+                      Sesión 3 • 25/1/25
+       Aplicación de la LPAG y
+Principios del procedimiento
+                       administrativo
+    Del simulacro Temas Generales
+                      (Preguntas 1 a 10)
+      Docente: Carlos A. Aguila Grados
+                             www.egacal.edu.pe
+
+## Diapositiva 32
+
+www.egacal.edu.pe
+                                   ALCANCE DEL CONCEPTO DE
+                                                              ADMINISTRADO
+                    1. Quienes lo promuevan como titulares de derechos o
+                             intereses legítimos individuales o colectivos.
+                    2. Aquellos que, sin haber iniciado el procedimiento,
+                             posean derechos o intereses legítimos que pueden
+                             resultar afectados por la decisión a adoptarse.
+                     Se consideran administrados respecto de algún
+                     procedimiento administrativo concreto:
+
+## Diapositiva 33
+
+www.egacal.edu.pe
+                   Omisión
+               de emitir un
+                       Acto
+        Administrativo ya
+          vencido el plazo
+           para resolver y
+                   notificar
+                                                                        Al día
+                                                                        siguiente
+                                                                        A partir de día
+                                                                        siguiente
+                                                                        Se aprueba
+                                                                        lo solicitado
+                                                                EFECTOS
+                                                                        Posibilidad de
+                                                                        impugnar al
+                                                                        asumir la
+                                                                        denegatoria
+                                                                        SAP
+                                                                        SAN
+                                          SILENCIO ADMINISTRATIVO
+
+## Diapositiva 34
+
+www.egacal.edu.pe
+            SILENCIO ADMINISTRATIVO (APLICACIÓN)
+        SAP SAN
+        Art. 35 Art. 38 de la LPAG
+        ▪ Todos los procedimientos a
+             instancia de parte no sujetos
+             al silencio administrativo
+             negativo taxativo contemplado
+             en el artículo
+        ▪ Recursos destinados a
+             cuestionar la desestimación
+             de una solicitud cuando el
+             particular haya optado por la
+             aplicación del silencio
+             administrativo negativo
+                                                                     ▪ Salud
+                                                                     ▪ Ambiente
+                                                                     ▪ Recursos naturales
+                                                                     ▪ Seguridad ciudadana
+                                                                     ▪ Sistema financiero y de seguros
+                                                                     ▪ Mercado de valores
+                                                                     ▪ Defensa comercial
+                                                                     ▪ Defensa nacional
+                                                                     ▪ Patrimonio cultural de la nación
+                                                                     ▪ Promoción de inversión privada
+                                                                     ▪ Procedimientos trilaterales
+                                                                     ▪ Inscripción registral
+                                                                     ▪ Obligación de dar o hacer del Estado
+                                                                     ▪ Autorizaciones para operar casinos de juego y máquinas
+                                                                        tragamonedas .
+
+## Diapositiva 35
+
+www.egacal.edu.pe
+          DOCUMENTACIÓN PROHIBIDA A SOLICITAR
+                    ( Art. 48 del TUO de la LPAG y DL 1246)
+         Copia del DNI.
+         Copias de Partida de Nacimiento o de Bautizo cuando se
+         presente el DNI, excepto cuando resulte esencial acreditar la
+         filiación
+         Legalización notarial de firmas, salvo que se exija por ley
+         expresa.
+         Copia de la ficha RUC o
+         Certificados o constancias de habilitación profesional o
+         similares expedidos por los Colegios Profesionales.
+         Cualquier otra información que conste en registros de libre
+         acceso a través de internet u otro medio de comunicación
+         pública.
+
+## Diapositiva 36
+
+www.egacal.edu.pe
+                           I. PRINCIPIOS FUNDAMENTALES O
+                                                          TRANSVERSALES
+                    1.
+             Legalidad
+                                                     2.
+                                                Debido
+                                          Procedimiento
+                                                                        3.
+                                                                        Razonabilidad
+                                                                        4.
+                                                                        Buena fe
+                                                                        • Respeto, lealtad.
+                                                                        Prohibición de
+                                                                        actuar contra
+                                                                        actos propios.
+                                                                        5.
+                                                                        Participación
+                                                                        • Acceso a la
+                                                                        información
+                                               LÍMITES
+                                              (Derivan de la Constitución y Tratados)
+
+## Diapositiva 37
+
+                                                                        www.egacal.edu.pe
+      II. PRINCIPIOS DE LA ACTIVIDAD ADMINISTRATIVA
+            1.
+Impulso de oficio:
+• Independencia del
+  impulso de las
+  partes (actividad
+  probatoria)
+                                           2.
+                                  Imparcialidad
+                                • Trato igualitario
+                                                                        3.
+                                                                Uniformidad
+                                                             • Requisitos
+                                                               similares
+                                                                        4.
+                                                                        Predictibilidad
+                                                                        • Congruencia con
+                                                                        expectativas
+                                                                        generadas
+                                                                        5.
+                                                                        Verdad material
+                                                                        • Necesidad de
+                                                                        hallar la verdad
+                                                                        absoluta
+                                                                        (actividad
+                                                                        probatoria)
+                                                                        6.
+                                                                        Ejercicio
+                                                                        legítimo del
+                                                                        poder
+                                                                        • Evitar el abuso
+                                                                        7.
+                                                                        Responsabilidad
+                                                                        • Respuesta por los
+                                                                        daños ocasionados
+                                                              (Obligaciones para la Autoridad)
+
+## Diapositiva 38
+
+www.egacal.edu.pe
+                       III. PRINCIPIOS DEL PROCEDIMIENTO
+                                                            ADMINISTRATIVO
+                  (Relacionados con la regulación y tramitación del procedimiento)
+             1. Informalismo
+          • Procedimiento
+             favorable al
+             administrado
+                                                         2. Celeridad
+                                                   • Duración breve
+                                                                        3. Eficacia
+                                                                        • Consecución del objetivo
+                                                                        (pronunciamiento final)
+                                                                        4. Simplicidad
+                                                                        • Trámite sencillo
+                                      5. Presunción de veracidad 6. Control posterior
+                                                                        Documentación
+
+## Diapositiva 39
+
+                                                                        www.egacal.edu.pe
+                                   CLASES DE PROCEDIMIENTOS
+           Procedimientos LINEALES Procedimientos
+                                                                        TRILATERALES
+   I
+                                                                        II
+                               Solicitud
+   Administrado Entidad Pública
+                          Pronunciamiento
+                          Formula cargos
+    Administrado Entidad Pública
+                              Descargos
+                                                                        Entidad Pública
+                                                                        Resuelve
+                                                                        el Conflicto
+                                                                        Reclamante Reclamado
+                                                                        Conflicto
+PAS
+
+## Diapositiva 40
+
+                                                Encuentra más en nuestros canales en YouTube
+¡Así enseñamos en
+             Egacal !
+                                                                        Derecho Penal, Procesal
+                                                                        Penal y Ejecución Penal
+                                                                        Derecho Constitucional, Derecho
+                                                                        Procesal Constitucional, Derechos
+                                                                        Humanos, Argumentación Jurídica
+                                                                        3000
+                                                                        y activa la campanita
+  PRUEBA-T: Preguntas de Examen /
+ Clases Magistrales / Versus Jurídico /
+            Derecho Administrativo
