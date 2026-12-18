@@ -319,10 +319,21 @@ async function publish(){
       continue;
     }
     const old=state.hechos[pack.number]?.simulacro;
+    // Si esta pasada no logró leer el ranking (p. ej. Groq gratis agotó su cupo) se conserva el ya publicado.
+    const before=await readJson(join(library,'Simulacros',old||done.entry.simulacro,'simulacro.json'),null);
     if(old&&old!==done.entry.simulacro) await rm(join(library,'Simulacros',old),{recursive:true,force:true});
     await rm(join(library,'Simulacros',done.entry.simulacro),{recursive:true,force:true});
     await mkdir(join(library,'Simulacros'),{recursive:true});
     await cp(join(out,'Simulacros',done.entry.simulacro),join(library,'Simulacros',done.entry.simulacro),{recursive:true});
+    if(before?.ranking?.entries?.length){
+      const file=join(library,'Simulacros',done.entry.simulacro,'simulacro.json');
+      const fresh=await readJson(file,null);
+      if(fresh&&!fresh.ranking?.entries?.length){
+        fresh.ranking=before.ranking;
+        await atomicJson(file,fresh);
+        log(pack.title+': se conserva el ranking ya publicado ('+before.ranking.entries.length+' puestos).');
+      }
+    }
     index=index.filter(row=>row.numero!==pack.number&&row.simulacro!==done.entry.simulacro);
     index.push(done.entry);
     state.hechos[pack.number]=done.hecho;
