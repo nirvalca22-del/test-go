@@ -801,15 +801,7 @@
         "start": 142.18,
         "end": 739.79
       },
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "crosscheck": {
         "text": true,
         "audio": true
@@ -824,15 +816,7 @@
         "end": 1147.2
       },
       "pdfNote": "TEMAS GENERALES",
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "crosscheck": {
         "text": true,
         "audio": true
@@ -859,15 +843,7 @@
         "start": 1583.45,
         "end": 2110.98
       },
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "crosscheck": {
         "text": true,
         "audio": true
@@ -933,15 +909,7 @@
         "start": 3178.52,
         "end": 3429.92
       },
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "crosscheck": {
         "text": true,
         "audio": true
@@ -955,15 +923,7 @@
         "start": 3429.4,
         "end": 3760.84
       },
-      "keySource": "analisis",
-      "aiKey": {
-        "confianza": "alta",
-        "proveedor": "groq",
-        "extracto": true
-      },
-      "estimated": [
-        "key"
-      ],
+      "estimated": [],
       "crosscheck": {
         "text": true,
         "audio": true
