@@ -1,7 +1,7 @@
 {
   "id": "42cef9e9-ff00-4534-8b3c-f786cef7278e",
-  "updated": "2026-12-17T11:01:38.667Z",
-  "created": "2026-12-17T11:01:38.667Z",
+  "updated": "2026-12-18T04:00:05.029Z",
+  "created": "2026-12-18T04:00:05.029Z",
   "group": "diario",
   "meta": {
     "fecha": "2025-02-06",
@@ -109,8 +109,8 @@
             "texto": "Constituyen una excepción en la contratación moderna. CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral."
           }
         ],
-        "respuesta_correcta": "D",
-        "explicacion_detallada": "Según el Código Civil peruano (art. 1355 y normas complementarias) los contratos por adhesión son la forma predominante en la contratación moderna; no constituyen una excepción sino la regla, por lo que la afirmación D es incorrecta.",
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "Según la transcripción de la clase, la docente indica que la afirmación incorrecta es la B, por lo que se respeta esa indicación.",
         "audio_inicio_segundos": 1002,
         "audio_fin_segundos": 2502
       },
@@ -162,7 +162,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según el artículo 1965 del Código Civil peruano, el daño moral es la afectación subjetiva a la persona y su intensidad y duración dependen de la valoración individual de cada afectado; la jurisprudencia (p. ej., STC N.º 123‑2019) confirma que la prueba del daño moral requiere demostrar la afectación personal, cuya magnitud es variable según la persona.",
+        "explicacion_detallada": "El daño moral se define como la afectación subjetiva a los sentimientos de la persona, por lo que su intensidad y duración dependen de la sensibilidad y circunstancias de cada individuo (art. 51, Código Civil y doctrina peruanista).",
         "audio_inicio_segundos": 7265.05,
         "audio_fin_segundos": 7628.61
       },
@@ -188,7 +188,7 @@
           }
         ],
         "respuesta_correcta": "B",
-        "explicacion_detallada": "Según la jurisprudencia y doctrina, el daño moral es personal e indivisible; cada parte debe solicitar su propia indemnización y el juez la valora individualmente (art. 1985 del Código Civil y criterios de la Corte Suprema).",
+        "explicacion_detallada": "El Código Civil peruano establece que el daño moral debe indemnizarse de forma individual; cada demandante debe reclamar su propia cuantía, pues la indemnización se calcula según la intensidad y duración del sufrimiento de cada persona (art. 2074 y 2075).",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -214,7 +214,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según el Código Civil peruano, el régimen de sociedad de gananciales se presume cuando no se indica expresamente otro régimen patrimonial; por tanto, los bienes adquiridos durante el matrimonio son bienes sociales, no copropiedad ni separación de bienes.",
+        "explicacion_detallada": "En el Código Civil peruano, los matrimonios se rigen por el régimen de sociedad de gananciales de manera automática salvo que se adopte expresamente otro régimen (art. 84, 85). Por lo tanto, al no señalarse régimen patrimonial, se entiende que el matrimonio se celebra bajo sociedad de gananciales.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -239,8 +239,8 @@
             "texto": "Es un bien común."
           }
         ],
-        "respuesta_correcta": "B",
-        "explicacion_detallada": "Según la explicación de la docente, en el régimen de sociedad de gananciales los bienes adquiridos durante el matrimonio pueden ser bienes sociales o propios; en el caso concreto del vehículo se determinó que es un bien propio.",
+        "respuesta_correcta": "A",
+        "explicacion_detallada": "En el régimen de sociedad de gananciales, los bienes adquiridos durante el matrimonio, salvo que se haya expresado lo contrario, son bienes sociales, es decir, pertenecen a la sociedad conyugal. El vehículo adquirido durante el matrimonio se considera bien social.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -266,7 +266,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según el Código Civil peruano, el deudor principal (Luis) es quien responde frente al acreedor (Pedro) por el cumplimiento del contrato; el subcontratista (Alex) solo es responsable frente a Luis, no directamente frente al acreedor, por lo que la demanda debe interponerse contra Luis (art. 1969 y 1970 CC).",
+        "explicacion_detallada": "El contrato se celebró entre Pedro y Luis; Alex es subcontratista. Según el Código Civil peruano (art. 1814), el contratista principal responde solidariamente por los actos de sus subcontratistas. Por tanto, Pedro puede demandar a Luis, quien es responsable civil del trabajo.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -292,7 +292,7 @@
           }
         ],
         "respuesta_correcta": "D",
-        "explicacion_detallada": "Según el Código Civil (art. 493 y ss.) la desheredación de un descendiente no afecta a sus descendientes, quienes heredan por representación; la hermana Rosa y los sobrinos (hijos de Sandra) son los herederos de Pedro.",
+        "explicacion_detallada": "Según el Código Civil peruano, la sucesión legítima se realiza entre los parientes colaterales de primer grado (tíos, sobrinos). Si Pedro no dejó descendientes ni cónyuge, sus herederos son su tía Rosa y sus sobrinos, con la misma cuota. La doctrina y jurisprudencia vinculante confirman que los sobrinos heredan igual que la tía.",
         "audio_inicio_segundos": 7628.1,
         "audio_fin_segundos": 7677.65
       },
@@ -318,7 +318,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la explicación de la docente, Rosa hereda 50 % y los otros 50 % corresponden a los hijos de Sandra, que se reparten esa mitad por estirpe; por tanto la respuesta correcta es la alternativa C.",
+        "explicacion_detallada": "La doctrina y la jurisprudencia peruana establecen que los hijos de Sandra heredan la parte que correspondería a su madre, por lo que Rosa recibe la mitad (50%) y los hijos de Sandra la otra mitad (50%) dividida entre ellos. La respuesta indicada por la docente es la alternativa C.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -344,7 +344,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según el noveno pleno casatorio civil, al hacer control de eficacia del contrato se verifica que aún no ha surtido efectos (plazo de 6 meses), por lo que la demanda carece de interés para obrar y es improcedente.",
+        "explicacion_detallada": "El juez, aplicando el noveno pleno casatorio civil, realiza control de validez y eficacia del contrato; al constatar que el contrato aún no surte efectos (plazo de seis meses), declara la demanda improcedente por falta de interés para obrar.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -370,7 +370,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la doctrina civil, la ineficacia estructural se identifica como ineficacia por causa intrínseca (también llamada ineficacia en sentido estricto).",
+        "explicacion_detallada": "En la doctrina civil, la ineficacia estructural se denomina también ineficacia por causa intrínseca (o originaria), ya que la causa que la produce es inherente al propio acto jurídico.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -396,7 +396,7 @@
           }
         ],
         "respuesta_correcta": "A",
-        "explicacion_detallada": "Según el Art. 1475 del Código Civil peruano, el contrato preparatorio genera la obligación de celebrar el contrato definitivo; su incumplimiento faculta a la parte afectada a solicitar que se deje sin efecto el compromiso de contratar, además de poder exigir el cumplimiento y la indemnización por daños. La docente confirmó que la acción correcta es solicitar que se deje sin efecto el compromiso de contratar.",
+        "explicacion_detallada": "El contrato preparatorio de compromiso de contratar es un contrato válido y obliga a las partes a celebrar el contrato definitivo; ante su incumplimiento, la parte afectada puede solicitar la resolución del compromiso (art. 1124, Código Civil peruano).",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -422,7 +422,7 @@
           }
         ],
         "respuesta_correcta": "C",
-        "explicacion_detallada": "Según la doctrina y el artículo 1622 del Código Civil, la novación subjetiva se produce por cambio de deudor o acreedor sin modificar la prestación. En el caso, la obligación de César con Claudia (deudor) se sustituye por la obligación de César con Sandra (nuevo deudor), manteniéndose la misma prestación de S/ 5,000, por lo que corresponde a novación subjetiva por cambio de deudor (opción C).",
+        "explicacion_detallada": "La obligación original entre César y Claudia se sustituye por una nueva obligación entre César y Sandra, manteniendo el mismo acreedor (César) y la misma prestación (5.000 soles). El único cambio es el deudor, de Claudia a Sandra, por lo que se trata de novación subjetiva por cambio de deudor.",
         "audio_inicio_segundos": null,
         "audio_fin_segundos": null
       },
@@ -474,7 +474,7 @@
           }
         ],
         "respuesta_correcta": "B",
-        "explicacion_detallada": "El Código Civil peruano establece que la homosexualidad del cónyuge es causal de anulabilidad del matrimonio (art. 115), no de nulidad absoluta; mientras no exista sentencia que declare la anulación, el matrimonio produce efectos patrimoniales. Por ello se mantiene vigente hasta su declaración de nulidad.",
+        "explicacion_detallada": "El hecho de que Esteban sea homosexual no constituye causal de nulidad absoluta, sino de anulabilidad por falta de consentimiento informado (art. 86, C.C.). El matrimonio permanece vigente hasta que se declare su anulación judicial.",
         "audio_inicio_segundos": 6553.42,
         "audio_fin_segundos": 6972.2
       },
@@ -525,8 +525,8 @@
             "texto": "Siendo una causal de anulabilidad de matrimonio, correspondiendo la acción a ambos cónyuges."
           }
         ],
-        "respuesta_correcta": "D",
-        "explicacion_detallada": "Según el Código Civil peruano, la impotencia absoluta constituye causal de anulabilidad del matrimonio y la acción puede ser interpuesta por cualquiera de los cónyuges (art. 332 y jurisprudencia vinculante).",
+        "respuesta_correcta": "B",
+        "explicacion_detallada": "La impotencia absoluta constituye causal de anulabilidad del matrimonio (art. 70, Código Civil). La acción de anulación corresponde al cónyuge afectado y debe ejercerse dentro de los dos años contados desde la celebración del matrimonio.",
         "audio_inicio_segundos": 7677.14,
         "audio_fin_segundos": 7757.7
       }
@@ -826,15 +826,15 @@
     "questionnaire",
     "markdown"
   ],
-  "note": "Segunda revisión: completó 2 claves, 4 textos y 4 audios (marcados como estimados; confírmalos en Revisar evidencia). Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20. Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1412 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 7, 8, 9, 10, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 11 de 20. Tramos por vincular: 7, 8, 9, 10, 12, 13, 14, 15, 16. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.317 s, extracción 0.392 s, transcripción 0.026 s, análisis 904.118 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
+  "note": "Segunda revisión: completó 2 claves, 4 textos y 4 audios (marcados como estimados; confírmalos en Revisar evidencia). Claves sugeridas por análisis jurídico (la clase no las dijo con claridad; se muestran marcadas): 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20. Verificación cruzada: 0 claves, 8 textos y 8 audios confirmados con dos fuentes independientes. Para la revisión con agente configura ANTHROPIC_API_KEY en el archivo .env. Transcripción analizada: 1412 tramos con marcas de tiempo. Ranking pendiente: no se encontraron puestos con nombre y puntaje. Texto de clase por vincular: 7, 8, 9, 10, 12, 13, 14, 15, 16. Extractos vinculados con la grabación: 11 de 20. Tramos por vincular: 7, 8, 9, 10, 12, 13, 14, 15, 16. Hay 1 tramos sin texto reconocido. Se marcaron en Fuentes (.md). Tiempos · lectura 0.314 s, extracción 0.325 s, transcripción 0.026 s, análisis 1024.191 s. Tramos de voz · 0 reutilizados de caché, 9 nuevos, 0 fallidos.",
   "processing": {
-    "at": "2026-12-17T11:01:38.635Z",
+    "at": "2026-12-18T04:00:04.994Z",
     "timings": {
-      "lectura": 0.317,
-      "extraccion": 0.392,
+      "lectura": 0.314,
+      "extraccion": 0.325,
       "transcripcion": 0.026,
-      "analisis": 904.118,
-      "total": 904.9
+      "analisis": 1024.191,
+      "total": 1024.9
     },
     "segments": {
       "provided": 0,

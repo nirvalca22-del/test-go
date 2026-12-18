@@ -47,7 +47,7 @@
       "video": "1J4oMHrjyHOc7pIoY84V_vCQ3iiKvVMfu",
       "preguntas": "1ohehCsVBlxhtnxr3Pqm6f4UJ-xCLKJad",
       "titulo": "7) Simulacro Civil (06-02-25)",
-      "at": "2026-12-17T11:01:38.725Z"
+      "at": "2026-12-18T04:00:05.033Z"
     },
     "8": {
       "simulacro": "42ab6e70-2784-4335-bfc7-756d62de4271",
@@ -61,14 +61,14 @@
       "video": "1P8KfanE5Uu2Waeupkz3MlS-VB8filGAN",
       "preguntas": "135GRIfINC1K5oH5y3t_T8KhyTlvV6vOG",
       "titulo": "9) Simulacro Temas Generales (25-01-25)",
-      "at": "2026-12-17T11:02:54.382Z"
+      "at": "2026-12-18T03:54:32.821Z"
     },
     "10": {
       "simulacro": "ad6cc3c3-84fe-4855-8971-24e84768eebf",
       "video": "1hBtUhA3inriPL0HNpjrXoYKcYvEQBsaS",
       "preguntas": "1uS6AlhebTj14WDMJfDr4jj0D7KMRHMWW",
       "titulo": "10) Simulacro Constitucional (01-02-25)",
-      "at": "2026-12-17T11:03:24.523Z"
+      "at": "2026-12-18T03:59:27.005Z"
     },
     "11": {
       "simulacro": "2dd4c590-94f4-4d67-88ad-f01b6b3986b8",
@@ -92,18 +92,5 @@
       "at": "2026-12-18T01:46:31.247Z"
     }
   },
-  "fallas": {
-    "7": {
-      "intentos": 1,
-      "at": "2026-12-18T01:47:24.729Z"
-    },
-    "9": {
-      "intentos": 1,
-      "at": "2026-12-18T01:47:24.884Z"
-    },
-    "10": {
-      "intentos": 1,
-      "at": "2026-12-18T01:47:24.884Z"
-    }
-  }
+  "fallas": {}
 }
