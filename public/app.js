@@ -486,8 +486,8 @@ function renderFilters(rows){
   const select=(name,label,values,text=value=>value)=>`<label>${label}<select data-filter="${name}"><option value="">Todos</option>
     ${values.map(value=>`<option value="${escapeText(value)}" ${filters[name]===value?'selected':''}>${escapeText(text(value))}</option>`).join('')}</select></label>`;
   box.innerHTML=rows.length?select('year','Año',years)+select('month','Mes',months,value=>monthNames[Number(value)-1])+select('tema','Tema',topics)+
-    `<label>Orden<select data-filter="order"><option value="asc" ${filters.order==='asc'?'selected':''}>Fecha ascendente</option>
-      <option value="desc" ${filters.order==='desc'?'selected':''}>Fecha descendente</option></select></label>`:'';
+    `<label>Orden<select data-filter="order"><option value="asc" ${filters.order==='asc'?'selected':''}>Número ascendente</option>
+      <option value="desc" ${filters.order==='desc'?'selected':''}>Número descendente</option></select></label>`:'';
   box.querySelectorAll('[data-filter]').forEach(element=>element.onchange=()=>{filters[element.dataset.filter]=element.value;renderCatalogue();});
 }
 
@@ -504,9 +504,18 @@ function renderCatalogue(){
   const inGroup=catalogueRows.filter(row=>row.group===category);
   renderFilters(inGroup);
   const key=row=>row.fecha||row.updated.slice(0,10);
+  // Orden por el número del nombre: «1) …», «2) …»; los que no tienen número van al final, por fecha.
+  const number=row=>{const m=/^\s*(\d+)\s*\)/.exec(row.title||'');return m?Number(m[1]):Infinity;};
   const items=inGroup.filter(row=>(!filters.year||row.fecha?.startsWith(filters.year))&&(!filters.month||row.fecha?.slice(5,7)===filters.month)&&
     (!filters.tema||row.tema===filters.tema))
-    .sort((a,b)=>(filters.order==='desc'?-1:1)*(key(a).localeCompare(key(b))||a.title.localeCompare(b.title,'es')));
+    .sort((a,b)=>{const na=number(a),nb=number(b);
+      if(na!==nb) return na===Infinity?1:nb===Infinity?-1:(filters.order==='desc'?nb-na:na-nb);
+      return (filters.order==='desc'?-1:1)*(key(a).localeCompare(key(b))||a.title.localeCompare(b.title,'es'));});
+  // Pendiente (amarillo) hasta terminarlo; luego Realizado (verde) y, si se repite, «Repetido 1», «Repetido 2»…
+  const progressBadge=row=>{const times=Number.isFinite(row.attempts)?row.attempts:row.completed?1:0;
+    const label=!times?'Pendiente':times===1?'Realizado':'Repetido '+(times-1);
+    const title=!times?'Aún no lo terminas':'Terminado '+times+(times===1?' vez':' veces');
+    return `<span class="progress-badge ${times?'done':'pending'}" title="${title}">${label}</span>`;};
   const reviewLine=row=>{
     const r=row.review;
     if(!r) return '';
@@ -514,10 +523,10 @@ function renderCatalogue(){
     return `<p class="muted review-line-mini">${parts.length?'Pendientes · '+parts.join(' · '):'Evidencia completa'} · Verificadas ${r.verified}/${r.total}</p>`;
   };
   section.innerHTML=items.map(row=>`<article class="surface catalogue-card"><div>
-    <h2>${escapeText(row.title)} ${row.nuevo?'<span class="badge-new">Nuevo</span>':''}${row.completed?`<span class="check" title="Completado" aria-label="Completado">${icon('check',19)}</span>`:''}</h2>
+    <h2>${escapeText(row.title)} ${row.nuevo?'<span class="badge-new">Nuevo</span>':''}</h2>
     <p class="muted">${[row.fecha?'Examen '+examDate(row.fecha):'',row.tema?escapeText(row.tema):'',row.count+' preguntas',
       row.last?.graded?'Último resultado · '+scoreLabel(row.last):''].filter(Boolean).join(' · ')}</p>${profile.admin?reviewLine(row):''}</div>
-    <div class="actions"><button data-open="${row.id}">${row.resumable?'Continuar':'Abrir'}</button>
+    <div class="actions">${progressBadge(row)}<button data-open="${row.id}">${row.resumable?'Continuar':'Abrir'}</button>
       ${profile.admin?`<button class="secondary" data-review="${row.id}">Revisar evidencia</button><button class="secondary" data-edit="${row.id}">Organizar</button><button class="secondary danger" data-delete="${row.id}">Eliminar</button>`:''}</div></article>`)
     .join('')||`<p class="muted catalogue-empty">${inGroup.length?'Ningún simulacro coincide con los filtros.':'Todavía no hay simulacros en '+categories[category]+'.'}</p>`;
   section.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>void openBank(button.dataset.open));
@@ -1093,9 +1102,13 @@ function results(expired=false){
       const verdict=correct===null?'Clave pendiente':correct?'Correcta':chosen?'Incorrecta':'Omitida';
       return `<article class="surface review-card ${correct?'correct':chosen&&correct===false?'wrong':'omitted'}" data-review="${q.id}">
         <div class="review-line"><span>Pregunta ${q.id}</span><span class="verdict">${icon(correct?'check':chosen&&correct===false?'x':'list',16)} ${verdict}</span></div>
-        ${caseBlock(q.enunciado)}<h3>${escapeText(stemText(q.enunciado))}</h3><dl class="answers">
-          <div><dt>Tu respuesta</dt><dd>${escapeText(formatOption(q,chosen))}</dd></div>
-          <div><dt>Respuesta correcta</dt><dd>${q.respuesta_correcta?escapeText(formatOption(q,q.respuesta_correcta)):'Pendiente de verificar'}</dd></div></dl>
+        ${caseBlock(q.enunciado)}<h3>${escapeText(stemText(q.enunciado))}</h3>
+        <ul class="review-options">${q.alternativas.map(({letra,texto})=>{
+          const right=letra===q.respuesta_correcta,mine=letra===chosen;
+          const tags=[right?'Correcta':'',mine?'Tu respuesta':''].filter(Boolean);
+          return `<li class="${right?'is-correct':''} ${mine&&!right?'is-wrong':''} ${mine?'is-chosen':''}"><span class="letter">${letra}</span><span>${escapeText(texto)}</span>${tags.length?`<span class="review-tag">${tags.join(' · ')}</span>`:''}</li>`;
+        }).join('')}</ul>
+        ${!chosen?'<p class="muted">No marcaste esta pregunta.</p>':''}${!q.respuesta_correcta?'<p class="muted">Clave pendiente de verificar.</p>':''}
         ${keyControl(q)}${evidencePanel(q)}</article>`;
     }).join('')}</div>`;
   $('#new-quiz').onclick=()=>showHome();

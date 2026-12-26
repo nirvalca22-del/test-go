@@ -97,11 +97,11 @@ export function createDemoApi(storage,{audio,library=null,fetcher=(...args)=>glo
       const published=(await libraryRows()).map(row=>{
         const {draft,attempts}=progressOf(row.id);
         return {id:row.id,title:row.title,group:Object.hasOwn(categories,row.group)?row.group:'diario',meta:row.meta||null,
-          updated:row.updated||'',count:row.count||0,completed:attempts.length>0,resumable:Boolean(draft),last:attempts.at(-1)?.stats};
+          updated:row.updated||'',count:row.count||0,completed:attempts.length>0,attempts:attempts.length,resumable:Boolean(draft),last:attempts.at(-1)?.stats};
       });
       return {items:[...published,...state.exams.map(row=>{
         const {draft,attempts}=progressOf(row.id);
-        return {...row,count:demo.preguntas.length,completed:attempts.length>0,resumable:Boolean(draft),last:attempts.at(-1)?.stats};
+        return {...row,count:demo.preguntas.length,completed:attempts.length>0,attempts:attempts.length,resumable:Boolean(draft),last:attempts.at(-1)?.stats};
       })]};
     }
     const match=path.match(/^\/api\/exams\/([\w-]+)(\/progreso)?$/);
