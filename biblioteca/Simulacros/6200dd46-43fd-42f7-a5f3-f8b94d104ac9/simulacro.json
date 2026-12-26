@@ -54,7 +54,7 @@
           },
           {
             "letra": "D",
-            "texto": "La rescisión es un supuesto de invalidez. CASO: Juan vende un bien inmueble a Roberto. El bien está ocupado por Carlos. una vez adquirido el bien inmueble, Roberto decide interponer una demanda de desalojo por ocupación precaria. Debidamente notificado con la demanda, Carlos contesta señalando que viene ocupando el bien en mérito a un contrato de anticresis celebrado con Juan, en virtud a un préstamo de dinero que le hizo con anterioridad. Para demostrar lo afirmado, Carlos presenta como medio probatorio el contrato de anticresis en un documento legalizado ante una notaría."
+            "texto": "La rescisión es un supuesto de invalidez."
           }
         ],
         "respuesta_correcta": "D",
@@ -64,7 +64,7 @@
       },
       {
         "id": 3,
-        "enunciado": "En relación al caso concreto:",
+        "enunciado": "CASO: Juan vende un bien inmueble a Roberto. El bien está ocupado por Carlos. una vez adquirido el bien inmueble, Roberto decide interponer una demanda de desalojo por ocupación precaria. Debidamente notificado con la demanda, Carlos contesta señalando que viene ocupando el bien en mérito a un contrato de anticresis celebrado con Juan, en virtud a un préstamo de dinero que le hizo con anterioridad. Para demostrar lo afirmado, Carlos presenta como medio probatorio el contrato de anticresis en un documento legalizado ante una notaría.\n\nEn relación al caso concreto:",
         "alternativas": [
           {
             "letra": "A",
@@ -106,7 +106,7 @@
           },
           {
             "letra": "D",
-            "texto": "Documento de fecha cierta. CASO: Daniel es copropietario de un bien inmueble ocupado por Luis. Daniel decide interponer una demanda de desalojo por ocupante precario. Al contestar la demanda Luis alega que viene ocupando el bien a título de propiedad porque tiene una posesión por más de diez (10) años, por lo que ya habría adquirido el bien por prescripción adquisitiva."
+            "texto": "Documento de fecha cierta."
           }
         ],
         "respuesta_correcta": "C",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "En relación al caso concreto. Señale la afirmación correcta:",
+        "enunciado": "CASO: Daniel es copropietario de un bien inmueble ocupado por Luis. Daniel decide interponer una demanda de desalojo por ocupante precario. Al contestar la demanda Luis alega que viene ocupando el bien a título de propiedad porque tiene una posesión por más de diez (10) años, por lo que ya habría adquirido el bien por prescripción adquisitiva.\n\nEn relación al caso concreto. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -142,7 +142,7 @@
       },
       {
         "id": 6,
-        "enunciado": "Teniendo presente el caso de desalojo. Se puede decir:",
+        "enunciado": "CASO: Daniel es copropietario de un bien inmueble ocupado por Luis. Daniel decide interponer una demanda de desalojo por ocupante precario. Al contestar la demanda Luis alega que viene ocupando el bien a título de propiedad porque tiene una posesión por más de diez (10) años, por lo que ya habría adquirido el bien por prescripción adquisitiva.\n\nTeniendo presente el caso de desalojo. Se puede decir:",
         "alternativas": [
           {
             "letra": "A",
@@ -158,7 +158,7 @@
           },
           {
             "letra": "D",
-            "texto": "Es un desalojo el derecho en disputa es indistintamente el derecho de posesión y de propiedad. CASO: Pedro y Pablo deciden adquirir en copropiedad un bien inmueble. Tiempo después Pedro decide vender el 50 % de los derechos que tiene respecto al bien a Juan. Por ello, Pedro y Juan celebran un contrato de compraventa, por el cual Pedro vende el 50% del bien inmueble y Juan paga el precio de 50 mil dólares. Sin embargo, Pablo no está de acuerdo con dicha transferencia, dado que no conoce a Juan."
+            "texto": "Es un desalojo el derecho en disputa es indistintamente el derecho de posesión y de propiedad."
           }
         ],
         "respuesta_correcta": "B",
@@ -168,7 +168,7 @@
       },
       {
         "id": 7,
-        "enunciado": "En relación al caso planteado. Señale la afirmación correcta:",
+        "enunciado": "CASO: Pedro y Pablo deciden adquirir en copropiedad un bien inmueble. Tiempo después Pedro decide vender el 50 % de los derechos que tiene respecto al bien a Juan. Por ello, Pedro y Juan celebran un contrato de compraventa, por el cual Pedro vende el 50% del bien inmueble y Juan paga el precio de 50 mil dólares. Sin embargo, Pablo no está de acuerdo con dicha transferencia, dado que no conoce a Juan.\n\nEn relación al caso planteado. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -194,7 +194,7 @@
       },
       {
         "id": 8,
-        "enunciado": "En relación al caso. De ejercer Pablo el derecho de retracto tiene como finalidad:",
+        "enunciado": "CASO: Pedro y Pablo deciden adquirir en copropiedad un bien inmueble. Tiempo después Pedro decide vender el 50 % de los derechos que tiene respecto al bien a Juan. Por ello, Pedro y Juan celebran un contrato de compraventa, por el cual Pedro vende el 50% del bien inmueble y Juan paga el precio de 50 mil dólares. Sin embargo, Pablo no está de acuerdo con dicha transferencia, dado que no conoce a Juan.\n\nEn relación al caso. De ejercer Pablo el derecho de retracto tiene como finalidad:",
         "alternativas": [
           {
             "letra": "A",
@@ -210,7 +210,7 @@
           },
           {
             "letra": "D",
-            "texto": "Indemnizar a Pablo por el daño causado. CASO: A arrienda una casa a B por el plazo de 2 años, por una renta mensual de mil soles, que el arrendatario B le pagará los 15 días de cada mes. A los pocos días de celebrado el contrato B con autorización de A, cede su calidad de arrendatario a C."
+            "texto": "Indemnizar a Pablo por el daño causado."
           }
         ],
         "respuesta_correcta": "B",
@@ -220,7 +220,7 @@
       },
       {
         "id": 9,
-        "enunciado": "Con esta operación:",
+        "enunciado": "CASO: A arrienda una casa a B por el plazo de 2 años, por una renta mensual de mil soles, que el arrendatario B le pagará los 15 días de cada mes. A los pocos días de celebrado el contrato B con autorización de A, cede su calidad de arrendatario a C.\n\nCon esta operación:",
         "alternativas": [
           {
             "letra": "A",
@@ -246,7 +246,7 @@
       },
       {
         "id": 10,
-        "enunciado": "Este convenio es un:",
+        "enunciado": "CASO: A arrienda una casa a B por el plazo de 2 años, por una renta mensual de mil soles, que el arrendatario B le pagará los 15 días de cada mes. A los pocos días de celebrado el contrato B con autorización de A, cede su calidad de arrendatario a C.\n\nEste convenio es un:",
         "alternativas": [
           {
             "letra": "A",
@@ -298,7 +298,7 @@
       },
       {
         "id": 12,
-        "enunciado": "Ante ello:",
+        "enunciado": "CASO: César presta diez mil soles a Juan y Javier, contrato de mutuo que lo celebran en un documento privado.\n\nAnte ello:",
         "alternativas": [
           {
             "letra": "A",
@@ -324,7 +324,7 @@
       },
       {
         "id": 13,
-        "enunciado": "¿Cuál es el tipo de obligación que se presenta en el caso concreto?",
+        "enunciado": "CASO: César presta diez mil soles a Juan y Javier, contrato de mutuo que lo celebran en un documento privado.\n\n¿Cuál es el tipo de obligación que se presenta en el caso concreto?",
         "alternativas": [
           {
             "letra": "A",
@@ -340,7 +340,7 @@
           },
           {
             "letra": "D",
-            "texto": "Obligación con pluralidad de sujetos. CASO: María es propietaria de un terreno. Alberto construye en el terreno sabiendo perfectamente que le pertenece a María."
+            "texto": "Obligación con pluralidad de sujetos."
           }
         ],
         "respuesta_correcta": "B",
@@ -350,7 +350,7 @@
       },
       {
         "id": 14,
-        "enunciado": "Señale la afirmación correcta:",
+        "enunciado": "CASO: María es propietaria de un terreno. Alberto construye en el terreno sabiendo perfectamente que le pertenece a María.\n\nSeñale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -376,7 +376,7 @@
       },
       {
         "id": 15,
-        "enunciado": "Respecto al mismo caso. Si la edificación de Alberto haya sido de buena fe ¿Cuál sería la consecuencia?",
+        "enunciado": "CASO: María es propietaria de un terreno. Alberto construye en el terreno sabiendo perfectamente que le pertenece a María.\n\nRespecto al mismo caso. Si la edificación de Alberto haya sido de buena fe ¿Cuál sería la consecuencia?",
         "alternativas": [
           {
             "letra": "A",
@@ -392,7 +392,7 @@
           },
           {
             "letra": "D",
-            "texto": "María puede hacer suyo de lo edificado. CASO: B está interesado en lograr que un banco le preste cien mil soles, pero en sus gestiones no ha tenido éxito. En estas circunstancias, A, que tiene conexiones con una entidad bancaria, promete a B que el banco X se obligaría a prestarle los cien mil soles, quedando obligado A, a indemnizar a B con la suma de diez mil soles, en caso que el banco no asume este compromiso."
+            "texto": "María puede hacer suyo de lo edificado."
           }
         ],
         "respuesta_correcta": "B",
@@ -402,7 +402,7 @@
       },
       {
         "id": 16,
-        "enunciado": "Esta operación consiste en un contrato de:",
+        "enunciado": "CASO: B está interesado en lograr que un banco le preste cien mil soles, pero en sus gestiones no ha tenido éxito. En estas circunstancias, A, que tiene conexiones con una entidad bancaria, promete a B que el banco X se obligaría a prestarle los cien mil soles, quedando obligado A, a indemnizar a B con la suma de diez mil soles, en caso que el banco no asume este compromiso.\n\nEsta operación consiste en un contrato de:",
         "alternativas": [
           {
             "letra": "A",
@@ -428,7 +428,7 @@
       },
       {
         "id": 17,
-        "enunciado": "En relación al mismo caso, señale lo correcto:",
+        "enunciado": "CASO: B está interesado en lograr que un banco le preste cien mil soles, pero en sus gestiones no ha tenido éxito. En estas circunstancias, A, que tiene conexiones con una entidad bancaria, promete a B que el banco X se obligaría a prestarle los cien mil soles, quedando obligado A, a indemnizar a B con la suma de diez mil soles, en caso que el banco no asume este compromiso.\n\nEn relación al mismo caso, señale lo correcto:",
         "alternativas": [
           {
             "letra": "A",

@@ -67,7 +67,7 @@ export async function showMistakes(){
         <p class="muted">Pregunta ${index+1} de ${list.length} · ${score.right} bien · ${score.wrong} por reforzar</p></div>
       <article class="surface review-card">
         <p class="muted">${esc(item.title)} · ${dateText(item.fecha)}${item.tema?' · '+esc(item.tema):''} · Pregunta ${q.id}</p>
-        <h2>${esc(q.enunciado)}</h2>
+        ${(m=>m?`<div class="case-text"><span class="case-label">Caso</span><p>${esc(m[1])}</p></div><h2>${esc(m[2])}</h2>`:`<h2>${esc(q.enunciado)}</h2>`)(/^CASO:\s*([\s\S]*?)\n\n([\s\S]*)$/.exec(q.enunciado))}
         <div class="options deck-options">${q.alternativas.map(option=>`<button class="secondary option" data-letter="${esc(option.letra)}">
           <b>${esc(option.letra)}</b> ${esc(option.texto)}</button>`).join('')}</div>
         <div id="deck-answer" hidden></div>

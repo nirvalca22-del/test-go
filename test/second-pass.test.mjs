@@ -214,3 +214,19 @@ test('la clave de Groq pegada con saltos de línea o texto de más queda limpia'
   assert.equal(cleanKey('sk-ant \u200babc\n'),'sk-antabc');
   assert.equal(cleanKey(undefined),'');
 });
+
+test('el caso va al enunciado de las preguntas que lo usan y no a la alternativa D anterior', ()=>{
+  const pages=[
+    'www.egacal.edu.pe\nPágina\n1\nCASO\nJuan demanda a Pedro\npor una deuda.\n1. En este caso:\na) Uno.\nb) Dos.\nc) Tres.\nd) Cuatro.\n2. En lo que concierne al monto:\na) Uno.\nb) Dos.\nESPECIALIDAD CIVIL',
+    'www.egacal.edu.pe\nPágina\n2\nc) Tres.\nd) Cuatro final.\nCASO:\nAna vende un auto.\n3. Ante ello:\na) A.\nb) B.\nc) C.\nd) D.\n4. En relación a la acción pauliana. Señale:\na) A.\nb) B.\nc) C.\nd) D.\nGUIDO AGUILA GRADOS\n5. Según el caso anterior:\na) A.\nb) B.\nc) C.\nd) D.'
+  ];
+  const q=questionsFromPdf(pages);
+  assert.equal(q[0].enunciado,'CASO: Juan demanda a Pedro por una deuda.\n\nEn este caso:');
+  assert.equal(q[1].enunciado,'CASO: Juan demanda a Pedro por una deuda.\n\nEn lo que concierne al monto:');
+  assert.equal(q[1].alternativas[1].texto,'Dos.');
+  assert.equal(q[1].alternativas[3].texto,'Cuatro final.');
+  assert.equal(q[2].enunciado,'CASO: Ana vende un auto.\n\nAnte ello:');
+  assert.equal(q[3].enunciado,'En relación a la acción pauliana. Señale:');
+  assert.equal(q[3].alternativas[3].texto,'D.');
+  assert.equal(q[4].enunciado,'Según el caso anterior:');
+});

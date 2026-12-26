@@ -28,7 +28,7 @@
           },
           {
             "letra": "D",
-            "texto": "Sólo Juan y Felipe pueden ser demandados. CASO Alberto convive desde hace 10 años con Rosa, siendo que Rosa se percata que Alberto le es infiel dado que mantiene relaciones sexuales con tercera persona heterosexual; por lo que decide interponer una demanda de divorcio por adulterio, y como pretensión subordinada (teniendo en ambas causales, los medios probatorios idóneos), conducta deshonrosa."
+            "texto": "Sólo Juan y Felipe pueden ser demandados."
           }
         ],
         "respuesta_correcta": "B",
@@ -38,7 +38,7 @@
       },
       {
         "id": 2,
-        "enunciado": "Señale la opción correcta:",
+        "enunciado": "CASO: Alberto convive desde hace 10 años con Rosa, siendo que Rosa se percata que Alberto le es infiel dado que mantiene relaciones sexuales con tercera persona heterosexual; por lo que decide interponer una demanda de divorcio por adulterio, y como pretensión subordinada (teniendo en ambas causales, los medios probatorios idóneos), conducta deshonrosa.\n\nSeñale la opción correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -64,7 +64,7 @@
       },
       {
         "id": 3,
-        "enunciado": "Ante ello:",
+        "enunciado": "CASO: Víctor y Carlos son copropietarios de un bien inmueble. Tiempo después de haber adquirido el bien Carlos tiene una propuesta de trabajo en el exterior. Por ello, quien se queda en posesión del bien es Víctor. Han pasado más de 10 años y Víctor decide interponer una demanda de prescripción adquisitiva señalando que tiene una posesión pacífica, pública, continua y como propietario y que le permita adquirir la propiedad respecto a la totalidad del bien.\n\nAnte ello:",
         "alternativas": [
           {
             "letra": "A",
@@ -80,7 +80,7 @@
           },
           {
             "letra": "D",
-            "texto": "Víctor si puede adquirir el bien común por prescripción debido que la copropiedad formada con Carlos ya se habría extinguido. CASO El vehículo de “X” conducido por “A”, iba a excesiva velocidad, por ello, no puede evitar colisionar con 3 (tres) vehículos estacionados en la vía pública, de propiedad de “W”, “Y” y “Z”, respectivamente. Posteriormente, los 3 (tres) afectados se ponen de acuerdo para presentar una sola demanda y exigir que “X” los indemnice."
+            "texto": "Víctor si puede adquirir el bien común por prescripción debido que la copropiedad formada con Carlos ya se habría extinguido."
           }
         ],
         "respuesta_correcta": "A",
@@ -90,7 +90,7 @@
       },
       {
         "id": 4,
-        "enunciado": "En relación al caso planteado. Señale la afirmación incorrecta:",
+        "enunciado": "CASO: El vehículo de “X” conducido por “A”, iba a excesiva velocidad, por ello, no puede evitar colisionar con 3 (tres) vehículos estacionados en la vía pública, de propiedad de “W”, “Y” y “Z”, respectivamente. Posteriormente, los 3 (tres) afectados se ponen de acuerdo para presentar una sola demanda y exigir que “X” los indemnice.\n\nEn relación al caso planteado. Señale la afirmación incorrecta:",
         "alternativas": [
           {
             "letra": "A",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "En relación al mismo caso. Si “X” llega a un acuerdo conciliatorio con “W” durante el desarrollo del proceso:",
+        "enunciado": "CASO: El vehículo de “X” conducido por “A”, iba a excesiva velocidad, por ello, no puede evitar colisionar con 3 (tres) vehículos estacionados en la vía pública, de propiedad de “W”, “Y” y “Z”, respectivamente. Posteriormente, los 3 (tres) afectados se ponen de acuerdo para presentar una sola demanda y exigir que “X” los indemnice.\n\nEn relación al mismo caso. Si “X” llega a un acuerdo conciliatorio con “W” durante el desarrollo del proceso:",
         "alternativas": [
           {
             "letra": "A",
@@ -142,7 +142,7 @@
       },
       {
         "id": 6,
-        "enunciado": "En relación al caso. Señale la afirmación correcta:",
+        "enunciado": "CASO: Rosa y María celebran un contrato de compraventa, por el cual Rosa vende un bien inmueble a María por el precio de S/. 100,000 soles. En la fecha de celebración del contrato se realizó la entrega del inmueble, pero el precio se acordó pagar de la siguiente manera: al momento de suscribir el contrato María le hace entrega a Rosa de S/. 28,000 soles en efectivo. El saldo se pagará durante 24 meses a un valor de S/3,000 soles cada cuota. Los primeros 6 meses María venía cumpliendo el contrato tal como se pactó. Ocurre que, ante la crisis política y el mal manejo económico, genera una inflación de tal magnitud que provoca una devaluación monetaria. Ante ello, Rosa está preocupada porque seguir con el contrato en las mismas condiciones pactadas le resulta muy complicado continuar.\n\nEn relación al caso. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -168,7 +168,7 @@
       },
       {
         "id": 7,
-        "enunciado": "En relación al mismo caso. Ante la posibilidad de revisar y eventualmente modificar el contrato, se justifica por la regla del:",
+        "enunciado": "CASO: Rosa y María celebran un contrato de compraventa, por el cual Rosa vende un bien inmueble a María por el precio de S/. 100,000 soles. En la fecha de celebración del contrato se realizó la entrega del inmueble, pero el precio se acordó pagar de la siguiente manera: al momento de suscribir el contrato María le hace entrega a Rosa de S/. 28,000 soles en efectivo. El saldo se pagará durante 24 meses a un valor de S/3,000 soles cada cuota. Los primeros 6 meses María venía cumpliendo el contrato tal como se pactó. Ocurre que, ante la crisis política y el mal manejo económico, genera una inflación de tal magnitud que provoca una devaluación monetaria. Ante ello, Rosa está preocupada porque seguir con el contrato en las mismas condiciones pactadas le resulta muy complicado continuar.\n\nEn relación al mismo caso. Ante la posibilidad de revisar y eventualmente modificar el contrato, se justifica por la regla del:",
         "alternativas": [
           {
             "letra": "A",
@@ -210,7 +210,7 @@
           },
           {
             "letra": "D",
-            "texto": "La sentencia de rescisión por lesión es declarativa. CASO Alejandra le vende a Víctor un automóvil por S/. 80,000. Víctor tenía que pagar el precio en 8 cuotas mensuales iguales. Víctor paga las dos primeras y la cuarta y la quinta, pero no las demás. Alejandra inicia un proceso en el que plantea como pretensión la resolución del contrato de compraventa."
+            "texto": "La sentencia de rescisión por lesión es declarativa."
           }
         ],
         "respuesta_correcta": "B",
@@ -220,7 +220,7 @@
       },
       {
         "id": 9,
-        "enunciado": "El juez está por dictar sentencia. Establezca la afirmación correcta:",
+        "enunciado": "CASO: Alejandra le vende a Víctor un automóvil por S/. 80,000. Víctor tenía que pagar el precio en 8 cuotas mensuales iguales. Víctor paga las dos primeras y la cuarta y la quinta, pero no las demás. Alejandra inicia un proceso en el que plantea como pretensión la resolución del contrato de compraventa. Alejandra alega como hechos: (i) que se celebró el contrato; (ii) que le entregó el bien; (iii) que pagaron las cuotas 1,2,4 y 5 y (iv) que no pagaron las cuotas 3 y restantes. Víctor alega como hechos que: (i) que se celebró el contrato, (ii) que no recibió el auto y (iii) que sí pago la cuota 3, más no las demás. Asimismo, señala que envió una carta formulando la excepción de incumplimiento del contrato, hasta que no se le entregue el auto.\n\nEl juez está por dictar sentencia. Establezca la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -246,7 +246,7 @@
       },
       {
         "id": 10,
-        "enunciado": "En relación al mismo caso planteado. Establezca la afirmación correcta:",
+        "enunciado": "CASO: Alejandra le vende a Víctor un automóvil por S/. 80,000. Víctor tenía que pagar el precio en 8 cuotas mensuales iguales. Víctor paga las dos primeras y la cuarta y la quinta, pero no las demás. Alejandra inicia un proceso en el que plantea como pretensión la resolución del contrato de compraventa. Alejandra alega como hechos: (i) que se celebró el contrato; (ii) que le entregó el bien; (iii) que pagaron las cuotas 1,2,4 y 5 y (iv) que no pagaron las cuotas 3 y restantes. Víctor alega como hechos que: (i) que se celebró el contrato, (ii) que no recibió el auto y (iii) que sí pago la cuota 3, más no las demás. Asimismo, señala que envió una carta formulando la excepción de incumplimiento del contrato, hasta que no se le entregue el auto.\n\nEn relación al mismo caso planteado. Establezca la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -314,7 +314,7 @@
           },
           {
             "letra": "D",
-            "texto": "VVFV. CASO Arturo y María celebran un contrato de compraventa, mediante el cual Arturo vende un bien inmueble de su propiedad a María quien es la compradora. Al momento de celebrar el contrato María paga el 50% del precio, y acuerdan que el saldo se pagará en cuotas periódicas. Al momento de la suscripción del contrato María entra en posesión del bien. No obstante, lo acordado, María no cumple con pagar las cuotas pactadas en los plazos acordados."
+            "texto": "VVFV."
           }
         ],
         "respuesta_correcta": "C",
@@ -324,7 +324,7 @@
       },
       {
         "id": 13,
-        "enunciado": "Ante ello. Señale la afirmación correcta:",
+        "enunciado": "CASO: Arturo y María celebran un contrato de compraventa, mediante el cual Arturo vende un bien inmueble de su propiedad a María quien es la compradora. Al momento de celebrar el contrato María paga el 50% del precio, y acuerdan que el saldo se pagará en cuotas periódicas. Al momento de la suscripción del contrato María entra en posesión del bien. No obstante, lo acordado, María no cumple con pagar las cuotas pactadas en los plazos acordados.\n\nAnte ello. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -444,7 +444,7 @@
           },
           {
             "letra": "D",
-            "texto": "No es necesario invocarla expresamente. CASO Alicia celebra un contrato de compraventa con Roxana en minuta de fecha 26 de mayo de 2024, mediante el cual Alicia le transfiere la propiedad de un bien inmueble a Roxana. Posterior a la celebración del contrato de compraventa Alicia es demandada por obligación de dar suma de dinero y en ese proceso, se solicita una medida cautelar de embargo en forma de inscripción respecto del bien inmueble que fue objeto del contrato de compraventa. La medida cautelar logró inscribirse el 15 de agosto del año 2024. Roxana enterada de la situación decide interponer la demanda de tercería excluyente de propiedad."
+            "texto": "No es necesario invocarla expresamente."
           }
         ],
         "respuesta_correcta": "C",
@@ -454,7 +454,7 @@
       },
       {
         "id": 18,
-        "enunciado": "Ante ello:",
+        "enunciado": "CASO: Alicia celebra un contrato de compraventa con Roxana en minuta de fecha 26 de mayo de 2024, mediante el cual Alicia le transfiere la propiedad de un bien inmueble a Roxana. Posterior a la celebración del contrato de compraventa Alicia es demandada por obligación de dar suma de dinero y en ese proceso, se solicita una medida cautelar de embargo en forma de inscripción respecto del bien inmueble que fue objeto del contrato de compraventa. La medida cautelar logró inscribirse el 15 de agosto del año 2024. Roxana enterada de la situación decide interponer la demanda de tercería excluyente de propiedad.\n\nAnte ello:",
         "alternativas": [
           {
             "letra": "A",
@@ -480,7 +480,7 @@
       },
       {
         "id": 19,
-        "enunciado": "En relación al caso:",
+        "enunciado": "CASO: Alicia celebra un contrato de compraventa con Roxana en minuta de fecha 26 de mayo de 2024, mediante el cual Alicia le transfiere la propiedad de un bien inmueble a Roxana. Posterior a la celebración del contrato de compraventa Alicia es demandada por obligación de dar suma de dinero y en ese proceso, se solicita una medida cautelar de embargo en forma de inscripción respecto del bien inmueble que fue objeto del contrato de compraventa. La medida cautelar logró inscribirse el 15 de agosto del año 2024. Roxana enterada de la situación decide interponer la demanda de tercería excluyente de propiedad.\n\nEn relación al caso:",
         "alternativas": [
           {
             "letra": "A",

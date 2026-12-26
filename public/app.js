@@ -29,6 +29,10 @@ const icons={
 };
 const icon=(name,size=20)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
 const escapeText=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+// Un enunciado «CASO: …\n\nPregunta» muestra el caso en un recuadro aparte y la pregunta como título.
+const splitCase=text=>{const m=/^CASO:\s*([\s\S]*?)\n\n([\s\S]*)$/.exec(String(text??''));return m?{caso:m[1],stem:m[2]}:{caso:'',stem:String(text??'')};};
+const caseBlock=text=>{const {caso}=splitCase(text);return caso?`<div class="case-text"><span class="case-label">Caso</span><p>${escapeText(caso)}</p></div>`:'';};
+const stemText=text=>splitCase(text).stem;
 const portable=document.documentElement.hasAttribute('data-portable')||location.protocol==='file:';
 // Página pública: lee los simulacros de una biblioteca estática (GitHub Pages) y guarda el avance en este navegador.
 const library=portable&&document.documentElement.dataset.biblioteca||null;
@@ -878,7 +882,7 @@ function renderQuestion(focus=false){
   app.innerHTML=`<div class="question-top"><div><p class="muted">${escapeText(quiz.titulo_simulacro)}</p><h1>Pregunta ${current} de ${total}</h1>${mode==='examen'?'<p class="mode-tag">Modalidad examen</p>':''}</div>
       ${deadline?`<span class="timer">${icon('clock',18)} <span id="clock" class="mono"></span></span>`:''}</div>
     <div class="quiz-layout">
-    <section class="surface question-card"><h2 id="stem" tabindex="-1">${escapeText(q.enunciado)}</h2>
+    <section class="surface question-card">${caseBlock(q.enunciado)}<h2 id="stem" tabindex="-1">${escapeText(stemText(q.enunciado))}</h2>
     <fieldset ${confirmed.has(q.id)?'disabled':''}><legend class="sr-only">Alternativas</legend>
       ${q.alternativas.map(({letra,texto})=>`<label class="option"><input type="radio" name="answer" value="${letra}" ${answers[q.id]===letra?'checked':''}>
       <span class="letter">${letra}</span><span>${escapeText(texto)}</span><span class="radio-dot" aria-hidden="true"></span></label>`).join('')}
@@ -1089,7 +1093,7 @@ function results(expired=false){
       const verdict=correct===null?'Clave pendiente':correct?'Correcta':chosen?'Incorrecta':'Omitida';
       return `<article class="surface review-card ${correct?'correct':chosen&&correct===false?'wrong':'omitted'}" data-review="${q.id}">
         <div class="review-line"><span>Pregunta ${q.id}</span><span class="verdict">${icon(correct?'check':chosen&&correct===false?'x':'list',16)} ${verdict}</span></div>
-        <h3>${escapeText(q.enunciado)}</h3><dl class="answers">
+        ${caseBlock(q.enunciado)}<h3>${escapeText(stemText(q.enunciado))}</h3><dl class="answers">
           <div><dt>Tu respuesta</dt><dd>${escapeText(formatOption(q,chosen))}</dd></div>
           <div><dt>Respuesta correcta</dt><dd>${q.respuesta_correcta?escapeText(formatOption(q,q.respuesta_correcta)):'Pendiente de verificar'}</dd></div></dl>
         ${keyControl(q)}${evidencePanel(q)}</article>`;

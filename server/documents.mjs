@@ -8,7 +8,12 @@ import {JobError} from './schema.mjs';
 
 const run=promisify(execFile);
 const clean=raw=>raw.replace(/\s+/g,' ').trim();
-const ignorable=/^(?:(?:página|page)(?:\s+\d+)?|\d+|www\.\S+|especialidad penal(?: y proc\. penal)?|(?:derecho )?(?:penal (?:general|especial)|procesal penal))$/i;
+const ignorable=/^(?:(?:página|page)(?:\s+\d+)?|\d+|www\.\S+|especialidad(?: [a-záéíóúñ.]+){1,4}|temas generales|(?:derecho )?(?:penal (?:general|especial)|procesal penal)|derecho constitucional|derecho civil(?: y procesal civil)?|argumentación\s*&\s*razonamiento jurídicos)$/i;
+// Encabezados o pies de página: una línea corta solo en mayúsculas (nombre del docente o del curso) que
+// queda al final de la página o justo antes de una pregunta o de un caso.
+const capsBanner=new RegExp('^['+'A-ZÁÉÍÓÚÑÜ'+']{2,}(?:\\s+['+'A-ZÁÉÍÓÚÑÜ'+']{2,}){1,5}$','u');
+// «CASO», «CASO:», «Caso 2:» al inicio de una línea abre el caso que sirve a las preguntas siguientes.
+const caseMarker=/^(?:CASO(?:\s+(?:N[°º.]?\s*)?\d+)?|Caso(?:\s+(?:N[°º.]?\s*)?\d+)?(?=\s*:))\s*:?\s*(.*)$/u;
 const questionMarker=/^(?:pregunta\s+)?(\d{1,3})(?:[.)]|\s*[–:])\s+(\S.*)$/i;
 const optionMarker=/^(?:\(([A-J])\)|([A-J])[.)])\s*(\S.*)$/i;
 const optionLetter=match=>(match?.[1]||match?.[2])?.toUpperCase();
@@ -52,10 +57,12 @@ function recoveredHeading(line,match,expected,rows,index){
 
 export function questionsFromPdf(pages,{scanned=false}={}){
   const list=[];
-  let question,choice,anexos=false,note=null;
-  const notes=new Map();
+  let question,choice,anexos=false,note=null,pendingCase=null;
+  const notes=new Map(),cases=new Map();
   for(const page of pages){
-    const rows=page.split('\n').map(clean).filter(line=>line&&!ignorable.test(line));
+    const rows=page.split('\n').map(clean).filter(line=>line&&!ignorable.test(line))
+      .filter((line,index,all)=>!capsBanner.test(line)||!(index===all.length-1||questionMarker.test(all[index+1])||
+        caseMarker.test(all[index+1])));
     // En presentaciones (una diapositiva por página) lo que sigue en otra página tras la última
     // alternativa ya no es parte de ella.
     let pageStart=true;
@@ -74,10 +81,18 @@ export function questionsFromPdf(pages,{scanned=false}={}){
       if(heading&&(Number(heading[1])===expected||!list.length&&Number(heading[1])>0)){
         question={id:Number(heading[1]),enunciado:heading[2],alternativas:[],respuesta_correcta:'',
           explicacion_detallada:'',audio_inicio_segundos:null,audio_fin_segundos:null};
+        if(pendingCase){cases.set(question,clean(pendingCase.join(' ')));pendingCase=null;}
         choice=null;note=null;
         list.push(question);
         continue;
       }
+      const opening=line.match(caseMarker);
+      if(opening&&(!question||question.alternativas.length>=2)){
+        pendingCase=opening[1]?[opening[1]]:[];
+        note=null;
+        continue;
+      }
+      if(pendingCase){pendingCase.push(line);continue;}
       if(!question) continue;
       if(note){note.push(line);continue;}
       const match=line.match(optionMarker);
@@ -109,6 +124,25 @@ export function questionsFromPdf(pages,{scanned=false}={}){
     if(split) q.alternativas.at(-1).texto=split.texto;
     const text=[split?.note,notes.get(q)?.join(' ')].filter(Boolean).join(' ').trim();
     if(text) q.nota=text;
+  }
+  return withCases(list,cases);
+}
+
+// Una pregunta que nombra otro tema («En relación a la acción pauliana…», «Según el II Pleno…») o que
+// trae su propio relato largo ya no pertenece al caso anterior; las siguientes tampoco.
+const ownTopic=/^(?:(?:en|con) relación|respecto|según|conforme|de acuerdo)\s+(?:a|al|a la|a los|a las|con|el|la|los|las)\s+(?!(?:mismo\s+)?caso\b)|^en la doctrina|^son\s|aforismo/i;
+const refersToCase=/\bcaso\b|^ante ello|^(?:este|esta|estos|estas|dicho|dicha)\s/i;
+export const CASE_LABEL='CASO: ';
+// Antepone el caso al enunciado de la primera pregunta que lo sigue y de las que siguen dependiendo de él.
+export function withCases(list,cases){
+  let current=null;
+  for(const q of list){
+    if(cases.has(q)){current=cases.get(q);}
+    else if(current){
+      const stem=q.enunciado.trim();
+      if(!refersToCase.test(stem)&&(ownTopic.test(stem)||stem.length>180)) current=null;
+    }
+    if(current) q.enunciado=CASE_LABEL+current+'\n\n'+q.enunciado;
   }
   return list;
 }

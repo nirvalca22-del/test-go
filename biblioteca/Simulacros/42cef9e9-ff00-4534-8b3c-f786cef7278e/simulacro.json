@@ -12,7 +12,7 @@
     "preguntas": [
       {
         "id": 1,
-        "enunciado": "Al respecto, según el Código Civil:",
+        "enunciado": "CASO: Carlos pretende transferir la propiedad de un bien. Para tal efecto, otorga un poder en escritura pública para actos de disposición a Luis para que celebre el contrato. Por su parte, César desea adquirir el bien de Carlos. Llegado el momento, se celebra el contrato de compraventa con la particularidad que Luis interviene como representante de Carlos y como representante de César.\n\nAl respecto, según el Código Civil:",
         "alternativas": [
           {
             "letra": "A",
@@ -38,7 +38,7 @@
       },
       {
         "id": 2,
-        "enunciado": "En relación al caso planteado. Estamos ante la figura de:",
+        "enunciado": "CASO: Carlos pretende transferir la propiedad de un bien. Para tal efecto, otorga un poder en escritura pública para actos de disposición a Luis para que celebre el contrato. Por su parte, César desea adquirir el bien de Carlos. Llegado el momento, se celebra el contrato de compraventa con la particularidad que Luis interviene como representante de Carlos y como representante de César.\n\nEn relación al caso planteado. Estamos ante la figura de:",
         "alternativas": [
           {
             "letra": "A",
@@ -72,7 +72,7 @@
           },
           {
             "letra": "B",
-            "texto": "Si los futuros cónyuges optan por el régimen de sociedad de gananciales, deben otorgar escritura pública, bajo sanción de nulidad. ESPECIALIDAD CIVIL"
+            "texto": "Si los futuros cónyuges optan por el régimen de sociedad de gananciales, deben otorgar escritura pública, bajo sanción de nulidad."
           },
           {
             "letra": "C",
@@ -106,7 +106,7 @@
           },
           {
             "letra": "D",
-            "texto": "Constituyen una excepción en la contratación moderna. CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral."
+            "texto": "Constituyen una excepción en la contratación moderna."
           }
         ],
         "respuesta_correcta": "D",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "En relación al caso planteado. Se trata de un caso de:",
+        "enunciado": "CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral.\n\nEn relación al caso planteado. Se trata de un caso de:",
         "alternativas": [
           {
             "letra": "A",
@@ -142,7 +142,7 @@
       },
       {
         "id": 6,
-        "enunciado": "En relación al mismo caso. Si consideramos al daño moral como la afectación a los sentimientos de una persona que produce un grado de aflicción. Señale la afirmación correcta:",
+        "enunciado": "CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral.\n\nEn relación al mismo caso. Si consideramos al daño moral como la afectación a los sentimientos de una persona que produce un grado de aflicción. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -168,7 +168,7 @@
       },
       {
         "id": 7,
-        "enunciado": "En relación al mismo caso. Señale la afirmación correcta:",
+        "enunciado": "CASO: Roberto trabajaba para una empresa Eléctrica como ayudante mecánico de planta y fallece como consecuencia de una descarga eléctrica al desempeñar labores para los cuales no había sido contratado, pero que las realizó por órdenes de su supervisor. Rosa y Carlos (hijos de Roberto) interponen una demanda de indemnización por daños y perjuicios a la empresa por concepto de daño moral.\n\nEn relación al mismo caso. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -194,7 +194,7 @@
       },
       {
         "id": 8,
-        "enunciado": "En relación al caso planteado. Señale la afirmación correcta:",
+        "enunciado": "CASO: Juan y María contraen matrimonio y no señalan que régimen patrimonial adoptan. Juan durante el matrimonio adquiere vía donación un terreno. Tiempo después Juan decide vender el terreno al precio de 50 mil soles y con ese dinero adquiere mediante un contrato de compraventa un vehículo, es decir, mediante un contrato oneroso.\n\nEn relación al caso planteado. Señale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -220,7 +220,7 @@
       },
       {
         "id": 9,
-        "enunciado": "Según el caso anterior, el vehículo adquirido durante el matrimonio:",
+        "enunciado": "CASO: Juan y María contraen matrimonio y no señalan que régimen patrimonial adoptan. Juan durante el matrimonio adquiere vía donación un terreno. Tiempo después Juan decide vender el terreno al precio de 50 mil soles y con ese dinero adquiere mediante un contrato de compraventa un vehículo, es decir, mediante un contrato oneroso.\n\nSegún el caso anterior, el vehículo adquirido durante el matrimonio:",
         "alternativas": [
           {
             "letra": "A",
@@ -262,7 +262,7 @@
           },
           {
             "letra": "D",
-            "texto": "Pedro debe interponer la demanda contra Alex. CASO: Pedro tiene un patrimonio de 100. Tiene dos hijas Rosa y Sandra. A su vez Sandra tiene tres hijos Carlos, Luis y María. Sandra de manera reiterada ha injuriado a su padre, motivo por el cual Pedro realiza una desheredación respecto a ella. Una vez fallecido Pedro, corresponde determinar los derechos sucesorios."
+            "texto": "Pedro debe interponer la demanda contra Alex."
           }
         ],
         "respuesta_correcta": "C",
@@ -272,7 +272,7 @@
       },
       {
         "id": 11,
-        "enunciado": "En relación al caso:",
+        "enunciado": "CASO: Pedro tiene un patrimonio de 100. Tiene dos hijas Rosa y Sandra. A su vez Sandra tiene tres hijos Carlos, Luis y María. Sandra de manera reiterada ha injuriado a su padre, motivo por el cual Pedro realiza una desheredación respecto a ella. Una vez fallecido Pedro, corresponde determinar los derechos sucesorios.\n\nEn relación al caso:",
         "alternativas": [
           {
             "letra": "A",
@@ -298,7 +298,7 @@
       },
       {
         "id": 12,
-        "enunciado": "En relación al mismo caso:",
+        "enunciado": "CASO: Pedro tiene un patrimonio de 100. Tiene dos hijas Rosa y Sandra. A su vez Sandra tiene tres hijos Carlos, Luis y María. Sandra de manera reiterada ha injuriado a su padre, motivo por el cual Pedro realiza una desheredación respecto a ella. Una vez fallecido Pedro, corresponde determinar los derechos sucesorios.\n\nEn relación al mismo caso:",
         "alternativas": [
           {
             "letra": "A",
@@ -314,7 +314,7 @@
           },
           {
             "letra": "D",
-            "texto": "Rosa hereda 50 y Sandra y sus hijos heredan los otros 50. CASO: Marco y Paula celebran un contrato de compraventa mediante un documento privado el 15 de enero del año 2025. En el mencionado contrato se estipuló que surtirá efectos a los 6 meses de celebrado. El 15 de marzo de 2025, un par de meses después de celebrado el contrato, Paula decide interponer una demanda de otorgamiento de escritura pública."
+            "texto": "Rosa hereda 50 y Sandra y sus hijos heredan los otros 50."
           }
         ],
         "respuesta_correcta": "C",
@@ -324,7 +324,7 @@
       },
       {
         "id": 13,
-        "enunciado": "Ante ello:",
+        "enunciado": "CASO: Marco y Paula celebran un contrato de compraventa mediante un documento privado el 15 de enero del año 2025. En el mencionado contrato se estipuló que surtirá efectos a los 6 meses de celebrado. El 15 de marzo de 2025, un par de meses después de celebrado el contrato, Paula decide interponer una demanda de otorgamiento de escritura pública.\n\nAnte ello:",
         "alternativas": [
           {
             "letra": "A",
@@ -366,7 +366,7 @@
           },
           {
             "letra": "D",
-            "texto": "Ineficacia en sentido estricto. CASO: Juan y Carlos con fecha 6 de enero del año 2025 celebran un contrato preparatorio de compromiso de contratar por el cual ambos se obligan a celebrar en el plazo de 6 meses el contrato definitivo de compraventa el cual se firmará en la Notaria Peralta. Sin embargo, llegado el momento Juan no acude a la Notaria."
+            "texto": "Ineficacia en sentido estricto."
           }
         ],
         "respuesta_correcta": "C",
@@ -376,7 +376,7 @@
       },
       {
         "id": 15,
-        "enunciado": "Ante ello, Carlos puede:",
+        "enunciado": "CASO: Juan y Carlos con fecha 6 de enero del año 2025 celebran un contrato preparatorio de compromiso de contratar por el cual ambos se obligan a celebrar en el plazo de 6 meses el contrato definitivo de compraventa el cual se firmará en la Notaria Peralta. Sin embargo, llegado el momento Juan no acude a la Notaria.\n\nAnte ello, Carlos puede:",
         "alternativas": [
           {
             "letra": "A",
@@ -402,7 +402,7 @@
       },
       {
         "id": 16,
-        "enunciado": "En relación al caso estamos ante un caso de:",
+        "enunciado": "CASO: Con fecha 2 de febrero del año 2025 César le prestó 5 mil soles a Claudia, para ser devueltos al 31 de marzo del mismo año. A fines de febrero Claudia le dice a César que tiene que viajar fuera del país y quien va asumir la deuda será Sandra quien es su amiga desde la infancia. Ante ello, César está de acuerdo y le pide que Sandra le señale expresamente que está asumiendo la obligación, por ello firman un documento en la que se señala que Sandra le pagará los 5 mil soles al vencimiento del plazo y que, por ende, Claudia deja de ser deudora en esta relación jurídica obligacional.\n\nEn relación al caso estamos ante un caso de:",
         "alternativas": [
           {
             "letra": "A",

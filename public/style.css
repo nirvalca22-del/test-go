@@ -82,6 +82,10 @@ progress::-moz-progress-bar{background:var(--mint-text);border-radius:20px}
 .quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(215px,.38fr);gap:1rem;align-items:start}
 .question-card,.question-nav,.result-hero,.review-card{padding:clamp(1rem,3vw,1.55rem)}
 .question-card h2{font-size:clamp(1.16rem,3vw,1.45rem);line-height:1.48;margin-bottom:1rem}
+.case-text{background:var(--raised);border:1px solid var(--line);border-left:3px solid var(--mint);border-radius:10px;padding:.8rem 1rem;margin-bottom:1rem}
+.case-text p{line-height:1.6;font-size:.98rem}
+.case-label{display:block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint-text);margin-bottom:.3rem}
+.review-card .case-text{margin:.6rem 0}
 .question-card fieldset{border:0;display:grid;gap:.65rem;margin:0;padding:0;min-width:0}
 .option{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.7rem;position:relative;border:1px solid var(--line);border-radius:10px;padding:.66rem .75rem;cursor:pointer;overflow-wrap:anywhere}
 .option:has(:checked){border-color:var(--mint-text);background:var(--mint-wash)}

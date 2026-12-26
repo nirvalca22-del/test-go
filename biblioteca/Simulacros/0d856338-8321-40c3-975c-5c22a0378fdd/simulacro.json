@@ -12,7 +12,7 @@
     "preguntas": [
       {
         "id": 1,
-        "enunciado": "En este caso:",
+        "enunciado": "CASO: Las partes del proceso ofrecen diversos medios de prueba al momento de demandar y al momento de contestar la demanda. Posteriormente, el Juez de oficio ordena la actuación de una declaración testimonial y una pericia grafotécnica. En la sentencia se indica que la resolución del conflicto de intereses se ha determinado con base a los medios de prueba aportados por las partes, más no a los ordenados de oficio, al no referirse a los puntos controvertidos.\n\nEn este caso:",
         "alternativas": [
           {
             "letra": "A",
@@ -46,7 +46,7 @@
           },
           {
             "letra": "B",
-            "texto": "La decisión de ordenar pruebas de oficio es inimpugnable, aun cuando no se hayan respetado los principios del derecho probatorio. ESPECIALIDAD CIVIL"
+            "texto": "La decisión de ordenar pruebas de oficio es inimpugnable, aun cuando no se hayan respetado los principios del derecho probatorio."
           },
           {
             "letra": "C",
@@ -54,7 +54,7 @@
           },
           {
             "letra": "D",
-            "texto": "Aun cuando las partes no hayan cumplido con su carga de probar, el juez debe ordenar pruebas de oficio, pues lo relevante es que se llegue a la verdad material. CASO Jorge demanda el divorcio por separación de hecho a Julia. Julia no contesta la demanda. En escrito posterior, Julia asegura ser la perjudicada con el divorcio. El Juez declara fundada la demanda y otorga a Julia indemnización por la suma de S/.10,000.00. Apelada la sentencia, la Sala Superior confirmo el fallo y señala que, si bien no hubo reconvención, ni contestación, los escritos posteriores de Julia incorporaban un pedido o petitorio implícito."
+            "texto": "Aun cuando las partes no hayan cumplido con su carga de probar, el juez debe ordenar pruebas de oficio, pues lo relevante es que se llegue a la verdad material."
           }
         ],
         "respuesta_correcta": "A",
@@ -64,7 +64,7 @@
       },
       {
         "id": 3,
-        "enunciado": "Con respecto a la sentencia:",
+        "enunciado": "CASO: Jorge demanda el divorcio por separación de hecho a Julia. Julia no contesta la demanda. En escrito posterior, Julia asegura ser la perjudicada con el divorcio. El Juez declara fundada la demanda y otorga a Julia indemnización por la suma de S/.10,000.00. Apelada la sentencia, la Sala Superior confirmo el fallo y señala que, si bien no hubo reconvención, ni contestación, los escritos posteriores de Julia incorporaban un pedido o petitorio implícito.\n\nCon respecto a la sentencia:",
         "alternativas": [
           {
             "letra": "A",
@@ -90,7 +90,7 @@
       },
       {
         "id": 4,
-        "enunciado": "En lo que concierne al monto de la indemnización:",
+        "enunciado": "CASO: Jorge demanda el divorcio por separación de hecho a Julia. Julia no contesta la demanda. En escrito posterior, Julia asegura ser la perjudicada con el divorcio. El Juez declara fundada la demanda y otorga a Julia indemnización por la suma de S/.10,000.00. Apelada la sentencia, la Sala Superior confirmo el fallo y señala que, si bien no hubo reconvención, ni contestación, los escritos posteriores de Julia incorporaban un pedido o petitorio implícito.\n\nEn lo que concierne al monto de la indemnización:",
         "alternativas": [
           {
             "letra": "A",
@@ -106,7 +106,7 @@
           },
           {
             "letra": "D",
-            "texto": "El juez siempre debe fijar una indemnización porque debe velar por la estabilidad económica del cónyuge más perjudicado, no importando que no haya alegado hechos configurativos de perjuicios ni exista prueba alguna en el proceso. CASO Pedro es una persona muy alegre y amiguera. Un día le dijo a un vecino que está por recibir una noticia importante. Además, le señaló que si la noticia es positiva le donará su automóvil valorizado en 10 mil dólares. Efectivamente, la noticia fue favorable, tal como lo esperaba. Entonces el vecino, enterado de ello, le solicita la entrega del vehículo."
+            "texto": "El juez siempre debe fijar una indemnización porque debe velar por la estabilidad económica del cónyuge más perjudicado, no importando que no haya alegado hechos configurativos de perjuicios ni exista prueba alguna en el proceso."
           }
         ],
         "respuesta_correcta": "C",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "Han pasado algunas semanas y Pedro no ha cumplido con su ofrecimiento de donar su vehículo al vecino. Ante ello:",
+        "enunciado": "CASO: Pedro es una persona muy alegre y amiguera. Un día le dijo a un vecino que está por recibir una noticia importante. Además, le señaló que si la noticia es positiva le donará su automóvil valorizado en 10 mil dólares. Efectivamente, la noticia fue favorable, tal como lo esperaba. Entonces el vecino, enterado de ello, le solicita la entrega del vehículo.\n\nHan pasado algunas semanas y Pedro no ha cumplido con su ofrecimiento de donar su vehículo al vecino. Ante ello:",
         "alternativas": [
           {
             "letra": "A",
@@ -142,7 +142,7 @@
       },
       {
         "id": 6,
-        "enunciado": "En relación al caso. Para que la donación sea válida se tiene que hacer por:",
+        "enunciado": "CASO: Pedro es una persona muy alegre y amiguera. Un día le dijo a un vecino que está por recibir una noticia importante. Además, le señaló que si la noticia es positiva le donará su automóvil valorizado en 10 mil dólares. Efectivamente, la noticia fue favorable, tal como lo esperaba. Entonces el vecino, enterado de ello, le solicita la entrega del vehículo.\n\nEn relación al caso. Para que la donación sea válida se tiene que hacer por:",
         "alternativas": [
           {
             "letra": "A",
@@ -158,7 +158,7 @@
           },
           {
             "letra": "D",
-            "texto": "Escrito de fecha cierta. CASO Luis tiene un vehículo marca Toyota, vehículo que, a Carlos, amigo de Luis, le gusta mucho. Carlos en reiteradas oportunidades le ofrecía comprarlo, y Luis varias veces le decía que no. Hasta que un día, luego de tanta insistencia, Luis y Carlos celebraron un contrato de compraventa sobre el vehículo al precio de 10 mil dólares, pactándose que el contrato surtirá efectos si Perú clasifica al próximo mundial de fútbol 2026."
+            "texto": "Escrito de fecha cierta."
           }
         ],
         "respuesta_correcta": "D",
@@ -168,7 +168,7 @@
       },
       {
         "id": 7,
-        "enunciado": "En el caso se celebró un:",
+        "enunciado": "CASO: Luis tiene un vehículo marca Toyota, vehículo que, a Carlos, amigo de Luis, le gusta mucho. Carlos en reiteradas oportunidades le ofrecía comprarlo, y Luis varias veces le decía que no. Hasta que un día, luego de tanta insistencia, Luis y Carlos celebraron un contrato de compraventa sobre el vehículo al precio de 10 mil dólares, pactándose que el contrato surtirá efectos si Perú clasifica al próximo mundial de fútbol 2026.\n\nEn el caso se celebró un:",
         "alternativas": [
           {
             "letra": "A",
@@ -194,7 +194,7 @@
       },
       {
         "id": 8,
-        "enunciado": "Conforme al caso planteado, si no se cumple la condición:",
+        "enunciado": "CASO: Luis tiene un vehículo marca Toyota, vehículo que, a Carlos, amigo de Luis, le gusta mucho. Carlos en reiteradas oportunidades le ofrecía comprarlo, y Luis varias veces le decía que no. Hasta que un día, luego de tanta insistencia, Luis y Carlos celebraron un contrato de compraventa sobre el vehículo al precio de 10 mil dólares, pactándose que el contrato surtirá efectos si Perú clasifica al próximo mundial de fútbol 2026.\n\nConforme al caso planteado, si no se cumple la condición:",
         "alternativas": [
           {
             "letra": "A",
@@ -210,7 +210,7 @@
           },
           {
             "letra": "D",
-            "texto": "Se tiene que cumplir el contrato. CASO César es un personal de confianza en una empresa textil. La empresa tiene su sede principal en Lima, pero tiene la decisión de expandir su negocio por el sur. En tal sentido, abrirá una sucursal en Arequipa. Para ello, la empresa está diseñando todo el proyecto y necesitará personal de confianza para poder desarrollarlo. En la empresa se corren voces que César será el encargado de dirigir la Sucursal en Arequipa, lo cual entusiasma en demasía a César quien inmediatamente comienza a realizar una búsqueda de inmuebles en Arequipa para poder trasladarse junto a su familia una vez que se oficialice el nombramiento. Tiempo después, César viaja a Arequipa para finiquitar la adquisición de la casa, reuniéndose con el vendedor, sin embargo, en ese momento pensó “que pasaría si no me nombran”. Por ello, además que le pagó el precio al vendedor y éste le hizo entrega del bien inmueble, también se incorporó una cláusula que señala que si el nombramiento no se produce el contrato se dejará sin efecto."
+            "texto": "Se tiene que cumplir el contrato."
           }
         ],
         "respuesta_correcta": "B",
@@ -220,7 +220,7 @@
       },
       {
         "id": 9,
-        "enunciado": "El contrato celebrado es un:",
+        "enunciado": "CASO: César es un personal de confianza en una empresa textil. La empresa tiene su sede principal en Lima, pero tiene la decisión de expandir su negocio por el sur. En tal sentido, abrirá una sucursal en Arequipa. Para ello, la empresa está diseñando todo el proyecto y necesitará personal de confianza para poder desarrollarlo. En la empresa se corren voces que César será el encargado de dirigir la Sucursal en Arequipa, lo cual entusiasma en demasía a César quien inmediatamente comienza a realizar una búsqueda de inmuebles en Arequipa para poder trasladarse junto a su familia una vez que se oficialice el nombramiento. Tiempo después, César viaja a Arequipa para finiquitar la adquisición de la casa, reuniéndose con el vendedor, sin embargo, en ese momento pensó “que pasaría si no me nombran”. Por ello, además que le pagó el precio al vendedor y éste le hizo entrega del bien inmueble, también se incorporó una cláusula que señala que si el nombramiento no se produce el contrato se dejará sin efecto.\n\nEl contrato celebrado es un:",
         "alternativas": [
           {
             "letra": "A",
@@ -246,7 +246,7 @@
       },
       {
         "id": 10,
-        "enunciado": "En relación al caso:",
+        "enunciado": "CASO: César es un personal de confianza en una empresa textil. La empresa tiene su sede principal en Lima, pero tiene la decisión de expandir su negocio por el sur. En tal sentido, abrirá una sucursal en Arequipa. Para ello, la empresa está diseñando todo el proyecto y necesitará personal de confianza para poder desarrollarlo. En la empresa se corren voces que César será el encargado de dirigir la Sucursal en Arequipa, lo cual entusiasma en demasía a César quien inmediatamente comienza a realizar una búsqueda de inmuebles en Arequipa para poder trasladarse junto a su familia una vez que se oficialice el nombramiento. Tiempo después, César viaja a Arequipa para finiquitar la adquisición de la casa, reuniéndose con el vendedor, sin embargo, en ese momento pensó “que pasaría si no me nombran”. Por ello, además que le pagó el precio al vendedor y éste le hizo entrega del bien inmueble, también se incorporó una cláusula que señala que si el nombramiento no se produce el contrato se dejará sin efecto.\n\nEn relación al caso:",
         "alternativas": [
           {
             "letra": "A",
@@ -262,7 +262,7 @@
           },
           {
             "letra": "D",
-            "texto": "Es un contrato válido, pero ineficaz. CASO Juan y Rosa celebran un matrimonio constituyendo una sociedad conyugal. Dicho matrimonio fue celebrado bajo el régimen patrimonial de sociedad de gananciales. Tiempo después Rosa otorgó un poder a Juan para que se encargue de la gestión del patrimonio social. En razón del poder otorgado, Juan celebra un acto jurídico a nombre de su cónyuge y por derecho propio disponiendo de un bien perteneciente a la sociedad conyugal. Enterado del contrato celebrado por su cónyuge, Rosa señala que su cónyuge Juan se ha excedido de las facultades otorgadas en el poder."
+            "texto": "Es un contrato válido, pero ineficaz."
           }
         ],
         "respuesta_correcta": "C",
@@ -272,7 +272,7 @@
       },
       {
         "id": 11,
-        "enunciado": "Ante ello, Rosa puede:",
+        "enunciado": "CASO: Juan y Rosa celebran un matrimonio constituyendo una sociedad conyugal. Dicho matrimonio fue celebrado bajo el régimen patrimonial de sociedad de gananciales. Tiempo después Rosa otorgó un poder a Juan para que se encargue de la gestión del patrimonio social. En razón del poder otorgado, Juan celebra un acto jurídico a nombre de su cónyuge y por derecho propio disponiendo de un bien perteneciente a la sociedad conyugal. Enterado del contrato celebrado por su cónyuge, Rosa señala que su cónyuge Juan se ha excedido de las facultades otorgadas en el poder.\n\nAnte ello, Rosa puede:",
         "alternativas": [
           {
             "letra": "A",
@@ -298,7 +298,7 @@
       },
       {
         "id": 12,
-        "enunciado": "En relación al mismo caso. Marque la respuesta correcta:",
+        "enunciado": "CASO: Juan y Rosa celebran un matrimonio constituyendo una sociedad conyugal. Dicho matrimonio fue celebrado bajo el régimen patrimonial de sociedad de gananciales. Tiempo después Rosa otorgó un poder a Juan para que se encargue de la gestión del patrimonio social. En razón del poder otorgado, Juan celebra un acto jurídico a nombre de su cónyuge y por derecho propio disponiendo de un bien perteneciente a la sociedad conyugal. Enterado del contrato celebrado por su cónyuge, Rosa señala que su cónyuge Juan se ha excedido de las facultades otorgadas en el poder.\n\nEn relación al mismo caso. Marque la respuesta correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -324,7 +324,7 @@
       },
       {
         "id": 13,
-        "enunciado": "Señale la afirmación correcta:",
+        "enunciado": "CASO: Luis, Alberto y Carlos solicitan un préstamo de María. Para tal efecto suscriben un contrato de mutuo. Una de las cláusulas establece que los deudores son solidarios. Al vencimiento, María cobra el íntegro de la deuda a Alberto y éste paga.\n\nSeñale la afirmación correcta:",
         "alternativas": [
           {
             "letra": "A",
@@ -350,7 +350,7 @@
       },
       {
         "id": 14,
-        "enunciado": "En el caso concreto, se ha producido una:",
+        "enunciado": "CASO: Luis, Alberto y Carlos solicitan un préstamo de María. Para tal efecto suscriben un contrato de mutuo. Una de las cláusulas establece que los deudores son solidarios. Al vencimiento, María cobra el íntegro de la deuda a Alberto y éste paga.\n\nEn el caso concreto, se ha producido una:",
         "alternativas": [
           {
             "letra": "A",
@@ -392,7 +392,7 @@
           },
           {
             "letra": "D",
-            "texto": "Si la obligación está sujeta a condición o plazo y todavía no se cumplen no se puede interponer acción pauliana. CASO En un proceso de obligación de dar suma de dinero, el demandante afirma que realizó un préstamo de dinero al demandado y que éste no le paga. Por su parte, el demandado afirma que ya pagó."
+            "texto": "Si la obligación está sujeta a condición o plazo y todavía no se cumplen no se puede interponer acción pauliana."
           }
         ],
         "respuesta_correcta": "D",
@@ -402,7 +402,7 @@
       },
       {
         "id": 16,
-        "enunciado": "El punto controvertido es:",
+        "enunciado": "CASO: En un proceso de obligación de dar suma de dinero, el demandante afirma que realizó un préstamo de dinero al demandado y que éste no le paga. Por su parte, el demandado afirma que ya pagó.\n\nEl punto controvertido es:",
         "alternativas": [
           {
             "letra": "A",
@@ -428,7 +428,7 @@
       },
       {
         "id": 17,
-        "enunciado": "En relación al caso planteado, lo afirmado por el deudor es:",
+        "enunciado": "CASO: En un proceso de obligación de dar suma de dinero, el demandante afirma que realizó un préstamo de dinero al demandado y que éste no le paga. Por su parte, el demandado afirma que ya pagó.\n\nEn relación al caso planteado, lo afirmado por el deudor es:",
         "alternativas": [
           {
             "letra": "A",
@@ -496,7 +496,7 @@
           },
           {
             "letra": "D",
-            "texto": "Sólo I es precedente judicial. CASO Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello."
+            "texto": "Sólo I es precedente judicial."
           }
         ],
         "respuesta_correcta": "B",
@@ -506,7 +506,7 @@
       },
       {
         "id": 20,
-        "enunciado": "Señale verdadero o falso: I. Declarada la rebeldía de María, el juez se pronunciará sobre el saneamiento del proceso y si lo declara saneado, procederá a expedir sentencia. II. Declarada la rebeldía de María, causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda. III. María al tener la calidad de rebelde se puede incorporarse al proceso en cualquier momento, sujetándose al estado en que éste se encuentre.",
+        "enunciado": "CASO: Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello.\n\nSeñale verdadero o falso: I. Declarada la rebeldía de María, el juez se pronunciará sobre el saneamiento del proceso y si lo declara saneado, procederá a expedir sentencia. II. Declarada la rebeldía de María, causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda. III. María al tener la calidad de rebelde se puede incorporarse al proceso en cualquier momento, sujetándose al estado en que éste se encuentre.",
         "alternativas": [
           {
             "letra": "A",
