@@ -80,3 +80,32 @@ export function placement(ranking,report,legacyTotal,legacyGraded){
   const tie=next[field]===mine;
   return {first,last:next.place,tie};
 }
+
+// Ranking de la clase con el usuario dentro, en el lugar que le da su resultado (hasta `limit` filas).
+// Compara en la unidad del ranking: aciertos si la docente anunció aciertos, nota (escala de 20) si anunció notas.
+// Los puestos se vuelven a numerar: resultados iguales comparten puesto.
+export function rankingWithUser(ranking,report,label,{limit=6}={}){
+  const entries=(ranking?.entries||[]).map(row=>({...row}));
+  const total=report?.items?.length??0;
+  if(!entries.length) return {rows:[],me:null};
+  const complete=total>0&&report.graded===total&&!report.provisional;
+  if(!complete) return {rows:entries.slice(0,limit),me:null};
+  const points=report.scale!=='jnj'&&Number.isFinite(report.points)?report.points:Math.round(report.correct/total*200)/10;
+  const byScore=ranking.basis==='aciertos'&&(!ranking.max||ranking.max===total);
+  const unit=row=>byScore?(Number.isFinite(row.score)?row.score:Number.isFinite(row.points)?row.points*total/20:null):
+    (Number.isFinite(row.points)?row.points:Number.isFinite(row.score)?row.score/total*20:null);
+  const me={name:label,points,score:report.correct,me:true};
+  const mine=unit(me);
+  let at=entries.findIndex(row=>{const v=unit(row);return v!==null&&v<mine;});
+  if(at<0) at=entries.length;
+  const merged=[...entries.slice(0,at),me,...entries.slice(at)];
+  let place=0,previous;
+  for(const row of merged){
+    const v=unit(row);
+    if(place===0||v===null||v!==previous) place++;
+    row.place=place;previous=v;
+  }
+  const position=merged.indexOf(me);
+  const rows=position<limit?merged.slice(0,limit):[...merged.slice(0,limit-1),me];
+  return {rows,me};
+}

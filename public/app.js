@@ -1,6 +1,6 @@
 import {demo,demoRanking} from './demo.js';
 import {clipAudio} from './audio.js';
-import {grade,timeLabel,placement,scaleFor,scoreLabel} from './quiz.js';
+import {grade,timeLabel,placement,scaleFor,scoreLabel,rankingWithUser} from './quiz.js';
 import {showReview} from './review.js';
 import {categories} from './categories.js';
 import {api as serverApi,newAttempt,readPending,writePending} from './session.js';
@@ -48,6 +48,7 @@ let profile=null,category='diario',catalogueRows=[],catalogueVersion=0;
 let quiz=null,answers={},questionIndex=0,deadline=0,screen='home',attemptId;
 let progressQueue=Promise.resolve(),finalizing=false,confirmed=new Set(),mode='practica';
 const filters={year:'',month:'',tema:'',order:'asc'};
+const openGroups={pendientes:false,realizadas:false};
 const monthNames=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const examDate=value=>value?new Date(value+'T12:00:00').toLocaleDateString('es-PE',{day:'2-digit',month:'2-digit',year:'numeric'}):'';
 let liveFeed;
@@ -511,24 +512,28 @@ function renderCatalogue(){
     .sort((a,b)=>{const na=number(a),nb=number(b);
       if(na!==nb) return na===Infinity?1:nb===Infinity?-1:(filters.order==='desc'?nb-na:na-nb);
       return (filters.order==='desc'?-1:1)*(key(a).localeCompare(key(b))||a.title.localeCompare(b.title,'es'));});
-  // Pendiente (amarillo) hasta terminarlo; luego Realizado (verde) y, si se repite, «Repetido 1», «Repetido 2»…
-  const progressBadge=row=>{const times=Number.isFinite(row.attempts)?row.attempts:row.completed?1:0;
-    const label=!times?'Pendiente':times===1?'Realizado':'Repetido '+(times-1);
-    const title=!times?'Aún no lo terminas':'Terminado '+times+(times===1?' vez':' veces');
-    return `<span class="progress-badge ${times?'done':'pending'}" title="${title}">${label}</span>`;};
+  const timesDone=row=>Number.isFinite(row.attempts)?row.attempts:row.completed?1:0;
   const reviewLine=row=>{
     const r=row.review;
     if(!r) return '';
     const parts=[r.key.length?'claves '+r.key.length:'',r.text.length?'texto '+r.text.length:'',r.audio.length?'audio '+r.audio.length:''].filter(Boolean);
     return `<p class="muted review-line-mini">${parts.length?'Pendientes · '+parts.join(' · '):'Evidencia completa'} · Verificadas ${r.verified}/${r.total}</p>`;
   };
-  section.innerHTML=items.map(row=>`<article class="surface catalogue-card"><div>
+  // Un solo botón «Ir»: naranja si está pendiente, verde si ya se hizo, con el número de veces encima.
+  const card=row=>{const times=timesDone(row);
+    return `<article class="surface catalogue-card"><div>
     <h2>${escapeText(row.title)} ${row.nuevo?'<span class="badge-new">Nuevo</span>':''}</h2>
     <p class="muted">${[row.fecha?'Examen '+examDate(row.fecha):'',row.tema?escapeText(row.tema):'',row.count+' preguntas',
       row.last?.graded?'Último resultado · '+scoreLabel(row.last):''].filter(Boolean).join(' · ')}</p>${profile.admin?reviewLine(row):''}</div>
-    <div class="actions">${progressBadge(row)}<button data-open="${row.id}">${row.resumable?'Continuar':'Abrir'}</button>
-      ${profile.admin?`<button class="secondary" data-review="${row.id}">Revisar evidencia</button><button class="secondary" data-edit="${row.id}">Organizar</button><button class="secondary danger" data-delete="${row.id}">Eliminar</button>`:''}</div></article>`)
-    .join('')||`<p class="muted catalogue-empty">${inGroup.length?'Ningún simulacro coincide con los filtros.':'Todavía no hay simulacros en '+categories[category]+'.'}</p>`;
+    <div class="actions"><button class="go-button ${times?'done':'pending'}" data-open="${row.id}" title="${times?'Realizado '+times+(times===1?' vez':' veces'):'Pendiente'}${row.resumable?' · intento en curso':''}">Ir${times?`<span class="go-count" aria-label="${times} ${times===1?'vez':'veces'}">${times}</span>`:''}</button>
+      ${profile.admin?`<button class="secondary" data-review="${row.id}">Revisar</button><button class="secondary" data-edit="${row.id}">Organizar</button><button class="secondary danger" data-delete="${row.id}">Eliminar</button>`:''}</div></article>`;};
+  const pending=items.filter(row=>!timesDone(row)),done=items.filter(row=>timesDone(row));
+  const group=(key,label,rows)=>`<details class="catalogue-group ${key}" data-group="${key}" ${openGroups[key]?'open':''}>
+    <summary><span>${label}</span><span class="group-count">${rows.length}</span></summary>
+    <div class="catalogue-group-list">${rows.map(card).join('')||`<p class="muted catalogue-empty">${key==='pendientes'?'No tienes simulacros pendientes.':'Aún no terminas ningún simulacro.'}</p>`}</div></details>`;
+  section.innerHTML=items.length?group('pendientes','Pendientes',pending)+group('realizadas','Realizadas',done):
+    `<p class="muted catalogue-empty">${inGroup.length?'Ningún simulacro coincide con los filtros.':'Todavía no hay simulacros en '+categories[category]+'.'}</p>`;
+  section.querySelectorAll('[data-group]').forEach(box=>box.ontoggle=()=>{openGroups[box.dataset.group]=box.open;});
   section.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>void openBank(button.dataset.open));
   section.querySelectorAll('[data-review]').forEach(button=>button.onclick=()=>void openReview(button.dataset.review));
   section.querySelectorAll('[data-edit]').forEach(button=>button.onclick=()=>editBank(items.find(row=>row.id===button.dataset.edit)));
@@ -1068,16 +1073,16 @@ function bindPlayers(entries){
 }
 function rankingPanel(ranking,report){
   if(!ranking?.entries?.length) return '<section class="surface rank"><h2>Ranking de la docente</h2><p class="muted">No se identificó un ranking anunciado al cierre.</p></section>';
-  const place=placement(ranking,report);
-  const title=quiz.isDemo?'Ranking de demostración':'Ranking anunciado por la docente';
-  const celebration=place?(place.first===place.last?
-    (place.tie?'¡Igualaste el puntaje del puesto '+place.first+'!':'¡Tu puntaje alcanza el puesto '+place.first+'!'):
-    '¡Tu puntaje alcanza un lugar entre el '+place.first+' y el '+place.last+'!'):'';
-  return `<section class="surface rank ${place?'rank-win':''}"><h2>${title}</h2>
-    ${celebration?`<p class="stars" aria-hidden="true">✦ ★ ✦</p><p class="rank-celebrate">${celebration}</p>`:''}
-    <ol>${ranking.entries.map(row=>`<li><strong>Puesto ${row.place}</strong><span>${escapeText(row.name||'Nombre por confirmar')}</span>
+  const login=String(profile?.login||'');
+  const label=login.includes('@')&&!/@demo\.local$/i.test(login)?login:(profile?.name||'Tú');
+  const {rows,me}=rankingWithUser(ranking,report,label);
+  const title=quiz.isDemo&&!library?'Ranking de demostración':'Ranking del simulacro';
+  const top=me&&me.place<=3;
+  return `<section class="surface rank ${top?'rank-win':''}"><h2>${title}</h2>
+    ${me?`${top?'<p class="stars" aria-hidden="true">✦ ★ ✦</p>':''}<p class="rank-celebrate">${top?'¡Quedas en el puesto '+me.place+'!':'Quedas en el puesto '+me.place+'.'}</p>`:''}
+    <ol>${rows.map(row=>`<li class="${row.me?'me':''}"><strong>Puesto ${row.place}</strong><span>${escapeText(row.name||'Nombre por confirmar')}${row.me?' (tú)':''}</span>
       <span>${[Number.isFinite(row.points)?'Nota '+row.points.toLocaleString('es-PE'):null,Number.isFinite(row.score)?row.score+' aciertos':null].filter(Boolean).join(' · ')||'Puntaje no confirmado'}</span></li>`).join('')}</ol>
-    ${place&&!quiz.isDemo?'<p class="muted">Comparación con los aciertos anunciados en la clase.</p>':''}
+    <p class="muted">Ranking anunciado por la docente en la clase${me?', con tu nota en su lugar':''}.</p>
     ${audioPanel('ranking',rankAudio(ranking),'Escuchar ranking de la clase')}</section>`;
 }
 
@@ -1110,8 +1115,12 @@ function results(expired=false){
         }).join('')}</ul>
         ${!chosen?'<p class="muted">No marcaste esta pregunta.</p>':''}${!q.respuesta_correcta?'<p class="muted">Clave pendiente de verificar.</p>':''}
         ${keyControl(q)}${evidencePanel(q)}</article>`;
-    }).join('')}</div>`;
+    }).join('')}</div>
+    <div class="actions review-end"><button id="to-top"><span aria-hidden="true">↑</span> Ir al inicio</button>
+      <button class="secondary" id="to-list">Volver a la lista de simulacros</button></div>`;
   $('#new-quiz').onclick=()=>showHome();
+  $('#to-list').onclick=()=>showHome();
+  $('#to-top').onclick=()=>{window.scrollTo({top:0,behavior:'smooth'});$('#result-title').focus({preventScroll:true});};
   bindKeyControls(id=>{results(expired);document.querySelector('[data-review="'+id+'"]')?.scrollIntoView({block:'center'});});
   $('#result-title').focus();
   bindPlayers([...quiz.preguntas.map(q=>[String(q.id),audioSource(q)]),['ranking',rankAudio(quiz.ranking)]]);
