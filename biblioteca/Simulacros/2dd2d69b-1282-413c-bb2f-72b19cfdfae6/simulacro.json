@@ -480,23 +480,23 @@
       },
       {
         "id": 19,
-        "enunciado": "Marque la respuesta correcta después de establecer las relaciones lógicas entre los enunciados. I. El derecho positivo es el reflejo de la evolución del pueblo. La validez del ordenamiento corresponde al ordenamiento mismo. II. No es necesario que los pueblos desarrollen el Derecho como una ciencia jurídica, pues basta entender el comportamiento social del pueblo para encontrar las soluciones a sus problemas, las cuales deben responder a las necesidades reales del pueblo. III. Es una especie del género ley. Se trata de una ordenación de la razón encaminada al bien común hecha por el que tiene a su cargo el cuidado de la comunidad y suficientemente promulgada. IV. No existe más derecho que aquel producido por el legislador. Este derecho está reunido y sistematizado en un ordenamiento, vigente y variable en cada sociedad.",
+        "enunciado": "Marque la respuesta correcta después de establecer las relaciones lógicas entre los enunciados. I. El derecho positivo es el reflejo de la evolución del pueblo. La validez del ordenamiento corresponde al ordenamiento mismo. II. No es necesario que los pueblos desarrollen el Derecho como una ciencia jurídica, pues basta entender el comportamiento social del pueblo para encontrar las soluciones a sus problemas, las cuales deben responder a las necesidades reales del pueblo. III. Es una especie del género ley. Se trata de una ordenación de la razón encaminada al bien común hecha por el que tiene a su cargo el cuidado de la comunidad y suficientemente promulgada. IV. No existe más derecho que aquel producido por el legislador. Este derecho está reunido y sistematizado en un ordenamiento, vigente y variable en cada sociedad. A. Realismo clásico iusnaturalista. B. Teoría Sociológica del Derecho. C. Positivismo jurídico. D. Teoría del Derecho Histórico.",
         "alternativas": [
           {
             "letra": "A",
-            "texto": "Realismo clásico iusnaturalista."
+            "texto": "IC – IID – IIIB – IVA."
           },
           {
             "letra": "B",
-            "texto": "Teoría Sociológica del Derecho."
+            "texto": "IB – IIC – IIIA – IVD."
           },
           {
             "letra": "C",
-            "texto": "Positivismo jurídico."
+            "texto": "ID – IIB – IIIA – IVC."
           },
           {
             "letra": "D",
-            "texto": "Teoría del Derecho Histórico."
+            "texto": "IC – IIA – IIID – IVB."
           }
         ],
         "respuesta_correcta": "C",

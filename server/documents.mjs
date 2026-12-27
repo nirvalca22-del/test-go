@@ -17,6 +17,8 @@ const caseMarker=/^(?:CASO(?:\s+(?:N[°º.]?\s*)?\d+)?|Caso(?:\s+(?:N[°º.]?\s*
 const questionMarker=/^(?:pregunta\s+)?(\d{1,3})(?:[.)]|\s*[–:])\s+(\S.*)$/i;
 const optionMarker=/^(?:\(([A-J])\)|([A-J])[.)])\s*(\S.*)$/i;
 const optionLetter=match=>(match?.[1]||match?.[2])?.toUpperCase();
+// Forma del marcador: «A.», «a)», «(a)»… para distinguir dos series de letras en una misma pregunta.
+const markerStyle=line=>{const m=line.match(/^(\()?([A-J])([.)])/i);return m?(m[1]?'(':'')+(m[2]===m[2].toUpperCase()?'A':'a')+m[3]:null;};
 // Sustento de diapositiva pegado tras la última alternativa: «Ley cierta. DERIVACIONES DEL PRINCIPIO…»,
 // «…en mal estado. ADECUACIÓN SOCIAL Comprende…» o una viñeta «• …».
 const UP='A-ZÁÉÍÓÚÑÜ';
@@ -100,13 +102,25 @@ export function questionsFromPdf(pages,{scanned=false}={}){
       const next='ABCDEFGHIJ'[question.alternativas.length];
       if(scanned&&letter==='E'&&next==='C'&&nextMarker(rows,index)?.letter==='D') letter='C';
       const lateMarker=letter&&letter===next;
+      // «Relacione»: la lista A., B., C., D. es parte del enunciado y las alternativas reales son a), b), c), d).
+      // Una nueva serie que empieza en «a)» con otra forma de marcador reemplaza a la anterior.
+      const style=match?markerStyle(line):null;
+      if(!scanned&&letter==='A'&&question.alternativas.length>=2&&style!==question.alternativas[0].style&&
+        nextMarker(rows,index)?.letter==='B'){
+        question.enunciado+=' '+question.alternativas.map(option=>option.letra+'. '+option.texto).join(' ');
+        question.alternativas=[];
+        notes.delete(question);note=null;
+        choice={letra:'A',texto:match[3],style};
+        question.alternativas.push(choice);
+        continue;
+      }
       if(!lateMarker&&question.alternativas.length>=4&&(startsNote(choice,line)||first&&choice&&sentenceEnd.test(choice.texto.trim()))){
         note=[line];
         notes.set(question,note);
         continue;
       }
       if(letter&&letter===next){
-        choice={letra:letter,texto:match[3]};
+        choice={letra:letter,texto:match[3],style};
         question.alternativas.push(choice);
       }else if(scanned&&letter&&((letter==='A'&&question.alternativas.length>=2)||
         (question.alternativas.length>0&&letter>next&&letter<='E'))){
@@ -120,6 +134,7 @@ export function questionsFromPdf(pages,{scanned=false}={}){
     throw new JobError('No se pudo reproducir el cuestionario. Verifica que el PDF muestre preguntas numeradas y alternativas.');
   }
   for(const q of list){
+    for(const option of q.alternativas) delete option.style;
     const split=splitTrailingNote(q);
     if(split) q.alternativas.at(-1).texto=split.texto;
     const text=[split?.note,notes.get(q)?.join(' ')].filter(Boolean).join(' ').trim();

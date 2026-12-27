@@ -90,23 +90,23 @@
       },
       {
         "id": 4,
-        "enunciado": "Relacione correctamente: I. Se haya agotado la vía previa, con las excepciones que señala la ley, y que el ejercicio de la acción no haya prescrito. II. El único requisito previo a la interposición de la demanda lo constituye el requerimiento mediante documento de fecha cierta y la negativa por parte del emplazado a entregar la información solicitada. III. Cuando el funcionario o autoridad es renuente a dar cumplimiento a una norma legal o ejecutar un acto administrativo firme. IV. Se vulnera o amenaza la libertad individual o los derechos constitucionales conexos a ella.",
+        "enunciado": "Relacione correctamente: I. Se haya agotado la vía previa, con las excepciones que señala la ley, y que el ejercicio de la acción no haya prescrito. II. El único requisito previo a la interposición de la demanda lo constituye el requerimiento mediante documento de fecha cierta y la negativa por parte del emplazado a entregar la información solicitada. III. Cuando el funcionario o autoridad es renuente a dar cumplimiento a una norma legal o ejecutar un acto administrativo firme. IV. Se vulnera o amenaza la libertad individual o los derechos constitucionales conexos a ella. A. Proceso de Habeas Corpus. B. Proceso de Cumplimiento. C. Proceso de Amparo. D. Proceso de Habeas Data.",
         "alternativas": [
           {
             "letra": "A",
-            "texto": "Proceso de Habeas Corpus."
+            "texto": "IA – IIB – IIIC – IVD."
           },
           {
             "letra": "B",
-            "texto": "Proceso de Cumplimiento."
+            "texto": "IC – IIB – IIIC – IVA."
           },
           {
             "letra": "C",
-            "texto": "Proceso de Amparo."
+            "texto": "ID – IIC – IIIB – IVA."
           },
           {
             "letra": "D",
-            "texto": "Proceso de Habeas Data. a) IA – IIB – IIIC – IVD. b) IC – IIB – IIIC – IVA. c) ID – IIC – IIIB – IVA. d) IC – IID – IIIB – IVA."
+            "texto": "IC – IID – IIIB – IVA."
           }
         ],
         "respuesta_correcta": "D",
@@ -116,23 +116,23 @@
       },
       {
         "id": 5,
-        "enunciado": "Relacione correctamente: I. Proceso de Habeas Corpus. II. Proceso de Cumplimiento. III. Proceso de Amparo. IV. Proceso de Habeas Data.",
+        "enunciado": "Relacione correctamente: I. Proceso de Habeas Corpus. II. Proceso de Cumplimiento. III. Proceso de Amparo. IV. Proceso de Habeas Data. A. Derecho a no ser privado del documento nacional de identidad. B. Derecho de defender la eficacia de las normas legales y actos administrativos. C. Derecho al agua potable. D. Derecho a la autodeterminación informativa.",
         "alternativas": [
           {
             "letra": "A",
-            "texto": "Derecho a no ser privado del documento nacional de identidad."
+            "texto": "IA – IIC – IIIB – IVD."
           },
           {
             "letra": "B",
-            "texto": "Derecho de defender la eficacia de las normas legales y actos administrativos."
+            "texto": "IB – IIA – IIID – IVC."
           },
           {
             "letra": "C",
-            "texto": "Derecho al agua potable."
+            "texto": "ID – IIC – IIIB – IVA."
           },
           {
             "letra": "D",
-            "texto": "Derecho a la autodeterminación informativa. a) IA – IIC – IIIB – IVD. b) IB – IIA – IIID – IVC. c) ID – IIC – IIIB – IVA. d) IA – IIB – IIIC – IVD."
+            "texto": "IA – IIB – IIIC – IVD."
           }
         ],
         "respuesta_correcta": "D",
@@ -350,23 +350,23 @@
       },
       {
         "id": 14,
-        "enunciado": "Relacione correctamente: I. Una concepción amplia del proceso de Hábeas Corpus admite que el juez constitucional se pronuncie sobre una eventual vulneración del derecho fundamental al debido proceso para lo cual es necesario que exista relación entre este derecho y el derecho a la libertad personal, criterio que debe ser aplicado conforme el artículo II del Título Preliminar del Código Procesal Constitucional (…). II. Este habeas corpus procede ante actos u omisiones que importen violación o amenaza, en principio del derecho a la vida, a la salud, a la integridad y, de manera muy significativa, del derecho al trato digno y a no ser objeto de penas o tratos inhumanos o degradantes (…). III. Este habeas corpus procede cuando, pese a haber cesado la amenaza o la violación de la libertad personal, se solicita la intervención jurisdiccional con el objeto de que tales situaciones no se repitan en el futuro, en el particular caso del accionante (…). IV. Este habeas corpus se utiliza para denunciar mora en el proceso judicial u otras graves violaciones al debido proceso o a la tutela judicial efectiva; es decir, cuando se mantenga indebidamente la privación de la libertad de una persona o se demore la determinación jurisdiccional que resuelva la situación personal de un detenido (…).",
+        "enunciado": "Relacione correctamente: I. Una concepción amplia del proceso de Hábeas Corpus admite que el juez constitucional se pronuncie sobre una eventual vulneración del derecho fundamental al debido proceso para lo cual es necesario que exista relación entre este derecho y el derecho a la libertad personal, criterio que debe ser aplicado conforme el artículo II del Título Preliminar del Código Procesal Constitucional (…). II. Este habeas corpus procede ante actos u omisiones que importen violación o amenaza, en principio del derecho a la vida, a la salud, a la integridad y, de manera muy significativa, del derecho al trato digno y a no ser objeto de penas o tratos inhumanos o degradantes (…). III. Este habeas corpus procede cuando, pese a haber cesado la amenaza o la violación de la libertad personal, se solicita la intervención jurisdiccional con el objeto de que tales situaciones no se repitan en el futuro, en el particular caso del accionante (…). IV. Este habeas corpus se utiliza para denunciar mora en el proceso judicial u otras graves violaciones al debido proceso o a la tutela judicial efectiva; es decir, cuando se mantenga indebidamente la privación de la libertad de una persona o se demore la determinación jurisdiccional que resuelva la situación personal de un detenido (…). A. Habeas Corpus correctivo. B. Habeas Corpus traslativo. C. Habeas Corpus innovativo. D. Habeas Corpus conexo.",
         "alternativas": [
           {
             "letra": "A",
-            "texto": "Habeas Corpus correctivo."
+            "texto": "ID – IIA – IIIC – IVB."
           },
           {
             "letra": "B",
-            "texto": "Habeas Corpus traslativo."
+            "texto": "IA – IID – IIIC – IVB."
           },
           {
             "letra": "C",
-            "texto": "Habeas Corpus innovativo."
+            "texto": "ID – IIA – IIIB – IVC."
           },
           {
             "letra": "D",
-            "texto": "Habeas Corpus conexo. a) ID – IIA – IIIC – IVB. b) IA – IID – IIIC – IVB. c) ID – IIA – IIIB – IVC. d) IA – IIB – IIIC – IVD."
+            "texto": "IA – IIB – IIIC – IVD."
           }
         ],
         "respuesta_correcta": "A",
@@ -454,23 +454,23 @@
       },
       {
         "id": 18,
-        "enunciado": "Relaciones correctamente: I. Amparo subsidiario. II. Amparo residual. III. Amparo excepcional. IV. Amparo Especial",
+        "enunciado": "Relaciones correctamente: I. Amparo subsidiario. II. Amparo residual. III. Amparo excepcional. IV. Amparo Especial A. Procede contra resoluciones judiciales. B. Procede en casos expresamente prohibidos por la Constitución. C. Procede en el caso de no existir una vía igualmente satisfactoria. D. Procede durante el Estado de Emergencia.",
         "alternativas": [
           {
             "letra": "A",
-            "texto": "Procede contra resoluciones judiciales."
+            "texto": "IA – IIB – IIIC – IVD."
           },
           {
             "letra": "B",
-            "texto": "Procede en casos expresamente prohibidos por la Constitución."
+            "texto": "IA – IIC – IIIB – IVD."
           },
           {
             "letra": "C",
-            "texto": "Procede en el caso de no existir una vía igualmente satisfactoria."
+            "texto": "IC – IIA – IIID – IVB."
           },
           {
             "letra": "D",
-            "texto": "Procede durante el Estado de Emergencia. a) IA – IIB – IIIC – IVD. b) IA – IIC – IIIB – IVD. c) IC – IIA – IIID – IVB. d) IC – IIA – IIIB – IVD."
+            "texto": "IC – IIA – IIIB – IVD."
           }
         ],
         "respuesta_correcta": "C",

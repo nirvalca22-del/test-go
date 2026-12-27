@@ -230,3 +230,10 @@ test('el caso va al enunciado de las preguntas que lo usan y no a la alternativa
   assert.equal(q[3].alternativas[3].texto,'D.');
   assert.equal(q[4].enunciado,'Según el caso anterior:');
 });
+
+test('en «relacione» la lista A-D va al enunciado y las alternativas son a)-d)', ()=>{
+  const [q]=questionsFromPdf(['4. Relacione correctamente:\nI. Uno.\nII. Dos.\nA. Proceso de Amparo.\nB. Proceso de Cumplimiento.\nC. Habeas Data.\nD. Habeas Corpus.\na) IA – IIB.\nb) IB – IIA.\nc) IC – IID.\nd) ID – IIC.']);
+  assert.equal(q.enunciado,'Relacione correctamente: I. Uno. II. Dos. A. Proceso de Amparo. B. Proceso de Cumplimiento. C. Habeas Data. D. Habeas Corpus.');
+  assert.deepEqual(q.alternativas.map(a=>a.letra+') '+a.texto),['A) IA – IIB.','B) IB – IIA.','C) IC – IID.','D) ID – IIC.']);
+  assert.ok(q.alternativas.every(a=>!('style' in a)));
+});
