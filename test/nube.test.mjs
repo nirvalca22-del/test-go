@@ -34,13 +34,30 @@ test('la PC trae de la nube los simulacros que faltan, con su audio, sin pisar l
   files=cloudFiles('2026-12-17T03:00:00.000Z');
   await cloud.run();
   assert.equal((await repository.record(id)).updated,'2026-12-17T03:00:00.000Z');
-  // Revisado en la PC: ya no se reemplaza.
+  // Una corrección de texto en la nube sin cambiar la fecha también llega a la PC.
+  files=cloudFiles('2026-12-17T03:00:00.000Z');
+  const fixed=JSON.parse(files['Simulacros/'+id+'/simulacro.json']);
+  fixed.exam.preguntas[0].enunciado='¿Qué dice el caso?';
+  files['Simulacros/'+id+'/simulacro.json']=JSON.stringify(fixed);
+  await cloud.run();
+  assert.equal((await repository.record(id)).exam.preguntas[0].enunciado,'¿Qué dice el caso?');
+  // Clave corregida a mano en la PC: se conserva, pero el texto nuevo de la nube entra igual.
   const local=JSON.parse(await readFile(repository.examFile(id),'utf8'));
   local.updated='2026-12-17T04:00:00.000Z';local.exam.preguntas[0].respuesta_correcta='B';
+  local.sources={1:{manual:{fields:['respuesta_correcta'],by:'creador',at:'2026-12-17T04:00:00.000Z'}}};
   await writeFile(repository.examFile(id),JSON.stringify(local));
   files=cloudFiles('2026-12-17T05:00:00.000Z');
+  const again=JSON.parse(files['Simulacros/'+id+'/simulacro.json']);
+  again.exam.preguntas[0].alternativas[1].texto='y corregida';
+  files['Simulacros/'+id+'/simulacro.json']=JSON.stringify(again);
   await cloud.run();
-  assert.equal((await repository.record(id)).exam.preguntas[0].respuesta_correcta,'B');
+  let merged=await repository.record(id);
+  assert.equal(merged.exam.preguntas[0].respuesta_correcta,'B');
+  assert.equal(merged.exam.preguntas[0].alternativas[1].texto,'y corregida');
+  // Sin cambios nuevos en la nube, lo de la PC queda como está.
+  await cloud.run();
+  merged=await repository.record(id);
+  assert.equal(merged.exam.preguntas[0].respuesta_correcta,'B');
 });
 
 test('sin conexión con la nube no se cae y lo informa', async () => {

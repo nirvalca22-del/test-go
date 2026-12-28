@@ -25,7 +25,7 @@ import (
 //go:embed payload/* assets/*
 var assets embed.FS
 
-const release = "1.0.7"
+const release = "1.0.8"
 
 // build identifica el contenido exacto del instalador (lo fija build-windows.sh). Dos instaladores
 // con la misma versión pero distinto contenido (por ejemplo, otros perfiles) no comparten carpeta,

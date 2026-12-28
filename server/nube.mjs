@@ -9,12 +9,15 @@ import {createWriteStream} from 'node:fs';
 import {join} from 'node:path';
 import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
-import {randomUUID} from 'node:crypto';
+import {randomUUID,createHash} from 'node:crypto';
 import {atomicJson,readJson,recordFiles,validId} from './repository.mjs';
+import {preserveManual} from './review.mjs';
 
 export const DEFAULT_CLOUD='https://raw.githubusercontent.com/nirvalca22-del/test-go/main/biblioteca/';
 const SYNC_FILE='nube.json';
 const assetFiles=['markdown','questionnaire','pdfSlides','pptSlides','pptxSlides'];
+
+const fingerprint=row=>createHash('sha256').update(JSON.stringify({exam:row.exam,sources:row.sources||{},ranking:row.ranking||null})).digest('hex').slice(0,16);
 
 export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onChange=()=>{},log=()=>{}}){
   const setting=String(env.TESTGO_NUBE??'').trim();
@@ -49,14 +52,30 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
       if(!remote?.exam?.preguntas?.length||remote.id!==id||remote.deleted) continue;
       const local=await readJson(repository.examFile(id),null);
       const copy=state.copies[id];
-      const untouched=local&&copy&&local.updated===copy.local;
+      // Huella de lo publicado: fecha y contenido. Una corrección en la nube que no cambió la fecha también se baja.
+      const mark=remote.updated+':'+fingerprint(remote);
+      const untouched=local&&copy&&!copy.touched&&local.updated===copy.local;
       if(local&&!untouched){
         if(local.deleted||!copy) continue;
-        // Cambiado en la PC: se conserva lo de la PC, solo se completa el audio si falta.
-        if(!local.deleted&&remote.assets?.includes('audio')&&!local.assets?.includes('audio')) pendingAudio.push(id);
+        if(copy.remote===mark){
+          if(remote.assets?.includes('audio')&&!local.assets?.includes('audio')) pendingAudio.push(id);
+          continue;
+        }
+        // Cambiado en la PC y también en la nube: entra el texto nuevo de la nube, pero se conservan las
+        // correcciones hechas a mano en la PC (claves, textos, cortes, ranking, nombre y grupo).
+        const {preguntas,sources}=preserveManual(local,{preguntas:remote.exam.preguntas,sources:remote.sources||{}});
+        const merged={...remote,group:local.group??remote.group,meta:local.meta??remote.meta,
+          exam:{...remote.exam,titulo_simulacro:local.exam?.titulo_simulacro||remote.exam.titulo_simulacro,preguntas},sources,
+          ranking:local.ranking?.manual?local.ranking:remote.ranking,history:local.history||remote.history,
+          assets:local.assets||[],updated:new Date().toISOString()};
+        await repository.exclusive(id,()=>atomicJson(repository.examFile(id),merged));
+        state.copies[id]={remote:mark,local:merged.updated,touched:true};
+        await atomicJson(stateFile,state);
+        if(remote.assets?.includes('audio')&&!merged.assets.includes('audio')) pendingAudio.push(id);
+        updated++;onChange();
         continue;
       }
-      if(local&&copy.remote===remote.updated){
+      if(local&&copy.remote===mark){
         if(remote.assets?.includes('audio')&&!local.assets?.includes('audio')) pendingAudio.push(id);
         continue;
       }
@@ -73,7 +92,7 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
       else if(remote.assets?.includes('audio')) pendingAudio.push(id);
       const entry={...remote,assets:remote.assets.filter(key=>assets.includes(key)),updated:remote.updated};
       await repository.exclusive(id,()=>atomicJson(repository.examFile(id),entry));
-      state.copies[id]={remote:remote.updated,local:entry.updated};
+      state.copies[id]={remote:mark,local:entry.updated};
       await atomicJson(stateFile,state);
       if(local) updated++;else added++;
       onChange();
@@ -85,7 +104,7 @@ export function createCloudLibrary({repository,env=process.env,fetcher=fetch,onC
       if(ids.includes(id)) continue;
       await repository.exclusive(id,async()=>{
         const row=await readJson(repository.examFile(id),null);
-        if(row&&!row.deleted&&row.updated===copy.local){
+        if(row&&!row.deleted&&!copy.touched&&row.updated===copy.local){
           await atomicJson(repository.examFile(id),{id,deleted:true,updated:new Date().toISOString()});
           removed++;
         }
