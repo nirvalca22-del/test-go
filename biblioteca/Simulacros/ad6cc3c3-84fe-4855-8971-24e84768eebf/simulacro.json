@@ -1,6 +1,6 @@
 {
   "id": "ad6cc3c3-84fe-4855-8971-24e84768eebf",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-18T03:59:27.000Z",
   "group": "diario",
   "meta": {
@@ -64,7 +64,7 @@
       },
       {
         "id": 3,
-        "enunciado": "Sobre el test de proporcionalidad, relacione correctamente: I. Subprincipio de idoneidad o de adecuación. II. Subprincipio de necesidad. III. Subprincipio de proporcionalidad estricto sensu. A. Toda injerencia en los derechos fundamentales debe ser apta o capaz para fomentar un objetivo constitucionalmente legítimo. En otros términos, este subprincipio supone la legitimidad constitucional del objetivo y, la suficiencia de la medida utilizada. B. Para que una injerencia en los derechos fundamentales sea necesaria, no debe existir ningún otro medio alternativo que revista, por lo menos, la misma aptitud para alcanzar el objetivo propuesto y que sea más benigno con el derecho afectado. Se trata de una comparación de la medida adoptada con los medios alternativos disponibles, y en la cual se analiza, por un lado, la idoneidad equivalente o mayor del medio alternativo; y, por otro, su menor grado de intervención en el derecho fundamental. C. Para que una injerencia en los derechos fundamentales sea legítima, el grado de realización del objetivo de intervención debe ser por lo menos equivalente o proporcional al grado de afectación del derecho fundamental. Se trata, por tanto, de la comparación de dos intensidades o grados: la realización del fin de la me-dida examinada y la afectación del derecho fundamental.",
+        "enunciado": "Sobre el test de proporcionalidad, relacione correctamente:\n\nI. Subprincipio de idoneidad o de adecuación.\nII. Subprincipio de necesidad.\nIII. Subprincipio de proporcionalidad estricto sensu.\n\nA. Toda injerencia en los derechos fundamentales debe ser apta o capaz para fomentar un objetivo constitucionalmente legítimo. En otros términos, este subprincipio supone la legitimidad constitucional del objetivo y, la suficiencia de la medida utilizada.\nB. Para que una injerencia en los derechos fundamentales sea necesaria, no debe existir ningún otro medio alternativo que revista, por lo menos, la misma aptitud para alcanzar el objetivo propuesto y que sea más benigno con el derecho afectado. Se trata de una comparación de la medida adoptada con los medios alternativos disponibles, y en la cual se analiza, por un lado, la idoneidad equivalente o mayor del medio alternativo; y, por otro, su menor grado de intervención en el derecho fundamental.\nC. Para que una injerencia en los derechos fundamentales sea legítima, el grado de realización del objetivo de intervención debe ser por lo menos equivalente o proporcional al grado de afectación del derecho fundamental. Se trata, por tanto, de la comparación de dos intensidades o grados: la realización del fin de la me-dida examinada y la afectación del derecho fundamental.",
         "alternativas": [
           {
             "letra": "A",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "El canon interpretativo que le permite al Tribunal Constitucional realizar, legítimamente, el control constitucional de las resoluciones judiciales ordinarias está compuesto por: I. Examen de suficiencia. II. Examen de coherencia. III. Examen de razonabilidad.",
+        "enunciado": "El canon interpretativo que le permite al Tribunal Constitucional realizar, legítimamente, el control constitucional de las resoluciones judiciales ordinarias está compuesto por:\n\nI. Examen de suficiencia.\nII. Examen de coherencia.\nIII. Examen de razonabilidad.",
         "alternativas": [
           {
             "letra": "A",

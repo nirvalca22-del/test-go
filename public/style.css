@@ -333,3 +333,4 @@ details.rank summary{cursor:pointer}
 .group-count{min-width:1.9rem;text-align:center;padding:.1rem .5rem;border-radius:999px;background:var(--raised);font-size:.9rem}
 .catalogue-group-list{display:grid;gap:.7rem;margin-top:.7rem}
 .review-end{justify-content:center;margin:1.2rem 0 .4rem}
+.question-card h2,.review-card h3,.review-card h2{white-space:pre-line}

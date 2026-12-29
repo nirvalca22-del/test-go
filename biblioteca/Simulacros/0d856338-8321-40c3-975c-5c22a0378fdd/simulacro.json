@@ -1,6 +1,6 @@
 {
   "id": "0d856338-8321-40c3-975c-5c22a0378fdd",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-17T21:33:39.557Z",
   "group": "diario",
   "meta": {
@@ -454,7 +454,7 @@
       },
       {
         "id": 18,
-        "enunciado": "En relación a la muerte presunta. Señale verdadero o falso: I. Se declara la muerte presunta cuando hayan transcurrido diez años desde las últimas noticias del desaparecido. II. Se declara la muerte presunta cuando hayan transcurrido cinco años desde las últimas noticias del desaparecido, si éste tuviera más de ochenta años. III. Se declara la muerte presunta cuando hayan transcurrido dos años si la desaparición se produjo en circunstancias constitutivas de peligro de muerte IV. Se declara la muerte presunta cuando exista certeza de la muerte, sin que el cadáver sea encontrado o reconocido.",
+        "enunciado": "En relación a la muerte presunta. Señale verdadero o falso:\n\nI. Se declara la muerte presunta cuando hayan transcurrido diez años desde las últimas noticias del desaparecido.\nII. Se declara la muerte presunta cuando hayan transcurrido cinco años desde las últimas noticias del desaparecido, si éste tuviera más de ochenta años.\nIII. Se declara la muerte presunta cuando hayan transcurrido dos años si la desaparición se produjo en circunstancias constitutivas de peligro de muerte\nIV. Se declara la muerte presunta cuando exista certeza de la muerte, sin que el cadáver sea encontrado o reconocido.",
         "alternativas": [
           {
             "letra": "A",
@@ -480,7 +480,7 @@
       },
       {
         "id": 19,
-        "enunciado": "En relación al X pleno casatorio civil, constituye precedente judicial vinculante: I. Cuando el medio de prueba es extemporáneo o no fue admitido por rebeldía, el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa. II. La sala superior en la resolución que programa la vista de la causa indicará la posibilidad de prueba de oficio, sometiéndola al contradictorio en la audiencia de la vista de la causa. III. Cuando proceda la apelación contra la resolución que ordena la prueba de oficio se concederá sin efecto suspensivo y con la calidad de diferida.",
+        "enunciado": "En relación al X pleno casatorio civil, constituye precedente judicial vinculante:\n\nI. Cuando el medio de prueba es extemporáneo o no fue admitido por rebeldía, el juez deberá analizar su pertinencia y relevancia y evaluar su admisión oficiosa.\nII. La sala superior en la resolución que programa la vista de la causa indicará la posibilidad de prueba de oficio, sometiéndola al contradictorio en la audiencia de la vista de la causa.\nIII. Cuando proceda la apelación contra la resolución que ordena la prueba de oficio se concederá sin efecto suspensivo y con la calidad de diferida.",
         "alternativas": [
           {
             "letra": "A",
@@ -506,7 +506,7 @@
       },
       {
         "id": 20,
-        "enunciado": "CASO: Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello.\n\nSeñale verdadero o falso: I. Declarada la rebeldía de María, el juez se pronunciará sobre el saneamiento del proceso y si lo declara saneado, procederá a expedir sentencia. II. Declarada la rebeldía de María, causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda. III. María al tener la calidad de rebelde se puede incorporarse al proceso en cualquier momento, sujetándose al estado en que éste se encuentre.",
+        "enunciado": "CASO: Andrés interpone una demanda de obligaciones contra Ana y María. En el proceso quien contesta la demanda es Ana, declarándose rebelde a María. Ante ello.\n\nSeñale verdadero o falso:\n\nI. Declarada la rebeldía de María, el juez se pronunciará sobre el saneamiento del proceso y si lo declara saneado, procederá a expedir sentencia.\nII. Declarada la rebeldía de María, causa presunción legal relativa sobre la verdad del petitorio expuesto en la demanda.\nIII. María al tener la calidad de rebelde se puede incorporarse al proceso en cualquier momento, sujetándose al estado en que éste se encuentre.",
         "alternativas": [
           {
             "letra": "A",

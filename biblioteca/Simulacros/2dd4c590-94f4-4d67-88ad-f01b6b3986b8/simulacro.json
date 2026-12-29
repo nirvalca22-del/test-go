@@ -1,6 +1,6 @@
 {
   "id": "2dd4c590-94f4-4d67-88ad-f01b6b3986b8",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-18T00:18:32.163Z",
   "group": "diario",
   "meta": {
@@ -298,7 +298,7 @@
       },
       {
         "id": 12,
-        "enunciado": "Sobre la nulidad de oficio de los actos administrativo señalar la verdad o falsedad de las siguientes afirmaciones: I. Rebasado el plazo de ley para declarar en sede administrativa la nulidad de una resolución administrativa, una entidad pública puede solicitarla en sede judicial. II. En sede judicial se debe acompañar a la demanda de una resolución motivada en la que se identifique el agravio que se ha producido a la legalidad administrativa y al interés público. III. Previamente a ejercer la facultad para declarar de oficio la nulidad de los actos administrativos, la autoridad administrativa debe cumplir con notificar al administrado cuyos derechos puedan ser afectados.",
+        "enunciado": "Sobre la nulidad de oficio de los actos administrativo señalar la verdad o falsedad de las siguientes afirmaciones:\n\nI. Rebasado el plazo de ley para declarar en sede administrativa la nulidad de una resolución administrativa, una entidad pública puede solicitarla en sede judicial.\nII. En sede judicial se debe acompañar a la demanda de una resolución motivada en la que se identifique el agravio que se ha producido a la legalidad administrativa y al interés público.\nIII. Previamente a ejercer la facultad para declarar de oficio la nulidad de los actos administrativos, la autoridad administrativa debe cumplir con notificar al administrado cuyos derechos puedan ser afectados.",
         "alternativas": [
           {
             "letra": "A",
@@ -350,7 +350,7 @@
       },
       {
         "id": 14,
-        "enunciado": "Sobre la nulidad y los recursos administrativos señalar la afirmación correcta: I. Una vez vencidos los plazos para interponer los recursos administrativos adquiere firmeza el acto por lo que será inalterable. II. El error en la calificación de un recurso por parte del recurrente no será obstáculo para su tramitación siempre que del escrito se deduzca su verdadero carácter. III. El acto administrativo que declara de oficio la nulidad o revoca otros actos administrativos agotan la vía administrativa. IV. Constatada la existencia de una causal de nulidad, la autoridad, además de declararla, la autoridad podrá resolver sobre el fondo del asunto, de contarse con los elementos suficientes para ello.",
+        "enunciado": "Sobre la nulidad y los recursos administrativos señalar la afirmación correcta:\n\nI. Una vez vencidos los plazos para interponer los recursos administrativos adquiere firmeza el acto por lo que será inalterable.\nII. El error en la calificación de un recurso por parte del recurrente no será obstáculo para su tramitación siempre que del escrito se deduzca su verdadero carácter.\nIII. El acto administrativo que declara de oficio la nulidad o revoca otros actos administrativos agotan la vía administrativa.\nIV. Constatada la existencia de una causal de nulidad, la autoridad, además de declararla, la autoridad podrá resolver sobre el fondo del asunto, de contarse con los elementos suficientes para ello.",
         "alternativas": [
           {
             "letra": "A",

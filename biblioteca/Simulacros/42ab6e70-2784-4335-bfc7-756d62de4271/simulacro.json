@@ -1,6 +1,6 @@
 {
   "id": "42ab6e70-2784-4335-bfc7-756d62de4271",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-17T21:48:07.861Z",
   "group": "diario",
   "meta": {
@@ -272,7 +272,7 @@
       },
       {
         "id": 11,
-        "enunciado": "En relación al contrato de donación. Señale verdadero o falso: I. El donante se obliga a transferir gratuitamente al donatario la posesión de un bien. II. El contrato de donación puede hacerse verbalmente. III. El contrato de donación de bienes inmuebles debe estar inscrita bajo sanción de nulidad. IV. El donante puede revocar la donación por cualquier motivo.",
+        "enunciado": "En relación al contrato de donación. Señale verdadero o falso:\n\nI. El donante se obliga a transferir gratuitamente al donatario la posesión de un bien.\nII. El contrato de donación puede hacerse verbalmente.\nIII. El contrato de donación de bienes inmuebles debe estar inscrita bajo sanción de nulidad.\nIV. El donante puede revocar la donación por cualquier motivo.",
         "alternativas": [
           {
             "letra": "A",
@@ -298,7 +298,7 @@
       },
       {
         "id": 12,
-        "enunciado": "En relación al contrato de comodato. Señale verdadero o falso: I. El comodante se obliga a entregar gratuitamente al comodatario un bien consumible, para que lo use por cierto tiempo o para cierto fin y luego lo devuelva. II. Hay comodato de un bien consumible sólo si es prestado bajo condición de no ser consumido. III. Se presume que el comodatario recibe el bien en buen estado de uso y de conservación, salvo prueba en contrario. IV. El comodatario no puede ceder el uso del bien a un tercero sin autorización escrita del comodante, bajo sanción de nulidad.",
+        "enunciado": "En relación al contrato de comodato. Señale verdadero o falso:\n\nI. El comodante se obliga a entregar gratuitamente al comodatario un bien consumible, para que lo use por cierto tiempo o para cierto fin y luego lo devuelva.\nII. Hay comodato de un bien consumible sólo si es prestado bajo condición de no ser consumido.\nIII. Se presume que el comodatario recibe el bien en buen estado de uso y de conservación, salvo prueba en contrario.\nIV. El comodatario no puede ceder el uso del bien a un tercero sin autorización escrita del comodante, bajo sanción de nulidad.",
         "alternativas": [
           {
             "letra": "A",
@@ -376,7 +376,7 @@
       },
       {
         "id": 15,
-        "enunciado": "En relación a la contracautela. Señale verdadero o falso: I. Tiene por objeto asegurar al afectado con la medida cautelar el resarcimiento de los daños y perjuicios que pueda causar su ejecución. II. La admisión de la contracautela, en cuanto a su naturaleza y monto, es decidida por el juez, quien debe aceptar la propuesta por el solicitante. III. El juez puede graduarla, modificarla o, incluso, cambiarla por la que sea necesaria para garantizar los eventuales daños que pueda ocasionar la ejecución de la medida.",
+        "enunciado": "En relación a la contracautela. Señale verdadero o falso:\n\nI. Tiene por objeto asegurar al afectado con la medida cautelar el resarcimiento de los daños y perjuicios que pueda causar su ejecución.\nII. La admisión de la contracautela, en cuanto a su naturaleza y monto, es decidida por el juez, quien debe aceptar la propuesta por el solicitante.\nIII. El juez puede graduarla, modificarla o, incluso, cambiarla por la que sea necesaria para garantizar los eventuales daños que pueda ocasionar la ejecución de la medida.",
         "alternativas": [
           {
             "letra": "A",

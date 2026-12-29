@@ -18,6 +18,7 @@ const questionMarker=/^(?:pregunta\s+)?(\d{1,3})(?:[.)]|\s*[–:])\s+(\S.*)$/i;
 const optionMarker=/^(?:\(([A-J])\)|([A-J])[.)])\s*(\S.*)$/i;
 const optionLetter=match=>(match?.[1]||match?.[2])?.toUpperCase();
 // Forma del marcador: «A.», «a)», «(a)»… para distinguir dos series de letras en una misma pregunta.
+const romanItem=/^(?:I|II|III|IV|V|VI|VII|VIII|IX|X)[.)]\s+\S/;
 const markerStyle=line=>{const m=line.match(/^(\()?([A-J])([.)])/i);return m?(m[1]?'(':'')+(m[2]===m[2].toUpperCase()?'A':'a')+m[3]:null;};
 // Sustento de diapositiva pegado tras la última alternativa: «Ley cierta. DERIVACIONES DEL PRINCIPIO…»,
 // «…en mal estado. ADECUACIÓN SOCIAL Comprende…» o una viñeta «• …».
@@ -60,7 +61,7 @@ function recoveredHeading(line,match,expected,rows,index){
 export function questionsFromPdf(pages,{scanned=false}={}){
   const list=[];
   let question,choice,anexos=false,note=null,pendingCase=null;
-  const notes=new Map(),cases=new Map();
+  const notes=new Map(),cases=new Map(),romanStems=new Set();
   for(const page of pages){
     const rows=page.split('\n').map(clean).filter(line=>line&&!ignorable.test(line))
       .filter((line,index,all)=>!capsBanner.test(line)||!(index===all.length-1||questionMarker.test(all[index+1])||
@@ -107,7 +108,7 @@ export function questionsFromPdf(pages,{scanned=false}={}){
       const style=match?markerStyle(line):null;
       if(!scanned&&letter==='A'&&question.alternativas.length>=2&&style!==question.alternativas[0].style&&
         nextMarker(rows,index)?.letter==='B'){
-        question.enunciado+=' '+question.alternativas.map(option=>option.letra+'. '+option.texto).join(' ');
+        question.enunciado+='\n\n'+question.alternativas.map(option=>option.letra+'. '+option.texto).join('\n');
         question.alternativas=[];
         notes.delete(question);note=null;
         choice={letra:'A',texto:match[3],style};
@@ -126,7 +127,11 @@ export function questionsFromPdf(pages,{scanned=false}={}){
         (question.alternativas.length>0&&letter>next&&letter<='E'))){
         throw new JobError('El escaneo tiene numeración o alternativas incompletas. Importa una copia más nítida del cuestionario.');
       }else if(choice) choice.texto+=' '+line;
-      else question.enunciado+=' '+line;
+      else if(romanItem.test(line)){
+        // Afirmaciones I., II., III.… cada una en su línea, separadas de la instrucción por un párrafo.
+        question.enunciado+=(romanStems.has(question)?'\n':'\n\n')+line;
+        romanStems.add(question);
+      }else question.enunciado+=' '+line;
     }
     if(anexos) break;
   }

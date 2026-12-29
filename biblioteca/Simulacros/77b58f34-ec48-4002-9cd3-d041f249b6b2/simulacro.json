@@ -1,6 +1,6 @@
 {
   "id": "77b58f34-ec48-4002-9cd3-d041f249b6b2",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-18T01:02:45.720Z",
   "group": "diario",
   "meta": {
@@ -90,7 +90,7 @@
       },
       {
         "id": 4,
-        "enunciado": "Relacione correctamente: I. Se haya agotado la vía previa, con las excepciones que señala la ley, y que el ejercicio de la acción no haya prescrito. II. El único requisito previo a la interposición de la demanda lo constituye el requerimiento mediante documento de fecha cierta y la negativa por parte del emplazado a entregar la información solicitada. III. Cuando el funcionario o autoridad es renuente a dar cumplimiento a una norma legal o ejecutar un acto administrativo firme. IV. Se vulnera o amenaza la libertad individual o los derechos constitucionales conexos a ella. A. Proceso de Habeas Corpus. B. Proceso de Cumplimiento. C. Proceso de Amparo. D. Proceso de Habeas Data.",
+        "enunciado": "Relacione correctamente:\n\nI. Se haya agotado la vía previa, con las excepciones que señala la ley, y que el ejercicio de la acción no haya prescrito.\nII. El único requisito previo a la interposición de la demanda lo constituye el requerimiento mediante documento de fecha cierta y la negativa por parte del emplazado a entregar la información solicitada.\nIII. Cuando el funcionario o autoridad es renuente a dar cumplimiento a una norma legal o ejecutar un acto administrativo firme.\nIV. Se vulnera o amenaza la libertad individual o los derechos constitucionales conexos a ella.\n\nA. Proceso de Habeas Corpus.\nB. Proceso de Cumplimiento.\nC. Proceso de Amparo.\nD. Proceso de Habeas Data.",
         "alternativas": [
           {
             "letra": "A",
@@ -116,7 +116,7 @@
       },
       {
         "id": 5,
-        "enunciado": "Relacione correctamente: I. Proceso de Habeas Corpus. II. Proceso de Cumplimiento. III. Proceso de Amparo. IV. Proceso de Habeas Data. A. Derecho a no ser privado del documento nacional de identidad. B. Derecho de defender la eficacia de las normas legales y actos administrativos. C. Derecho al agua potable. D. Derecho a la autodeterminación informativa.",
+        "enunciado": "Relacione correctamente:\n\nI. Proceso de Habeas Corpus.\nII. Proceso de Cumplimiento.\nIII. Proceso de Amparo.\nIV. Proceso de Habeas Data.\n\nA. Derecho a no ser privado del documento nacional de identidad.\nB. Derecho de defender la eficacia de las normas legales y actos administrativos.\nC. Derecho al agua potable.\nD. Derecho a la autodeterminación informativa.",
         "alternativas": [
           {
             "letra": "A",
@@ -246,7 +246,7 @@
       },
       {
         "id": 10,
-        "enunciado": "Señala la verdad (V) o falsedad (F) de las siguientes afirmaciones: I. El Nuevo Código Procesal Constitucional regula la tipología de Amparo ordinario y extraordinario. II. El Tribunal Constitucional además de ejercer el control concentrado, también ejercita el control difuso. III. Toda demanda de Amparo contra normas legales que sea declarada fundada, implica un control de constitucionalidad difuso. IV. El principio de autonomía procesal del Tribunal Constitucional está regulado expresamente en el Título Preliminar del Nuevo Código Procesal Constitucional.",
+        "enunciado": "Señala la verdad (V) o falsedad (F) de las siguientes afirmaciones:\n\nI. El Nuevo Código Procesal Constitucional regula la tipología de Amparo ordinario y extraordinario.\nII. El Tribunal Constitucional además de ejercer el control concentrado, también ejercita el control difuso.\nIII. Toda demanda de Amparo contra normas legales que sea declarada fundada, implica un control de constitucionalidad difuso.\nIV. El principio de autonomía procesal del Tribunal Constitucional está regulado expresamente en el Título Preliminar del Nuevo Código Procesal Constitucional.",
         "alternativas": [
           {
             "letra": "A",
@@ -350,7 +350,7 @@
       },
       {
         "id": 14,
-        "enunciado": "Relacione correctamente: I. Una concepción amplia del proceso de Hábeas Corpus admite que el juez constitucional se pronuncie sobre una eventual vulneración del derecho fundamental al debido proceso para lo cual es necesario que exista relación entre este derecho y el derecho a la libertad personal, criterio que debe ser aplicado conforme el artículo II del Título Preliminar del Código Procesal Constitucional (…). II. Este habeas corpus procede ante actos u omisiones que importen violación o amenaza, en principio del derecho a la vida, a la salud, a la integridad y, de manera muy significativa, del derecho al trato digno y a no ser objeto de penas o tratos inhumanos o degradantes (…). III. Este habeas corpus procede cuando, pese a haber cesado la amenaza o la violación de la libertad personal, se solicita la intervención jurisdiccional con el objeto de que tales situaciones no se repitan en el futuro, en el particular caso del accionante (…). IV. Este habeas corpus se utiliza para denunciar mora en el proceso judicial u otras graves violaciones al debido proceso o a la tutela judicial efectiva; es decir, cuando se mantenga indebidamente la privación de la libertad de una persona o se demore la determinación jurisdiccional que resuelva la situación personal de un detenido (…). A. Habeas Corpus correctivo. B. Habeas Corpus traslativo. C. Habeas Corpus innovativo. D. Habeas Corpus conexo.",
+        "enunciado": "Relacione correctamente:\n\nI. Una concepción amplia del proceso de Hábeas Corpus admite que el juez constitucional se pronuncie sobre una eventual vulneración del derecho fundamental al debido proceso para lo cual es necesario que exista relación entre este derecho y el derecho a la libertad personal, criterio que debe ser aplicado conforme el artículo II del Título Preliminar del Código Procesal Constitucional (…).\nII. Este habeas corpus procede ante actos u omisiones que importen violación o amenaza, en principio del derecho a la vida, a la salud, a la integridad y, de manera muy significativa, del derecho al trato digno y a no ser objeto de penas o tratos inhumanos o degradantes (…).\nIII. Este habeas corpus procede cuando, pese a haber cesado la amenaza o la violación de la libertad personal, se solicita la intervención jurisdiccional con el objeto de que tales situaciones no se repitan en el futuro, en el particular caso del accionante (…).\nIV. Este habeas corpus se utiliza para denunciar mora en el proceso judicial u otras graves violaciones al debido proceso o a la tutela judicial efectiva; es decir, cuando se mantenga indebidamente la privación de la libertad de una persona o se demore la determinación jurisdiccional que resuelva la situación personal de un detenido (…).\n\nA. Habeas Corpus correctivo.\nB. Habeas Corpus traslativo.\nC. Habeas Corpus innovativo.\nD. Habeas Corpus conexo.",
         "alternativas": [
           {
             "letra": "A",
@@ -454,7 +454,7 @@
       },
       {
         "id": 18,
-        "enunciado": "Relaciones correctamente: I. Amparo subsidiario. II. Amparo residual. III. Amparo excepcional. IV. Amparo Especial A. Procede contra resoluciones judiciales. B. Procede en casos expresamente prohibidos por la Constitución. C. Procede en el caso de no existir una vía igualmente satisfactoria. D. Procede durante el Estado de Emergencia.",
+        "enunciado": "Relaciones correctamente:\n\nI. Amparo subsidiario.\nII. Amparo residual.\nIII. Amparo excepcional.\nIV. Amparo Especial\n\nA. Procede contra resoluciones judiciales.\nB. Procede en casos expresamente prohibidos por la Constitución.\nC. Procede en el caso de no existir una vía igualmente satisfactoria.\nD. Procede durante el Estado de Emergencia.",
         "alternativas": [
           {
             "letra": "A",

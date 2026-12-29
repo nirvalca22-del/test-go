@@ -1,6 +1,6 @@
 {
   "id": "6200dd46-43fd-42f7-a5f3-f8b94d104ac9",
-  "updated": "2026-12-28T15:10:00.000Z",
+  "updated": "2026-12-29T05:50:00.000Z",
   "created": "2026-12-17T21:40:33.006Z",
   "group": "diario",
   "meta": {
@@ -12,7 +12,7 @@
     "preguntas": [
       {
         "id": 1,
-        "enunciado": "Conforme al V Pleno Casatorio se encuentran legitimados para impugnar el acuerdo asociativo, tal como señala el artículo 92 del Código Civil: I. El Asociado que asistió a la toma del acuerdo si dejó constancia de su oposición en el acta respectiva II. Los Asociados no concurrentes. III. Los Asociados que fueron privados ilegítimamente de emitir su voto. IV. El Asociado expulsado por el acuerdo impugnado.",
+        "enunciado": "Conforme al V Pleno Casatorio se encuentran legitimados para impugnar el acuerdo asociativo, tal como señala el artículo 92 del Código Civil:\n\nI. El Asociado que asistió a la toma del acuerdo si dejó constancia de su oposición en el acta respectiva\nII. Los Asociados no concurrentes.\nIII. Los Asociados que fueron privados ilegítimamente de emitir su voto.\nIV. El Asociado expulsado por el acuerdo impugnado.",
         "alternativas": [
           {
             "letra": "A",
@@ -480,7 +480,7 @@
       },
       {
         "id": 19,
-        "enunciado": "El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores que, como órganos de segundo grado, ponen fin al proceso, siempre que: I. En la sentencia o auto se discuta una pretensión mayor a las 200 Unidades de Referencia Procesal. II. Que la pretensión sea inestimable en dinero. III. El pronunciamiento de segunda instancia revoque la decisión de primera instancia. IV. El pronunciamiento de segunda instancia anule la decisión de primera instancia.",
+        "enunciado": "El recurso de casación procede contra las sentencias y autos expedidos por las salas superiores que, como órganos de segundo grado, ponen fin al proceso, siempre que:\n\nI. En la sentencia o auto se discuta una pretensión mayor a las 200 Unidades de Referencia Procesal.\nII. Que la pretensión sea inestimable en dinero.\nIII. El pronunciamiento de segunda instancia revoque la decisión de primera instancia.\nIV. El pronunciamiento de segunda instancia anule la decisión de primera instancia.",
         "alternativas": [
           {
             "letra": "A",
